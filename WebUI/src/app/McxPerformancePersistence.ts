@@ -12,6 +12,7 @@ import {
   findParameterById, getParameterSpec, resolveCanonicalSpecId, type ParameterSpecDocument,
 } from '@abdsynths/shared/contracts/parameter-catalog';
 import type { McxHostBridge, McxParamKey } from '../bridge/McxHostBridge';
+import { sendHardwareParamFrames } from '../midi/McxHardwareMidiOutput';
 import type { McxAppState } from './McxAppState';
 import type { McxPartUiState } from '../ui/McxPartState';
 
@@ -119,6 +120,12 @@ export function dispatchDeckParamToPart(state: McxAppState, bridge: McxHostBridg
   const ps = state.partsState[partIdx];
   if (!ps) return;
   const engineId = ps.engineTypeId || 'structured_rompler';
+  const profileId = ps.hardwareProfileId || '';
+  const profileSpec = profileId ? getParameterSpec(profileId) : null;
+  if (profileSpec && spec?.id === profileSpec.id && findParameterById(spec, paramId)) {
+    sendHardwareParamFrames(bridge, ps, spec, paramId, norm01);
+    return;
+  }
   if (engineId === 'structured_rompler' && ROMPLER_TO_PART_KEY[paramId]) {
     const k = ROMPLER_TO_PART_KEY[paramId];
     const out = k === 'partPan' ? (norm01 * 2 - 1) : norm01;

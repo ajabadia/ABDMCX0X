@@ -6,6 +6,7 @@
 #include "McxExportBridgeHelpers.h"
 #include "McxMidiLearnBridgeHelpers.h"
 #include "McxSequenceBridgeHelpers.h"
+#include "McxHardwareDetectBridgeHelpers.h"
 #include "McxPerformanceMapBridgeHelpers.h"
 #include "McxSessionStateBuilder.h"
 #include "McxEditorWebViewHelpers.h"
@@ -137,6 +138,9 @@ void McxAudioProcessorEditor::handleJsEvent(const juce::var& msg) {
         return;
     }
     if (handleMidiLearnJsEvent(processor_, webComponent_.get(), type, *obj)) {
+        return;
+    }
+    if (hwdetect::handleHardwareDetectJsEvent(processor_, webComponent_.get(), type, *obj)) {
         return;
     }
     if (handleSequenceJsEvent(processor_, webComponent_.get(), type, *obj))

@@ -8,6 +8,7 @@ import fs from 'fs';
 import path from 'path';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createMidiLearnStore } from '@abdsynths/shared/components/midiLearn.js';
+import { matchHardwareIdentityReply } from '@abdsynths/shared/contracts/hardware-identity-catalog';
 import {
   createMidiLearnAutoDetector,
   matchProfileByIdentityReply,
@@ -63,7 +64,7 @@ describe('McxMidiLearnAutoDetect', () => {
     const profiles = parseMidiLearnCatalogJson(buildDiskCatalogFromRepo());
     expect(matchProfileByIdentityReply(profiles, [0xF0, 0x7E, 0x10, 0x06, 0x02, 0x41, 0x46, 0x00, 0x00, 0x00, 0xF7])?.device)
       .toBe('roland_mc303');
-    expect(matchProfileByIdentityReply(profiles, [0xF0, 0x7E, 0x00, 0x06, 0x02, 0x18, 0x01, 0x00, 0x00, 0x00, 0xF7])?.device)
+    expect(matchProfileByIdentityReply(profiles, [0xF0, 0x7E, 0x00, 0x06, 0x02, 0x18, 0x04, 0x00, 0x00, 0x00, 0xF7])?.device)
       .toBe('emu_emax2');
 
     const store = createMidiLearnStore({ persist: false });
@@ -93,8 +94,19 @@ describe('McxMidiLearnAutoDetect', () => {
     expect(onApplied).toHaveBeenCalledTimes(1);
 
     // Identity reply from E-mu switches active learn map cleanly
-    detector.handleSysEx(new Uint8Array([0xF0, 0x7E, 0x00, 0x06, 0x02, 0x18, 0x01, 0x00, 0x00, 0x00, 0xF7]));
+    detector.handleSysEx(new Uint8Array([0xF0, 0x7E, 0x00, 0x06, 0x02, 0x18, 0x04, 0x00, 0x00, 0x00, 0xF7]));
     expect(detector.getLastAppliedDevice()).toBe('emu_emax2');
     expect(store.getState().mappings.length).toBe(12);
+  });
+
+  it('resuelve fabricantes y modelos múltiples desde el catálogo declarativo', () => {
+    const reply = (mfg: number, model: number) =>
+      [0xF0, 0x7E, 0x10, 0x06, 0x02, mfg, model, 0x00, 0x00, 0x00, 0xF7];
+    const profiles = parseMidiLearnCatalogJson(buildDiskCatalogFromRepo());
+    expect(matchProfileByIdentityReply(profiles, reply(0x41, 0x3b))?.device).toBe('boss_dr5');
+    expect(matchHardwareIdentityReply(reply(0x44, 0x70))?.hardwareId).toContain('casio_cz');
+    expect(matchHardwareIdentityReply(reply(0x42, 0x58))?.hardwareId).toBe('korg_ms2000');
+    expect(matchHardwareIdentityReply(reply(0x43, 0x01))?.hardwareId).toBe('yamaha_dx7ii');
+    expect(matchHardwareIdentityReply(reply(0x7d, 0x0b))?.hardwareId).toBe('abd_mcx0x');
   });
 });

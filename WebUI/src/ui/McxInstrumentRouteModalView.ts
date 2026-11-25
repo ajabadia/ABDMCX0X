@@ -7,6 +7,7 @@
 import { attachCoverPopup } from '@abdsynths/shared/components';
 import { getEngineMetadata } from '@abdsynths/shared/components/synth-engines';
 import type { McxEngineDescriptorDto, McxMidiDeviceInfoDto, McxMidiDevicesDto } from '../bridge/McxHostBridge';
+import { getKnownHardwareContracts } from '../midi/McxHardwareNativeBus';
 import { t } from '../i18n/mcxI18n';
 import { ICON_CLOSE, ICON_REFRESH } from './mcxIcons';
 import type { McxPartUiState } from './McxMixerConsole';
@@ -54,6 +55,19 @@ const renderMidiChannelOptions = (selected: number): string => {
     `<option value="${idx + 1}"${selected === idx + 1 ? ' selected' : ''}>${esc(chLbl)} ${String(idx + 1).padStart(2, '0')}</option>`
   ).join('');
 };
+
+function renderHardwareProfileRow(ps: McxPartUiState): string {
+  const contracts = getKnownHardwareContracts();
+  const current = ps.hardwareProfileId ?? '';
+  const options = ['<option value="">--</option>', ...contracts.map((c) =>
+    `<option value="${esc(c.hardwareId)}"${current === c.hardwareId ? ' selected' : ''}>${esc(c.displayName || c.hardwareId)}</option>`)];
+  const badge = ps.hardwareVerified
+    ? '<span class="mcx-route-hw-badge is-verified">VERIFIED</span>'
+    : '<span class="mcx-route-hw-badge">UNVERIFIED</span>';
+  return `<div class="mcx-route-midi-row mcx-route-hw-row"><div><label class="mcx-route-label" for="mcx-route-hardware">Hardware</label>
+    <select class="mcx-route-select" id="mcx-route-hardware">${options.join('')}</select></div>
+    <button type="button" class="mcx-route-refresh-btn" data-act="detect-hardware">Detectar Hardware</button>${badge}</div>`;
+}
 
 export function buildRouteModalHtml(
   partIdx: number,
@@ -127,6 +141,7 @@ export function buildRouteModalHtml(
             <div><label class="mcx-route-label" for="mcx-route-ch">${esc(t('mcx.routeMidiCh'))}</label>
               <select class="mcx-route-select" id="mcx-route-ch">${renderMidiChannelOptions(ps.midiChannel)}</select></div>
           </div>
+          ${showMidiOut ? renderHardwareProfileRow(ps) : ''}
           ${showMidiOut && midiDevices.outputs.length === 0 ? `<p class="mcx-route-midi-empty">${esc(t('mcx.routeMidiNoOsOut'))}</p>` : ''}
         </div>
         <div class="mcx-route-section">

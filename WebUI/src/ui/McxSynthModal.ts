@@ -18,6 +18,7 @@ export interface McxSynthModalOptions {
   getCatalog?: () => McxEngineDescriptorDto[]; getPartPresets?: (idx: number) => McxPartPresetsDto | undefined;
   onPartUpdated: (idx: number) => void; onOpenRouteModal: (idx: number) => void;
   onOpenBank?: (idx: number) => void; setLcdLine2: (text: string) => void; state?: McxAppState;
+  onOpenPerformance?: () => void; onOpenSysExInspector?: (idx: number) => void;
 }
 
 export class McxSynthModal {
@@ -40,6 +41,8 @@ export class McxSynthModal {
       const act = (ev.target as HTMLElement | null)?.closest<HTMLElement>('[data-act]')?.dataset.act;
       if (act === 'close') { ev.stopPropagation(); this.close(); }
       else if (act === 'open-route') { ev.stopPropagation(); this.close(); this.opts.onOpenRouteModal(this.currentPart); }
+      else if (act === 'open-hw-performance') { ev.stopPropagation(); this.close(); this.opts.onOpenPerformance?.(); }
+      else if (act === 'open-hw-sysex') { ev.stopPropagation(); this.close(); this.opts.onOpenSysExInspector?.(this.currentPart); }
     });
   }
 
@@ -139,7 +142,7 @@ export class McxSynthModal {
     if (ps.routeMode === 1 || ps.engineTypeIndex === 1 || ps.engineTypeId === 'external_midi') {
       this.enginePanelHost?.clear(); this.mountedPart = -1; this.mountedEngineTypeId = '';
       if (this.slotEl) {
-        this.slotEl.innerHTML = `<div class="mcx-motor-external"><div class="mcx-ext-head"><span class="mcx-ext-title">${t('mcx.synthExtUpper')} (${t('mcx.routePort').toUpperCase()} ${(ps.midiPortIndex ?? 0) + 1} &middot; ${t('mcx.routeCh').toUpperCase()} ${ps.midiChannel || 1})</span><button type="button" class="mcx-synth-route-btn" data-act="open-route">${t('mcx.synthChangePortCh')}</button></div><p class="mcx-ext-hint">${t('mcx.synthExtHint')}</p></div>`;
+        this.slotEl.innerHTML = `<div class="mcx-motor-external"><div class="mcx-ext-head"><span class="mcx-ext-title">${t('mcx.synthExtUpper')} (${t('mcx.routePort').toUpperCase()} ${(ps.midiPortIndex ?? 0) + 1} &middot; ${t('mcx.routeCh').toUpperCase()} ${ps.midiChannel || 1})</span><button type="button" class="mcx-synth-route-btn" data-act="open-route">${t('mcx.synthChangePortCh')}</button></div><div class="mcx-ext-hw-actions"><button type="button" class="mcx-synth-route-btn" data-act="open-hw-performance">PerformanceDeck</button><button type="button" class="mcx-synth-route-btn" data-act="open-hw-sysex">SysEx Inspector</button></div><p class="mcx-ext-hint">${t('mcx.synthExtHint')}</p></div>`;
       }
       return;
     }

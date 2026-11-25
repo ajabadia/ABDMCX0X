@@ -79,6 +79,12 @@ dialog.mcx-route-dialog::backdrop { background: transparent; pointer-events: non
 .mcx-route-select:disabled { opacity: 0.45; cursor: not-allowed; }
 .mcx-route-midi-row { display: grid; grid-template-columns: 1fr 1fr 0.9fr; gap: var(--space-2); align-items: end; }
 .mcx-route-midi-row--two { grid-template-columns: 1.4fr 1fr; }
+.mcx-route-hw-row { grid-template-columns: 1.6fr 1fr auto; margin-top: var(--space-2); }
+.mcx-route-hw-badge {
+  align-self: center; padding: 3px 8px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border); color: var(--color-muted); font-size: var(--text-xs); font-weight: 700;
+}
+.mcx-route-hw-badge.is-verified { color: var(--color-success); border-color: var(--color-success); }
 
 .mcx-route-foot {
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-2);

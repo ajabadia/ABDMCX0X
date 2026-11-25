@@ -22,6 +22,23 @@ option(MCX_HEADLESS_ONLY "Build only headless C++20 core and unit tests (no JUCE
 # 1. JUCE 9 + Windows WebView2 Static Linking (MUST precede ABDShared/Code)
 # ==============================================================================
 if(NOT MCX_HEADLESS_ONLY)
+    # H1/H3: hardware MIDI detection and codecs are JUCE-only; headless core and wasm stay JUCE-free.
+    set(ABDSHARED_BUILD_HARDWAREMIDIDETECT ON CACHE BOOL "" FORCE)
+    set(ABDSHARED_BUILD_HARDWAREDRIVERS ON CACHE BOOL "" FORCE)
+    find_package(nlohmann_json QUIET)
+    if(NOT TARGET nlohmann_json::nlohmann_json AND NOT TARGET nlohmann_json)
+        foreach(_mcx_json_inc
+                "${CMAKE_CURRENT_SOURCE_DIR}/../ABDEep/build/_deps/nlohmann_json-src/single_include"
+                "${CMAKE_CURRENT_SOURCE_DIR}/../ABDAudioLab/build/_deps/nlohmann_json-src/single_include")
+            if(EXISTS "${_mcx_json_inc}/nlohmann/json.hpp")
+                add_library(nlohmann_json::nlohmann_json INTERFACE IMPORTED)
+                set_target_properties(nlohmann_json::nlohmann_json PROPERTIES
+                    INTERFACE_INCLUDE_DIRECTORIES "${_mcx_json_inc}")
+                message(STATUS "ABDMCX0X: using nlohmann_json headers at ${_mcx_json_inc}")
+                break()
+            endif()
+        endforeach()
+    endif()
     if(WIN32)
         set(JUCE_USE_WIN_WEBVIEW2 ON CACHE BOOL "Use WebView2 on Windows" FORCE)
         if(NOT DEFINED JUCE_WEBVIEW2_PACKAGE_LOCATION)
@@ -72,8 +89,11 @@ set(ABDSHARED_BUILD_SYNTHCORE_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_SYNTHENGINES_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_DSPEFFECTS_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_AUTOUPDATER OFF CACHE BOOL "" FORCE)
-set(ABDSHARED_BUILD_HARDWAREDRIVERS OFF CACHE BOOL "" FORCE)
-set(ABDSHARED_BUILD_HARDWAREMIDIDETECT OFF CACHE BOOL "" FORCE)
+if(MCX_HEADLESS_ONLY)
+    set(ABDSHARED_BUILD_HARDWAREDRIVERS OFF CACHE BOOL "" FORCE)
+else()
+    set(ABDSHARED_BUILD_HARDWAREDRIVERS ON CACHE BOOL "" FORCE)
+endif()
 set(ABDSHARED_BUILD_AUDIOCOMPARATOR OFF CACHE BOOL "" FORCE)
 
 if(DEFINED ABDSHARED_CODE_DIR)
@@ -212,6 +232,8 @@ if(NOT MCX_HEADLESS_ONLY AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Source/Plugin/P
     target_link_libraries(ABDMCX0X PRIVATE
         ABDMCX0X_Core
         ABDShared::WebView2Bridge
+        ABDShared::HardwareMidiDetect
+        ABDShared::HardwareDrivers
         juce::juce_audio_utils
         juce::juce_audio_processors
         juce::juce_gui_extra

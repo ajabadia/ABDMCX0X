@@ -35,6 +35,7 @@ export class McxPerformanceModal {
   private readonly onToggleOpen?: (open: boolean) => void;
   private pinnedPart: number | null = null;
   private currentSpec: ParameterSpecDocument | null = null;
+  private currentSpecKey = '';
   private currentMap: PerformanceMapState | null = null;
   private liveValues: Record<string, number> = {};
   private lastPartKey = '';
@@ -92,13 +93,20 @@ export class McxPerformanceModal {
 
   public syncFromAppState(): void {
     const p = this.getTargetPart(), ps = this.state.partsState[p]; if (!ps) return;
-    const engineId = ps.engineTypeId || 'structured_rompler', nextKey = partMapStorageKey(p, engineId);
+    const engineId = ps.engineTypeId || 'structured_rompler';
+    const profileId = ps.hardwareProfileId || '';
+    const profileSpec = profileId ? getParameterSpec(profileId) : null;
+    this.currentSpec = profileSpec ?? getParameterSpec(engineId);
+    const specKey = this.currentSpec?.id ?? engineId;
+    this.currentSpecKey = specKey;
+    const nextKey = partMapStorageKey(p, specKey);
     if (nextKey !== this.lastPartKey) { this.lastPartKey = nextKey; this.motion.resetTakeoverCatch(); }
-    this.currentSpec = getParameterSpec(engineId);
     const desc = this.getCatalog().find((e) => e.typeId === engineId || e.index === ps.engineTypeIndex);
     const loc = findPartLocation(this.state.bankLayout, p), bIdx = loc?.bankIdx ?? this.state.bankLayout.activeBank;
     const slotTag = loc ? `${BANK_LETTERS[bIdx] ?? 'A'}${loc.slotIdx + 1}` : `P${String(p + 1).padStart(2, '0')}`;
-    this.currentMap = resolvePerformanceMap(this.currentSpec, loadUserEngineDefault(engineId), this.state.performanceMaps[nextKey]);
+    const legacyKey = specKey !== engineId ? partMapStorageKey(p, engineId) : '';
+    const savedMap = this.state.performanceMaps[nextKey] ?? this.state.performanceMaps[legacyKey] ?? null;
+    this.currentMap = resolvePerformanceMap(this.currentSpec, loadUserEngineDefault(specKey), savedMap);
     this.liveValues = readInitialPartParamValues(this.currentSpec, ps, engineId);
     this.deck.setPinned(this.pinnedPart !== null, this.pinnedPart !== null ? `PIN P${String(p + 1).padStart(2, '0')}` : 'FOLLOW');
     this.deck.setAutomationOverride(this.motion.hasOverrides(p));
@@ -122,7 +130,7 @@ export class McxPerformanceModal {
   private persistPartMap(map: PerformanceMapState): void {
     const p = this.getTargetPart(), ps = this.state.partsState[p]; if (!ps) return;
     this.currentMap = map;
-    this.state.performanceMaps[partMapStorageKey(p, ps.engineTypeId || 'structured_rompler')] = map;
+    this.state.performanceMaps[partMapStorageKey(p, this.currentSpecKey || ps.engineTypeId || 'structured_rompler')] = map;
   }
 
   private handleDeckParamChange(paramId: string, mapped01: number): void {

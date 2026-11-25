@@ -30,6 +30,7 @@ function createMockBridge(): any {
     setSongLoopEnabled: vi.fn(),
     clearLocalBankLayoutFallback: vi.fn(),
     setPartPresetName: vi.fn(),
+    setPartMidiDevice: vi.fn(),
     sendCommand: vi.fn(),
   };
 }
@@ -119,6 +120,40 @@ describe('McxProjectManager', () => {
     expect(ok).toBe(true);
     expect(state.partsState[0].name).toBe('Custom Bass');
     expect(state.globalSettings.standaloneBpm).toBe(135);
+  });
+
+  it('round-trips hardware profile routing and restores native endpoints', () => {
+    const bridge = createMockBridge();
+    const state = new McxAppState(bridge);
+    const part = state.partsState[0];
+    part.hardwareProfileId = 'roland_tb303';
+    part.hardwareDeviceName = 'TB-303';
+    part.hardwareVerified = true;
+    part.midiInPortIndex = 2;
+    part.midiInDeviceName = 'TB-303 IN';
+    part.midiPortIndex = 5;
+    part.midiOutDeviceName = 'TB-303 OUT';
+    part.midiChannel = 9;
+
+    const json = exportProjectJson(state, 'HardwareProject');
+    part.hardwareProfileId = '';
+    part.hardwareDeviceName = '';
+    part.hardwareVerified = false;
+    part.midiInPortIndex = 0;
+    part.midiPortIndex = 0;
+    part.midiChannel = 1;
+
+    expect(importProjectJson(state, bridge, json)).toBe(true);
+    expect(part.hardwareProfileId).toBe('roland_tb303');
+    expect(part.hardwareDeviceName).toBe('TB-303');
+    expect(part.hardwareVerified).toBe(true);
+    expect(bridge.sendCommand).toHaveBeenCalledWith(
+      { type: 'setPartHardwareProfile', part: 0, hardwareProfileId: 'roland_tb303' },
+      { type: 'NOOP' }
+    );
+    expect(bridge.setPartMidiDevice).toHaveBeenCalledWith(0, 'input', 2, 'TB-303 IN');
+    expect(bridge.setPartMidiDevice).toHaveBeenCalledWith(0, 'output', 5, 'TB-303 OUT');
+    expect(bridge.setParam).toHaveBeenCalledWith(0, 'partMidiChannel', 9);
   });
 
   it('recordRecentProject updates recent list in localStorage', () => {

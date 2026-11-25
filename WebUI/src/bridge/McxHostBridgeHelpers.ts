@@ -14,6 +14,7 @@ import type {
   McxSidechainConfigDto,
   McxWavRenderedDto,
 } from './BridgeWasmTypes';
+import { nativeHardwareEvents } from '../midi/McxHardwareNativeBus';
 
 export const STORAGE_SETTINGS = 'abdmcx0x.systemSettings';
 export const STORAGE_BANK_LAYOUT = 'abdmcx0x.bankLayout.v1';
@@ -115,6 +116,9 @@ export function routeNativeBridgeEvent(data: any, cbs: NativeBridgeCallbacks): v
       reason: String(data.reason ?? ''), portName: String(data.portName ?? ''),
       profileJson: String(data.profileJson ?? ''),
     });
+  } else if (data.type === 'hardwareScanResult' || data.type === 'hardwareContractsCatalog'
+      || data.type === 'hardwareProfileChanged' || data.type === 'midiSysExTrace') {
+    nativeHardwareEvents.emit(data as never);
   } else if (data.type === 'sequenceList') {
     cbs.onSequenceList?.(String(data.catalogJson ?? '[]'));
   } else if (data.type === 'sequenceSaved') {

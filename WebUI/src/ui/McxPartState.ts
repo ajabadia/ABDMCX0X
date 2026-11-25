@@ -15,6 +15,7 @@ export interface McxPartUiState {
   envSustainOffset?: number; envReleaseOffset?: number; vibratoOffset?: number;
   portaEnabled?: boolean; portaTimeMs?: number; portaLegatoOnly?: boolean; routeMode?: number;
   midiPortIndex?: number; midiInPortIndex?: number; midiOutDeviceName?: string; midiInDeviceName?: string;
+  hardwareProfileId?: string; hardwareDeviceName?: string; hardwareVerified?: boolean;
   patternSwing?: number; vectorX?: number; vectorY?: number;
   partLevel?: number; partPan?: number; reverbSend?: number; chorusSend?: number; delaySend?: number; auxSend?: number;
   sendAPre?: boolean; sendBPre?: boolean; sendCPre?: boolean; sendDPre?: boolean; insertSlot?: number;
@@ -45,6 +46,7 @@ export function createDefaultPartState(i: number): McxPartUiState {
     envSustainOffset: 0, envReleaseOffset: 0, vibratoOffset: 0,
     portaEnabled: false, portaTimeMs: 60, portaLegatoOnly: true, routeMode: 0,
     midiPortIndex: 0, midiInPortIndex: isClean ? -1 : 0, midiOutDeviceName: '', midiInDeviceName: '',
+    hardwareProfileId: '', hardwareDeviceName: '', hardwareVerified: false,
     patternSwing: 0.50, vectorX: 0, vectorY: 0, partLevel: 0.85, partPan: 0,
     reverbSend: 0.28, chorusSend: 0.20, delaySend: 0.0, auxSend: 0.0,
     sendAPre: false, sendBPre: false, sendCPre: false, sendDPre: false,

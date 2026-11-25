@@ -4,6 +4,7 @@
  * Strict line limit: < 180 lines. 100% tokenized.
  */
 
+import { matchHardwareIdentityReply } from '@abdsynths/shared/contracts/hardware-identity-catalog';
 import type { McxHostBridge, McxMidiDevicesDto } from '../bridge/McxHostBridge';
 
 export interface MidiLearnDiskProfile {
@@ -88,18 +89,10 @@ export function matchProfileByIdentityReply(
   profiles: MidiLearnDiskProfile[],
   bytes: Uint8Array | number[],
 ): MidiLearnDiskProfile | null {
-  // Universal Device Inquiry Reply: F0 7E <dev> 06 02 <mfg> <famLSB> <famMSB> <modLSB> <modMSB> ... F7
-  if (!bytes || bytes.length < 11) return null;
-  if (bytes[0] !== 0xF0 || bytes[1] !== 0x7E || bytes[3] !== 0x06 || bytes[4] !== 0x02) return null;
-  const mfg = bytes[5] & 0x7F;
-  const fam = (bytes[6] & 0x7F) | ((bytes[7] & 0x7F) << 7);
-  if (mfg === 0x41) {
-    if (fam === 0x0046 || (bytes[6] & 0x7F) === 0x46) return matchProfileByDeviceId(profiles, 'roland_mc303');
-    if (fam === 0x003B || (bytes[6] & 0x7F) === 0x3B) return matchProfileByDeviceId(profiles, 'boss_dr5');
-    return matchProfileByDeviceId(profiles, 'roland_mc303');
-  }
-  if (mfg === 0x18) return matchProfileByDeviceId(profiles, 'emu_emax2');
-  return null;
+  // Identity bytes are resolved by the declarative ABDShared contract catalog.
+  const preferred = profiles.filter((p) => p.device !== 'generic_cc').map((p) => p.device);
+  const match = matchHardwareIdentityReply(bytes, preferred);
+  return match ? matchProfileByDeviceId(profiles, match.hardwareId) : null;
 }
 
 export interface MidiLearnAutoDetectorOpts {

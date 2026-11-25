@@ -10,6 +10,7 @@ import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-pro
 import { ensureEngineWaveDependencies } from '../app/McxSoundBankManager';
 import type { McxEngineDescriptorDto, McxHostBridge, McxMidiDevicesDto, McxPartPresetsDto } from '../bridge/McxHostBridge';
 import { DEFAULT_ENGINE_CATALOG } from './McxEngineCatalogDefaults';
+import { bindHardwareRouteControls } from '../midi/McxHardwareRouteBinding';
 import { buildRouteModalHtml, wireRouteCoverPopups } from './McxInstrumentRouteModalView';
 import type { McxPartUiState } from './McxMixerConsole';
 
@@ -57,6 +58,7 @@ export class McxInstrumentRouteModal {
     this.syncTheme();
     this.opts.bridge.requestPartPresets(partIdx);
     this.opts.bridge.refreshMidiDevices();
+    this.opts.bridge.sendCommand?.({ type: 'getHardwareContractsCatalog' }, { type: 'NOOP' });
     this.render();
     if (!this.dialog.open) {
       if (typeof this.dialog.show === 'function') this.dialog.show();
@@ -192,5 +194,6 @@ export class McxInstrumentRouteModal {
     this.dialog.querySelectorAll<HTMLElement>('[data-act="open-tone"]').forEach((el) => el.addEventListener('click', () => {
       this.close(); this.opts.onOpenToneDrawer(p);
     }));
+    bindHardwareRouteControls({ bridge: b, part: p, root: this.dialog, getPartState: this.opts.getPartState, onPartUpdated: this.opts.onPartUpdated, setLcdLine2: this.opts.setLcdLine2, render: () => this.render() });
   }
 }

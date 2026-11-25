@@ -54,6 +54,19 @@ export function recordRecentProject(name: string, bpm: number): void {
   }
 }
 
+function restorePartHardwareRouting(bridge: McxHostBridge, part: number, src: Partial<McxPartUiState>): void {
+  if (src.hardwareProfileId) {
+    bridge.sendCommand?.({ type: 'setPartHardwareProfile', part, hardwareProfileId: src.hardwareProfileId }, { type: 'NOOP' });
+  }
+  if (typeof src.midiInPortIndex === 'number') {
+    bridge.setPartMidiDevice?.(part, 'input', src.midiInPortIndex, src.midiInDeviceName ?? '');
+  }
+  if (typeof src.midiPortIndex === 'number') {
+    bridge.setPartMidiDevice?.(part, 'output', src.midiPortIndex, src.midiOutDeviceName ?? '');
+  }
+  if (typeof src.midiChannel === 'number') bridge.setParam(part, 'partMidiChannel', src.midiChannel);
+}
+
 /**
  * Serializes the current project state to a JSON string.
  */
@@ -95,6 +108,7 @@ export function importProjectJson(state: McxAppState, bridge: McxHostBridge, raw
       const src = dto.parts[i];
       if (src) {
         Object.assign(state.partsState[i], src);
+        restorePartHardwareRouting(bridge, i, src);
         if (src.sequence) {
           bridge.setPartPattern(i, src.sequence);
         }

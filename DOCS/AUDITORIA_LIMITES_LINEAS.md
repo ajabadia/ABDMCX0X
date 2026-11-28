@@ -36,8 +36,14 @@ Justificaciones admitidas:
 
 1. **Banner** en las 10 primeras líneas: `LÍMITE < 300 superado (fecha). EXCEPCIÓN|DEUDA` (C++) o
    `Line limit: < 200 (exception|debt fecha …)` (web).
-2. **Allowlist** `Scripts/line_limits_allowlist.txt` (`ruta<TAB>tope`) para los ficheros bloqueados
-   por cambios en curso. Falla si crecen por encima del tope, si desaparecen o si ya cumplen el límite.
+2. **Allowlist** `Scripts/line_limits_allowlist.txt` (`ruta<TAB>líneas`) para los ficheros bloqueados
+   por cambios en curso. El tope debe ser **exacto** (igual a las líneas actuales): no admite holgura.
+
+El allowlist no puede convertirse en un bypass silencioso. El gate falla si una entrada tiene holgura
+(tope distinto del tamaño real, en cualquier dirección), si el fichero ya cumple el límite, si ya lleva
+banner propio, si la ruta no existe, si no es un fuente que el gate analice, si cae dentro de un
+directorio excluido o si está duplicada. Añadir una entrada es siempre una línea de diff con un número
+concreto, y el recuento `allowlist: N` aparece en cada ejecución (también en el gate de `build.bat`).
 
 Comandos manuales equivalentes:
 
@@ -94,15 +100,15 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
 
-`WebUI/src/app/McxAppState.ts` 558 · `Source/Core/McxMultiBankManager.cpp` 432 · `Tests/McxPhase8MultiEngineTests.cpp` 393 ·
+`WebUI/src/app/McxAppState.ts` 552 · `Source/Core/McxMultiBankManager.cpp` 432 · `Tests/McxPhase8MultiEngineTests.cpp` 393 ·
 `Source/DSP/Core/McxEngineRegistry.cpp` 377 · `Source/DSP/FX/McxOutputAndFx.cpp` 365 · `Source/Plugin/PluginProcessor.cpp` 327 ·
 `Tests/McxPhase10RackChassisTests.cpp` 307 · `Source/Wasm/WasmBridge.cpp` 300 · `WebUI/src/ui/McxSongDrawerViews.ts` 261 ·
-`WebUI/src/styles/mcx-base.css` 256 · `WebUI/src/main.ts` 242 · `WebUI/src/ui/McxSongDrawer.ts` 238 ·
+`WebUI/src/styles/mcx-base.css` 256 · `WebUI/src/main.ts` 243 · `WebUI/src/ui/McxSongDrawer.ts` 238 ·
 `WebUI/src/styles/mcx-bottom-drawers.css` 229 · `WebUI/src/app/McxMidiLearnWiring.ts` 206 ·
-`WebUI/src/app/McxSessionHydrator.ts` 203 · `WebUI/src/app/McxSoundBankManager.ts` 201
+`WebUI/src/app/McxSessionHydrator.ts` 204 · `WebUI/src/app/McxSoundBankManager.ts` 201
 
-Están fijados en `Scripts/line_limits_allowlist.txt` con su tope actual: si alguno crece, el gate falla y
-obliga a dividir o a subir el tope de forma explícita. Las dos suites bloqueadas se dividirán con el
+Están fijados en `Scripts/line_limits_allowlist.txt` con un tope **exacto**: si alguno crece o encoge, el
+gate falla y obliga a dividir o a cambiar el número de forma explícita. Las dos suites bloqueadas se dividirán con el
 patrón `.inc`/`Sections.h` de §3.2 en cuanto se estabilicen.
 
 ### 3.4. Rutas con margen estrecho (conformes)
@@ -140,7 +146,8 @@ Hecho: `mcx-bank-rail.css` (725, sin requisitos) → §8. Hecho: `Phase6` y `Pha
 
 ## 6. Mantenimiento
 
-- Todo fichero nuevo nace por debajo del límite.
+- Todo fichero nuevo nace por debajo del límite: el allowlist es sólo para deuda preexistente, nunca
+  para estrenar un fichero por encima.
 - Si se supera con una costura real → banner `DEBT` con el corte + fila en §3.2.
 - Si se supera ≤ 3 líneas sin costura → banner `EXCEPTION` + fila en §3.1.
 - Formato del banner: `LÍMITE < 300 superado (AAAA-MM-DD). ESTADO: corte`. Sin cifras: se desfasan en

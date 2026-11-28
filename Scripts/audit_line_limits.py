@@ -2,17 +2,17 @@
 """Gate de limites de lineas del repo (ver DOCS/AUDITORIA_LIMITES_LINEAS.md).
 
 Regla: C++ (.h/.hpp/.cpp) < 300 lineas; web (.ts/.tsx/.js/.jsx/.mjs/.cjs/.css/.html) < 200.
-Un fichero por encima solo pasa si esta justificado de una de estas dos formas:
+Llegar al limite ya falla. Un fichero sobre el limite solo pasa de una de estas dos formas:
 
-  1. Banner documentado en sus primeras lineas:
+  1. Banner documentado en sus 10 primeras lineas (waiver visible en el propio fichero):
        C++:  // LIMITE < 300 superado (AAAA-MM-DD). EXCEPCION|DEUDA: ...
        web:  * Line limit: < 200 (exception|debt AAAA-MM-DD - ...)
-  2. Entrada en Scripts/line_limits_allowlist.txt con su tope actual, para ficheros con cambios
-     en curso que aun no se pueden anotar. Si el fichero crece por encima del tope, el gate falla:
-     hay que dividir o actualizar el tope (visible en el diff).
+     EXCEPCION pasa siempre; DEUDA pasa salvo con --strict.
+  2. Entrada en Scripts/line_limits_allowlist.txt (ruta<TAB>lineas) para ficheros con cambios en
+     curso. El tope debe ser IGUAL a las lineas actuales: no hay holgura, asi que crecer o encoger
+     obliga a editar el numero (un diff visible) o a dividir el fichero.
 
-Salida: 0 = OK, 1 = violaciones. `--strict` tambien falla con los banners DEUDA (solo pasan las
-excepciones). `--list` imprime todos los ficheros por encima del limite.
+Salida: 0 = OK, 1 = violaciones. --list lista cada fichero sobre el limite y su estado.
 """
 
 from __future__ import annotations
@@ -25,27 +25,23 @@ from pathlib import Path
 
 CPP_EXTS = {".h", ".hpp", ".cpp"}
 WEB_EXTS = {".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".css", ".html"}
-LIMIT_CPP = 300
-LIMIT_WEB = 200
+LIMITS = {"cpp": 300, "web": 200}
 
-# Mismas exclusiones que DOCS/AUDITORIA_LIMITES_LINEAS.md (seccion 1 y comando de la seccion 2).
-SKIP_DIRS = {
-    ".git", ".codebase-memory", ".freebuff", "node_modules", "__pycache__",
-}
-# Directorios ignorados solo en una ruta concreta (no en cualquier punto del arbol).
-SKIP_RELATIVE_PREFIXES = ("WebUI/public/banks", "WebUI/dist")
-# Directorios de build en la raiz del repo (build/, build_headless/, build_*...).
-SKIP_ROOT_DIR_PREFIXES = ("build",)
+# Mismas exclusiones que DOCS/AUDITORIA_LIMITES_LINEAS.md (seccion 1).
+SKIP_DIRS = {".git", ".codebase-memory", ".freebuff", "node_modules", "__pycache__"}
+SKIP_PATHS = ("WebUI/public/banks", "WebUI/dist")  # solo en esa ruta, no en cualquier punto
+SKIP_ROOT_PREFIXES = ("build",)  # build/, build_headless/, build_* de la raiz
 
-BANNER_WINDOW = 10  # el banner debe estar en las primeras N lineas
+BANNER_WINDOW = 10  # el banner debe estar entre las primeras N lineas
 CPP_BANNER = re.compile(
-    r"^\s*//\s*L[IÍ]MITE\s*<\s*300\s+superado\s*\(\d{4}-\d{2}-\d{2}\)\.\s*(EXCEPCI[OÓ]N|DEUDA)",
-    re.MULTILINE,
+    r"//\s*L[IÍ]MITE\s*<\s*300\s+superado\s*\(\d{4}-\d{2}-\d{2}\)\.\s*"
+    r"(?P<waiver>EXCEPCI[OÓ]N|DEUDA)"
 )
-WEB_BANNER = re.compile(r"Line limit:\s*<\s*200\s*\((exception|debt)\b", re.IGNORECASE)
+WEB_BANNER = re.compile(r"Line limit:\s*<\s*200\s*\((?P<waiver>exception|debt)\b", re.IGNORECASE)
 
-EXCEPTION = "EXCEPTION"
-DEBT = "DEBT"
+ALLOWLIST = ("Scripts", "line_limits_allowlist.txt")
+
+EXCEPTION, DEBT, PINNED, FAIL = "excepcion", "deuda", "allowlist", "error"
 
 
 def kind_of(path: Path) -> str | None:
@@ -57,162 +53,148 @@ def kind_of(path: Path) -> str | None:
     return None
 
 
-def limit_of(kind: str) -> int:
-    return LIMIT_CPP if kind == "cpp" else LIMIT_WEB
-
-
-def read_text(path: Path) -> str:
-    return path.read_bytes().decode("utf-8", errors="replace")
-
-
-def banner_status(path: Path, kind: str) -> str | None:
-    head = "\n".join(read_text(path).splitlines()[:BANNER_WINDOW])
-    if kind == "cpp":
-        match = CPP_BANNER.search(head)
-        if not match:
-            return None
-        return EXCEPTION if match.group(1).startswith("EXCEPCI") else DEBT
-    match = WEB_BANNER.search(head)
-    if not match:
-        return None
-    return EXCEPTION if match.group(1).lower() == "exception" else DEBT
+def read_lines(path: Path) -> list[str]:
+    return path.read_text(encoding="utf-8", errors="replace").splitlines()
 
 
 def iter_sources(root: Path):
-    """Recorre el repo podando directorios ignorados (node_modules, build... sin descender)."""
+    """Recorre el repo podando los directorios excluidos, sin descender en ellos."""
     for dirpath, dirnames, filenames in os.walk(root):
         rel_dir = Path(dirpath).relative_to(root).as_posix()
         keep = []
         for name in sorted(dirnames):
-            if name in SKIP_DIRS:
+            rel = name if rel_dir == "." else f"{rel_dir}/{name}"
+            if name in SKIP_DIRS or rel_dir == "." and name.startswith(SKIP_ROOT_PREFIXES):
                 continue
-            rel = name if rel_dir == "." else rel_dir + "/" + name
-            if any(rel == prefix or rel.startswith(prefix + "/")
-                   for prefix in SKIP_RELATIVE_PREFIXES):
-                continue
-            if rel_dir == "." and name.startswith(SKIP_ROOT_DIR_PREFIXES):
+            if any(rel == skip or rel.startswith(f"{skip}/") for skip in SKIP_PATHS):
                 continue
             keep.append(name)
         dirnames[:] = keep
         for name in sorted(filenames):
+            if name.endswith(".gen.ts"):  # generado por Scripts/registry_generator.js
+                continue
             path = Path(dirpath) / name
-            rel_posix = path.relative_to(root).as_posix()
-            if name.endswith(".gen.ts"):
-                continue  # generado por Scripts/registry_generator.js
             if kind_of(path):
-                yield rel_posix, path
+                yield path.relative_to(root).as_posix(), path
 
 
-def load_allowlist(allowlist_path: Path) -> dict[str, int]:
+def banner_waiver(head: list[str], kind: str) -> str | None:
+    """EXCEPTION/DEBT si la cabecera lleva el banner documentado, None si no."""
+    match = (CPP_BANNER if kind == "cpp" else WEB_BANNER).search("\n".join(head))
+    if not match:
+        return None
+    return DEBT if match.group("waiver").lower() in {"debt", "deuda"} else EXCEPTION
+
+
+def load_allowlist(path: Path) -> dict[str, int]:
     entries: dict[str, int] = {}
-    if not allowlist_path.exists():
+    if not path.exists():
         return entries
-    for raw in read_text(allowlist_path).splitlines():
+    for number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
         fields = line.split()
-        if len(fields) < 2 or not fields[1].isdigit():
-            raise SystemExit(f"allowlist invalida (esperado: ruta<TAB>tope): {raw!r}")
+        if len(fields) != 2 or not fields[1].isdigit():
+            raise SystemExit(f"{path.name}:{number}: esperado '<ruta><TAB><lineas>', leido {raw!r}")
+        if fields[0] in entries:
+            raise SystemExit(f"{path.name}:{number}: entrada duplicada para {fields[0]}")
         entries[fields[0]] = int(fields[1])
     return entries
 
 
+def classify(rel: str, content: list[str], allowlist: dict[str, int], strict: bool):
+    """Estado del fichero (ya se sabe que llega al limite) y detalle si falla."""
+    kind = kind_of(Path(rel))
+    assert kind is not None
+    waiver = banner_waiver(content[:BANNER_WINDOW], kind)
+    if waiver == EXCEPTION:
+        return EXCEPTION, ""
+    if waiver == DEBT:
+        if strict:
+            return FAIL, "banner DEUDA y se ejecuta con --strict"
+        return DEBT, ""
+    if rel not in allowlist:
+        return FAIL, "sin banner documentado ni entrada en el allowlist"
+    cap = allowlist[rel]
+    if len(content) == cap:
+        return PINNED, ""
+    return FAIL, (
+        f"allowlist con tope {cap} y el fichero tiene {len(content)} lineas "
+        f"({len(content) - cap:+d}); divide el fichero o ajusta el tope a proposito"
+    )
+
+
+def stale_entries(root: Path, allowlist: dict[str, int], scanned: set[str]) -> list[str]:
+    """Entradas del allowlist que ya no justifican nada: se exigen todas validas."""
+    problems = []
+    for rel in sorted(allowlist):
+        path = root / rel
+        kind = kind_of(path)
+        if not path.is_file():
+            problems.append(f"allowlist: {rel} ya no existe; elimina la entrada")
+        elif kind is None:
+            problems.append(f"allowlist: {rel} no es un fuente que el gate analice; elimina la entrada")
+        elif rel not in scanned:
+            problems.append(f"allowlist: {rel} queda fuera del alcance del gate; elimina la entrada")
+        else:
+            content = read_lines(path)
+            if len(content) < LIMITS[kind]:
+                problems.append(f"allowlist: {rel} ya cumple el limite; elimina la entrada")
+            elif banner_waiver(content[:BANNER_WINDOW], kind):
+                problems.append(f"allowlist: {rel} ya tiene banner propio; elimina la entrada")
+    return problems
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Gate de limites de lineas.")
-    parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent),
-                        help="raiz del repo (por defecto, el padre de Scripts/)")
-    parser.add_argument("--allowlist", default=None,
-                        help="ruta del allowlist (por defecto, <root>/Scripts/line_limits_allowlist.txt)")
     parser.add_argument("--strict", action="store_true",
                         help="tratar los banners DEUDA como errores")
     parser.add_argument("--list", action="store_true",
-                        help="listar todos los ficheros por encima del limite")
+                        help="listar cada fichero sobre el limite y su estado")
     args = parser.parse_args()
 
-    root = Path(args.root).resolve()
-    allowlist_path = Path(args.allowlist) if args.allowlist else root / "Scripts/line_limits_allowlist.txt"
-    allowlist = load_allowlist(allowlist_path)
+    root = Path(__file__).resolve().parents[1]
+    allowlist = load_allowlist(root.joinpath(*ALLOWLIST))
 
-    errors: list[str] = []
-    exceptions: list[str] = []
-    debts: list[str] = []
-    pinned: list[str] = []
-    over: list[tuple[str, int, int]] = []
-
+    rows: list[tuple[str, int, str, str]] = []  # (ruta, lineas, estado, detalle)
+    scanned: set[str] = set()
     for rel, path in iter_sources(root):
-        kind = kind_of(path)
-        assert kind is not None
-        limit = limit_of(kind)
-        lines = len(read_text(path).splitlines())
-        if lines < limit:
+        scanned.add(rel)
+        content = read_lines(path)
+        if len(content) < LIMITS[kind_of(path)]:
             continue
-        over.append((rel, lines, limit))
+        state, detail = classify(rel, content, allowlist, args.strict)
+        rows.append((rel, len(content), state, detail))
 
-        status = banner_status(path, kind)
-        if status == EXCEPTION:
-            exceptions.append(f"{rel} ({lines})")
-            continue
-        if status == DEBT:
-            if args.strict:
-                errors.append(f"{rel} ({lines} lineas): banner DEUDA y se ejecuta con --strict")
-            else:
-                debts.append(f"{rel} ({lines})")
-            continue
+    problems = stale_entries(root, allowlist, scanned)
+    counts = {state: sum(1 for row in rows if row[2] == state)
+              for state in (FAIL, EXCEPTION, DEBT, PINNED)}
 
-        if rel in allowlist:
-            max_lines = allowlist[rel]
-            if lines <= max_lines:
-                pinned.append(f"{rel} ({lines} <= {max_lines})")
-            else:
-                errors.append(
-                    f"{rel} ({lines} lineas): supera su tope de allowlist ({max_lines}); "
-                    "divide el fichero o actualiza el tope a proposito"
-                )
-            continue
-
-        errors.append(
-            f"{rel} ({lines} lineas, limite {limit}): sin banner documentado "
-            "ni entrada en Scripts/line_limits_allowlist.txt"
-        )
-
-    for rel in sorted(allowlist):
-        path = root / rel
-        if not path.exists():
-            errors.append(f"allowlist: la ruta ya no existe ({rel}); elimina la entrada")
-            continue
-        kind = kind_of(path)
-        if kind is None:
-            continue
-        if len(read_text(path).splitlines()) < limit_of(kind):
-            errors.append(
-                f"allowlist: {rel} ya cumple el limite; elimina la entrada del allowlist"
-            )
-
-    print(f"Limites de lineas (C++ < {LIMIT_CPP}, web < {LIMIT_WEB})")
-    print(f"  por encima: {len(over)} | excepciones: {len(exceptions)} | "
-          f"deuda anotada: {len(debts)} | allowlist: {len(pinned)} | errores: {len(errors)}")
+    print(f"Limites de lineas (C++ < {LIMITS['cpp']}, web < {LIMITS['web']})")
+    print(f"  por encima: {len(rows)} | excepciones: {counts[EXCEPTION]} | "
+          f"deuda anotada: {counts[DEBT]} | allowlist: {counts[PINNED]} | "
+          f"errores: {counts[FAIL] + len(problems)}")
 
     if args.list:
-        for rel, lines, limit in over:
-            print(f"  - {rel} ({lines}/{limit})")
-        for rel in exceptions:
-            print(f"  E {rel}")
-        for rel in debts:
-            print(f"  D {rel}")
-        for rel in pinned:
-            print(f"  A {rel}")
+        for rel, lines, state, _ in sorted(rows, key=lambda row: -row[1]):
+            print(f"  {state:<9} {rel} ({lines})")
 
-    if errors:
-        for message in errors:
-            print(f"ERROR {message}", file=sys.stderr)
-        print("Falla el gate de limites de lineas. Ver DOCS/AUDITORIA_LIMITES_LINEAS.md", file=sys.stderr)
+    for rel, lines, state, detail in rows:
+        if state == FAIL:
+            print(f"ERROR {rel} ({lines} lineas): {detail}", file=sys.stderr)
+    for problem in problems:
+        print(f"ERROR {problem}", file=sys.stderr)
+
+    if counts[FAIL] or problems:
+        print("Falla el gate de limites de lineas. Ver DOCS/AUDITORIA_LIMITES_LINEAS.md",
+              file=sys.stderr)
         return 1
 
-    if debts and not args.strict:
-        print(f"  {len(debts)} con banner DEUDA pasan; usa --strict para tratarlos como errores.")
-    if pinned:
-        print(f"  {len(pinned)} ficheros bloqueados pasan con tope fijado en el allowlist.")
+    if counts[DEBT]:
+        print(f"  {counts[DEBT]} con banner DEUDA pasan; usa --strict para tratarlos como errores.")
+    if counts[PINNED]:
+        print(f"  {counts[PINNED]} ficheros bloqueados pasan con tope exacto en el allowlist.")
     print("OK  Sin violaciones.")
     return 0
 

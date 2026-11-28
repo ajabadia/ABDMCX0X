@@ -1,0 +1,66 @@
+/* ABDMCX0X -- Bank controls in the mixer panel head: active-bank pill, rename button and
+   "Desfijar banco" button, with their hover, focus and motion states. */
+
+.mcx-bank-active-pill {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  color: var(--bank-color, var(--color-accent));
+  background: color-mix(in oklab, var(--bank-color, var(--color-accent)) 16%, var(--color-panel-surface));
+  border: 1px solid color-mix(in oklab, var(--bank-color, var(--color-accent)) 55%, transparent);
+}
+.mcx-bank-rename-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 22px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-panel-border-strong);
+  background: var(--color-panel-surface);
+  color: var(--color-text-main);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.mcx-bank-rename-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+.mcx-unpin-bank-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--color-panel-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-panel-surface);
+  color: var(--color-text-main);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.mcx-unpin-bank-btn.is-pinned {
+  border-color: color-mix(in oklab, var(--color-warning) 60%, var(--color-panel-border));
+  color: var(--color-warning);
+}
+.mcx-unpin-bank-btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .mcx-bank-rename-btn,
+  .mcx-unpin-bank-btn {
+    transition: border-color var(--transition-fast), background var(--transition-fast), color var(--transition-fast);
+  }
+}
+@media (hover: hover) {
+  .mcx-bank-rename-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+}

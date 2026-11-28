@@ -3,6 +3,12 @@
 @import './mcx-base.css';
 @import './mcx-workspace.css';
 @import './mcx-bank-rail.css';
+@import './mcx-bank-buttons.css';
+@import './mcx-bank-item-parts.css';
+@import './mcx-bank-header.css';
+@import './mcx-rename-bank-dialog.css';
+@import './mcx-rename-bank-actions.css';
+@import './mcx-bank-popovers.css';
 @import './mcx-master-panel.css';
 @import './mcx-master-meter.css';
 @import './mcx-mixer-strips.css';

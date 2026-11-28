@@ -1,0 +1,46 @@
+/* ABDMCX0X -- Mixer popovers: shell, header, move-to-bank bank/slot grid and footer buttons. */
+
+.mcx-mixer-popover {
+  display: none;
+  min-width: 224px;
+  max-width: 300px;
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-panel-border-strong);
+  background: var(--color-panel-surface-elevated);
+  color: var(--color-text-main);
+  box-shadow: var(--shadow-elevation-3);
+  z-index: var(--z-modal, 9999);
+}
+.mcx-mixer-popover:is(:popover-open, .\:popover-open),
+.mcx-mixer-popover.is-visible { display: flex; flex-direction: column; gap: var(--space-2); }
+.mcx-mixer-popover.is-js-positioned { position: fixed; inset: auto; margin: 0; }
+.mcx-popover-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.mcx-popover-title { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-mono); font-size: var(--text-sm); font-weight: 800; color: var(--color-text-main); }
+.mcx-popover-sub, .mcx-popover-msg { margin: 0; font-size: var(--text-xs); color: var(--color-text-muted); }
+.mcx-popover-close {
+  appearance: none; width: 22px; height: 22px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-bg); color: var(--color-text-muted);
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.mcx-move-banks-list { display: flex; flex-direction: column; gap: 4px; }
+.mcx-move-bank-row { display: flex; align-items: center; gap: 5px; }
+.mcx-move-bank-tag { font-family: var(--font-mono); font-size: var(--text-sm); font-weight: 900; width: 14px; color: var(--bank-color); }
+.mcx-move-slots-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; flex: 1; }
+.mcx-move-slot-btn {
+  appearance: none; height: 22px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 800;
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-surface); color: var(--color-text-main);
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+}
+.mcx-move-slot-btn.is-free { border-style: dashed; color: var(--bank-color); }
+.mcx-move-slot-btn.is-current { border-color: var(--color-accent); background: var(--color-accent-dim); opacity: 0.6; cursor: default; }
+.mcx-move-slot-btn.is-locked { opacity: 0.45; cursor: not-allowed; color: var(--color-warning); }
+.mcx-move-slot-btn:hover:not(:disabled) { border-color: var(--bank-color); background: color-mix(in oklab, var(--bank-color) 24%, var(--color-panel-surface)); }
+.mcx-popover-actions, .mcx-popover-foot { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: 2px; }
+.mcx-popover-btn {
+  appearance: none; height: 26px; padding: 0 10px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-surface); color: var(--color-text-main);
+  font-size: var(--text-xs); font-weight: 700; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;
+}
+.mcx-popover-btn.is-danger { border-color: var(--color-danger); color: var(--color-danger); }
+.mcx-popover-btn.is-accent { width: 100%; justify-content: center; border-color: var(--color-accent); color: var(--color-accent); }

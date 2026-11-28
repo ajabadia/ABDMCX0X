@@ -1,0 +1,25 @@
+# Ficheros por encima del limite que NO se pueden anotar con banner porque tienen cambios en curso
+# ajenos a la auditoria (DOCS/AUDITORIA_LIMITES_LINEAS.md, seccion 3.3).
+#
+# Formato: <ruta relativa><TAB><tope de lineas actual>
+# El gate (Scripts/audit_line_limits.py) falla si alguno crece por encima de su tope, si desaparece
+# o si deja de estar por encima del limite. Al dividirlos, borra la entrada.
+#
+# Anadida el 2026-11-28. Regenerar topes: python Scripts/audit_line_limits.py --list
+
+WebUI/src/app/McxAppState.ts	558
+Source/Core/McxMultiBankManager.cpp	432
+Tests/McxPhase8MultiEngineTests.cpp	393
+Source/DSP/Core/McxEngineRegistry.cpp	377
+Source/DSP/FX/McxOutputAndFx.cpp	365
+Source/Plugin/PluginProcessor.cpp	327
+Tests/McxPhase10RackChassisTests.cpp	307
+Source/Wasm/WasmBridge.cpp	300
+WebUI/src/ui/McxSongDrawerViews.ts	261
+WebUI/src/styles/mcx-base.css	256
+WebUI/src/main.ts	242
+WebUI/src/ui/McxSongDrawer.ts	238
+WebUI/src/styles/mcx-bottom-drawers.css	229
+WebUI/src/app/McxMidiLearnWiring.ts	206
+WebUI/src/app/McxSessionHydrator.ts	203
+WebUI/src/app/McxSoundBankManager.ts	201

@@ -14,6 +14,16 @@ if %ERRORLEVEL% neq 0 (
     )
 )
 
+REM [0/5] Hard gate: documented line limits (DOCS/AUDITORIA_LIMITES_LINEAS.md)
+where python >nul 2>nul
+if %ERRORLEVEL% equ 0 (
+    echo [0/5] Checking documented line limits...
+    python Scripts\audit_line_limits.py
+    if !ERRORLEVEL! neq 0 goto error_exit
+) else (
+    echo [0/5] Python not found - line-limit gate skipped.
+)
+
 REM [1/5] Generate parameter registries from CDD v2.0 contract
 if exist "Scripts\registry_generator.js" (
     echo [1/5] Generating parameter registries from CDD v2.0 contract...

@@ -118,6 +118,14 @@ target_link_libraries(ABDMCX0X_Core PUBLIC
     ABDShared::LinearArithmetic
     ABDShared::Tb303Synth
     ABDShared::EmaxSynth
+    ABDShared::EosSynth
+    ABDShared::AkaiS56Synth
+    ABDShared::AkaiS950Synth
+    ABDShared::AkaiS3KSynth
+    ABDShared::AkaiS3KCurves
+    ABDShared::AkaiZ48Synth
+    ABDShared::AkaiZ48Curves
+    ABDShared::RolandS7xxSynth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects
@@ -164,6 +172,10 @@ add_test(NAME McxPhase7SequencerTests COMMAND McxPhase7SequencerTests)
 
 add_executable(McxPhase8MultiEngineTests Tests/McxPhase8MultiEngineTests.cpp)
 target_link_libraries(McxPhase8MultiEngineTests PRIVATE ABDMCX0X_Core)
+# This harness keeps five McxEngine instances on the stack (~1.14 MB frame on MSVC).
+if(MSVC)
+    target_link_options(McxPhase8MultiEngineTests PRIVATE /STACK:4194304)
+endif()
 add_test(NAME McxPhase8MultiEngineTests COMMAND McxPhase8MultiEngineTests)
 
 add_executable(McxPhase9SongScenesTests Tests/McxPhase9SongScenesTests.cpp)
@@ -174,6 +186,10 @@ add_executable(McxPhase10RackChassisTests Tests/McxPhase10RackChassisTests.cpp)
 target_link_libraries(McxPhase10RackChassisTests PRIVATE ABDMCX0X_Core)
 add_test(NAME McxPhase10RackChassisTests COMMAND McxPhase10RackChassisTests)
 
+add_executable(McxAkaiS2000RackTests Tests/McxAkaiS2000RackTests.cpp)
+target_link_libraries(McxAkaiS2000RackTests PRIVATE ABDMCX0X_Core)
+add_test(NAME McxAkaiS2000RackTests COMMAND McxAkaiS2000RackTests)
+
 add_executable(McxPhase11SanitizationTests Tests/McxPhase11SanitizationTests.cpp)
 target_link_libraries(McxPhase11SanitizationTests PRIVATE ABDMCX0X_Core)
 add_test(NAME McxPhase11SanitizationTests COMMAND McxPhase11SanitizationTests)
@@ -182,12 +198,32 @@ add_executable(McxPhase12SixtyFourPartsTests Tests/McxPhase12SixtyFourPartsTests
 target_link_libraries(McxPhase12SixtyFourPartsTests PRIVATE ABDMCX0X_Core)
 add_test(NAME McxPhase12SixtyFourPartsTests COMMAND McxPhase12SixtyFourPartsTests)
 
+add_executable(McxChordEngineTests Tests/McxChordEngineTests.cpp)
+target_link_libraries(McxChordEngineTests PRIVATE ABDMCX0X_Core)
+add_test(NAME McxChordEngineTests COMMAND McxChordEngineTests)
+
+add_executable(McxDawStateTests Tests/McxDawStateTests.cpp)
+target_link_libraries(McxDawStateTests PRIVATE ABDMCX0X_Core)
+add_test(NAME McxDawStateTests COMMAND McxDawStateTests)
+
 add_executable(McxPhase15LivePerfTests Tests/McxPhase15LivePerfTests.cpp)
 target_link_libraries(McxPhase15LivePerfTests PRIVATE ABDMCX0X_Core)
 target_compile_definitions(McxPhase15LivePerfTests PRIVATE
     MCX_MIDILEARN_DIR="${CMAKE_CURRENT_SOURCE_DIR}/MidiLearn"
 )
 add_test(NAME McxPhase15LivePerfTests COMMAND McxPhase15LivePerfTests)
+
+add_executable(Tr808SoundEngineTests Tests/Tr808SoundEngineTests.cpp)
+target_link_libraries(Tr808SoundEngineTests PRIVATE ABDMCX0X_Core)
+add_test(NAME Tr808SoundEngineTests COMMAND Tr808SoundEngineTests)
+
+add_executable(TrDrumsSoundEngineTests Tests/TrDrumsSoundEngineTests.cpp)
+target_link_libraries(TrDrumsSoundEngineTests PRIVATE ABDMCX0X_Core)
+add_test(NAME TrDrumsSoundEngineTests COMMAND TrDrumsSoundEngineTests)
+
+add_executable(MinMgSoundEngineTests Tests/MinMgSoundEngineTests.cpp)
+target_link_libraries(MinMgSoundEngineTests PRIVATE ABDMCX0X_Core)
+add_test(NAME MinMgSoundEngineTests COMMAND MinMgSoundEngineTests)
 
 add_executable(McxAudioRenderDemo Tests/McxAudioRenderDemo.cpp)
 target_link_libraries(McxAudioRenderDemo PRIVATE ABDMCX0X_Core)
@@ -216,6 +252,7 @@ if(NOT MCX_HEADLESS_ONLY AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Source/Plugin/P
     target_sources(ABDMCX0X PRIVATE
         Source/Plugin/PluginProcessor.cpp
         Source/Plugin/PluginEditor.cpp
+        Source/Plugin/McxProcessorHostHelpers.cpp
     )
     target_include_directories(ABDMCX0X PUBLIC
         "${CMAKE_CURRENT_SOURCE_DIR}/Source"

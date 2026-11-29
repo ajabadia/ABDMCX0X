@@ -28,20 +28,22 @@ void McxRackChassis::setSlotParamByKey(int slotIdx, std::string_view key, float 
     const bool msDly = st.engineType == McxRackEngineType::Ms2000Delay;
     const bool gRev = st.engineType == McxRackEngineType::GolanaReverb, iDly = st.engineType == McxRackEngineType::IterumDelay;
     const bool reWdf = st.engineType == McxRackEngineType::Re201Wdf, krCho = st.engineType == McxRackEngineType::Kr106Chorus;
+    const bool akDly = st.engineType == McxRackEngineType::AkaiDerivedDelay;
+    const bool akS2k = st.engineType == McxRackEngineType::AkaiS2000Delay;
     const bool nFlt = st.engineType == McxRackEngineType::NeuronSilverFilter, nFrq = st.engineType == McxRackEngineType::NeuronSilverFreq;
     const bool nTim = st.engineType == McxRackEngineType::NeuronSilverTime, nSlc = st.engineType == McxRackEngineType::NeuronSlicer;
     if (key == "mix") st.dryWetMix = v01;
     else if (key == "mode" || key == "curve" || key == "pingPong") st.mode = std::clamp(static_cast<int>(value), 0, 15);
-    else if (key == "p1" || ((key == "rate" || key == "speed") && !nTim) || key == "decay" || key == "midGain" || key == "thresh" || key == "cutoff" || key == "lowGain" || key == "program" || key == "revMode" || key == "revType" || key == "delayMacro" || key == "freqAlgo" || key == "timeAlgo" || (key == "time" && !jvRev && !gsDly && !mtRev && !nTim) || (key == "drive" && st.engineType != McxRackEngineType::MoodFilter)) st.p1 = v01;
-    else if (key == "p2" || key == "intensity" || key == "revTime" || (key == "time" && (jvRev || gsDly || mtRev)) || (key == "tone" && !gRev) || key == "midFreq" || key == "reso" || key == "lowFreq" || key == "param1" || key == "character" || key == "saturation" || key == "bbdDrive" || (key == "rate" && nTim) || (key == "fb" && !jvRev && !gsDly && !jvCho && !msMod && !msDly) || ((key == "level" || key == "wetLevel") && (st.engineType == McxRackEngineType::RolandBossReverb || st.engineType == McxRackEngineType::Ms2000Distortion)) || (key == "damp" && st.engineType != McxRackEngineType::StereoDelay && !jvRev) || (key == "depth" && st.engineType != McxRackEngineType::MoodFilter && !nTim)) st.p2 = v01;
-    else if (key == "p3" || key == "size" || key == "echoVol" || key == "width" || key == "bias" || key == "midQ" || key == "chipMode" || key == "chorusMode" || key == "chorusType" || key == "delayFeedback" || key == "filterMode" || key == "slicerMode" || key == "param2" || key == "springMix" || (key == "depth" && nTim) || ((key == "fb" || key == "feedback") && (jvRev || gsDly || msMod || msDly || iDly)) || (key == "damp" && st.engineType == McxRackEngineType::StereoDelay) || (key == "highGain" && (st.engineType == McxRackEngineType::RolandToneEq || st.engineType == McxRackEngineType::Ms2000Eq)) || (key == "drive" && st.engineType == McxRackEngineType::MoodFilter)) st.p3 = v01;
-    else if (key == "p4" || key == "preDelay" || key == "bass" || key == "noise" || key == "spread" || key == "preLpf" || key == "hiMidGain" || key == "delayMode" || key == "param3" || key == "wave" || (key == "tone" && gRev) || key == "clockNoise" || ((key == "fb" || key == "feedback") && (jvCho || nTim)) || ((key == "level" || key == "wetLevel") && !gsDly && !jvCho && st.engineType != McxRackEngineType::Ms2000Distortion) || ((key == "highFreq") && (st.engineType == McxRackEngineType::RolandToneEq || st.engineType == McxRackEngineType::Ms2000Eq)) || (key == "depth" && st.engineType == McxRackEngineType::MoodFilter)) st.p4 = v01;
-    else if (key == "p5" || key == "lowCut" || key == "treble" || key == "sync" || key == "hiMidFreq" || key == "highQ" || (key == "damp" && jvRev) || ((key == "level" || key == "wetLevel") && (gsDly || jvCho))) st.p5 = v01;
-    else if (key == "p6" || key == "hiMidQ") st.p6 = v01;
+    else if (key == "p1" || ((key == "rate" || key == "speed") && !nTim && !akS2k) || key == "decay" || key == "midGain" || key == "thresh" || key == "cutoff" || key == "lowGain" || key == "program" || key == "revMode" || key == "revType" || key == "delayMacro" || key == "freqAlgo" || key == "timeAlgo" || (key == "time" && !jvRev && !gsDly && !mtRev && !nTim) || (key == "drive" && st.engineType != McxRackEngineType::MoodFilter)) st.p1 = v01;
+    else if (key == "p2" || key == "intensity" || key == "revTime" || (key == "scale" && akS2k) || (key == "time" && (jvRev || gsDly || mtRev)) || (key == "tone" && !gRev) || key == "midFreq" || key == "reso" || key == "lowFreq" || key == "param1" || key == "character" || key == "saturation" || key == "bbdDrive" || (key == "rate" && nTim) || (key == "fb" && !jvRev && !gsDly && !jvCho && !msMod && !msDly) || ((key == "level" || key == "wetLevel") && (st.engineType == McxRackEngineType::RolandBossReverb || st.engineType == McxRackEngineType::Ms2000Distortion)) || (key == "damp" && st.engineType != McxRackEngineType::StereoDelay && !jvRev) || (key == "depth" && st.engineType != McxRackEngineType::MoodFilter && !nTim && !akS2k) || (key == "feedback" && akDly)) st.p2 = v01;
+    else if (key == "p3" || key == "size" || key == "echoVol" || key == "width" || key == "bias" || key == "midQ" || key == "chipMode" || key == "chorusMode" || key == "chorusType" || key == "delayFeedback" || key == "diffusion" || key == "filterMode" || key == "slicerMode" || key == "param2" || key == "springMix" || (key == "depth" && nTim) || ((key == "fb" || key == "feedback") && (akS2k || jvRev || gsDly || msMod || msDly || iDly)) || (key == "damp" && st.engineType == McxRackEngineType::StereoDelay) || (key == "highGain" && (st.engineType == McxRackEngineType::RolandToneEq || st.engineType == McxRackEngineType::Ms2000Eq)) || (key == "drive" && st.engineType == McxRackEngineType::MoodFilter)) st.p3 = v01;
+    else if (key == "p4" || key == "damping" || key == "preDelay" || key == "bass" || key == "noise" || key == "spread" || key == "preLpf" || key == "hiMidGain" || key == "delayMode" || key == "param3" || key == "wave" || (key == "tone" && gRev) || key == "clockNoise" || ((key == "fb" || key == "feedback") && (jvCho || nTim)) || ((key == "level" || key == "wetLevel") && !gsDly && !jvCho && st.engineType != McxRackEngineType::Ms2000Distortion) || ((key == "highFreq") && (st.engineType == McxRackEngineType::RolandToneEq || st.engineType == McxRackEngineType::Ms2000Eq)) || (key == "depth" && st.engineType == McxRackEngineType::MoodFilter)) st.p4 = v01;
+    else if (key == "p5" || key == "lowCut" || key == "treble" || key == "sync" || key == "hiMidFreq" || key == "highQ" || (key == "damp" && jvRev) || (key == "rate" && akS2k) || ((key == "level" || key == "wetLevel") && (gsDly || jvCho))) st.p5 = v01;
+    else if (key == "p6" || key == "hiMidQ" || (key == "depth" && akS2k)) st.p6 = v01;
     else if (key == "p7" || key == "hiGain") st.p7 = v01;
     else if (key == "p8" || key == "hiFreq") st.p8 = v01;
     else if (key == "p9") st.p9 = v01; else if (key == "p10") st.p10 = v01; else if (key == "p11") st.p11 = v01; else if (key == "p12") st.p12 = v01;
-    (void)reWdf; (void)krCho; (void)nFlt; (void)nFrq; (void)nSlc;
+    (void)reWdf; (void)krCho; (void)nFlt; (void)nFrq; (void)nSlc; (void)akDly;
     applySlotDspParams(slotIdx);
 }
 
@@ -146,6 +148,18 @@ void McxRackChassis::applySlotDspParams(int slotIdx) noexcept
         d.re201Wdf.setParameters(st.p1, st.p2, st.p4, st.p5, st.p3);
     } else if (st.engineType == McxRackEngineType::Kr106Chorus) {
         d.kr106Chorus.setParameters(std::clamp(static_cast<int>(std::lround(st.p3 * 2.0f)), 0, 2), st.p2, st.p4, st.p1);
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedReverb) {
+        d.akaiReverb.setParameters(0.05f + st.p1 * 11.95f, st.p2, st.p4 * 250.0f, st.p3, 1.0f);
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedChorus) {
+        d.akaiChorus.setParameters(0.05f + st.p1 * 7.95f, 0.1f + st.p2 * 15.9f, st.p4, 1.0f);
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedDelay) {
+        d.akaiDelay.setParameters(0.005f + st.p1 * 1.995f, st.p2 * 0.95f, st.p3,
+                                  std::clamp(st.mode, 0, 2), 1.0f);
+    } else if (st.engineType == McxRackEngineType::AkaiS2000Delay) {
+        // El chasis aplica dryWetMix al final de processSlot: el motor va a mix=1.
+        d.akaiS2000Delay.setParameters(0.01f + st.p1 * 0.89f, 0.50f + st.p2 * 1.50f,
+                                       st.p3, st.p4, 0.02f + st.p5 * 7.98f, st.p6 * 24.0f,
+                                       std::clamp(st.mode, 0, 2), 1.0f);
     }
 }
 
@@ -212,6 +226,25 @@ void McxRackChassis::applyPresetToSlot(int slotIdx, int presetIdx) noexcept
     } else if (st.engineType == McxRackEngineType::Kr106Chorus) {
         static constexpr float kM[4] { 0.00f, 0.50f, 1.00f, 0.00f }, kD[4] { 0.50f, 0.55f, 0.45f, 0.85f }, kN[4] { 0.70f, 0.75f, 0.65f, 1.00f }, kR[4] { 0.50f, 0.50f, 0.50f, 0.58f };
         st.p1 = kR[i]; st.p2 = kD[i]; st.p3 = kM[i]; st.p4 = kN[i];
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedReverb) {
+        static constexpr float kD[4] { 0.30f, 0.50f, 0.70f, 0.85f }, kF[4] { 0.45f, 0.55f, 0.65f, 0.75f };
+        st.p1 = kD[i]; st.p2 = 0.45f; st.p3 = kF[i]; st.p4 = (i == 3) ? 0.4f : 0.08f;
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedChorus) {
+        static constexpr float kR[4] { 0.10f, 0.20f, 0.35f, 0.55f }, kS[4] { 0.35f, 0.55f, 0.75f, 1.00f };
+        st.p1 = kR[i]; st.p2 = 0.55f; st.p3 = 0.5f; st.p4 = kS[i];
+    } else if (st.engineType == McxRackEngineType::AkaiDerivedDelay) {
+        static constexpr float kT[4] { 0.20f, 0.35f, 0.50f, 0.75f };
+        // `mode` del adaptador: 0=ping-pong, 1=estereo, 2=mono. El preset
+        // externo `Mono` (i==2) debe ser mono, no ping-pong.
+        st.p1 = kT[i]; st.p2 = 0.42f; st.p3 = 0.35f; st.mode = (i == 2) ? 2 : (i == 1 ? 1 : 0);
+    } else if (st.engineType == McxRackEngineType::AkaiS2000Delay) {
+        static constexpr float kT[4] { 0.18f, 0.32f, 0.45f, 0.70f };
+        static constexpr float kS[4] { 1.0f / 3.0f, 0.467f, 1.0f / 3.0f, 0.733f };
+        static constexpr float kF[4] { 0.35f, 0.45f, 0.55f, 0.65f };
+        static constexpr float kR[4] { 0.16f, 0.30f, 0.08f, 0.05f };
+        static constexpr float kD[4] { 0.16f, 0.35f, 0.05f, 0.08f };
+        st.p1 = kT[i]; st.p2 = kS[i]; st.p3 = kF[i]; st.p4 = 0.30f;
+        st.p5 = kR[i]; st.p6 = kD[i]; st.mode = (i == 2) ? 1 : 0;
     } else if (presetIdx == 0) { st.p1 = 0.35f; st.p2 = 0.45f; }
     else if (presetIdx == 1) { st.p1 = 0.65f; st.p2 = 0.30f; }
     else if (presetIdx == 2) { st.p1 = 0.80f; st.p2 = 0.70f; }

@@ -15,6 +15,9 @@ float slotTailSeconds(McxRackEngineType t) noexcept
     if (t == McxRackEngineType::ZitaReverb || t == McxRackEngineType::SpaceEcho || t == McxRackEngineType::RolandJvReverb) return 5.0f;
     if (t == McxRackEngineType::RolandBossReverb || t == McxRackEngineType::RolandMt32Reverb || t == McxRackEngineType::GolanaReverb) return 4.5f;
     if (t == McxRackEngineType::StereoDelay || t == McxRackEngineType::RolandGsDelay || t == McxRackEngineType::Ms2000Delay || t == McxRackEngineType::IterumDelay) return 4.0f;
+    if (t == McxRackEngineType::AkaiDerivedReverb) return 5.0f;
+    if (t == McxRackEngineType::AkaiDerivedDelay || t == McxRackEngineType::AkaiS2000Delay) return 4.0f;
+    if (t == McxRackEngineType::AkaiDerivedChorus) return 1.2f;
     if (t == McxRackEngineType::Re201Wdf) return 2.5f;
     if (t == McxRackEngineType::NeuronSilverTime) return 1.5f;
     if (t == McxRackEngineType::BbdChorus || t == McxRackEngineType::Flanger || t == McxRackEngineType::RolandMultiChorus || t == McxRackEngineType::RolandJvChorus || t == McxRackEngineType::Ms2000ChorusFlanger || t == McxRackEngineType::Ms2000Ensemble || t == McxRackEngineType::Ms2000Phaser) return 1.2f;
@@ -63,6 +66,8 @@ void McxRackChassis::prepare(double sampleRate) noexcept
             s.ms2000ChoFlg.prepare(sampleRate_); s.ms2000Ens.prepare(sampleRate_); s.ms2000Phaser.prepare(sampleRate_); s.ms2000Delay.prepare(sampleRate_); s.ms2000DistL.prepare(sampleRate_); s.ms2000DistR.prepare(sampleRate_); s.ms2000Eq.prepare(sampleRate_);
             s.neuronFilter.prepare(sampleRate_); s.neuronFreq.prepare(sampleRate_); s.neuronTime.prepare(sampleRate_); s.neuronSlicer.prepare(sampleRate_);
             s.golanaReverb.prepare(sampleRate_); s.iterumDelay.prepare(sampleRate_); s.re201Wdf.prepare(sampleRate_); s.kr106Chorus.prepare(sampleRate_);
+            s.akaiReverb.prepare(sampleRate_); s.akaiChorus.prepare(sampleRate_); s.akaiDelay.prepare(sampleRate_);
+            s.akaiS2000Delay.prepare(sampleRate_);
             s.neuronFreq.setEnabled(true); s.neuronTime.setEnabled(true);
         }
     }
@@ -81,6 +86,7 @@ void McxRackChassis::reset() noexcept
         s.ms2000ChoFlg.reset(); s.ms2000Ens.reset(); s.ms2000Phaser.reset(); s.ms2000Delay.reset(); s.ms2000DistL.reset(); s.ms2000DistR.reset(); s.ms2000Eq.reset();
         s.neuronFilter.reset(); s.neuronFreq.reset(); s.neuronTime.reset(); s.neuronSlicer.reset();
         s.golanaReverb.reset(); s.iterumDelay.reset(); s.re201Wdf.reset(); s.kr106Chorus.reset();
+        s.akaiReverb.reset(); s.akaiChorus.reset(); s.akaiDelay.reset(); s.akaiS2000Delay.reset();
         s.neuronFreq.setEnabled(true); s.neuronTime.setEnabled(true);
         s.tailSamplesRemaining = 0; s.smoothBypassGain = s.smoothDuckGain = 1.0f;
         s.toneStateL = s.toneStateR = 0.0f;
@@ -226,6 +232,10 @@ void McxRackChassis::processSlot(int slotIdx, const float* inL, const float* inR
     else if (st.engineType == McxRackEngineType::IterumDelay) d.iterumDelay.process(srcL, srcR, outL, outR, n);
     else if (st.engineType == McxRackEngineType::Re201Wdf) d.re201Wdf.process(srcL, srcR, outL, outR, n);
     else if (st.engineType == McxRackEngineType::Kr106Chorus) d.kr106Chorus.process(srcL, srcR, outL, outR, n);
+    else if (st.engineType == McxRackEngineType::AkaiDerivedReverb) d.akaiReverb.process(srcL, srcR, outL, outR, n);
+    else if (st.engineType == McxRackEngineType::AkaiDerivedChorus) d.akaiChorus.process(srcL, srcR, outL, outR, n);
+    else if (st.engineType == McxRackEngineType::AkaiDerivedDelay) d.akaiDelay.process(srcL, srcR, outL, outR, n);
+    else if (st.engineType == McxRackEngineType::AkaiS2000Delay) d.akaiS2000Delay.process(srcL, srcR, outL, outR, n);
     else { std::memcpy(outL, srcL, sizeof(float) * n); std::memcpy(outR, srcR, sizeof(float) * n); }
 
     const float wet = st.dryWetMix, dry = 1.0f - wet;

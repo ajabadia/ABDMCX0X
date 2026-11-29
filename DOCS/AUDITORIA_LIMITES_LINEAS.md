@@ -61,13 +61,13 @@ find . -type f \( -name "*.ts" -o -name "*.tsx" -o -name "*.js" -o -name "*.jsx"
 
 ## 3. Resultado
 
-**30 ficheros**: 12 C++ y 18 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
+**26 ficheros**: 10 C++ y 16 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
 debajo del umbral (medido, §3.4) y por tanto no lleva banner.
 
 | Estado | Nº |
 |---|---:|
 | Excepción aceptada (§3.1) | 3 |
-| Deuda con corte definido (§3.2) | 11 |
+| Deuda con corte definido (§3.2) | 7 |
 | Bloqueado por cambios en curso (§3.3) | 16 |
 
 Criterio aplicado: **excepción** sólo si el desborde es ≤ 4 líneas **y** el fichero es una única
@@ -86,40 +86,65 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 
 | Fichero | Líneas | Corte propuesto | Requisito |
 |---|---:|---|---|
-| `WebUI/src/ui/McxBankLayout.ts` | 450 | Códec JSON (`serializeBankLayoutJson`, `deserializeBankLayoutJson`) → `McxBankLayoutJson.ts`; mutaciones (`addBank`, `addPartInFirstFreeSlot`, `deletePart`, `togglePin`, `movePart`…) → `McxBankLayoutOps.ts`; quedan tipos y consultas | actualizar imports (hay test) |
 | `WebUI/src/ui/McxBankInteractions.test.ts` | 416 | `createBridgeMock()` (~80 l.) → `McxBankInteractionsFixtures.ts` **y** partir el único `describe` en 2 suites: raíl/pins/mute (`it` 1–6) y tira de pads, solo jerárquico y modal (`it` 7–9) | vitest descubre solo |
 | `Source/Plugin/McxNativeMidiRouter.h` | 381 | Clase única no plantillada, ~24 métodos inline (incl. `run()`): mover definiciones a `McxNativeMidiRouter.cpp` | alta del `.cpp` en `CMakeLists.txt` |
 | `Source/Sequencer/McxEngineSequencer.cpp` | 375 | Transporte/reloj (`setSequencerPlaying`, `syncHostTransport`, `processSequencerAndClock`, getters, `seek/return`) → `McxEngineTransport.cpp`; quedan callbacks, init, escenas/song y mute cuantizado | +1 línea en `DspSources.cmake` |
 | `Source/DSP/Core/McxEngineControl.cpp` | 330 | Routing de notas (`emitExternalNoteOn/Off`, `dispatchNoteOn/OffToOutputs`, `trigger*`, `release*`) → `McxEngineNotes.cpp`; quedan configuración global y slots de rack. No contiene CC/PB/AT | +1 línea en `DspSources.cmake` |
-| `Source/Plugin/McxHardwareDetectBridgeHelpers.h` | 320 | `emitSysExTrace` + tap MIDI (`open`/`close`/`handleIncomingMidiMessage`) → `McxHardwareDetectSysExTrace.h`; quedan `emitHardwareCatalog` y `handleHardwareDetectJsEvent` | ninguno |
-| `Source/DSP/Core/McxBankLayout.h` | 303 | Códec JSON (`appendJsonEscaped`, `serializeJson`, `deserializeJson`) → `McxBankLayoutJson.h`; quedan ~170 l. de estado. **1 solo consumidor** (`McxEngine.h`) | ninguno |
 | `WebUI/src/styles/mcx-soundbank-modal.css` | 246 | 2 secciones ya marcadas en el fichero: `.mcx-rompler-*` (barra selectora) y `.mcx-soundbank-*` (modal) | ninguno |
-| `WebUI/src/ui/McxBankLayout.test.ts` | 231 | Partir en 2 suites `*.test.ts`: motor/pins (`it` 1–6) y render de puertos MIDI + JSON de bancos (`it` 7–8) | vitest descubre solo |
 | `WebUI/src/ui/McxStepStrip.ts` | 216 | Handlers `handleModeChange`, `handlePadClick`, `handlePadLabelClick` → `McxStepStripHandlers.ts` | ninguno |
 | `WebUI/src/ui/McxBankRail.ts` | 349 | `render()` → `McxBankRailRender.ts`; helpers de drag (`setActivePartDrag`, `hasActivePartDrag`, `readPartDragPayload`) → `McxBankDrag.ts` | ninguno |
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
 
-`WebUI/src/app/McxAppState.ts` 552 · `Source/Core/McxMultiBankManager.cpp` 432 · `Tests/McxPhase8MultiEngineTests.cpp` 393 ·
-`Source/DSP/Core/McxEngineRegistry.cpp` 377 · `Source/DSP/FX/McxOutputAndFx.cpp` 365 · `Source/Plugin/PluginProcessor.cpp` 327 ·
-`Tests/McxPhase10RackChassisTests.cpp` 307 · `Source/Wasm/WasmBridge.cpp` 300 · `WebUI/src/ui/McxSongDrawerViews.ts` 261 ·
-`WebUI/src/styles/mcx-base.css` 256 · `WebUI/src/main.ts` 243 · `WebUI/src/ui/McxSongDrawer.ts` 238 ·
-`WebUI/src/styles/mcx-bottom-drawers.css` 229 · `WebUI/src/app/McxMidiLearnWiring.ts` 206 ·
-`WebUI/src/app/McxSessionHydrator.ts` 204 · `WebUI/src/app/McxSoundBankManager.ts` 201
+Revisado el 2026-11-28: **las 16 siguen con cambios sin commitear**, todas por el mismo lote multi-motor
+(cargadores Akai S56/S950/S3K/Z48, E-mu EOS/Emax, TR-808/909, MinMg, DAW state) y la ola de UI que lo
+acompaña (navbar, modal de acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal). Ninguna
+se puede anotar todavía: el banner obligaría a editar el fichero que su autor está tocando y cualquier
+línea de más revienta el tope exacto. Las cifras son el tamaño del **árbol de trabajo**, no el de HEAD.
+
+| Fichero | Líneas | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
+|---|---:|---|---|---|
+| `WebUI/src/app/McxAppState.ts` | 552 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
+| `Source/Core/McxMultiBankManager.cpp` | 432 | +177/−0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
+| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | +98/−3 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
+| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | +115/−4 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
+| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | +82/−0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
+| `Source/Plugin/PluginProcessor.cpp` | 327 | +135/−134 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
+| `Tests/McxPhase10RackChassisTests.cpp` | 307 | +10/−0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
+| `Source/Wasm/WasmBridge.cpp` | 300 | +81/−69 | 28-11 00:46 | puente WASM de esos cargadores |
+| `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
+| `WebUI/src/styles/mcx-base.css` | 256 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
+| `WebUI/src/main.ts` | 243 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
+| `WebUI/src/ui/McxSongDrawer.ts` | 238 | +25/−5 | 26-11 00:46 | cierre con Esc y `setLcdLine2` |
+| `WebUI/src/styles/mcx-bottom-drawers.css` | 229 | +156/−46 | 27-11 09:26 | rediseño de `dialog.mcx-tone-dialog` |
+| `WebUI/src/app/McxMidiLearnWiring.ts` | 206 | +58/−20 | 27-11 10:47 | drag de diálogos de `ABDShared` y params de Perf XY |
+| `WebUI/src/app/McxSessionHydrator.ts` | 204 | +12/−5 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
+| `WebUI/src/app/McxSoundBankManager.ts` | 201 | +10/−5 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
+
+Ocho se tocaron el 28-11 y ocho llevan quietas desde el 26–27, pero «quieta» no es «cerrada»: mientras el
+diff siga sin commitear, anotarlas sería meter mano en trabajo ajeno. La más cerca es
+`McxSongDrawerViews.ts`, donde el cambio es una sustitución de una línea (261 en HEAD y en el árbol).
+Otras tres —`McxAppState.ts`, `main.ts`, `McxSessionHydrator.ts`— llevan además los imports del corte
+§11 (`McxBankLayoutJson`/`Ops`/`Moves`), así que dependen de dos cambios a la vez y no se estabilizan
+hasta que aterricen el lote multi-motor y ese corte.
 
 Están fijados en `Scripts/line_limits_allowlist.txt` con un tope **exacto**: si alguno crece o encoge, el
-gate falla y obliga a dividir o a cambiar el número de forma explícita. Las dos suites bloqueadas se dividirán con el
-patrón `.inc`/`Sections.h` de §3.2 en cuanto se estabilicen.
+gate falla y obliga a dividir o a cambiar el número de forma explícita. Como el tope se mide sobre el
+árbol, 15 de las 16 entradas no coinciden con HEAD (sólo `McxSongDrawerViews.ts` mide igual), así que un
+checkout limpio falla el gate en esas 15: sólo está verde con este trabajo en curso. Las dos suites
+bloqueadas se dividirán con el patrón `.inc`/`Sections.h` de §3.2 en cuanto se estabilicen.
 
 ### 3.4. Rutas con margen estrecho (conformes)
 
 `vite.config.ts` 188 · `Scripts/registry_generator.js` 191 · `WebUI/index.html` 143 ·
 `WebUI/public/wasm/mcx0xWorklet.js` 199 · i18n `en.ts`/`es.ts` 198/199 · `vitest.config.ts` 9.
 
-La antigua hoja del raíl (725) ya está cortada: sus seis ficheros conformes se listan en §8.
+La antigua hoja del raíl (725) ya está cortada: sus siete ficheros conformes se listan en §8, y los tres
+bloques que no eran del raíl viven ahora en `mcx-workspace.css` y `mcx-route-modal.css`.
 Las dos suites ya cortadas (§9): `Tests/McxPhase6CoreInfraTests.cpp` 156 +
 `McxPhase6CoreInfraTestsSections.inc` 180 · `Tests/McxPhase12SixtyFourPartsTests.cpp` 126 +
-`McxPhase12SixtyFourPartsTestsSections.h` 210.
+`McxPhase12SixtyFourPartsTestsSections.h` 211. La suite de layout ya cortada (§17):
+`WebUI/src/ui/McxBankLayout.test.ts` 151 + `McxBankLayoutPortsJson.test.ts` 85.
 
 ## 4. Mecánica de build (verificada, condiciona los cortes)
 
@@ -133,15 +158,29 @@ Las dos suites ya cortadas (§9): `Tests/McxPhase6CoreInfraTests.cpp` 156 +
   nuevo exige una línea ahí — fichero hoy con cambios en curso, de ahí el orden de prioridad.
 - **vitest:** `include: ['WebUI/src/**/*.test.ts']` → una segunda suite `*.test.ts` se descubre sola y un
   helper `*Fixtures.ts` no se colecta.
+- **Verificación de un corte C++ (2026-11-29):** se compila el **target real que consume** el header
+  cortado, nunca el header suelto (no tiene `main` ni arrastra las dependencias del consumidor):
+  `cmake --build build --config Release --target <target>` con la salida a un log fuera del repo, y se
+  exige **exit 0** y que el `.obj` del TU afectado se haya regenerado después de la edición
+  (`build/<target>.dir/Release/<TU>.obj`). Para este lote: `PluginEditor.cpp` (incluye
+  `McxHardwareDetectBridgeHelpers.h`) → target `ABDMCX0X`; `McxEngine.cpp` y `McxEngineAllocation.cpp`
+  (serializan el layout) → `ABDMCX0X_Core`. Si el fallo estuviera en una referencia de proyecto ajena,
+  `-- /p:BuildProjectReferences=false` compila el TU sin arrastrar la librería rota, pero entonces el
+  enlace no se verifica y el corte consta como «compila», no como «enlaza». El build completo se lanza
+  aparte (`cmake --build build --config Release`, ALL_BUILD) y sólo cuando se quiere confirmar el árbol
+  entero; un corte no se declara por él. (2026-11-29: el build completo ya pasa, ver §15.)
 
 ## 5. Orden sugerido
 
 Hecho: `mcx-bank-rail.css` (725, sin requisitos) → §8. Hecho: `Phase6` y `Phase12` → §9.
+Hecho: `McxBankLayout.ts` (450 → 181 + códec + mutaciones) → §11. Hecho: `McxBankLayout.h`
+(303 → 181 + códec, sin CMake) → §14. Hecho: `McxHardwareDetectBridgeHelpers.h` (320 → 206 + tap
+SysEx, sin CMake) → §15. Hecho: `McxBankLayout.test.ts` (225 → 151 + suite de puertos/JSON, sin
+requisitos) → §17.
 
-1. `McxBankLayout.ts` (450) y `McxBankRail.ts` (349), cubiertos por `McxBankLayout.test.ts`.
-2. `McxBankInteractions.test.ts` (416) y `McxBankLayout.test.ts` (231).
-3. C++ sin CMake: `McxBankLayout.h`, `McxHardwareDetectBridgeHelpers.h`.
-4. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
+1. `McxBankRail.ts` (349), cubierto por `McxBankInteractions.test.ts` y `McxBankLayout.test.ts`.
+2. `McxBankInteractions.test.ts` (416).
+3. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
    tenga `DspSources.cmake` / `CMakeLists.txt`.
 
 ## 6. Mantenimiento
@@ -180,25 +219,43 @@ no cubren otro repo. No se han refactorizado los 16 ficheros bloqueados ni ejecu
 Primer pago de §3.2 y el caso sin requisitos. La hoja de 725 líneas se partió por los prefijos que ya
 anunciaba su banner, pero **cuatro ficheros no bastan**: 725 / 4 = 181 líneas de media y no hay costura
 en esos puntos, así que dos de los cuatro bloques —raíl (352 l.) y modal de renombrado (227 l.)— se
-subdividieron por su costura interna. Resultado: seis ficheros, todos por debajo de 200.
+subdividieron. El primer corte fue mecánico (slices contiguos de línea), y una revisión posterior reubicó
+reglas por dueño real del DOM: el resultado son **siete** ficheros, todos por debajo de 200, y ningún
+selector vive en dos de ellos.
 
 | Fichero | Líneas | Contenido |
 |---|---:|---|
-| `WebUI/src/styles/mcx-bank-rail.css` | 96 | host, cabecera, barra de modos y lista del raíl |
-| `WebUI/src/styles/mcx-bank-buttons.css` | 114 | `.mcx-bank-btn` + estados active/mute/solo, LED, drop target, motion/hover/forced-colors |
-| `WebUI/src/styles/mcx-bank-item-parts.css` | 148 | letra, meta, flags, nombre, barra de actividad, botón añadir, pill de cabecera + renombrar, `pointer-events` |
-| `WebUI/src/styles/mcx-rename-bank-dialog.css` | 147 | `<dialog>` de renombrado: caja, cabecera y campos del formulario |
-| `WebUI/src/styles/mcx-rename-bank-actions.css` | 85 | pie/acciones del modal con sus estados de foco, motion, hover y forced-colors |
-| `WebUI/src/styles/mcx-bank-popovers.css` | 144 | acciones de tira (`.mcx-strip-*`/`.mcx-unpin-*`), popovers (`.mcx-popover-*`/`.mcx-move-*`) y listas MIDI |
+| `WebUI/src/styles/mcx-bank-rail.css` | 130 | marco del raíl: host, cabecera, barra de modos con sus estados (pressed/hover/focus/forced-colors), lista, item grid y la guarda `pointer-events` de los controles |
+| `WebUI/src/styles/mcx-bank-buttons.css` | 123 | botón de banco `.mcx-bank-btn` con active/mute/solo (y parciales), LED con pulso, botón «añadir banco», drop targets, motion/hover/forced-colors |
+| `WebUI/src/styles/mcx-bank-item-parts.css` | 134 | contenido de la ranura (letra, meta, flags, nombre, barra de actividad) y su tira: hueco libre, acciones pin/mover/borrar y «añadir parte» |
+| `WebUI/src/styles/mcx-bank-header.css` | 66 | controles del banco en la cabecera del mezclador: pill de banco activo, renombrar y «Desfijar banco», con hover/focus/motion |
+| `WebUI/src/styles/mcx-rename-bank-dialog.css` | 147 | `<dialog>` de renombrado: caja, cabecera y cuerpo del formulario |
+| `WebUI/src/styles/mcx-rename-bank-actions.css` | 84 | pie/acciones del modal con sus estados de foco, motion, hover y forced-colors |
+| `WebUI/src/styles/mcx-bank-popovers.css` | 46 | popovers del mezclador: shell, cabecera, rejilla «mover a banco» y pie |
 
-El corte fue mecánico (slices contiguos de línea, sin reescribir ningún selector), así que la cascada y
-la especificidad no cambian: `mcx0x.css` importa los seis en el mismo orden en que estaban las reglas.
+La revisión no solo movió bloques de sitio: corrigió costuras que partían un mismo control. Ahora cada
+control completo vive en un fichero —`.mcx-bank-mode-btn` recuperó sus estados junto a su base (antes
+estaban en `mcx-bank-buttons.css`) y `.mcx-bank-rename-btn` su `transition` junto a su base y su hover
+(antes en `mcx-rename-bank-actions.css`)— y `.mcx-strip-*` se fue con el item al que pertenece, no con los
+popovers.
+
+Dos bloques no eran del raíl y salieron del corte para que ningún fichero mienta en su nombre:
+`.mcx-panel-head-left` / `.mcx-panel-head-right` (layout genérico de cabecera) pasaron a
+`mcx-workspace.css`, junto a `.mcx-panel-head-row`, y las listas de dispositivos MIDI reales
+(`.mcx-midi-dev-*`, `.mcx-route-midi-*`, `.mcx-route-refresh-btn`) pasaron a `mcx-route-modal.css`, donde
+viven el modal de routing y los ajustes que las usan. Dentro del corte, el botón «Desfijar banco» dejó los
+popovers por el nuevo `mcx-bank-header.css`.
+
+La cascada no cambia porque cada selector sigue apareciendo una sola vez: el inventario de selectores de
+los siete ficheros más `mcx-workspace.css` y `mcx-route-modal.css` no encuentra **ninguno** repetido entre
+ficheros y conserva todas las clases del corte original. `mcx0x.css` importa los siete en un bloque contiguo.
 Al bajar del límite, `mcx-bank-rail.css` perdió el banner `DEUDA` y su fila de §3.2.
 
-Verificado: `npm run lint:lines` → `por encima: 32 | excepciones: 3 | deuda anotada: 13 | allowlist: 16 |
-errores: 0` (exit 0); no se perdió ni duplicó ninguna línea no vacía (711 comprobadas en orden); llaves
-balanceadas y LF en los seis ficheros; `vite build` completo en verde, lo que prueba que la cadena de
-`@import` resuelve. §7 es la medición **anterior** a este corte.
+Verificado: `npm run lint:lines` → `por encima: 29 | excepciones: 3 | deuda anotada: 10 | allowlist: 16 |
+errores: 0` (exit 0); `npm run build` (`vite build`) en verde en 23,13 s con el CSS emitido, lo que prueba
+que la cadena de `@import` resuelve y que el CSS parsea; LF en los ficheros tocados. §7 es la medición
+**anterior** a este corte; las cifras de gate que citaba el primer pase (32/3/13/16) eran las de
+entonces.
 
 ## 9. Corte ejecutado: suites Phase6 y Phase12 (2026-11-28)
 
@@ -210,7 +267,7 @@ Segundo pago de §3.2 con el patrón de §4: el `.cpp` sigue siendo el único fu
 | `Tests/McxPhase6CoreInfraTests.cpp` | 156 | bloques 1–4, `check`, `renderRmsL` y `main()` |
 | `Tests/McxPhase6CoreInfraTestsSections.inc` | 180 | bloques 5–8, **splicados dentro de `main()`** con `#include` (sin guardas, a propósito) |
 | `Tests/McxPhase12SixtyFourPartsTests.cpp` | 126 | T1–T3, `main()` y la llamada al runner |
-| `Tests/McxPhase12SixtyFourPartsTestsSections.h` | 210 | `testT4`–`testT7` como `inline` + `runSixtyFourPartSections()` |
+| `Tests/McxPhase12SixtyFourPartsTestsSections.h` | 211 | `testT4`–`testT7` como `inline` + `runSixtyFourPartSections()` |
 
 Detalle no obvio: `pumpAudio` vivía en el `.cpp` y T5 la usa, así que pasó al `.h` como `inline`
 (`namespace abdmcx::test_phase12`) y el `.cpp` la importa con un `using`; T3 sigue llamándola sin cambios.
@@ -226,13 +283,19 @@ Verificación antes/después (misma salida de cada binario):
 `ctest -C Release -R "McxPhase6CoreInfraTests|McxPhase12SixtyFourPartsTests"` → **2/2 Passed** (tests #7 y
 #13, 47,18 s y 48,13 s), exit 0. Banners `DEUDA` retirados de los dos `.cpp` y sus filas borradas de §3.2.
 
-**Aviso de build:** `cmake --build build` completo **no** compila hoy, por trabajo en curso **ajeno a este
-repo**: `ABDShared/Code/SynthEngines/Eos/EmuEosSoundEngine.cpp` (3× C2660 en `velocityLevelGain`,
-`velocityPitchCents`, `velocityCutoffStops`) rompe `ABDShared_EosSynth` y con ello el relink de
-`ABDMCX0X_Core`. Los dos targets de test se compilaron con `/p:BuildProjectReferences=false` contra el
-`ABDMCX0X_Core.lib` vigente (09:52 de hoy): valida estos TU y su enlace, no la cadena completa.
+**Aviso de build (corregido el 2026-11-29):** el aviso original decía que `cmake --build build` no
+compilaba por los C2660 de `ABDShared/Code/SynthEngines/Eos/EmuEosSoundEngine.cpp`, ajenos a este repo.
+Ese bloqueo ya no existe: `ABDShared_EosSynth` se reconstruye y `cmake --build build --config Release`
+(ALL_BUILD) termina con exit 0, así que los dos targets de test se compilan y enlazan por la cadena
+completa, sin `/p:BuildProjectReferences=false`.
 
-## 9. Re-medición tras fidelidad EOS/EIII (2026-11-28)
+Confirmación pedida antes de retirar los banners (repetida el 2026-11-29 con los binarios ya cortados):
+`ctest --test-dir build -C Release -R "McxPhase6CoreInfraTests|McxPhase12SixtyFourPartsTests"` →
+**2/2 Passed** (tests #7 y #14, 59,93 s y 60,54 s), exit 0, con los mismos nombres de target y de test que
+antes del corte. Los banners `DEUDA` ya se habían retirado en el commit del corte, con las filas fuera de
+§3.2; esta pasada sólo añade la evidencia de ejecución.
+
+## 10. Re-medición tras fidelidad EOS/EIII (2026-11-28)
 
 Los helpers nuevos viven en `ABDShared`/`ABDNeuModMakr`, fuera del gate de este repositorio, así que se
 midieron directamente. Ninguno supera el umbral correspondiente:
@@ -251,4 +314,281 @@ anotada en §7 (lector + mapeo + propagación de muestras), sin banner nuevo. El
 de la sesión dio `por encima: 30 | excepciones: 3 | deuda anotada: 11 | allowlist: 16 | errores: 0`: el
 descenso frente a §8 viene de los cortes ajenos que seguían en curso, no de este incremento. No se han
 tocado los 16 ficheros bloqueados ni ejecutado `build.bat full`.
+
+## 11. Corte ejecutado: `McxBankLayout.ts` (2026-11-28)
+
+Tercer pago de §3.2. Las dos costuras que anunciaba el banner dieron **tres** módulos: sumar «códec +
+mutaciones» dejaba un fichero de 215 líneas, por encima del límite, así que el arrastre con cascada se
+separó del resto de mutaciones.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/ui/McxBankLayout.ts` | 181 | constantes, tipos, nombres de banco, mute/solo, constructores y consultas sin efectos |
+| `WebUI/src/ui/McxBankLayoutJson.ts` | 78 | `serializeBankLayoutJson` / `deserializeBankLayoutJson` (bancos, máscara de pines de 64 bits, mute/solo y nombres) |
+| `WebUI/src/ui/McxBankLayoutOps.ts` | 120 | `addBank`, `addPartInFirstFreeSlot`, `deletePart`, pines y compactación de banco vacío |
+| `WebUI/src/ui/McxBankLayoutMoves.ts` | 108 | `movePart` / `movePartToBank`: reordenación intrabancos, cascada y banco de desbordamiento |
+
+Sin ciclos: `Json` y `Ops` dependen de `Layout`, y `Moves` de los dos. `emptyRow` se exporta desde
+`Layout` (lo usan los tres) y `isRowEmpty` / `compactRemovedBankMeta` desde `Ops` (los usan `Ops` y
+`Moves`). Los cuerpos de función se movieron literalmente, sin reescribirlos, así que el comportamiento
+es el mismo; `McxBankLayout.ts` baja de 450 a 181 y **pierde el banner `DEUDA`**, y su fila sale de §3.2.
+
+Efecto previsto y explícito en el gate: al separar las importaciones, tres ficheros del allowlist cambian
+de tamaño y sus topes se ajustaron a mano en el mismo diff — `McxAppState.ts` 558→**552** (los imports
+compactados ocupan menos líneas), `main.ts` 242→**243** y `McxSessionHydrator.ts` 203→**204** (una línea
+más por el import del códec). El tope exacto sigue sin admitir holgura.
+
+Los tests se actualizaron **sin partirse**: `McxBankLayout.test.ts` (225) y `McxBankInteractions.test.ts`
+importan ahora de los tres módulos; su división sigue siendo deuda de §3.2. No se tocó ningún fichero
+bloqueado ni C++, y no hay commits.
+
+Verificado: `npx tsc --noEmit` exit 0; `vitest run` sobre las seis suites que consumen el módulo
+(`McxBankLayout`, `McxBankInteractions`, `McxSongScenes64`, `McxQuantizedMuteController`,
+`McxHistoryWiring`, `McxInstrumentRouteModal`) → **6 ficheros / 28 tests passed**, exit 0; `npm run
+lint:lines` → `por encima: 29 | excepciones: 3 | deuda anotada: 10 | allowlist: 16 | errores: 0` (exit 0),
+LF en los ficheros nuevos y modificados.
+
+## 12. Re-medición tras destinos en tiempo real y matriz de cords (2026-11-28)
+
+Nuevo helper POD y extensiones del motor/loader/emisor; todo sigue por debajo del umbral:
+
+| Fichero | Líneas | Límite |
+|---|---:|---:|
+| `ABDShared/Code/SynthEngines/Eos/EmuEosRealtimeRouter.h` / `.cpp` | 39 / 41 | 300 |
+| `ABDShared/Code/SynthEngines/Eos/EmuEosSoundEngine.h` / `.cpp` | 183 / 287 | 300 |
+| `ABDShared/Code/SynthEngines/Eos/EmuEosSoundEngineParams.cpp` | 131 | 300 |
+| `ABDShared/Code/SynthEngines/Eos/EmuEosBankLoader.h` / `.cpp` | 50 / 215 | 300 |
+| `ABDShared/Code/SynthEngines/Eos/EmuEosCordRouter.h` / `.cpp` | 140 / 92 | 300 |
+| `ABDShared/Code/SynthEngines/Tests/EmuEosFidelityTests.cpp` | 219 | 300 |
+| `ABDShared/Code/SynthEngines/Tests/EmuEosSoundEngineTests.cpp` | 119 | 300 |
+| `ABDShared/Code/SynthEngines/Tests/EmuEosBankLoaderTests.cpp` | 148 | 300 |
+| `ABDNeuModMakr/src/core/abdbank/emuEosBank.ts` | 183 | 200 |
+| `ABDNeuModMakr/tests/emu_eos_bank_block.test.ts` | 137 | 200 |
+| `ABDShared/tests/e3BankParser.test.ts` | 233 | 300 |
+
+`E3BankParser.ts` pasó de 453 a 493 líneas al extraer `resolvePresetChain()` y exponer la cadena,
+y con la fusión de links de §7.6 queda en **588**; sigue siendo deuda externa ya anotada en §7,
+sin banner nuevo ni fichero bloqueado tocado. La copia vendor de `ABDNeuModMakr` quedó sincronizada
+con el mismo hash SHA-256.
+
+Verificado en su momento: tres targets EOS `ctest -C Debug` en verde, `tsx --test tests/emu_eos_bank_block.test.ts` 5/5,
+`vitest run tests/e3BankParser.test.ts tests/e3SampleNumberRepair.test.ts` 10/10 y `npm run test:types:all`
+limpio. La re-medición del pago posterior está en §13.
+
+## 13. Re-medición tras matriz documentada y fusión de links (2026-11-28)
+
+La ampliación de la matriz y de la fusión de presets enlazados no introduce ficheros nuevos y mantiene
+todos los límites declarados en la tabla de §12 con las cifras actualizadas. `emuEosBank.ts` (183/200)
+y `emu_eos_bank_block.test.ts` (137/200) deja holgura tras compactar sus aserciones en tablas; cualquier nueva fuente/destino debe
+extraerse a un módulo de tablas antes de añadir más líneas. `E3BankParser.ts` (588) sigue siendo deuda
+externa anotada; la copia vendor se sincronizó por hash SHA-256 tras el último cambio.
+
+Verificado: `EmuEosFidelityTests` 47 checks, `EmuEosEngineTests` 21 checks, `EmuEosBankLoaderTests`
+18/18, `emu_eos_bank_block.test.ts` 5/5, `e3BankParser.test.ts` 8/8 y `npm run test:types:all`
+limpio. El guardián global `p2_tests_size_guard.test.ts` vuelve a estar en verde:
+`ABDNeuModMakr/tests/` 32664/32664 líneas (exacto), 0 ficheros >= 500 y 0 >= 1000. La suite
+`emu_eos_bank_block.test.ts` se comprimió de 176 a 137 líneas consolidando aserciones en tablas,
+sin perder los 5 casos; el presupuesto no se subió ni se tocó el guardián. La vitest completa de
+`ABDShared` quedó en 1028 passed / 1 skipped con 2 fallos en `Code/Scope/WebUI/tests/theme.test.js`
+por cambios concurrentes en `Assets/styles/themes/*.css`, ajenos a este corte. No se han tocado
+los 16 ficheros bloqueados ni ejecutado `build.bat full`.
+
+## 14. Corte ejecutado: `McxBankLayout.h` (2026-11-28)
+
+Cuarto pago de §3.2, y el primero sin requisitos de build: el códec JSON salió a un header propio, así que
+no hay que tocar `CMakeLists.txt` ni `DspSources.cmake`.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `Source/DSP/Core/McxBankLayout.h` | 181 | estado del banco: tipos, `initDefault`, `sanitizeBankName`, mute/solo, búsqueda de banco, pines y `usedPartsMask` |
+| `Source/DSP/Core/McxBankLayoutJson.h` | 151 | `appendJsonEscaped`, `serializeJson` y `deserializeJson` como definiciones `inline` de la struct |
+
+Las firmas se quedan declaradas en la struct y el header nuevo las define fuera de ella (`inline`), de
+modo que los cuerpos se movieron literalmente y el consumidor único (`McxEngine.h`) no cambia ni una
+línea. `McxBankLayout.h` incluye `McxBankLayoutJson.h` **al final**, después de cerrar el namespace: al
+revés habría ciclo, y el header del códec no compila suelto (lo avisa su propia cabecera). Sin CMake, sin
+ciclo y sin cambios en las llamadas (`serializeJson`, `deserializeJson` y `appendJsonEscaped` siguen
+colgando de `McxBankLayoutState`).
+
+Al bajar de 300, el fichero pierde el banner `DEUDA` y su fila sale de §3.2; el gate pasa de
+`29 | 3 | 10 | 16` a `28 | 3 | 9 | 16`.
+
+Verificado: `cmake --build build --config Release --target ABDMCX0X_Core` (exit 0, sin errores ni
+warnings) — ese target compila `McxEngine.cpp` y `McxEngineAllocation.cpp`, que serializan y deserializan
+el layout; `npm run lint:lines` → `por encima: 28 | excepciones: 3 | deuda anotada: 9 | allowlist: 16 |
+errores: 0`, exit 0. No se tocó ningún fichero bloqueado ni se ha commiteado.
+
+## 15. Corte ejecutado: `McxHardwareDetectBridgeHelpers.h` (2026-11-29)
+
+Quinto pago de §3.2 y el segundo sin requisitos de build. El corte no necesita `.cpp` ni línea en CMake
+porque todo el bloque ya eran definiciones `inline` en el header: basta con un header hermano que el
+padre incluye.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `Source/Plugin/McxHardwareDetectBridgeHelpers.h` | 206 | contratos y despacho: resolución del directorio de contratos, `loadHardwareContracts`, `contractToVar`, `findMidiInputIndex`, `discoveredToVar`, catálogo y resultado de escaneo, `emitHardwareCatalog` y `handleHardwareDetectJsEvent` |
+| `Source/Plugin/McxHardwareDetectSysExTrace.h` | 136 | marco hex (`parseHexFrame`, `toHexFrame`), `emitSysExTrace` con su antirrebote de 120 ms y 96 bytes, `SysExMonitor` (`open`/`close`/`handleIncomingMidiMessage`) y `sysExMonitor()` |
+
+El header nuevo se incluye **antes** de las definiciones del padre y no hay ciclo: no conoce
+`McxAudioProcessor` ni el despacho JS. `PluginEditor.cpp`, consumidor único, no cambia ni una línea.
+`parseHexFrame` viajó con `toHexFrame` aunque sólo lo usaba el despacho: son el mismo par de conversión
+y separarlos habría partido en dos ficheros una sola responsabilidad. `McxHardwareDetectBridgeHelpers.h`
+baja de 320 a 206 y **pierde el banner `DEUDA`**; su fila sale de §3.2 y el gate pasa de
+`28 | 3 | 9 | 16` a `27 | 3 | 8 | 16`. La cabecera del fichero nuevo es descriptiva, sin cifras ni
+banner, como §14.
+
+Verificado: `cmake --build build --config Release --target ABDMCX0X` (exit 0, sin errores ni warnings)
+— ese target compila `PluginEditor.cpp` con el header partido y enlaza `ABDMCX0X_SharedCode.lib`;
+`build/ABDMCX0X.dir/Release/PluginEditor.obj` quedó regenerado después del corte (07:11:46 frente a las
+07:07 del cambio). La misma pasada reconstruyó `EmuEosSoundEngine.cpp` y `ABDShared_EosSynth.lib` sin
+los C2660 que bloqueaban el build el 28-11, así que **el corte se validó con el árbol entero enlazando**,
+no con `BuildProjectReferences=false`. El build completo (`cmake --build build --config Release`,
+ALL_BUILD: plugin, `ABDMCX0X_Core`, demos y las 30 suites) también terminó con **exit 0** y cero líneas
+`error`, así que el árbol ya no está roto por Eos; CTest no se ha ejecutado en esta ronda.
+`npm run lint:lines` → `por encima: 27 | excepciones: 3 | deuda anotada: 8 | allowlist: 16 |
+errores: 0`, exit 0. No se tocó ningún fichero bloqueado, ni CMake, ni
+se ha commiteado.
+
+## 16. Auditoría clean-room final y cierre del retardo S2000 (2026-11-29)
+
+Cierre de los tres frentes del corte: EOS/E5B0 y EIII, filtro H-chip compartido con Emax, y motor
+derivado L7A1045 de la S2000 integrado en el rack del host. No se han ejecutado `build.bat full`,
+`git add`, `commit` ni `push`; ningún `.part` se ha renombrado y los 16 ficheros del allowlist
+conservan su tope exacto.
+
+### 16.1 Procedencia
+
+- El oráculo y los puntos de medida siguen confinados a `...\Temp\opencode\eiii_oracle` y
+  `...\Temp\opencode\s3000xl_oracle`. No se ha copiado al repo ningún byte, tabla, curva, preset,
+  tap set, coeficiente, registro ni desensamblado de esos materiales.
+- Las fuentes públicas (patente del H-chip, entrevista de Dave Rossum, MAME y Rosetta OS) se usaron
+  sólo como procedencia/topología. Lo no medido se declara `sin medir` / `std::nullopt`, jamás `0`.
+- El retardo declara `derived`, `measured: false` y `tolerance: "sin medir"`. La captura de hardware
+  propio quedó excluida por decisión del usuario, así que no hay equivalencia numérica reclamada.
+- Búsqueda de patrones prohibidos en los ficheros del corte (`0x`, `Q15`, `coeff`, `register`, `asm`,
+  `65536`, `30 taps`, `tap set`): cero coincidencias, salvo la cabecera del motor que declara
+  explícitamente que no contiene ese material.
+
+### 16.2 Límites de línea
+
+| Fichero | Líneas | Límite |
+|---|---:|---:|
+| `ABDShared/Code/DspEffects/DspAkaiS2000DelayEngine.h` | 222 | 300 |
+| `ABDShared/Code/DspEffects/DspAkaiS2000DelayTests.cpp` | 174 | 300 |
+| `ABDShared/Code/DspEffects/adapters/AkaiDerivedFxAdapters.h` | 222 | 300 |
+| `ABDShared/Code/DspCore/DspEmaxHChipFilter.h` | 283 | 300 |
+| `ABDShared/Components/MultiBusFxRack/multiBusFxRegistry.js` | 165 | 200 |
+| `ABDShared/Components/FxFaceplates/fxCanonicalParams.js` | 27 | 200 |
+| `ABDShared/tests/multiBusFxRackModal.test.js` | 199 | 200 |
+| `Source/DSP/FX/McxRackSlot.h` | 233 | 300 |
+| `Source/DSP/FX/McxRackChassis.h` | 147 | 300 |
+| `Source/DSP/FX/McxRackChassis.cpp` | 253 | 300 |
+| `Source/DSP/FX/McxRackChassisParams.cpp` | 255 | 300 |
+| `Tests/McxAkaiS2000RackTests.cpp` | 128 | 300 |
+| `WebUI/src/ui/McxRackColumnViews.ts` | 99 | 200 |
+
+`fxFaceplateRegistry.js` quedó finalmente sin cambios (hash original `3CCCA171…`): los ocho parámetros
+viven sólo en `fxCanonicalParams.js`, fuente única del descriptor. `npm run lint:lines` →
+`por encima: 26 | excepciones: 3 | deuda anotada: 7 | allowlist: 16 | errores: 0`, exit 0. El
+guardián `ABDNeuModMakr/tests/p2_tests_size_guard.test.ts` sigue en `32664/32664`, sin subir.
+
+### 16.3 Sincronización vendor
+
+Copias `ABDShared` → `ABDNeuModMakr/vendor/@abdsynths/shared` verificadas por SHA-256 (mismo hash a
+ambos lados):
+
+| Fichero | SHA-256 |
+|---|---|
+| `Code/SamplerFormats/E3BankParser.ts` | `E53AEB1EE8CE3D1835D472F53ECA22F02B16DF89A8463E0CA6D993F01C15A2A0` |
+| `Contracts/akai_s3k_parameter_spec.json` | `5024F46920BE3B2072CC54D5B16182BA4CFC2018D6FA5DA92E6F3F31D6DC14E1` |
+| `Components/MultiBusFxRack/multiBusFxRegistry.js` | `840A4681ACB51CEB55BBB29283CFB673821112AE8C877D338A6ABC01C118B757` |
+| `Components/FxFaceplates/fxCanonicalParams.js` | `680C2EB861CD078AB47899C41CF7FBB1A035A3BB4857BA6195AF8E157E6DD9A9` |
+
+El contrato incorpora ahora `catalogId: "akai_s2000_delay"`, `hostRackEngineId: 93` y el rango
+reservado `90..93`; el picker compartido y el del host resuelven el id de rack propio.
+
+### 16.4 Integración del S2000 en el rack
+
+- `McxRackSlot.h`: `AkaiS2000Delay = 93`, nombre `Akai S2000 L7A1045 Delay`, algo
+  `akai_s2000_delay` y `normalizeRackEngineType(93)`. `Count` permanece en `31`.
+- `McxRackChassis.h/.cpp`: DSP propio en `SlotDsp`, `prepare`, `reset`, cola de 4 s y rama de
+  `processSlot`. El motor recibe `mix = 1.0f` porque el chasis aplica `dryWetMix` al final.
+- `McxRackChassisParams.cpp`: `time/scale/feedback/damping/rate/depth/mode/mix` → `p1..p6`, `mode`
+  y `dryWetMix`, sin colisiones con `rate` de otros motores; cuatro presets derivados.
+- `multiBusFxRegistry.js`: `akai_s2000_delay` con `fxId: 91` y `rackEngine: 93`; el descriptor
+  canónico expone ocho mandos y el test de matriz comprueba el mapeo.
+- `McxRackColumnViews.ts`: `eng` respeta `a.rackEngine`; `McxRackColumn.ts` ya priorizaba
+  `chosen.rackEngine`, así que el id `93` llega al host desde cualquier picker.
+- `Tests/McxAkaiS2000RackTests.cpp`: 19 checks de contrato, mapeo, cola a ~100 ms, finitud,
+  actividad de cola y persistencia JSON.
+
+### 16.5 Verificación
+
+Ejecutables C++ (Debug, directos; CTest ya registra los targets EOS/Emax y el del S2000):
+
+| Suite | Resultado |
+|---|---|
+| `ABDShared_EosEngine_Tests` | 21 checks, 0 fallos |
+| `ABDShared_EosBankLoader_Tests` | 18 passed, 0 failed |
+| `ABDShared_EosFidelity_Tests` | 47 checks, 0 fallos |
+| `ABDShared_EmaxEngine_Tests` | 11 passed, 0 failed |
+| `ABDShared_AkaiS2000Delay_Tests` | 17 checks, 0 fallos |
+| `ABDShared_DspEffects_Tests` | 1824 comprobaciones, 0 fallos |
+| `McxAkaiS2000RackTests` | 19 checks, 0 fallos |
+
+Web: `ABDMCX0X npm test` 28 ficheros / 141 tests en verde; `npx tsc --noEmit -p tsconfig.json`
+limpio; `ABDShared` `vitest run tests/multiBusFxRackModal.test.js` 9/9. La vitest completa de
+`ABDShared` terminó con 1031 passed / 1 skipped y un timeout de 30 s en
+`Code/MidiKeyboard/tests/host-strip-height.test.js` bajo carga paralela; ejecutado solo, ese fichero
+pasa 20/20, así que no es una regresión del corte. Los dos fallos previos de
+`Code/Scope/WebUI/tests/theme.test.js` por CSS concurrente no reaparecieron. `ABDNeuModMakr npm test`
+(verify completo: typecheck de tests, security-grep, assets, i18n, suite TS y `check:head`) en verde.
+
+Cobertura del grafo: `check_index_coverage` sobre 19 rutas de evidencia → `no_recorded_issue` en
+todas, con `freshness: metadata_changed` (se leyeron las fuentes directamente y se reindexó). Las
+4 rutas bajo `ABDNeuModMakr/vendor/` están excluidas del grafo por diseño; su sincronización se
+acredita con los hashes de §16.3, no con el grafo. Señal best-effort, no prueba de completitud.
+
+### 16.6 Entrega
+
+Todos los cambios siguen sin commitear. La decisión de `commit`/PR queda en manos del usuario; no se
+han ejecutado comandos que publiquen ni modifiquen el historial.
+
+### 16.7 Incidencias de la suite completa revisadas después del cierre
+
+- `ABDShared/Code/Scope/WebUI/tests/theme.test.js`: los dos fallos anteriores fueron una desincronización
+  transitoria entre `Assets/styles/themes/*.css` y `Code/Scope/WebUI/src/theme.generated.css` mientras
+  se regeneraban los temas. No se tocó ningún CSS canónico: el generado ya está alineado y es
+  reproducible — `node Code/Scope/tools/generate_theme_css.mjs` deja el SHA-256 intacto
+  (`9E479281207F3B0C541343761E406D90F5EAF494D1246B94A1DC87E3420B48BE`) y la suite pasa 4/4.
+  Reforzar el test con reintentos se descartó porque debilitaría la guarda de deriva.
+- `ABDShared/Code/MidiKeyboard/tests/host-strip-height.test.js`: el timeout de 30 s del test de
+  descubrimiento se debió a contención de E/S en la suite completa, no a una regresión (aislado, el
+  caso tarda 3.4 s y pasa). Se elevó el límite a 120 s con un comentario que documenta el motivo; el
+  tope sigue siendo finito y el algoritmo y sus topes (60k ficheros, profundidad 8) no cambiaron.
+  Verificación final: `npx vitest run` en `ABDShared` → 108 ficheros, 1032 passed / 1 skipped,
+  0 fallos (antes: 1031 passed y 1 timeout).
+
+## 17. Corte ejecutado: `McxBankLayout.test.ts` (2026-11-29)
+
+Sexto pago de §3.2 y el primero de una suite web. Dos `describe` sobre las mismas importaciones no
+dejaban margen para bajar de 200 sin partir el fichero, y vitest descubre cualquier `*.test.ts`, así que
+la costura va por comportamiento: motor/pines por un lado, render de puertos y JSON de banco por otro.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/ui/McxBankLayout.test.ts` | 151 | motor 8x8 y pines: defaults de A/B, pares del top strip, alta de bancos con canales alternos, borrado con pines y compactación, cascada de `movePart` y aborto atómico por `overflow_blocked` |
+| `WebUI/src/ui/McxBankLayoutPortsJson.test.ts` | 85 | render del modal de routing con puertos reales (INT/EXT/A+B, sin puertos inventados) y JSON de metadatos: nombres de banco, mute/solo, compactación y respaldo de JSON legado |
+
+Los ocho `it` se movieron literalmente: ni una aserción cambió de valor, y la suma sigue siendo 8 casos.
+El fichero que baja del límite pierde su banner —el comentario de deuda pasa a ser descriptivo—, su fila
+sale de §3.2 y el gate pasa de `27 | 3 | 8 | 16` a `26 | 3 | 7 | 16`. No hay imports nuevos en los
+consumidores: las dos suites importan de los mismos módulos ya existentes (`McxBankLayout`, `Json`,
+`Ops`, `Moves`), y `addBank` sigue viniendo de `Ops`.
+
+Verificado: `npx vitest run` sobre las cinco suites afectadas → **5 ficheros / 22 tests passed**, exit 0
+(`McxBankLayout` 6, `McxBankLayoutPortsJson` 2, `McxBankInteractions` 9, `McxSongScenes64` 3,
+`McxHistoryWiring` 2); `npx tsc --noEmit` exit 0; `npm run lint:lines` → `por encima: 26 |
+excepciones: 3 | deuda anotada: 7 | allowlist: 16 | errores: 0`, exit 0. Sin tocar los 16 bloqueados,
+sin CMake y sin commit.
 

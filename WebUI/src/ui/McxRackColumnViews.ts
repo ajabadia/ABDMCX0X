@@ -20,7 +20,8 @@ export interface RackPickerItem {
 export const RACK_PICKER_ENGINES: RackPickerItem[] = getAllAlgorithms().map((a: any) => ({
   id: a.id,
   fxId: a.fxId ?? 1,
-  eng: a.fxId ?? 1,
+  // El id de motor del rack es propio: los derivados de Akai viven fuera de 0..30.
+  eng: a.rackEngine ?? a.fxId ?? 1,
   name: a.name,
   category: a.category,
   image: a.image,
@@ -31,7 +32,7 @@ export function buildRackShellHtml(): string {
   return `<div class="mcx-col-expand-strip"><button type="button" class="mcx-col-expand-btn" id="mcx-rack-expand" title="Mostrar Armario Rack 19''" aria-label="Mostrar Rack">${ICON_CHEVRON_LEFT}</button><span class="mcx-col-expand-lbl">RACK 19''</span><span class="mcx-col-expand-badge" id="mcx-rack-collapsed-count">2</span></div><div class="mcx-rack-content"><div class="mcx-rack-head"><span class="mcx-rack-title">ARMARIO RACK 19''</span><div class="mcx-rack-head-actions"><button type="button" class="mcx-rack-topo-btn" id="mcx-rack-open-topo" title="Abrir matriz de topología">${ICON_EXPAND} TOPOLOGÍA</button><button type="button" class="mcx-master-collapse-btn" id="mcx-rack-collapse" title="Ocultar Rack 19''" aria-label="Ocultar Rack">${ICON_CHEVRON_RIGHT}</button></div></div><div class="mcx-rack-patchbay-strip" id="mcx-rack-patchbay-strip" title="Abrir Matriz de Topología y Envíos"><span>PATCHBAY: 4 ENVÍOS (A..D)</span><span style="color:var(--color-accent);font-weight:700;">ACTIVO</span></div><div class="mcx-rack-slots-container" id="mcx-rack-slots-mount"></div></div>`;
 }
 
-export function buildOccupiedSlotHtml(s: UiRackSlot, def: ReturnType<typeof findAlgorithmById>): string {
+export function buildOccupiedSlotHtml(s: UiRackSlot, def: ReturnType<typeof findAlgorithmById>, sendTag = ''): string {
   const iconHtml = def.image
     ? `<div class="mcx-rack-slot-thumb-wrap abd-cover-trigger" tabindex="0" data-slot="${s.slot}"><img src="${def.image}" class="mcx-rack-slot-thumb" alt="${def.badge || 'FX'}" /></div>`
     : `<span class="mcx-rack-slot-badge">${def.badge || 'FX'}</span>`;
@@ -40,7 +41,8 @@ export function buildOccupiedSlotHtml(s: UiRackSlot, def: ReturnType<typeof find
     if (b === s.slot) continue;
     chainOpts.push(`<option value="${b}"${s.chainTarget === b ? ' selected' : ''}>OUT: → B${b + 1}</option>`);
   }
-  return `<div class="mcx-rack-slot-row-head"><button type="button" class="mcx-rack-btn-mini btn-bypass" title="Bypass">${s.bypass ? ICON_POWER_OFF : ICON_POWER_ON}</button>${iconHtml}<span class="mcx-rack-slot-name" title="Clic para ver carátula y editar">${s.name || def.name}</span><div class="mcx-rack-slot-actions"><button type="button" class="mcx-rack-btn-mini btn-faceplate" title="Ver Carátula Fotorealista 19''">${ICON_EXPAND}</button><button type="button" class="mcx-rack-btn-mini btn-up" title="Mover arriba">${ICON_UP}</button><button type="button" class="mcx-rack-btn-mini btn-dn" title="Mover abajo">${ICON_DOWN}</button><button type="button" class="mcx-rack-btn-mini btn-del" title="Desmontar">${ICON_CLOSE}</button></div></div><div class="mcx-rack-vu-row"><span class="mcx-rack-vu-label">IN</span><div class="mcx-rack-vu-bar-wrap"><span class="mcx-rack-vu-fill in-fill"></span></div><span class="mcx-rack-vu-clip in-clip"></span></div><div class="mcx-rack-vu-row"><span class="mcx-rack-vu-label">OUT</span><div class="mcx-rack-vu-bar-wrap"><span class="mcx-rack-vu-fill out-fill"></span></div><span class="mcx-rack-vu-clip out-clip"></span><select class="mcx-rack-chain-sel" title="Series Chain Output Target">${chainOpts.join('')}</select></div>`;
+  const tagHtml = sendTag ? `<span class="mcx-rack-send-tag">${sendTag}</span>` : '';
+  return `<div class="mcx-rack-slot-row-head"><button type="button" class="mcx-rack-btn-mini btn-bypass" title="Bypass">${s.bypass ? ICON_POWER_OFF : ICON_POWER_ON}</button>${iconHtml}<span class="mcx-rack-slot-name" title="Clic para ver carátula y editar">${s.name || def.name}</span>${tagHtml}<div class="mcx-rack-slot-actions"><button type="button" class="mcx-rack-btn-mini btn-faceplate" title="Ver Carátula Fotorealista 19''">${ICON_EXPAND}</button><button type="button" class="mcx-rack-btn-mini btn-up" title="Mover arriba">${ICON_UP}</button><button type="button" class="mcx-rack-btn-mini btn-dn" title="Mover abajo">${ICON_DOWN}</button><button type="button" class="mcx-rack-btn-mini btn-del" title="Desmontar">${ICON_CLOSE}</button></div></div><div class="mcx-rack-vu-row"><span class="mcx-rack-vu-label">IN</span><div class="mcx-rack-vu-bar-wrap"><span class="mcx-rack-vu-fill in-fill"></span></div><span class="mcx-rack-vu-clip in-clip"></span></div><div class="mcx-rack-vu-row"><span class="mcx-rack-vu-label">OUT</span><div class="mcx-rack-vu-bar-wrap"><span class="mcx-rack-vu-fill out-fill"></span></div><span class="mcx-rack-vu-clip out-clip"></span><select class="mcx-rack-chain-sel" title="Series Chain Output Target">${chainOpts.join('')}</select></div>`;
 }
 
 export function buildRackPickerHtml(slotIdx: number): string {

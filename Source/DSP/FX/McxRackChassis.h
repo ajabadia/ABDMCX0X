@@ -28,6 +28,10 @@
 #include "DspEffects/DspIterumDelay.h"
 #include "DspEffects/DspRe201Wdf.h"
 #include "DspEffects/DspKr106Chorus.h"
+#include "DspEffects/DspAkaiDerivedChorus.h"
+#include "DspEffects/DspAkaiDerivedDelay.h"
+#include "DspEffects/DspAkaiDerivedReverb.h"
+#include "DspEffects/DspAkaiS2000DelayEngine.h"
 #include "DspEffects/MasterSafetyLimiter.h"
 
 #include <array>
@@ -113,6 +117,10 @@ private:
         abd::dsp::DspIterumDelay iterumDelay {};
         abd::dsp::DspRe201Wdf re201Wdf {};
         abd::dsp::DspKr106Chorus kr106Chorus {};
+        abd::dsp::DspAkaiDerivedReverb akaiReverb {};
+        abd::dsp::DspAkaiDerivedChorus akaiChorus {};
+        abd::dsp::DspAkaiDerivedDelay akaiDelay {};
+        abd::dsp::DspAkaiS2000DelayEngine akaiS2000Delay {};
         int tailSamplesRemaining { 0 };
         float smoothBypassGain { 1.0f };
         float smoothDuckGain { 1.0f };

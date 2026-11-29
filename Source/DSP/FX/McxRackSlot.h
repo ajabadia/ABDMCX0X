@@ -39,7 +39,15 @@ enum class McxRackEngineType : int
     IterumDelay = 28,
     Re201Wdf = 29,
     Kr106Chorus = 30,
-    Count
+    Count = 31,
+    // Derivados propios de la familia Akai. Se numeran fuera del rango
+    // historico 0..30 para no cambiar ningun id guardado: `Count` sigue
+    // contando los motores base y el normalize() resuelve estos ids a mano.
+    AkaiDerivedReverb = 90,
+    AkaiDerivedChorus = 91,
+    AkaiDerivedDelay = 92,
+    // Dominio L7A1045 de la S2000: quinto motor derivado, sin medicion propia.
+    AkaiS2000Delay = 93
 };
 
 struct McxRackSlotTelemetry
@@ -116,6 +124,10 @@ struct McxRackSlotState
         case McxRackEngineType::IterumDelay:         return "Krate Iterum 11-Mode Delay";
         case McxRackEngineType::Re201Wdf:            return "Roland RE-201 WDF Tape & Spring";
         case McxRackEngineType::Kr106Chorus:         return "Juno-6/106 KR-106 BBD Chorus";
+        case McxRackEngineType::AkaiDerivedReverb:   return "Akai Derived Reverb";
+        case McxRackEngineType::AkaiDerivedChorus:   return "Akai Derived Chorus";
+        case McxRackEngineType::AkaiDerivedDelay:    return "Akai Derived Delay";
+        case McxRackEngineType::AkaiS2000Delay:      return "Akai S2000 L7A1045 Delay";
         case McxRackEngineType::Bypass:
         default:                                   return "Bypass / Empty";
     }
@@ -155,6 +167,10 @@ struct McxRackSlotState
         case McxRackEngineType::IterumDelay:         return "iterum_delay";
         case McxRackEngineType::Re201Wdf:            return "re201_wdf";
         case McxRackEngineType::Kr106Chorus:         return "kr106_chorus";
+        case McxRackEngineType::AkaiDerivedReverb:   return "akai_eb16_reverb";
+        case McxRackEngineType::AkaiDerivedChorus:   return "akai_eb16_mod";
+        case McxRackEngineType::AkaiDerivedDelay:    return "akai_eb16_delay";
+        case McxRackEngineType::AkaiS2000Delay:      return "akai_s2000_delay";
         case McxRackEngineType::Bypass:
         default:                                   return "";
     }
@@ -187,6 +203,23 @@ struct McxRackSlotState
         case 79: return McxRackEngineType::IterumDelay;
         case 80: return McxRackEngineType::Re201Wdf;
         case 81: return McxRackEngineType::Kr106Chorus;
+        // Akai Z4/Z8: IDs de matriz (no bytes SysEx) mapeados a motores DSP ya presentes.
+        case 84: return McxRackEngineType::ZitaReverb;
+        case 85: return McxRackEngineType::StereoDelay;
+        case 86: return McxRackEngineType::BbdChorus;
+        case 87: return McxRackEngineType::FairComp;
+        case 88: return McxRackEngineType::MidasEq;
+        case 89: return McxRackEngineType::RolandGsDelay;
+        // EB16: los tres efectos derivados propios, no una copia del DSP.
+        // 82/83 son ids de matriz; 90/91/92 son los ids reservados del rack.
+        // El id de matriz 90 (delay S3K) se resuelve a rack 92 en el picker,
+        // aqui 90 significa el motor de rack AkaiDerivedReverb.
+        case 82: return McxRackEngineType::AkaiDerivedReverb;
+        case 83: return McxRackEngineType::AkaiDerivedChorus;
+        case 90: return McxRackEngineType::AkaiDerivedReverb;
+        case 91: return McxRackEngineType::AkaiDerivedChorus;
+        case 92: return McxRackEngineType::AkaiDerivedDelay;
+        case 93: return McxRackEngineType::AkaiS2000Delay;
         case 53: return McxRackEngineType::ZitaReverb;
         case 39: return McxRackEngineType::SpaceEcho;
         case 36: return McxRackEngineType::BbdChorus;

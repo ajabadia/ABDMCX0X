@@ -1,15 +1,20 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 #include "../Core/McxFactoryBank.h"
-#include "../Core/McxParamRouter.h"
-#include "../State/McxApvtsApplier.h"
+#include "McxBusLayoutHelpers.h"
+#include "McxDawStateHelpers.h"
 #include "McxHostTransportSync.h"
-#include "McxPatternJsonAdapter.h"
 #include "McxProcessorStateHelpers.h"
+#include "SynthEngines/AkaiS56/AkaiS56BankLoader.h"
+#include "SynthEngines/AkaiS950/AkaiS950BankLoader.h"
+#include "SynthEngines/AkaiS3K/AkaiS3KBankLoader.h"
+#include "SynthEngines/AkaiZ48/AkaiZ48BankLoader.h"
+#include "SynthEngines/Eos/EmuEosBankLoader.h"
+#include "SynthEngines/AkaiS950/AkaiS950ProgramLoader.h"
 
 #include <algorithm>
 #include <cmath>
-#include <string_view>
+#include <vector>
 
 namespace abdmcx {
 
@@ -22,8 +27,16 @@ struct TryLockGuard {
 };
 } // namespace
 
+juce::AudioProcessor::BusesProperties McxAudioProcessor::createBusesProperties()
+{
+    auto props = BusesProperties().withOutput("Main Output", juce::AudioChannelSet::stereo(), true);
+    for (int bus = 2; bus <= 16; ++bus)
+        props = props.withOutput("Out " + juce::String(bus), juce::AudioChannelSet::stereo(), false);
+    return props;
+}
+
 McxAudioProcessor::McxAudioProcessor()
-    : AudioProcessor(BusesProperties().withOutput("Output", juce::AudioChannelSet::stereo(), true)),
+    : AudioProcessor(createBusesProperties()),
       apvts_(*this, nullptr, "Parameters", createMcxParameterLayout()),
       hardwareBridge_(engine_) {
     McxFactoryBank::applyFactoryDefaults(engine_);
@@ -38,25 +51,16 @@ McxAudioProcessor::~McxAudioProcessor() {
     for (const auto& desc : kParameterDescriptors) apvts_.removeParameterListener(desc.id, this);
 }
 
-void McxAudioProcessor::hydrateSharedContracts() {
-#ifdef ABDSHARED_CONTRACTS_DIR
-    const juce::File contractsDir(ABDSHARED_CONTRACTS_DIR);
-    if (contractsDir.isDirectory()) { hardwareBridge_.loadContractsDirectory(contractsDir.getFullPathName().toStdString()); return; }
-#endif
-    const auto exeDir = juce::File::getSpecialLocation(juce::File::currentExecutableFile).getParentDirectory();
-    if (const auto sib = exeDir.getChildFile("Contracts"); sib.isDirectory()) {
-        hardwareBridge_.loadContractsDirectory(sib.getFullPathName().toStdString());
-    }
-}
-
 bool McxAudioProcessor::isBusesLayoutSupported(const BusesLayout& layouts) const {
-    return layouts.getMainOutputChannelSet() == juce::AudioChannelSet::stereo()
-        || layouts.getMainOutputChannelSet() == juce::AudioChannelSet::mono();
+    return isMcxBusesLayoutSupported(layouts);
 }
 
-void McxAudioProcessor::prepareToPlay(double sampleRate, int /*samplesPerBlock*/) {
+void McxAudioProcessor::prepareToPlay(double sampleRate, int samplesPerBlock) {
     const double sr = sampleRate > 1000.0 ? sampleRate : 48000.0;
     currentSampleRate_.store(sr, std::memory_order_release);
+    const auto block = static_cast<std::size_t>(std::max(64, samplesPerBlock));
+    auxStemL_.assign(16u * block, 0.0f);
+    auxStemR_.assign(16u * block, 0.0f);
     engine_.prepare(sr);
     hardwareBridge_.prepare(sr);
     uiCommandQueue_.clear();
@@ -86,10 +90,8 @@ void McxAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::Mid
         applyApvtsIndexToEngine(idx, v);
     }, &pendingEngineStateMask_);
 
-    // Sync DAW host transport (BPM, playing, PPQ seek) when available
     syncHostPlayHeadToEngine(getPlayHead(), engine_);
 
-    // Process incoming DAW MIDI on Port 0 (notes -> engine, CCs/NRPNs/SysEx -> hardwareBridge without double-trigger)
     for (const auto metadata : midiMessages) {
         const auto msg = metadata.getMessage();
         const int ch1to16 = std::clamp(msg.getChannel(), 1, 16);
@@ -105,20 +107,25 @@ void McxAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::Mid
         hardwareBridge_.processInboundMidiBuffer(
             msg.getRawData(), static_cast<std::size_t>(msg.getRawDataSize()), false, 0);
     }
-    // Clear inbound buffer before emitting outbound MIDI to prevent VST3 host echo/feedback loops
     midiMessages.clear();
 
-    // Drain any explicitly enabled real physical MIDI input devices (Ports 1..31)
     nativeMidiRouter_.drainInboundToEngine(engine_, hardwareBridge_);
 
-    // Render internal DSP audio
     float* left = buffer.getWritePointer(0);
     float* right = totalOut > 1 ? buffer.getWritePointer(1) : left;
-    engine_.processAudio(left, right, numSamples);
+    const auto auxMask = enabledAuxPartMask(*this);
+    const bool stemsReady = auxStemL_.size() >= 16u * static_cast<std::size_t>(numSamples)
+        && auxStemR_.size() >= 16u * static_cast<std::size_t>(numSamples);
+    if (auxMask != 0ull && stemsReady) {
+        clearPartStems(auxStemL_, auxStemR_, auxMask, numSamples);
+        engine_.processAudio(left, right, numSamples, auxStemL_.data(), auxStemR_.data(), auxMask);
+        copyAuxStemsToBuses(*this, buffer, auxStemL_, auxStemR_, auxMask, numSamples);
+    } else {
+        engine_.processAudio(left, right, numSamples);
+    }
     hardwareBridge_.advanceBlock(numSamples);
     hardwareBridge_.getLatencyCompensator().process(left, right, numSamples);
 
-    // Update lock-free telemetry snapshot (zero locks, zero allocations)
     float peakL = 0.0f, peakR = 0.0f;
     for (int i = 0; i < numSamples; ++i) {
         peakL = std::max(peakL, std::abs(left[i]));
@@ -142,7 +149,6 @@ void McxAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::Mid
     for (int i = copyN; i < 128; ++i) dst[static_cast<std::size_t>(i)] = 0.0f;
     scopeReadBufferIndex_.store(writeIdx, std::memory_order_release);
 
-    // Route outbound MIDI strictly by target port (0 = DAW Host, 1..31 = real OS MIDI output; realtime clock broadcasts to active outs)
     McxMidiOutMessage outMsg{};
     while (hardwareBridge_.getOutboundQueue().pop(outMsg)) {
         if (outMsg.length > 0 && outMsg.length <= sizeof(outMsg.bytes)) {
@@ -156,68 +162,12 @@ void McxAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::Mid
     }
 }
 
-void McxAudioProcessor::enqueueUiNoteOn(int partIdx, int midiNote, float velocity) {
-    uiCommandQueue_.push({ McxUiCommand::Type::PartNoteOn, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), static_cast<std::uint8_t>(std::clamp(midiNote, 0, 127)), 0, -1, std::clamp(velocity, 0.01f, 1.0f) });
-}
-void McxAudioProcessor::enqueueUiNoteOff(int partIdx, int midiNote) {
-    uiCommandQueue_.push({ McxUiCommand::Type::PartNoteOff, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), static_cast<std::uint8_t>(std::clamp(midiNote, 0, 127)), 0, -1, 0.0f });
-}
-void McxAudioProcessor::enqueueUiAllNotesOff() { uiCommandQueue_.push({ McxUiCommand::Type::AllNotesOff, 0, 0, 0, -1, 0.0f }); }
-void McxAudioProcessor::enqueuePartRoute(int partIdx, int routeMode, int midiChannel, int midiPort, int kind) {
-    uiCommandQueue_.push({ McxUiCommand::Type::SetPartRoute, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), static_cast<std::uint8_t>(std::clamp(routeMode, 0, 2)), static_cast<std::uint8_t>(std::clamp(midiChannel, 0, 16)), static_cast<std::int16_t>(midiPort), static_cast<float>(kind) });
-}
-void McxAudioProcessor::applyWebParam(int partIdx, int paramId, float value) {
-    if (partIdx >= 0 && partIdx < McxEngine::kNumParts) focusedPartIndex_.store(static_cast<uint32_t>(partIdx), std::memory_order_relaxed);
-    uiCommandQueue_.push({ McxUiCommand::Type::SetPartParam, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), 0, 0, static_cast<std::int16_t>(paramId), value });
-}
-void McxAudioProcessor::setMasterVolumeLinear(float linearGain) { uiCommandQueue_.push({ McxUiCommand::Type::SetMasterVolume, 0, 0, 0, -1, linearGain }); }
-void McxAudioProcessor::setTempoBpm(double bpm) { uiCommandQueue_.push({ McxUiCommand::Type::SetTempoBpm, 0, 0, 0, -1, static_cast<float>(bpm) }); }
-void McxAudioProcessor::setSendBusMute(int busIdx, bool muted) { uiCommandQueue_.push({ McxUiCommand::Type::SetSendBusMute, 0, static_cast<std::uint8_t>(std::clamp(busIdx, 0, 3)), 0, -1, muted ? 1.0f : 0.0f }); }
-void McxAudioProcessor::setLiveZeroLatency(bool enabled) { hardwareBridge_.getLatencyCompensator().setLiveZeroLatency(enabled); syncHostLatencyReport(); }
-void McxAudioProcessor::enqueueTransportPlay(bool playing, bool resetToZero) { uiCommandQueue_.push({ McxUiCommand::Type::SetTransportPlay, 0, static_cast<std::uint8_t>(playing ? 1 : 0), static_cast<std::uint8_t>(resetToZero ? 1 : 0), -1, 0.0f }); }
-void McxAudioProcessor::enqueueSequencerBars(int bars) { uiCommandQueue_.push({ McxUiCommand::Type::SetSequencerBars, 0, 0, 0, static_cast<std::int16_t>(std::clamp(bars, 1, 32)), 0.0f }); }
-void McxAudioProcessor::enqueueSequencerGroove(int partIdx, int mode, int algorithm, int resolution, float swing50to75) {
-    uiCommandQueue_.push({ McxUiCommand::Type::SetSequencerGroove, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), static_cast<std::uint8_t>(mode), static_cast<std::uint8_t>(algorithm), static_cast<std::int16_t>(partIdx < 0 ? -1 : partIdx), swing50to75, static_cast<std::uint8_t>(resolution) });
-}
-void McxAudioProcessor::uploadPartPattern(int partIdx, const juce::DynamicObject& obj) { applyPatternDtoToEngine(engine_, partIdx, obj); }
-void McxAudioProcessor::enqueuePartEngineType(int partIdx, int typeIndex) { uiCommandQueue_.push({ McxUiCommand::Type::SetPartEngineType, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), 0, 0, static_cast<std::int16_t>(typeIndex), 0.0f }); }
-void McxAudioProcessor::enqueueLoadFactoryPreset(int partIdx, int presetIndex) { uiCommandQueue_.push({ McxUiCommand::Type::LoadPartFactoryPreset, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), 0, 0, static_cast<std::int16_t>(presetIndex), 0.0f }); }
-void McxAudioProcessor::enqueuePartEngineParam(int partIdx, std::string_view key, float value) { uiCommandQueue_.push(McxUiCommand::makeEngineParamByKey(partIdx, key, value)); }
-void McxAudioProcessor::markEngineStateDirty(int partIdx) noexcept { pendingEngineStateMask_.fetch_or(1ull << std::clamp(partIdx, 0, McxEngine::kNumParts - 1), std::memory_order_release); }
-void McxAudioProcessor::setPartMidiDevice(int partIdx, bool isOutput, int portIndex, const std::string& deviceName) {
-    const int clampedPart = std::clamp(partIdx, 0, McxEngine::kNumParts - 1);
-    {
-        const juce::ScopedLock sl(engineMutex_);
-        auto& p = engine_.part(clampedPart);
-        if (isOutput) {
-            p.midiPortIndex = static_cast<std::uint8_t>(std::clamp(portIndex, 0, 31));
-            p.setMidiOutDeviceName(deviceName);
-        } else {
-            p.midiInPortIndex = static_cast<std::int16_t>(std::clamp(portIndex, -1, 31));
-            p.setMidiInDeviceName(deviceName);
-        }
-    }
-    if (isOutput && portIndex >= 1) (void)nativeMidiRouter_.ensureOutputOpenByPortIndex(portIndex);
-    else if (!isOutput && portIndex >= 1) (void)nativeMidiRouter_.ensureInputOpenByPortIndex(portIndex);
-}
-void McxAudioProcessor::flushPendingUiCommandsLocked() noexcept {
-    drainCommandQueue(uiCommandQueue_, engine_, [this](std::uint32_t idx, float v) noexcept {
-        applyApvtsIndexToEngine(idx, v);
-    }, &pendingEngineStateMask_);
-}
-
 std::size_t McxAudioProcessor::collectUnusedWaves() noexcept { const juce::ScopedLock sl(engineMutex_); return engine_.collectUnusedWaves(); }
 int McxAudioProcessor::mountBankFromMemory(const std::uint8_t* data, std::size_t sizeBytes, const std::string& bankId) { return multiBankManager_.mountBankFromMemory(data, sizeBytes, bankId, true, &engine_.wavePool()); }
 int McxAudioProcessor::mountBankFromFile(const std::string& filePath) { return multiBankManager_.mountBankFromFile(filePath, {}, &engine_.wavePool()); }
 bool McxAudioProcessor::loadIndexedBankTone(int bankSlot, int toneIdx, int partIdx) { const juce::ScopedLock sl(engineMutex_); const bool ok = multiBankManager_.loadToneToPart(bankSlot, toneIdx, engine_, partIdx); if (ok) markEngineStateDirty(partIdx); return ok; }
 bool McxAudioProcessor::loadIndexedBankKit(int bankSlot, int kitIdx, int partIdx) { const juce::ScopedLock sl(engineMutex_); const bool ok = multiBankManager_.loadDrumKitToPart(bankSlot, kitIdx, engine_, partIdx); if (ok) markEngineStateDirty(partIdx); return ok; }
 bool McxAudioProcessor::assignIndexedBankWave(int bankSlot, int waveIdx, bool isDrumSlot, int targetIdx, int partIdx) { const juce::ScopedLock sl(engineMutex_); const bool ok = multiBankManager_.assignWaveToPart(bankSlot, waveIdx, isDrumSlot, targetIdx, engine_, partIdx); if (ok) markEngineStateDirty(partIdx); return ok; }
-void McxAudioProcessor::syncHostLatencyReport() { setLatencySamples(static_cast<int>(hardwareBridge_.getLatencyCompensator().getEffectiveDelaySamples())); }
-void McxAudioProcessor::resetToFactory() { const juce::ScopedLock sl(engineMutex_); engine_.reset(); McxFactoryBank::applyFactoryDefaults(engine_); markSessionStateDirty(); }
-void McxAudioProcessor::enqueueResetToFactory(int partIdx) {
-    uiCommandQueue_.push({ McxUiCommand::Type::ResetToFactory, static_cast<std::uint8_t>(std::clamp(partIdx, 0, McxEngine::kNumParts - 1)), 0, 0, -1, 0.0f });
-    markSongStateDirty(); markSessionStateDirty();
-}
 
 bool McxAudioProcessor::loadBankFromMemory(const std::uint8_t* data, std::size_t sizeBytes) {
     const int slot = mountBankFromMemory(data, sizeBytes);
@@ -225,12 +175,90 @@ bool McxAudioProcessor::loadBankFromMemory(const std::uint8_t* data, std::size_t
     if (bank == nullptr) return false;
     const juce::ScopedLock sl(engineMutex_);
     engine_.allNotesOff();
+
+    // Un banco convertido desde .AKP o desde disco S950 trae su propio bloque
+    // data-only: no debe aplanarse como un tone de rompler genérico. Se carga en
+    // la parte enfocada sin crear un McxRackEngineType nuevo.
+    if (abd::synth::akai_s950::AkaiS950BankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "akai_s950_synth");
+        (void)multiBankManager_.loadAkaiS950ProgramToPart(slot, engine_, part);
+        markEngineStateDirty(part);
+        markSessionStateDirty();
+        return true;
+    }
+    if (abd::synth::akai_s3k::AkaiS3KBankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "akai_s3k_synth");
+        (void)multiBankManager_.loadAkaiS3KProgramToPart(slot, engine_, part);
+        markEngineStateDirty(part);
+        markSessionStateDirty();
+        return true;
+    }
+    if (abd::synth::akai_z48::AkaiZ48BankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "akai_z48_synth");
+        (void)multiBankManager_.loadAkaiZ48ProgramToPart(slot, engine_, part);
+        markEngineStateDirty(part);
+        markSessionStateDirty();
+        return true;
+    }
+    if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "eos_synth");
+        const bool ok = multiBankManager_.loadEosProgramToPart(slot, engine_, part);
+        if (ok) { markEngineStateDirty(part); markSessionStateDirty(); }
+        return ok;
+    }
+    if (abd::synth::akai_s56::AkaiS56BankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "akai_s56_synth");
+        (void)multiBankManager_.loadAkaiProgramToPart(slot, engine_, part);
+        markEngineStateDirty(part);
+        markSessionStateDirty();
+        return true;
+    }
+
     if (bank->getDrumKitCount() > 0) (void)loadIndexedBankKit(slot, 0, 9);
     const int toneCount = bank->getToneCount();
     const int activeInitial = std::min(16, McxEngine::kNumParts);
     for (int i = 0; i < activeInitial; ++i)
         if (i != 9 && i < toneCount) (void)loadIndexedBankTone(slot, i, i);
     pendingEngineStateMask_.store(0xFFFFull, std::memory_order_release);
+    markSessionStateDirty();
+    return true;
+}
+
+bool McxAudioProcessor::loadAkaiS950DiskFromMemory(const std::uint8_t* data, std::size_t sizeBytes) {
+    if (data == nullptr || sizeBytes == 0)
+        return false;
+
+    abd::synth::S950Disk disk;
+    disk.adopt(std::vector<std::uint8_t>(data, data + sizeBytes));
+    const abd::synth::DiskEntry* program = nullptr;
+    for (int i = 0; i < disk.entryCount(); ++i) {
+        const auto& entry = disk.entry(i);
+        if (entry.type == 'P' && entry.chainOk && disk.keygroupCount(entry) > 0) {
+            program = &entry;
+            break;
+        }
+    }
+    if (program == nullptr)
+        return false;
+
+    const juce::ScopedLock sl(engineMutex_);
+    engine_.allNotesOff();
+    const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+    (void)engine_.selectPartEngineById(part, "akai_s950_synth");
+
+    abd::synth::akai_s950::AkaiS950ProgramLoadReport report {};
+    const bool ok = abd::synth::akai_s950::AkaiS950ProgramLoader::load(
+        disk, *program, engine_.engineRegistry().akaiS950(part), &engine_.wavePool(), {}, &report);
+    if (!ok)
+        return false;
+
+    (void)engine_.collectUnusedWaves();
+    markEngineStateDirty(part);
     markSessionStateDirty();
     return true;
 }
@@ -246,44 +274,24 @@ McxTelemetrySnapshot McxAudioProcessor::readTelemetrySnapshot() const noexcept {
         scopeBuffers_[static_cast<std::size_t>(readIdx)], lastPartPeaks_, lastPartMidiPeaks_);
 }
 
-void McxAudioProcessor::rescanMidiLearnProfiles() {
-    std::string factoryDir;
-#ifdef MCX_MIDILEARN_DIR
-    const juce::File compiledDir(MCX_MIDILEARN_DIR);
-    if (compiledDir.isDirectory()) factoryDir = compiledDir.getFullPathName().toStdString();
-#endif
-    if (factoryDir.empty()) {
-        const auto sib = juce::File::getSpecialLocation(juce::File::currentExecutableFile).getParentDirectory().getChildFile("MidiLearn");
-        if (sib.isDirectory()) factoryDir = sib.getFullPathName().toStdString();
-    }
-    const std::string workingMl = settings_.workingDirectory.empty()
-        ? std::string()
-        : (std::filesystem::path(settings_.workingDirectory) / "MidiLearn").string();
-    (void)midiLearnLibrary_.scanDirectories(workingMl, factoryDir, true);
-}
-
-void McxAudioProcessor::updateSystemSettings(const McxSystemSettings& next) {
-    settings_ = next;
-    settings_.maxPolyphony = std::clamp(settings_.maxPolyphony, 8, 64);
-    settings_.masterTuneHz = std::clamp(settings_.masterTuneHz, 415.0f, 466.0f);
-    settings_.standaloneBpm = std::clamp(settings_.standaloneBpm, 40.0f, 240.0f);
-    if (!settings_.workingDirectory.empty()) { McxSystemSettings::ensureWorkingDirScaffold(settings_.workingDirectory); libraryService_.scanWorkingDir(settings_.workingDirectory); }
-    rescanMidiLearnProfiles();
-    {
-        const juce::ScopedLock sl(engineMutex_);
-        engine_.setMaxPolyphony(settings_.maxPolyphony);
-        engine_.setMasterTuneHz(settings_.masterTuneHz);
-        engine_.setMasterTempoBpm(settings_.standaloneBpm);
-    }
-    settings_.saveToDisk();
-}
-
 juce::AudioProcessorEditor* McxAudioProcessor::createEditor() { return new McxAudioProcessorEditor(*this); }
 
 void McxAudioProcessor::getStateInformation(juce::MemoryBlock& destData) {
     const juce::ScopedLock sl(engineMutex_);
     flushPendingUiCommandsLocked();
-    const auto root = serializeProcessorStateTree(apvts_, engine_, hardwareBridge_);
+    McxDawStateBankPayload payload;
+    if (isDawBankBundleMode()) {
+        payload.mode = "portable";
+        payload.portableBase64 = packPortableBundleBase64(engine_, payload.portableBindingsJson);
+        if (payload.portableBase64.isEmpty()) payload = McxDawStateBankPayload {};
+    }
+    if (payload.mode != "portable") {
+        payload.mode = "reference";
+        payload.refsJson = buildBankRefsJson(multiBankManager_);
+        payload.bindingsJson = buildPartBindingsJson(engine_);
+    }
+    auto root = serializeProcessorStateTree(apvts_, engine_, hardwareBridge_, payload);
+    appendMcxDawChordClockState(root, chordMemory_, engine_.isHostSyncEnabled());
     if (auto xml = root.createXml()) copyXmlToBinary(*xml, destData);
 }
 
@@ -292,33 +300,26 @@ void McxAudioProcessor::setStateInformation(const void* data, int sizeInBytes) {
     if (!xmlState) return;
     auto tree = juce::ValueTree::fromXml(*xmlState);
     if (!tree.isValid()) return;
-    if (tree.hasType(apvts_.state.getType())) { apvts_.replaceState(tree); return; }
+    if (tree.hasType(apvts_.state.getType()))
+    {
+        apvts_.replaceState(tree);
+        const juce::ScopedLock sl(engineMutex_);
+        restoreMcxDawChordClockState(tree, chordMemory_, engine_, settings_.standaloneBpm);
+        return;
+    }
+    const auto payload = readDawStateBankPayload(tree);
     {
         const juce::ScopedLock sl(engineMutex_);
         if (deserializeProcessorStateTree(tree, apvts_, engine_, hardwareBridge_))
             syncHostLatencyReport();
+        restoreMcxDawChordClockState(tree, chordMemory_, engine_, settings_.standaloneBpm);
+        restoreDawStateBankPayload(multiBankManager_, engine_, payload);
         nativeMidiRouter_.reconcileEngineDeviceNames(engine_);
     }
+    portableBankBundle_.store(payload.mode == "portable", std::memory_order_release);
     pendingEngineStateMask_.store(~0ull, std::memory_order_release);
     markSongStateDirty();
     markSessionStateDirty();
-}
-
-void McxAudioProcessor::parameterChanged(const juce::String& parameterID, float newValue) {
-    const std::string_view idView(parameterID.toRawUTF8());
-    std::int16_t foundIdx = -1;
-    for (const auto& d : kParameterDescriptors) {
-        if (idView == d.id) { foundIdx = static_cast<std::int16_t>(d.index); break; }
-    }
-    if (foundIdx < 0) return;
-    if (auto* mm = juce::MessageManager::getInstanceWithoutCreating(); mm != nullptr && mm->isThisTheMessageThread())
-        uiCommandQueue_.push({ McxUiCommand::Type::SetApvtsParam, 0, 0, 0, foundIdx, newValue });
-    else
-        applyApvtsIndexToEngine(static_cast<std::uint32_t>(foundIdx), newValue);
-}
-
-void McxAudioProcessor::applyApvtsIndexToEngine(std::uint32_t paramIdx, float value) noexcept {
-    applyApvtsParamIndex(engine_, focusedPartIndex_, paramIdx, value);
 }
 
 } // namespace abdmcx

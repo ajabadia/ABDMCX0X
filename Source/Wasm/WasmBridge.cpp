@@ -5,10 +5,17 @@
 #include "../Core/McxMultiBankManager.h"
 #include "../Core/McxParamRouter.h"
 #include "../Sequencer/McxPatternSequencer.h"
+#include "SynthEngines/AkaiS56/AkaiS56BankLoader.h"
+#include "SynthEngines/AkaiS950/AkaiS950BankLoader.h"
+#include "SynthEngines/AkaiS950/AkaiS950ProgramLoader.h"
+#include "SynthEngines/AkaiS3K/AkaiS3KBankLoader.h"
+#include "SynthEngines/AkaiZ48/AkaiZ48BankLoader.h"
+#include "SynthEngines/Eos/EmuEosBankLoader.h"
 
 #include <algorithm>
 #include <cmath>
 #include <memory>
+#include <vector>
 
 namespace
 {
@@ -88,6 +95,36 @@ public:
         if (bank == nullptr)
             return 0;
 
+        if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "eos_synth");
+            return bankManager_.loadEosProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
+
+        if (abd::synth::akai_s56::AkaiS56BankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "akai_s56_synth");
+            return bankManager_.loadAkaiProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
+
+        if (abd::synth::akai_s950::AkaiS950BankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "akai_s950_synth");
+            return bankManager_.loadAkaiS950ProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
+
+        if (abd::synth::akai_s3k::AkaiS3KBankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "akai_s3k_synth");
+            return bankManager_.loadAkaiS3KProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
+
+        if (abd::synth::akai_z48::AkaiZ48BankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "akai_z48_synth");
+            return bankManager_.loadAkaiZ48ProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
+
         if (bank->getDrumKitCount() > 0)
             (void)bankManager_.loadDrumKitToPart(slot, 0, engine_, 9);
 
@@ -99,6 +136,35 @@ public:
             if (i < toneCount)
                 (void)bankManager_.loadToneToPart(slot, i, engine_, i);
         }
+        return 1;
+    }
+
+    int loadAkaiS950DiskFromMemory(const uint8_t* data, int sizeBytes)
+    {
+        if (!data || sizeBytes <= 0)
+            return 0;
+
+        abd::synth::S950Disk disk;
+        disk.adopt(std::vector<uint8_t>(data, data + sizeBytes));
+        const abd::synth::DiskEntry* program = nullptr;
+        for (int i = 0; i < disk.entryCount(); ++i) {
+            const auto& entry = disk.entry(i);
+            if (entry.type == 'P' && entry.chainOk && disk.keygroupCount(entry) > 0) {
+                program = &entry;
+                break;
+            }
+        }
+        if (program == nullptr)
+            return 0;
+
+        const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "akai_s950_synth");
+        abd::synth::akai_s950::AkaiS950ProgramLoadReport report {};
+        const bool ok = abd::synth::akai_s950::AkaiS950ProgramLoader::load(
+            disk, *program, engine_.engineRegistry().akaiS950(part), &engine_.wavePool(), {}, &report);
+        if (!ok)
+            return 0;
+        (void)engine_.collectUnusedWaves();
         return 1;
     }
 
@@ -182,75 +248,21 @@ double sampleRate() noexcept { return getEngine().sampleRate(); }
 extern "C"
 {
 
-void initEngine(double sampleRate)
-{
-    getEngine().prepare(sampleRate);
-}
-
-void processAudio(float* outL, float* outR, int numSamples)
-{
-    getEngine().process(outL, outR, numSamples);
-}
-
-void noteOn(int partIdx, int noteNumber, float velocity)
-{
-    getEngine().noteOn(partIdx, noteNumber, velocity);
-}
-
-void noteOff(int partIdx, int noteNumber)
-{
-    getEngine().noteOff(partIdx, noteNumber);
-}
-
-void allNotesOff()
-{
-    getEngine().allNotesOff();
-}
-
-void setTempoBPM(float bpm)
-{
-    getEngine().setTempoBPM(bpm);
-}
-
-void setPartParam(int partIdx, int paramId, float value)
-{
-    getEngine().setPartParam(partIdx, paramId, value);
-}
-
-void setMasterVolume(float volume)
-{
-    getEngine().setMasterVolume(volume);
-}
-
-int loadBankFromMemory(const uint8_t* data, int sizeBytes)
-{
-    return getEngine().loadBankFromMemory(data, sizeBytes);
-}
-
-void getAudioSnapshot(float* peakL, float* peakR, int* activeVoices)
-{
-    getEngine().getAudioSnapshot(peakL, peakR, activeVoices);
-}
-
-void getPartPeaks(float* outPeaks64)
-{
-    getEngine().getPartPeaks(outPeaks64);
-}
-
-void getPartMidiPeaks(float* outPeaks64)
-{
-    getEngine().getPartMidiPeaks(outPeaks64);
-}
-
-void resetToFactory()
-{
-    getEngine().resetToFactory();
-}
-
-int drainMidiOut(uint8_t* outBytes, int maxBytes)
-{
-    return getEngine().drainMidi(outBytes, maxBytes);
-}
+void initEngine(double sampleRate) { getEngine().prepare(sampleRate); }
+void processAudio(float* outL, float* outR, int numSamples) { getEngine().process(outL, outR, numSamples); }
+void noteOn(int partIdx, int noteNumber, float velocity) { getEngine().noteOn(partIdx, noteNumber, velocity); }
+void noteOff(int partIdx, int noteNumber) { getEngine().noteOff(partIdx, noteNumber); }
+void allNotesOff() { getEngine().allNotesOff(); }
+void setTempoBPM(float bpm) { getEngine().setTempoBPM(bpm); }
+void setPartParam(int partIdx, int paramId, float value) { getEngine().setPartParam(partIdx, paramId, value); }
+void setMasterVolume(float volume) { getEngine().setMasterVolume(volume); }
+int loadBankFromMemory(const uint8_t* data, int sizeBytes) { return getEngine().loadBankFromMemory(data, sizeBytes); }
+int loadAkaiS950DiskFromMemory(const uint8_t* data, int sizeBytes) { return getEngine().loadAkaiS950DiskFromMemory(data, sizeBytes); }
+void getAudioSnapshot(float* peakL, float* peakR, int* activeVoices) { getEngine().getAudioSnapshot(peakL, peakR, activeVoices); }
+void getPartPeaks(float* outPeaks64) { getEngine().getPartPeaks(outPeaks64); }
+void getPartMidiPeaks(float* outPeaks64) { getEngine().getPartMidiPeaks(outPeaks64); }
+void resetToFactory() { getEngine().resetToFactory(); }
+int drainMidiOut(uint8_t* outBytes, int maxBytes) { return getEngine().drainMidi(outBytes, maxBytes); }
 
 int setBankLayoutJson(const char* jsonText)
 {

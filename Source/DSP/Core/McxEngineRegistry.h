@@ -2,13 +2,23 @@
 
 #include "McxTypes.h"
 #include "SynthEngines/ISoundEngine.h"
+#include "SynthEngines/AkaiS56/AkaiS56SoundEngine.h"
+#include "SynthEngines/AkaiS950/AkaiS950SoundEngine.h"
+#include "SynthEngines/AkaiS3K/AkaiS3KSoundEngine.h"
+#include "SynthEngines/AkaiZ48/AkaiZ48SoundEngine.h"
+#include "SynthEngines/RolandS7xx/RolandS7xxSoundEngine.h"
 #include "SynthEngines/Emax/EmaxSoundEngine.h"
+#include "SynthEngines/Eos/EmuEosSoundEngine.h"
 #include "SynthEngines/LinearArithmetic/La50SoundEngine.h"
 #include "SynthEngines/Mcs48/Mcs48SoundEngine.h"
 #include "SynthEngines/StructuredRompler/RomplerVoicePool.h"
 #include "SynthEngines/StructuredRompler/RomplerWavePool.h"
 #include "SynthEngines/StructuredRompler/StructuredRomplerEngine.h"
 #include "SynthEngines/Tb303/Tb303SoundEngine.h"
+#include "SynthEngines/TrDrums/Tr808SoundEngine.h"
+#include "SynthEngines/TrDrums/Tr909SoundEngine.h"
+#include "SynthEngines/TrDrums/TrDigitalSoundEngine.h"
+#include "SynthEngines/MinMg/MinMgSoundEngine.h"
 
 #include <array>
 #include <cstddef>
@@ -68,7 +78,7 @@ class McxEngineRegistry
 {
 public:
     static constexpr int kNumParts = 64;
-    static constexpr int kMaxEngineTypes = 12;
+    static constexpr int kMaxEngineTypes = 32;
     static constexpr int kRomplerTypeIndex = 0;
     static constexpr int kExternalMidiTypeIndex = 1;
     static constexpr int kMcs48TypeIndex = 2;
@@ -77,6 +87,17 @@ public:
     static constexpr int kJv880TypeIndex = 5;
     static constexpr int kTb303TypeIndex = 6;
     static constexpr int kEmaxTypeIndex = 7;
+    // Slot 8 is reserved in the UI catalog for abyssmind_synth (not yet in C++).
+    static constexpr int kTr808TypeIndex = 9;
+    static constexpr int kTr909TypeIndex = 10;
+    static constexpr int kTrDigitalTypeIndex = 11;
+    static constexpr int kMinMgTypeIndex = 12;
+    static constexpr int kAkaiS56TypeIndex = 13;
+    static constexpr int kAkaiS950TypeIndex = 14;
+    static constexpr int kAkaiS3KTypeIndex = 15;
+    static constexpr int kAkaiZ48TypeIndex = 16;
+    static constexpr int kRolandS7xxTypeIndex = 18;
+    static constexpr int kEosTypeIndex = 17;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;
@@ -91,7 +112,8 @@ public:
 
     int registerEngineType(const abd::engines::EngineDescriptor& desc,
                            abd::engines::ISoundEngine* const* partInstances,
-                           int instanceCount) noexcept;
+                           int instanceCount,
+                           int requestedIndex = -1) noexcept;
     bool registerPartInstance(int typeIndex, int partIdx, abd::engines::ISoundEngine* instance) noexcept;
 
     [[nodiscard]] int getTypeCount() const noexcept { return typeCount_; }
@@ -118,6 +140,26 @@ public:
     [[nodiscard]] const abd::engines::Tb303SoundEngine& tb303(int partIdx) const noexcept;
     [[nodiscard]] abd::emax::EmaxSoundEngine& emax(int partIdx) noexcept;
     [[nodiscard]] const abd::emax::EmaxSoundEngine& emax(int partIdx) const noexcept;
+    [[nodiscard]] abd::eos::EmuEosSoundEngine& eos(int partIdx) noexcept;
+    [[nodiscard]] const abd::eos::EmuEosSoundEngine& eos(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::Tr808SoundEngine& tr808(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::Tr808SoundEngine& tr808(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::Tr909SoundEngine& tr909(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::Tr909SoundEngine& tr909(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::TrDigitalSoundEngine& trDigital(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::TrDigitalSoundEngine& trDigital(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::MinMgSoundEngine& minmg(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::MinMgSoundEngine& minmg(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::akai_s56::AkaiS56SoundEngine& akaiS56(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::akai_s56::AkaiS56SoundEngine& akaiS56(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::akai_s950::AkaiS950SoundEngine& akaiS950(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::akai_s950::AkaiS950SoundEngine& akaiS950(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::akai_s3k::AkaiS3KSoundEngine& akaiS3k(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::akai_s3k::AkaiS3KSoundEngine& akaiS3k(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::akai_z48::AkaiZ48SoundEngine& akaiZ48(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::akai_z48::AkaiZ48SoundEngine& akaiZ48(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -139,6 +181,16 @@ private:
     std::array<abd::engines::La50SoundEngine, kNumParts> cm32Engines_ {};
     std::vector<abd::engines::Tb303SoundEngine> tb303Engines_;
     std::vector<abd::emax::EmaxSoundEngine> emaxEngines_;
+    std::vector<abd::eos::EmuEosSoundEngine> eosEngines_;
+    std::vector<abd::engines::Tr808SoundEngine> tr808Engines_;
+    std::vector<abd::engines::Tr909SoundEngine> tr909Engines_;
+    std::vector<abd::engines::TrDigitalSoundEngine> trDigitalEngines_;
+    std::vector<abd::engines::MinMgSoundEngine> minmgEngines_;
+    std::vector<abd::synth::akai_s56::AkaiS56SoundEngine> akaiS56Engines_;
+    std::vector<abd::synth::akai_s950::AkaiS950SoundEngine> akaiS950Engines_;
+    std::vector<abd::synth::akai_s3k::AkaiS3KSoundEngine> akaiS3kEngines_;
+    std::vector<abd::synth::akai_z48::AkaiZ48SoundEngine> akaiZ48Engines_;
+    std::vector<abd::synth::roland_s7xx::RolandS7xxSoundEngine> rolandS7xxEngines_;
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
 };

@@ -21,6 +21,8 @@ const FX_MODELS = [
   'roland_jv_reverb', 'roland_jv_chorus', 'roland_gs_delay', 'eventide_h949', 'granular_delay',
   'oversampled_dist', 'wave_shaper', 'harmonic_reso', 'combulator', 'hartmann_neuron_fx',
   'golana_reverb', 'iterum_delay', 're201_wdf', 'kr106_chorus',
+  'akai_s56_multidelay', 'akai_s56_multireverb', 'akai_s56_modulation',
+  'akai_eb16_studio_reverb', 'akai_eb16_multimodulation',
 ].map((m) => path.join('fx', 'models', `${m}.webp`));
 
 function readAbdbankMeta(filePath: string, filename: string) {
@@ -120,6 +122,8 @@ export default defineConfig({
         const MODEL_COVERS = [
           'abyssmind.webp', 'emu-emax2.webp', 'korg-ms2000.webp', 'roland-cm32.webp', 'roland-d50.webp',
           'roland-d550.webp', 'roland-jv880.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
+          'roland-tr808.webp', 'roland-tr909.webp', 'roland-tr707.webp', 'roland-tr727.webp', 'roland-tr606.webp',
+          'roland-tr626.webp', 'roland-tr505.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp',
         ].map((f) => path.join('models', f));
         for (const rel of [
           'bender.png', path.join('backgrounds', 'bg_tile512.webp'), path.join('backgrounds', 'bg_neutral.webp'), ...FX_MODELS, ...ENGINE_FACEPLATES, ...MODEL_COVERS,

@@ -61,13 +61,13 @@ find . -type f \( -name "*.ts" -o -name "*.tsx" -o -name "*.js" -o -name "*.jsx"
 
 ## 3. Resultado
 
-**26 ficheros**: 10 C++ y 16 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
+**25 ficheros**: 10 C++ y 15 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
 debajo del umbral (medido, §3.4) y por tanto no lleva banner.
 
 | Estado | Nº |
 |---|---:|
 | Excepción aceptada (§3.1) | 3 |
-| Deuda con corte definido (§3.2) | 7 |
+| Deuda con corte definido (§3.2) | 6 |
 | Bloqueado por cambios en curso (§3.3) | 16 |
 
 Criterio aplicado: **excepción** sólo si el desborde es ≤ 4 líneas **y** el fichero es una única
@@ -92,7 +92,6 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 | `Source/DSP/Core/McxEngineControl.cpp` | 330 | Routing de notas (`emitExternalNoteOn/Off`, `dispatchNoteOn/OffToOutputs`, `trigger*`, `release*`) → `McxEngineNotes.cpp`; quedan configuración global y slots de rack. No contiene CC/PB/AT | +1 línea en `DspSources.cmake` |
 | `WebUI/src/styles/mcx-soundbank-modal.css` | 246 | 2 secciones ya marcadas en el fichero: `.mcx-rompler-*` (barra selectora) y `.mcx-soundbank-*` (modal) | ninguno |
 | `WebUI/src/ui/McxStepStrip.ts` | 216 | Handlers `handleModeChange`, `handlePadClick`, `handlePadLabelClick` → `McxStepStripHandlers.ts` | ninguno |
-| `WebUI/src/ui/McxBankRail.ts` | 349 | `render()` → `McxBankRailRender.ts`; helpers de drag (`setActivePartDrag`, `hasActivePartDrag`, `readPartDragPayload`) → `McxBankDrag.ts` | ninguno |
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
 
@@ -144,7 +143,8 @@ bloques que no eran del raíl viven ahora en `mcx-workspace.css` y `mcx-route-mo
 Las dos suites ya cortadas (§9): `Tests/McxPhase6CoreInfraTests.cpp` 156 +
 `McxPhase6CoreInfraTestsSections.inc` 180 · `Tests/McxPhase12SixtyFourPartsTests.cpp` 126 +
 `McxPhase12SixtyFourPartsTestsSections.h` 211. La suite de layout ya cortada (§17):
-`WebUI/src/ui/McxBankLayout.test.ts` 151 + `McxBankLayoutPortsJson.test.ts` 85.
+`WebUI/src/ui/McxBankLayout.test.ts` 151 + `McxBankLayoutPortsJson.test.ts` 85. Y el raíl de bancos (§18):
+`WebUI/src/ui/McxBankRail.ts` 172 + `McxBankRailRender.ts` 162 + `McxBankDrag.ts` 65.
 
 ## 4. Mecánica de build (verificada, condiciona los cortes)
 
@@ -176,11 +176,10 @@ Hecho: `mcx-bank-rail.css` (725, sin requisitos) → §8. Hecho: `Phase6` y `Pha
 Hecho: `McxBankLayout.ts` (450 → 181 + códec + mutaciones) → §11. Hecho: `McxBankLayout.h`
 (303 → 181 + códec, sin CMake) → §14. Hecho: `McxHardwareDetectBridgeHelpers.h` (320 → 206 + tap
 SysEx, sin CMake) → §15. Hecho: `McxBankLayout.test.ts` (225 → 151 + suite de puertos/JSON, sin
-requisitos) → §17.
+requisitos) → §17. Hecho: `McxBankRail.ts` (349 → 172 + render y drag, sin requisitos) → §18.
 
-1. `McxBankRail.ts` (349), cubierto por `McxBankInteractions.test.ts` y `McxBankLayout.test.ts`.
-2. `McxBankInteractions.test.ts` (416).
-3. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
+1. `McxBankInteractions.test.ts` (416).
+2. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
    tenga `DspSources.cmake` / `CMakeLists.txt`.
 
 ## 6. Mantenimiento
@@ -591,4 +590,35 @@ Verificado: `npx vitest run` sobre las cinco suites afectadas → **5 ficheros /
 `McxHistoryWiring` 2); `npx tsc --noEmit` exit 0; `npm run lint:lines` → `por encima: 26 |
 excepciones: 3 | deuda anotada: 7 | allowlist: 16 | errores: 0`, exit 0. Sin tocar los 16 bloqueados,
 sin CMake y sin commit.
+
+## 18. Corte ejecutado: `McxBankRail.ts` (2026-11-29)
+
+Séptimo pago de §3.2 y el que cerraba la lista sin requisitos de build. La clase mezclaba tres cosas que
+no se necesitan a la vez: el HTML del raíl, la máquina de estados de modo (edit/mute/solo, incluidas las
+pulsaciones dobles que limpian solos y mutes de grupo) y el `drag & drop` de partes sobre bancos.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/ui/McxBankRail.ts` | 172 | clase `McxBankRail`: callbacks, modo y su restauración de foco, `render()` como una línea que delega, `updateActivity()` y el enrutado de click/dblclick/focusin/keydown del host |
+| `WebUI/src/ui/McxBankRailRender.ts` | 162 | `renderBankRailHtml()`: cabecera con Q·BAR y contador, barra de modos (con `tabindex` alternativo si no hay `focusgroup` nativo), botones A..H con flags S/M, silenciado por solo y mute encolado, más el botón de añadir banco |
+| `WebUI/src/ui/McxBankDrag.ts` | 65 | payload en vuelo de una parte (`setActivePartDrag`, `hasActivePartDrag`, `readPartDragPayload`) y `bindBankRailDrag()` con los listeners dragover/dragleave/drop y el banco destino |
+
+El corte no cambia el DOM emitido ni el orden de los listeners: `render()` guarda `lastLayout`/`lastParts`,
+calcula el estado de Q·BAR y de mutes encolados y asigna el `innerHTML` que devuelve la función pura, que
+recibe el modo como parámetro en vez de leerlo del `this`. Los helpers de drag se movieron completos, y su
+único consumidor externo —`McxMixerConsole.ts`, que los usaba para arrastrar tiras— pasa a importarlos de
+`./McxBankDrag`; `McxBankRail.ts` no reexporta nada para que no haya dos puertas al mismo estado. La única
+flecha de vuelta es `import type { McxBankRailMode }` desde el módulo de render, que TypeScript borra y no
+deja ciclo en tiempo de ejecución.
+
+Ninguna suite cambió: `McxBankInteractions.test.ts` y `McxSongScenes64.test.ts` siguen construyendo la
+clase desde `./McxBankRail`, y las aserciones sobre `[data-bank-mode]`, `[data-bank-idx]` y `[data-bank-add]`
+miran el mismo marcado, ahora generado en otro fichero. Al bajar de 200, el raíl pierde su banner —el
+comentario pasa a describir el fichero— y su fila sale de §3.2; el gate pasa de `26 | 3 | 7 | 16` a
+`25 | 3 | 6 | 16`.
+
+Verificado: `npx vitest run` completo → **29 ficheros / 141 tests passed**, exit 0 (incluye
+`McxBankInteractions` 9 y `McxSongScenes64` 3); `npx tsc --noEmit` exit 0; `npm run lint:lines` →
+`por encima: 25 | excepciones: 3 | deuda anotada: 6 | allowlist: 16 | errores: 0`, exit 0. Sin tocar los
+16 bloqueados, sin CMake y sin commit.
 

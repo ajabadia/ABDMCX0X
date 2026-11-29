@@ -101,6 +101,12 @@ Antes de conectar un motor mediante `ISoundEngine`, se debe auditar que cumpla l
    Prohibido el uso de `std::mutex` o primitivas de sincronización bloqueantes en el hilo de audio.
 4. **Auto-Sleep Eficiente (0% CPU en Reposo):**
    El método `renderBlock(float* outL, float* outR, int numSamples)` debe retornar `false` si no hay voces activas o si la cola de decaimiento llegó al silencio. El host salta inmediatamente el procesado de esa pista, garantizando que un proyecto de 64 partes consuma 0% CPU en las pistas que no estén sonando.
+5. **Regla de Oro Clean-Room DSP (Fórmulas Propias, Oráculo Offline y LUTs Generadas):**
+   - **Fórmula analítica propia primero:** Cada parámetro se calcula con una función matemática propia, continua o por tramos, documentada y derivable analíticamente. El código de producción ejecuta fórmulas nuestras.
+   - **ROM o hardware original como oráculo offline exclusivamente:** La ROM o máquina física solo se consulta offline para contrastar respuestas empíricas de calibración. Prohibido transcribir bytes, desensamblados o tablas de coeficientes ajenas al código fuente.
+   - **Tolerancias declaradas a priori:** Se fijan márgenes admisibles antes de codificar (frecuencia de corte $\le 1/24$ octava o $\sim 3\,\%$, resonancia $\le 5\,\%$, envolventes $\le 10\,\%$, LFO $\le 3\,\%$, delay $\le 5\,\%$).
+   - **LUTs permitidas solo si son generadas por código propio:** Si la función matemática en tiempo real compromete la CPU o no alcanza la tolerancia requerida, se autoriza una Look-Up Table (LUT), pero debe ser generada deterministamente mediante código propio (`constexpr`, generador en `prepare()` o script generador documentado) a partir de nuestra formulación analítica. Prohibido copiar tablas de la ROM.
+   - **Aislamiento en un único módulo de calibración:** Todas las curvas de un motor deben residir en un único módulo (`*Curves.h/.cpp` o `*ParamCodec.cpp`), declarando lo desconocido como `sin medir`, sin inventar valores mágicos ni forzar ceros ciegos.
 
 ---
 
@@ -324,7 +330,7 @@ ABDShared/Components/SynthEngines/Mcs48/
 
 La especificación completa y verificable de las 4 capas asépticas vive en [`../../ABDShared/Docs/integration/SYNTH_ENGINE_INTEGRATION_GUIDE.md`](../../ABDShared/Docs/integration/SYNTH_ENGINE_INTEGRATION_GUIDE.md). Para incorporar cualquier instrumento (`TB-303`, `Emax II`, `ABDJUNiO601`, `ABDMS2000`, etc.), el orden obligatorio es:
 
-1. **Auditoría Core (`< 300` lín./fichero):** Verificar que el núcleo DSP compila sin JUCE, es RT-safe, hace auto-sleep (`renderBlock() == false` en silencio) y fragmenta implementaciones largas en unidades `< 300` líneas.
+1. **Auditoría Core (`< 300` lín./fichero y Clean-Room DSP):** Verificar que el núcleo DSP compila sin JUCE, es RT-safe, hace auto-sleep (`renderBlock() == false` en silencio), satisface la regla clean-room (fórmulas propias / oráculo offline / LUTs generadas por código propio) y fragmenta implementaciones largas en unidades `< 300` líneas.
 2. **Promoción de Filtros a `DspCore`:** Extraer todo filtro hardware específico a `ABDShared/Code/DspCore/` (p. ej. `DspTb303DiodeLadder.h`, `DspEmaxHChipFilter.h`), incluirlo en `DspCore.h` y verificar `abd::dsp::IsFilterStage<T>`.
 3. **Adaptador `ISoundEngine` con Alias y `SemanticRoleHash`:** Implementar `getControlInputDescriptors()` sin slots huérfanos de rol, `getFactoryPresetCategory(int)` (`0..9` Hartmann Neuron), `serializeStateJson()`/`deserializeStateJson()`, y soporte en `setParamByKey`/`getParamByKey` para alias en dominio físico del host (`cutoffHz`/`p1.cutoffHz`, `p1.amp.t1Ms..t4Ms`, `coarse`, `fine`, `porta.timeMs`/`slide`).
 4. **Tests C++ Automatizados:** Añadir suite en `ABDShared/Code/SynthEngines/Tests/` verificando notas, silenciamiento 0 % CPU, estabilidad sin NaN/Inf, presets y serialización JSON.

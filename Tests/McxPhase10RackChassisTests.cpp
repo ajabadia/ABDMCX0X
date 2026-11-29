@@ -243,6 +243,16 @@ void testT12_NewEnginesAndMasterGain()
         assert(std::abs(outL[16] - inL[16]) > 1e-4f);
     }
     assert(abdmcx::normalizeRackEngineType(61) == abdmcx::McxRackEngineType::RolandBossReverb && abdmcx::normalizeRackEngineType(64) == abdmcx::McxRackEngineType::RolandToneEq);
+    // Z48: ids de matriz 84..89 (no bytes SysEx) reutilizan motores DSP existentes.
+    assert(abdmcx::normalizeRackEngineType(84) == abdmcx::McxRackEngineType::ZitaReverb && abdmcx::normalizeRackEngineType(85) == abdmcx::McxRackEngineType::StereoDelay && abdmcx::normalizeRackEngineType(86) == abdmcx::McxRackEngineType::BbdChorus && abdmcx::normalizeRackEngineType(87) == abdmcx::McxRackEngineType::FairComp && abdmcx::normalizeRackEngineType(88) == abdmcx::McxRackEngineType::MidasEq && abdmcx::normalizeRackEngineType(89) == abdmcx::McxRackEngineType::RolandGsDelay);
+    // EB16 derivados: 82/83 son ids de matriz y 90/91/92 los ids del rack.
+    assert(static_cast<int>(abdmcx::McxRackEngineType::Count) == 31);
+    assert(abdmcx::normalizeRackEngineType(82) == abdmcx::McxRackEngineType::AkaiDerivedReverb && abdmcx::normalizeRackEngineType(83) == abdmcx::McxRackEngineType::AkaiDerivedChorus && abdmcx::normalizeRackEngineType(90) == abdmcx::McxRackEngineType::AkaiDerivedReverb && abdmcx::normalizeRackEngineType(91) == abdmcx::McxRackEngineType::AkaiDerivedChorus && abdmcx::normalizeRackEngineType(92) == abdmcx::McxRackEngineType::AkaiDerivedDelay);
+    chassis.setSlotEngine(0, abdmcx::McxRackEngineType::AkaiDerivedDelay);
+    chassis.setSlotParamByKey(0, "feedback", 0.73f);
+    assert(std::abs(chassis.getSlotState(0).p2 - 0.73f) < 1e-6f);
+    chassis.setSlotPreset(0, 2); // Mono, no ping-pong.
+    assert(chassis.getSlotState(0).mode == 2);
     for (auto eng : { abdmcx::McxRackEngineType::RolandBossReverb, abdmcx::McxRackEngineType::RolandMt32Reverb, abdmcx::McxRackEngineType::RolandMultiChorus, abdmcx::McxRackEngineType::RolandToneEq }) {
         chassis.setSlotEngine(0, eng);
         chassis.setSlotParamByKey(0, "p1", 0.9f);

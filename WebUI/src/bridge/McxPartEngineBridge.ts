@@ -9,7 +9,7 @@ import type { McxEngineDescriptorDto, McxHostBridge, McxPartPresetsDto } from '.
 import { getFallbackPresetsForEngine } from '../ui/McxEngineCatalogDefaults';
 import type { McxPartUiState } from '../ui/McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
-import { ENGINE_DEFAULT_COVERS, buildInitialEngineFlatState, getEngineFactoryPresetSnapshot, resolveFallbackParamValue } from './McxRomplerStateFlatten';
+import { ENGINE_DEFAULT_COVERS, buildInitialEngineFlatState, getEngineFactoryPresetSnapshot, resolveFallbackParamValue, resolveTrDigitalCover } from './McxRomplerStateFlatten';
 import { McxPartBankAdapter } from './McxPartBankAdapter';
 import { applyRemotePartStateSync } from './McxPartBankWaveOps';
 import { ensureEngineWaveDependencies, soundBankRegistry } from '../app/McxSoundBankManager';
@@ -44,7 +44,6 @@ export class McxPartEngineBridge implements EnginePanelBridge {
       if (isNoteOn) {
         this.flatState['activeNote'] = note; this.flatState['gate'] = 1;
         this.flatState['sounding'] = 1; this.flatState['frequency'] = 440.0 * Math.pow(2.0, (note - 69) / 12.0);
-        this.flatState['level'] = Math.max(0.4, vel);
       } else this.flatState['gate'] = 0;
       this.emitState();
     });
@@ -54,8 +53,10 @@ export class McxPartEngineBridge implements EnginePanelBridge {
   public getDescriptor(): EnginePanelDescriptor {
     const ps = this.opts.getPartState(), engIdx = ps.engineTypeIndex ?? ((ps.routeMode ?? 0) === 1 ? 1 : 0), catalog = this.opts.getCatalog();
     const f = catalog.find((e) => e.index === engIdx) ?? (ps.engineTypeId ? catalog.find((e) => e.typeId === ps.engineTypeId) : undefined);
-    if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances };
-    return { typeId: ps.engineTypeId || 'structured_rompler', displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 };
+    const tid = f?.typeId || ps.engineTypeId || 'structured_rompler';
+    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' ? 'sysex' : 'presets'));
+    if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances, libraryMode };
+    return { typeId: tid, displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16, libraryMode };
   }
 
   public setParam(key: string, value: number): void {
@@ -106,6 +107,9 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     this.opts.hostBridge.loadFactoryPreset(this.opts.partIndex, index);
     ps.factoryPresetIndex = index; ps.coverUrl = undefined; ps.soundBankId = undefined;
     if (names[index]) { ps.name = names[index]; this.remotePresetName = names[index]; this.presetEngineId = tid; }
+    if (tid === 'tr_digital_synth') {
+      ps.coverUrl = resolveTrDigitalCover(names[index], index);
+    }
     if (tid === 'structured_rompler') {
       const isDrum = index >= 16;
       ps.kind = isDrum ? 'drum_map' : 'chromatic'; ps.followTranspose = !isDrum; this.flatState['mode.drum'] = isDrum ? 1 : 0;
@@ -143,6 +147,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
   public ensureWaveBankLoaded(bankIdOrName: string) { return this.bankAdapter.ensureWaveBankLoaded(bankIdOrName); }
   public getCoverUrl(): string | undefined {
     const ps = this.opts.getPartState(), tid = this.getDescriptor().typeId;
+    if (tid === 'tr_digital_synth') return ps.coverUrl || resolveTrDigitalCover(ps.name, ps.factoryPresetIndex);
     if (tid !== 'structured_rompler') return ps.coverUrl || ENGINE_DEFAULT_COVERS[tid];
     return ps.coverUrl || (ps.soundBankId ? soundBankRegistry.getBankById(ps.soundBankId)?.coverUrl : undefined);
   }
@@ -171,8 +176,8 @@ export class McxPartEngineBridge implements EnginePanelBridge {
   }
 
   public updateTelemetry(peak: number, midiPeak: number): void {
-    const on = peak > 0.005 || midiPeak > 0.005, was = (this.flatState['sounding'] ?? 0) > 0, prev = this.flatState['level'] ?? 0;
-    this.flatState['level'] = peak; this.flatState['sounding'] = on ? 1 : 0;
+    const on = peak > 0.005 || midiPeak > 0.005, was = (this.flatState['sounding'] ?? 0) > 0, prev = this.flatState['__telemetryPeak'] ?? 0;
+    this.flatState['__telemetryPeak'] = peak; this.flatState['sounding'] = on ? 1 : 0;
     if (midiPeak <= 0.005 && this.flatState['gate'] === 1) this.flatState['gate'] = 0;
     if (on || was || Math.abs(peak - prev) > 0.02) this.emitState();
   }

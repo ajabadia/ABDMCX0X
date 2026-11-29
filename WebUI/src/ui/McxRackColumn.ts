@@ -21,7 +21,7 @@ export interface McxRackColumnOptions {
 
 export class McxRackColumn {
   private el: HTMLElement; private opts: McxRackColumnOptions;
-  private slots: UiRackSlot[] = []; private sendTargets: number[] = [0, 1, -1, -1];
+  private slots: UiRackSlot[] = []; private sendTargets: number[] = [0, 1, 2, 3];
   private hasHostHydrated = false;
   private pickerEl: HTMLElement | null = null;
 
@@ -29,7 +29,6 @@ export class McxRackColumn {
     this.el = container; this.opts = opts;
     this.initDefaultSlots(); this.render();
   }
-
   private pushToBridge(): void {
     this.slots.forEach((st, i) => {
       if (st?.engine) {
@@ -43,7 +42,6 @@ export class McxRackColumn {
     });
     this.sendTargets.forEach((bay, b) => this.opts.bridge.setSendSlotTarget(b, bay));
   }
-
   private initDefaultSlots(): void {
     if (!this.opts.bridge.isNative) {
       try {
@@ -76,17 +74,31 @@ export class McxRackColumn {
 
   getSlots(): UiRackSlot[] { return this.slots; }
   getSendTargets(): number[] { return [...this.sendTargets]; }
-  setSendTarget(bus: number, slot: number): void { this.sendTargets[bus] = slot; this.syncSlotIndices(); }
+  setSendTarget(bus: number, slot: number): void { this.sendTargets[bus] = slot; this.opts.bridge.setSendSlotTarget(bus, slot); this.syncSlotIndices(); this.renderSlots(); }
+  public mountSlotEffect(slotIdx: number, chosen: { id: string; fxId?: number; eng?: number; rackEngine?: number; name: string }): void {
+    const engId = chosen?.rackEngine ?? chosen?.fxId ?? chosen?.eng ?? 0;
+    const isNone = !chosen || engId === 0 || chosen.id === 'bypass';
+    this.slots[slotIdx] = { slot: slotIdx, engine: isNone ? 0 : engId, algoId: isNone ? '' : chosen.id, name: isNone ? '' : chosen.name, bypass: false, duck: false, p1: 0.5, p2: 0.5 };
+    if (isNone) {
+      this.opts.bridge.removeRackSlot(slotIdx);
+      this.sendTargets.forEach((tgt, b) => { if (tgt === slotIdx) this.setSendTarget(b, -1); });
+    } else {
+      this.opts.bridge.setRackSlotEngine(slotIdx, engId, chosen.name);
+      this.opts.setLcdLine2?.(`${t('mcx.rackMounted')} ${slotIdx + 1}: ${chosen.name}`);
+      if (slotIdx < 4 && (this.sendTargets[slotIdx] === -1 || !this.slots[this.sendTargets[slotIdx]]?.engine)) {
+        this.setSendTarget(slotIdx, slotIdx);
+      }
+    }
+    this.syncSlotIndices(); this.renderSlots();
+  }
   public clearAllSlots(): void {
     for (let s = 0; s < 8; ++s) { this.opts.bridge.removeRackSlot(s); this.opts.bridge.setRackSlotBypass(s, false); }
     for (let b = 0; b < 4; ++b) this.opts.bridge.setSendSlotTarget(b, -1);
-    this.slots = createEmptyRackSlots();
-    this.sendTargets = [-1, -1, -1, -1];
+    this.slots = createEmptyRackSlots(); this.sendTargets = [-1, -1, -1, -1];
     this.syncSlotIndices(); this.renderSlots();
   }
   public resetToFactoryRack(): void {
-    this.slots = createDefaultRackSlots();
-    this.sendTargets = [1, 0, 0, -1];
+    this.slots = createDefaultRackSlots(); this.sendTargets = [0, 1, 2, 3];
     this.sendTargets.forEach((tgt, b) => this.opts.bridge.setSendSlotTarget(b, tgt));
     this.pushToBridge(); this.syncSlotIndices(); this.renderSlots();
   }
@@ -104,11 +116,9 @@ export class McxRackColumn {
   }
   setSlotCustomName(slotIdx: number, name: string): void { if (this.slots[slotIdx]) { this.slots[slotIdx].name = name; this.syncSlotIndices(); this.renderSlots(); } }
   openSlotFaceplate(slotIdx: number): void { const s = this.slots[slotIdx]; if (s && s.engine !== 0) this.opts.onOpenEffectDetail?.(slotIdx, s.algoId, s.name, s); }
-
   render(): void {
     this.el.innerHTML = buildRackShellHtml();
-    const openPatch = () => this.opts.onOpenTopology?.();
-    const toggleCol = () => this.opts.onToggleCollapse?.();
+    const openPatch = () => this.opts.onOpenTopology?.(), toggleCol = () => this.opts.onToggleCollapse?.();
     this.el.querySelector('#mcx-rack-open-topo')?.addEventListener('click', openPatch);
     this.el.querySelector('#mcx-rack-patchbay-strip')?.addEventListener('click', openPatch);
     this.el.querySelector('#mcx-rack-collapse')?.addEventListener('click', toggleCol);
@@ -132,7 +142,9 @@ export class McxRackColumn {
         const def = findAlgorithmById(s.algoId);
         card.style.background = `color-mix(in srgb, ${def.baseColor || 'transparent'} 35%, var(--color-panel-surface))`;
         card.style.borderLeft = `3px solid ${def.accentColor || 'var(--color-accent)'}`;
-        card.innerHTML = buildOccupiedSlotHtml(s, def); this.bindSlotEvents(card, s, idx);
+        const busIdx = this.sendTargets.indexOf(idx);
+        const sendTag = busIdx >= 0 ? `ENV ${String.fromCharCode(65 + busIdx)}` : '';
+        card.innerHTML = buildOccupiedSlotHtml(s, def, sendTag); this.bindSlotEvents(card, s, idx);
       }
       mount.appendChild(card);
     });
@@ -164,25 +176,16 @@ export class McxRackColumn {
     const chainSel = card.querySelector<HTMLSelectElement>('.mcx-rack-chain-sel');
     chainSel?.addEventListener('click', (e) => e.stopPropagation());
     chainSel?.addEventListener('change', (e) => {
-      e.stopPropagation();
-      const target = Number(chainSel.value); s.chainTarget = target;
+      e.stopPropagation(); const target = Number(chainSel.value); s.chainTarget = target;
       this.opts.bridge.setSlotChainTarget(idx, target); this.syncSlotIndices();
       this.opts.setLcdLine2?.(`BAY ${idx + 1} OUT: ${target >= 0 ? `CHAIN → B${target + 1}` : 'MASTER MIX'}`);
     });
     card.addEventListener('click', () => this.opts.onOpenEffectDetail?.(idx, s.algoId, s.name, s));
   }
-
   private showAddEffectMenu(slotIdx: number, anchorEl: HTMLElement): void {
     openFxPicker({
       slotIdx, anchorEl, activeId: this.slots[slotIdx]?.algoId || null,
-      onSelect: (chosen: { id: string; fxId?: number; eng?: number; rackEngine?: number; name: string }) => {
-        const engId = chosen?.rackEngine ?? chosen?.fxId ?? chosen?.eng ?? 0;
-        const isNone = !chosen || engId === 0;
-        this.slots[slotIdx] = { slot: slotIdx, engine: isNone ? 0 : engId, algoId: isNone ? '' : chosen.id, name: isNone ? '' : chosen.name, bypass: false, duck: false, p1: 0.5, p2: 0.5 };
-        if (isNone) this.opts.bridge.removeRackSlot(slotIdx);
-        else { this.opts.bridge.setRackSlotEngine(slotIdx, engId, chosen.name); this.opts.setLcdLine2?.(`${t('mcx.rackMounted')} ${slotIdx + 1}: ${chosen.name}`); }
-        this.syncSlotIndices(); this.renderSlots();
-      },
+      onSelect: (chosen: { id: string; fxId?: number; eng?: number; rackEngine?: number; name: string }) => this.mountSlotEffect(slotIdx, chosen),
     });
   }
 

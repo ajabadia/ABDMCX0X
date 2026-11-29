@@ -4,6 +4,7 @@
 #include "McxRackChassis.h"
 #include "DspEffects/DspMultiBusFxRack.h"
 #include "DspEffects/profiles/RolandGsMc303FxProfile.h"
+#include "DspEffects/profiles/AkaiS56FxProfile.h"
 
 namespace abdmcx
 {
@@ -52,6 +53,28 @@ public:
     void setReverbTimeNorm(float norm) noexcept;
     void setChorusRateNorm(float norm) noexcept;
     void setDelayTempoSyncBpm(float bpm) noexcept;
+
+    /**
+     * Fase 3 del port Akai: aplica un perfil de datos sobre motores ya
+     * existentes o derivados propios. Los EB16 derivados se integran en el rack
+     * con `McxRackEngineType::{AkaiDerivedReverb,AkaiDerivedChorus,AkaiDerivedDelay}`
+     * (ids 90/91/92) y sus entradas aparecen en el catálogo WebUI como
+     * `akai_eb16_*`. No se introduce ningún tap/coeficiente de oráculo: son
+     * efectos propios con procedencia `derived` y `measured=false`.
+     *
+     * Reserva del chassis: REVERB 1..4 -> slots 0..3, MOD FX -> slot 4,
+     * retardo -> slot 5. El enrutado de envíos sigue siendo decisión del
+     * llamador (`setSendSlotTarget`): estos setters no reescriben los buses.
+     * `panNorm` se guarda pero no se aplica: el chassis no expone pan por slot.
+     */
+    void setAkaiReverbUnit(int unit, int variantId, float levelNorm = -1.0f, float panNorm = 0.0f) noexcept;
+    void setAkaiModVariant(int variantId) noexcept;
+    void setAkaiDelayVariant(int variantId) noexcept;
+
+    [[nodiscard]] int getAkaiReverbVariant(int unit) const noexcept;
+    [[nodiscard]] float getAkaiReverbPan(int unit) const noexcept;
+    [[nodiscard]] int getAkaiModVariant() const noexcept { return akaiModVariant_; }
+    [[nodiscard]] int getAkaiDelayVariant() const noexcept { return akaiDelayVariant_; }
 
     [[nodiscard]] int getReverbMacro() const noexcept { return reverbMacro_; }
     [[nodiscard]] int getChorusMacro() const noexcept { return chorusMacro_; }
@@ -149,6 +172,11 @@ private:
     int reverbMacro_ { 3 }; // Default: Hall 1
     int chorusMacro_ { 1 }; // Default: Chorus 2
     int uiTopology_ { 1 };  // Default: Cascade Injection (0..9 UI index)
+
+    std::array<int, 4> akaiReverbVariants_ { -1, -1, -1, -1 };
+    std::array<float, 4> akaiReverbPans_ {};
+    int akaiModVariant_ { -1 };
+    int akaiDelayVariant_ { -1 };
     float chorusMix_ { 0.35f };
     float delayMix_ { 0.25f };
     float reverbMix_ { 0.35f };

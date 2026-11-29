@@ -85,13 +85,16 @@ export class McxPartBankAdapter {
     }];
     if (desc.supportsBankArchives) {
       soundBankRegistry.getBanks().forEach((b) => {
+        if (Array.isArray(b.compatibleEngines) && !b.compatibleEngines.includes(desc.typeId)) return;
         const insts = b.items.filter((it) => it.itemType === 1);
         const drumKitCount = insts.filter((it) => it.bankSlotKind === 'drum_kit' || Boolean(it.engineKind?.includes('drum'))).length;
         sources.push({
-          id: `abdbank:${b.id}`, label: b.name, kind: 'abdbank', count: insts.length,
-          toneCount: insts.length - drumKitCount, drumKitCount, waveCount: b.waves?.length ?? 0,
+          id: `abdbank:${b.id}`, label: b.name,
+          kind: desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth' ? 'sampler' : 'abdbank',
+          count: insts.length, toneCount: insts.length - drumKitCount, drumKitCount, waveCount: b.waves?.length ?? 0,
           coverUrl: b.coverUrl, isLoaded: Boolean(b.isLoaded), description: b.description,
           author: b.author, filename: b.filename, sizeBytes: b.sizeBytes,
+          bankProfile: b.bankProfile, compatibleEngines: b.compatibleEngines,
         });
       });
     }
@@ -120,9 +123,10 @@ export class McxPartBankAdapter {
       return bank ? bank.items.filter((it) => it.itemType === 1).map((it) => this.mapCatalogItem(it, sourceId, bank.coverUrl)) : [];
     }
     const all = [...this.getFactoryItems()];
-    if (desc.supportsBankArchives) {
-      await Promise.all(soundBankRegistry.getBanks().map((b) => ensureBankCatalogParsed(b.id)));
-      soundBankRegistry.getBanks().forEach((b) => {
+    if (desc.supportsBankArchives && (desc.typeId === 'structured_rompler' || desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth')) {
+      const compatBanks = soundBankRegistry.getBanks().filter((b) => !Array.isArray(b.compatibleEngines) || b.compatibleEngines.includes(desc.typeId));
+      await Promise.all(compatBanks.map((b) => ensureBankCatalogParsed(b.id)));
+      compatBanks.forEach((b) => {
         if (b.items.length === 0) return;
         const srcId = `abdbank:${b.id}`;
         b.items.filter((it) => it.itemType === 1).forEach((it) => all.push(this.mapCatalogItem(it, srcId, b.coverUrl)));

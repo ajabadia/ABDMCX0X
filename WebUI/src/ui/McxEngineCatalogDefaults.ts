@@ -9,88 +9,45 @@ import type { McxEngineDescriptorDto } from '../bridge/McxHostBridge';
 import type { McxPartUiState } from './McxMixerConsole';
 
 export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
-  {
-    index: 0,
-    typeId: 'structured_rompler',
-    displayName: 'ABD Structured Rompler',
-    supportsDrumMode: true,
-    supportsChromaticMode: true,
-    supportsBankArchives: true,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 1,
-    typeId: 'external_midi',
-    displayName: 'Hardware Externo (MIDI Out)',
-    supportsDrumMode: true,
-    supportsChromaticMode: true,
-    supportsBankArchives: false,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 2,
-    typeId: 'mcs48_synth',
-    displayName: 'MCS-48 Vintage Micro-Synth',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: false,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 3,
-    typeId: 'la50_synth',
-    displayName: 'ABD Linear LA-50',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: false,
-    maxRecommendedInstances: 8,
-  },
-  {
-    index: 4,
-    typeId: 'cm32_synth',
-    displayName: 'ABD Linear CM-32L',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: false,
-    maxRecommendedInstances: 8,
-  },
-  {
-    index: 5,
-    typeId: 'jv880_synth',
-    displayName: 'ABD Super JV-880',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: true,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 6,
-    typeId: 'tb303_synth',
-    displayName: 'ABD TB-303 Acid Bassline',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: false,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 7,
-    typeId: 'emax_synth',
-    displayName: 'E-mu Emax II Player',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: true,
-    maxRecommendedInstances: 16,
-  },
-  {
-    index: 8,
-    typeId: 'abyssmind_synth',
-    displayName: 'AbyssMind Analog Synthesizer',
-    supportsDrumMode: false,
-    supportsChromaticMode: true,
-    supportsBankArchives: true,
-    maxRecommendedInstances: 8,
-  },
+  { index: 0, typeId: 'structured_rompler', displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
+  { index: 1, typeId: 'external_midi', displayName: 'Hardware Externo (MIDI Out)', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 2, typeId: 'mcs48_synth', displayName: 'MCS-48 Vintage Micro-Synth', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 3, typeId: 'la50_synth', displayName: 'ABD Linear LA-50', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
+  { index: 4, typeId: 'cm32_synth', displayName: 'ABD Linear CM-32L', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
+  { index: 5, typeId: 'jv880_synth', displayName: 'ABD Super JV-880', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
+  { index: 6, typeId: 'tb303_synth', displayName: 'ABD TB-303 Acid Bassline', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 7, typeId: 'emax_synth', displayName: 'E-mu Emax II Player', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
+  { index: 8, typeId: 'abyssmind_synth', displayName: 'AbyssMind Analog Synthesizer', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },
+  { index: 9, typeId: 'tr808_synth', displayName: 'Roland TR-808 Rhythm Composer', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 10, typeId: 'tr909_synth', displayName: 'Roland TR-909 Rhythm Composer', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 11, typeId: 'tr_digital_synth', displayName: 'Roland TR-Digital (707/727/505/626)', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 12, typeId: 'minimoog_synth', displayName: 'ABD MinMg Model D Analog Mono', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
+  { index: 13, typeId: 'akai_s56_synth', displayName: 'Akai S5000/S6000 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
+  { index: 14, typeId: 'akai_s950_synth', displayName: 'Akai S900/S950 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
+  { index: 15, typeId: 'akai_s3k_synth', displayName: 'Akai S3000/S3000XL Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
+  { index: 16, typeId: 'akai_z48_synth', displayName: 'Akai Z4/Z8 / MPC4000 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
+  { index: 17, typeId: 'eos_synth', displayName: 'E-mu EOS / E4-E5 Player', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
+  { index: 18, typeId: 'roland_s7xx_synth', displayName: 'Roland S-7xx / S-5xx Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
 ];
+
+const ENGINE_TAG_BY_TYPE: Record<string, string> = {
+  mcs48_synth: 'M48', la50_synth: 'LA50', cm32_synth: 'CM32', jv880_synth: 'JV88',
+  tb303_synth: '303', emax_synth: 'EMAX', tr808_synth: '808', tr909_synth: '909',
+  tr_digital_synth: 'TRD', minimoog_synth: 'MMG', akai_s56_synth: 'S56',
+  akai_s950_synth: 'S95', akai_s3k_synth: 'S3K', akai_z48_synth: 'Z48',
+  eos_synth: 'EOS', roland_s7xx_synth: 'S7XX',
+};
+
+export function mergeEngineCatalog(incoming: McxEngineDescriptorDto[]): McxEngineDescriptorDto[] {
+  const merged = [...DEFAULT_ENGINE_CATALOG];
+  for (const e of incoming) {
+    if (!e.typeId) continue;
+    const idx = merged.findIndex((m) => m.index === e.index || m.typeId === e.typeId);
+    if (idx >= 0) merged[idx] = { ...merged[idx], ...e };
+    else merged.push(e);
+  }
+  return merged;
+}
 
 export const DEFAULT_ROMPLER_PRESETS: ReadonlyArray<{ index: number; name: string; isDrum: boolean }> = [
   { index: 0, name: 'TB-303 Acid Bass', isDrum: false },
@@ -142,6 +99,33 @@ export function getFallbackPresetsForEngine(engineTypeIndex: number): Array<{ in
   if (engineTypeIndex === 7) {
     return ['Init Piano', 'Init Strings', 'Init Brass', 'Init Bass', 'Init Pad', 'Init Pluck', 'Init Organ', 'Init FX'].map((name, index) => ({ index, name }));
   }
+  if (engineTypeIndex === 9) {
+    return ['808 Classic Kit', '808 Tight Kit'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 10) {
+    return ['909 Classic Dance Kit', '909 Punchy Techno Kit'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 11) {
+    return ['TR-707 Rhythm Kit', 'TR-727 Latin Percussion', 'TR-505 Compact Kit', 'TR-626 Tuned Kit'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 12) {
+    return ['Classic Lead', 'Fat Sub Bass', 'Plucked Staccato', 'Cosmic Noise FX'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 13) {
+    return ['Init Program', 'Grand Piano S5k', 'Warm Pad S6k', 'Acoustic Upright Bass'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 14) {
+    return ['Init S950 Tone', 'Crunchy 12-bit Kit', 'Oldschool Sub Bass', 'Classic Funk Stab'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 15) {
+    return ['akai_s3k_init', 'akai_s3k_keys'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 16) {
+    return ['akai_z48_init', 'akai_z48_keys'].map((name, index) => ({ index, name }));
+  }
+  if (engineTypeIndex === 18) {
+    return ['Init S7xx Patch', 'Warm Pad S770', 'Dark Strings S760', 'Bass Sample S750'].map((name, index) => ({ index, name }));
+  }
   return [];
 }
 
@@ -174,7 +158,7 @@ export function getShortEngineBadge(
   const typeId = desc?.typeId || ps.engineTypeId || 'structured_rompler';
   const engineTag = typeId === 'structured_rompler'
     ? (isDrum ? 'DRM' : 'ROM')
-    : (typeId === 'mcs48_synth' ? 'M48' : (typeId === 'la50_synth' ? 'LA50' : (typeId === 'cm32_synth' ? 'CM32' : (typeId === 'jv880_synth' ? 'JV88' : (typeId === 'tb303_synth' ? '303' : (typeId === 'emax_synth' ? 'EMAX' : typeId.slice(0, 3).toUpperCase()))))));
+    : (ENGINE_TAG_BY_TYPE[typeId] ?? typeId.slice(0, 3).toUpperCase());
 
   if (routeMode === 2) {
     return {
@@ -185,10 +169,11 @@ export function getShortEngineBadge(
     };
   }
 
+  const stemTag = (ps.stemOutBus !== undefined && ps.stemOutBus > 0) ? ` · Stem ${String(ps.stemOutBus + 1).padStart(2, '0')}` : '';
   return {
     routeTag: 'INT',
     engineTag,
     variant: isDrum ? 'drum' : 'int',
-    tooltip: `Motor Interno (${engineTag}) — Clic para cambiar motor, formato o ruta MIDI`,
+    tooltip: `Motor Interno (${engineTag}${stemTag}) — Clic para cambiar motor, formato o ruta MIDI`,
   };
 }

@@ -5,6 +5,7 @@
 
 import {
   EMAX_FACTORY_PRESETS,
+  EOS_FACTORY_PRESETS,
   TB303_FACTORY_PRESETS,
   buildDefaultRomplerFlatState,
   extractRomplerPatchMeta,
@@ -23,7 +24,25 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   jv880_synth: '/assets/models/roland-jv880.webp',
   tb303_synth: '/assets/models/roland-tb303.webp',
   emax_synth: '/assets/models/emu-emax2.webp',
+  eos_synth: '/assets/models/emu-eos.webp',
+  tr808_synth: '/assets/models/roland-tr808.webp',
+  tr909_synth: '/assets/models/roland-tr909.webp',
+  tr_digital_synth: '/assets/models/roland-tr707.webp',
+  minimoog_synth: '/assets/models/minimoog.webp',
+  akai_s56_synth: '/assets/models/akai-s5000.webp',
+  akai_s950_synth: '/assets/models/akai-s950.webp',
+  akai_s3k_synth: '/assets/models/akai-s3000.webp',
+  akai_z48_synth: '/assets/models/akai-z48.webp',
+  roland_s7xx_synth: '/assets/models/roland-s7xx.webp',
 };
+
+export function resolveTrDigitalCover(name?: string, presetIndex?: number): string {
+  const n = name || '';
+  if (presetIndex === 1 || n.includes('727')) return '/assets/models/roland-tr727.webp';
+  if (presetIndex === 2 || n.includes('505')) return '/assets/models/roland-tr505.webp';
+  if (presetIndex === 3 || n.includes('626')) return '/assets/models/roland-tr626.webp';
+  return '/assets/models/roland-tr707.webp';
+}
 
 function extractNumericMap(obj: Record<string, any> | undefined): Record<string, number> {
   const out: Record<string, number> = {};
@@ -41,6 +60,10 @@ export function getEngineFactoryPresetSnapshot(typeId: string, presetIndex: numb
   }
   if (typeId === 'emax_synth') {
     const p = EMAX_FACTORY_PRESETS[presetIndex] ?? EMAX_FACTORY_PRESETS[0];
+    return p ? extractNumericMap(p) : null;
+  }
+  if (typeId === 'eos_synth') {
+    const p = EOS_FACTORY_PRESETS[presetIndex] ?? EOS_FACTORY_PRESETS[0];
     return p ? extractNumericMap(p) : null;
   }
   return null;

@@ -155,6 +155,88 @@ void McxOutputAndFx::setDelayTempoSyncBpm(float bpm) noexcept
     rack_.getDelay().setTimeNorm(norm);
 }
 
+void McxOutputAndFx::setAkaiReverbUnit(int unit, int variantId, float levelNorm, float panNorm) noexcept
+{
+    using Profile = abd::dsp::AkaiS56FxProfile;
+    const auto* v = Profile::findReverb(variantId);
+    if (!v || unit < 0 || unit >= 4) return;
+
+    // ZitaReverb del chassis: p1=decay, p2=damping, p3=size, p4=pre-delay,
+    // p5=corte de agudos. Sin pan por slot en el rack actual.
+    const int slot = unit;
+    chassis_.setSlotEngine(slot, McxRackEngineType::ZitaReverb, v->name);
+    chassis_.setSlotParamByKey(slot, "decay", v->decayNorm);
+    chassis_.setSlotParamByKey(slot, "damp", v->dampingNorm);
+    chassis_.setSlotParamByKey(slot, "size", v->sizeNorm);
+    chassis_.setSlotParamByKey(slot, "preDelay", v->preDelayNorm);
+    chassis_.setSlotParamByKey(slot, "p5", v->dampingNorm);
+    const float level = levelNorm < 0.0f ? v->levelNorm : std::clamp(levelNorm, 0.0f, 1.0f);
+    chassis_.setSlotParamByKey(slot, "mix", level);
+
+    akaiReverbVariants_[static_cast<std::size_t>(unit)] = variantId;
+    akaiReverbPans_[static_cast<std::size_t>(unit)] = std::clamp(panNorm, -1.0f, 1.0f);
+}
+
+void McxOutputAndFx::setAkaiModVariant(int variantId) noexcept
+{
+    using Profile = abd::dsp::AkaiS56FxProfile;
+    const auto* v = Profile::findMod(variantId);
+    if (!v) return;
+
+    constexpr int slot = 4; // MOD FX del port, detrás de los cuatro reverbs
+    if (v->family == Profile::ModFamily::Chorus)
+    {
+        chassis_.setSlotEngine(slot, McxRackEngineType::BbdChorus, v->name);
+        chassis_.setSlotParams(slot, v->rateNorm, v->depthNorm, 1.0f);
+        chassis_.setSlotParamByKey(slot, "spread", v->phaseNorm);
+    }
+    else if (v->family == Profile::ModFamily::Flange)
+    {
+        chassis_.setSlotEngine(slot, McxRackEngineType::Flanger, v->name);
+        chassis_.setSlotParams(slot, v->rateNorm, v->feedbackNorm, 1.0f);
+        chassis_.setSlotParamByKey(slot, "depth", v->depthNorm);
+        chassis_.setSlotParamByKey(slot, "p4", v->baseDelayNorm);
+    }
+    else
+    {
+        // El phaser del chassis tiene cuatro etapas fijas: BI-PHASE se
+        // aproxima con fase y realimentación, sin motor nuevo.
+        chassis_.setSlotEngine(slot, McxRackEngineType::Ms2000Phaser, v->name);
+        chassis_.setSlotParams(slot, v->rateNorm, v->depthNorm, 1.0f);
+        chassis_.setSlotParamByKey(slot, "fb", v->feedbackNorm);
+    }
+    akaiModVariant_ = variantId;
+}
+
+void McxOutputAndFx::setAkaiDelayVariant(int variantId) noexcept
+{
+    using Profile = abd::dsp::AkaiS56FxProfile;
+    const auto* v = Profile::findDelay(variantId);
+    if (!v) return;
+
+    constexpr int slot = 5;
+    chassis_.setSlotEngine(slot, v->tape ? McxRackEngineType::SpaceEcho
+                                         : McxRackEngineType::StereoDelay, v->name);
+    chassis_.setSlotParams(slot, v->timeNorm, v->feedbackNorm, 1.0f);
+    chassis_.setSlotParamByKey(slot, "mode", v->mode);
+    // StereoDelay aplica hiCut = 1 - p3; SpaceEcho usa p5 directamente.
+    chassis_.setSlotParamByKey(slot, v->tape ? "p5" : "p3",
+                               v->tape ? v->hiCutNorm : 1.0f - v->hiCutNorm);
+    const int target = (v->chainReverbUnit >= 0 && v->chainReverbUnit < 4) ? v->chainReverbUnit : -1;
+    chassis_.setSlotChainTarget(slot, target);
+    akaiDelayVariant_ = variantId;
+}
+
+int McxOutputAndFx::getAkaiReverbVariant(int unit) const noexcept
+{
+    return (unit >= 0 && unit < 4) ? akaiReverbVariants_[static_cast<std::size_t>(unit)] : -1;
+}
+
+float McxOutputAndFx::getAkaiReverbPan(int unit) const noexcept
+{
+    return (unit >= 0 && unit < 4) ? akaiReverbPans_[static_cast<std::size_t>(unit)] : 0.0f;
+}
+
 void McxOutputAndFx::setSendSlotTarget(int busIdx, int slotIdx) noexcept
 {
     if (busIdx >= 0 && busIdx < 4)

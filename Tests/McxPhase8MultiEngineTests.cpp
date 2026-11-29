@@ -137,6 +137,44 @@ std::vector<std::uint8_t> makeArchive(const std::string& bankName, double f0, do
     appendZipEntry(z, "waves/k.wav", wk.data(), wk.size());
     return z;
 }
+std::vector<std::uint8_t> makeEosArchive(const std::string& bankName, double freqHz)
+{
+    const std::string man =
+        R"({"schemaVersion":"1.1.0","formatId":"abd_structured_rompler","bankName":")" + bankName +
+        R"(","author":"ABDSynths","wavePool":)"
+        R"([{"id":"w_0000","name":"e5p1_wave","assetUriLeft":"waves/e5p1.wav","sourceKind":"pcm_zone","playMode":"forward","rootKey":60,"loopStartFrame":0,"loopEndFrame":512}],)"
+        R"("tones":[{"id":"t0","name":"E5P1 Import","structureMode":"parallel","partials":[{"slot":1,"enabled":true,"sourceKind":"pcm_zone","waveId":"w_0000","cutoffHz":16000}]}],)"
+        R"("drumKits":[],"eos":{"engineTypeId":"eos_synth","schemaVersion":1,"measuredHardware":false,"tolerance":"sin medir",)"
+        R"("stateJson":"{\"filterCutoffHz\":6400,\"ampA1Rate\":48}","zones":)"
+        R"([{"index":0,"waveId":"w_0000","lowKey":36,"highKey":84,"lowVel":1,"highVel":127,"rootKey":60,)"
+        R"("coarseTune":0,"fineTuneCents":0,"volumeDb":0,"pan50":0,"loop":true,"loopStart":0,"loopEnd":511}]}})";
+    const auto wav = makeSineWav(1024, freqHz);
+    std::vector<std::uint8_t> z;
+    appendZipEntry(z, "manifest.json", reinterpret_cast<const std::uint8_t*>(man.data()), man.size());
+    appendZipEntry(z, "waves/e5p1.wav", wav.data(), wav.size());
+    return z;
+}
+std::vector<std::uint8_t> makeE3Archive(const std::string& bankName, double f0, double f1)
+{
+    const std::string man =
+        R"({"schemaVersion":"1.1.0","formatId":"abd_structured_rompler","bankName":")" + bankName +
+        R"(","author":"ABDSynths","wavePool":)"
+        R"([{"id":"w_0000","name":"Arco Bass","assetUriLeft":"samples/Arco_Bass_9.wav","sourceKind":"pcm_zone","playMode":"forward","rootKey":36,"loopStartFrame":0,"loopEndFrame":512},)"
+        R"({"id":"w_0001","name":"Arco Celli","assetUriLeft":"samples/Arco_Celli_2.wav","sourceKind":"pcm_zone","playMode":"forward","rootKey":48,"loopStartFrame":0,"loopEndFrame":512}],)"
+        R"("tones":[{"id":"t0","name":"EIII Import","structureMode":"parallel","partials":[{"slot":1,"enabled":true,"sourceKind":"pcm_zone","waveId":"w_0000","cutoffHz":16000}]}],)"
+        R"("drumKits":[],"eos":{"engineTypeId":"eos_synth","schemaVersion":1,"measuredHardware":false,"tolerance":"sin medir",)"
+        R"("sourceFormat":"e3b","presetName":"Arco Strings Lo","stateJson":"{\"filterCutoffHz\":5200,\"ampA1Rate\":34}",)"
+        R"("zones":[{"index":0,"waveId":"w_0000","lowKey":29,"highKey":47,"lowVel":1,"highVel":80,"rootKey":36,)"
+        R"("coarseTune":0,"fineTuneCents":-6.25,"volumeDb":0,"pan50":0,"loop":true,"loopStart":0,"loopEnd":511},)"
+        R"({"index":1,"waveId":"w_0001","lowKey":29,"highKey":47,"lowVel":81,"highVel":127,"rootKey":48,)"
+        R"("coarseTune":0,"fineTuneCents":0,"volumeDb":0,"pan50":0,"loop":true,"loopStart":0,"loopEnd":511}]}})";
+    const auto w0 = makeSineWav(1024, f0), w1 = makeSineWav(1024, f1);
+    std::vector<std::uint8_t> z;
+    appendZipEntry(z, "manifest.json", reinterpret_cast<const std::uint8_t*>(man.data()), man.size());
+    appendZipEntry(z, "samples/Arco_Bass_9.wav", w0.data(), w0.size());
+    appendZipEntry(z, "samples/Arco_Celli_2.wav", w1.data(), w1.size());
+    return z;
+}
 float rmsRender(McxEngine& e, int n)
 {
     std::vector<float> l(static_cast<std::size_t>(n), 0.0f), r(static_cast<std::size_t>(n), 0.0f);
@@ -161,12 +199,20 @@ int main()
         e.prepare(44100.0);
         const auto d0 = e.getRegisteredEngineDescriptor(0), d1 = e.getRegisteredEngineDescriptor(1), d2 = e.getRegisteredEngineDescriptor(2);
         const auto d3 = e.getRegisteredEngineDescriptor(3), d4 = e.getRegisteredEngineDescriptor(4), d5 = e.getRegisteredEngineDescriptor(5), d6 = e.getRegisteredEngineDescriptor(6);
-        check(e.getRegisteredEngineTypeCount() == 9 && mockType == 8 && std::string(d0.typeId) == "structured_rompler" &&
+        check(e.getRegisteredEngineTypeCount() == 20 && mockType == 19 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
                   d0.supportsBankArchives && std::string(d1.typeId) == "external_midi" && std::string(d2.typeId) == "mcs48_synth" &&
                   std::string(d3.typeId) == "la50_synth" && std::string(d4.typeId) == "cm32_synth" && std::string(d5.typeId) == "jv880_synth" &&
                   std::string(d6.typeId) == "tb303_synth" && std::string(e.getRegisteredEngineDescriptor(7).typeId) == "emax_synth" &&
-                  e.getRegisteredEngineDescriptor(7).supportsBankArchives && !(*mocks)[0].renderBlock(nullptr, nullptr, 0),
-              "T1: McxEngineRegistry registers Rompler, ExternalMidi, Mcs48, La50, Cm32, Jv880, Tb303, Emax II, and MockAnalogVa engines");
+                  e.getRegisteredEngineDescriptor(7).supportsBankArchives && std::string(e.getRegisteredEngineDescriptor(9).typeId) == "tr808_synth" && std::string(e.getRegisteredEngineDescriptor(10).typeId) == "tr909_synth" &&
+                  std::string(e.getRegisteredEngineDescriptor(11).typeId) == "tr_digital_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(13).typeId) == "akai_s56_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(14).typeId) == "akai_s950_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(15).typeId) == "akai_s3k_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(16).typeId) == "akai_z48_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(17).typeId) == "eos_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(18).typeId) == "roland_s7xx_synth" &&
+                   !(*mocks)[0].renderBlock(nullptr, nullptr, 0),
+              "T1: McxEngineRegistry registers all engines, including EOS, Akai Z4/Z8 and Roland S-7xx, plus MockAnalogVa");
 
         e.setPartKind(0, McxPartKind::DrumMap);
         McxCommandQueue<32> q;
@@ -293,6 +339,55 @@ int main()
         const bool sel303 = e.selectPartEngineById(4, "tb303_synth") && e.loadPartFactoryPreset(4, 2) && e.setPartEngineParamByKey(4, "cutoff", 1320.0f);
         e.triggerPartNoteOn(4, 45, 0.95f); const float rms303 = rmsRender(e, 256); const std::string j303 = e.serializePartEngineStateJson(4);
         check(sel303 && e.getPartFactoryPresetCount(4) == 16 && std::string(e.getPartCurrentPresetName(4)) == "Devilfish RAT Lead" && rms303 > 0.005f && j303.find("tb303_synth") != std::string::npos && e.deserializePartEngineStateJson(4, j303), "T12: McxEngine switches to tb303_synth, loads preset, renders RAT bass and roundtrips JSON");
+
+        // T13: TR-808 (9), TR-909 (10), TR-Digital (11), MinMg (12) selection by index and by ID
+        const bool sel808Idx = e.selectPartEngineType(0, 9);
+        const bool is808 = sel808Idx && e.getPartEngineTypeIndex(0) == 9 && std::string(e.getPartEngineTypeId(0)) == "tr808_synth";
+        const bool sel909Idx = e.selectPartEngineType(0, 10);
+        const bool is909 = sel909Idx && e.getPartEngineTypeIndex(0) == 10 && std::string(e.getPartEngineTypeId(0)) == "tr909_synth";
+        const bool selTrdIdx = e.selectPartEngineType(0, 11);
+        const bool isTrd = selTrdIdx && e.getPartEngineTypeIndex(0) == 11 && std::string(e.getPartEngineTypeId(0)) == "tr_digital_synth";
+        const bool selMinMgIdx = e.selectPartEngineType(0, 12);
+        const bool isMinMg = selMinMgIdx && e.getPartEngineTypeIndex(0) == 12 && std::string(e.getPartEngineTypeId(0)) == "minimoog_synth";
+        check(is808 && is909 && isTrd && isMinMg, "T13: McxEngine switches to TR-808 (9), TR-909 (10), TR-Digital (11), MinMg (12)");
+    }
+    // T14: extremo a extremo del bloque E5P1: .abdbank en memoria -> parte EOS -> audio.
+    {
+        McxEngine e;
+        e.prepare(44100.0);
+        McxMultiBankManager bm;
+        const auto arch = makeEosArchive("E5P1 Bank", 330.0);
+        const int slot = bm.mountBankFromMemory(arch.data(), arch.size(), "bank_e5p1", true, &e.wavePool());
+        const bool selected = e.selectPartEngineById(0, "eos_synth");
+        const bool loaded = slot >= 0 && bm.loadEosProgramToPart(slot, e, 0);
+        const bool nameOk = loaded && std::string(e.getPartCurrentPresetName(0)) == "E5P1 Import";
+        float eosCutoff = 0.0f;
+        const bool paramOk = loaded && e.getPartEngineParamByKey(0, "filterCutoffHz", eosCutoff)
+                             && std::fabs(eosCutoff - 6400.0f) < 0.01f;
+        e.triggerPartNoteOn(0, 60, 0.9f);
+        const float rms = rmsRender(e, 256);
+        check(selected && loaded && nameOk && paramOk && rms > 0.0005f,
+              "T14: EOS loads decoded E5P1 zone from .abdbank into part 17 and renders audio");
+        e.allNotesOff();
+    }
+    // T15: segundo perfil EIII: el bloque e3b conserva capas por velocity y llega a audio.
+    {
+        McxEngine e;
+        e.prepare(44100.0);
+        McxMultiBankManager bm;
+        const auto arch = makeE3Archive("EIII Bank", 220.0, 330.0);
+        const int slot = bm.mountBankFromMemory(arch.data(), arch.size(), "bank_e3b", true, &e.wavePool());
+        const bool selected = e.selectPartEngineById(0, "eos_synth");
+        const bool loaded = slot >= 0 && bm.loadEosProgramToPart(slot, e, 0);
+        const bool nameOk = loaded && std::string(e.getPartCurrentPresetName(0)) == "EIII Import";
+        float e3Cutoff = 0.0f;
+        const bool paramOk = loaded && e.getPartEngineParamByKey(0, "filterCutoffHz", e3Cutoff)
+                             && std::fabs(e3Cutoff - 5200.0f) < 0.01f;
+        e.triggerPartNoteOn(0, 40, 0.9f); // velocity alta -> capa secondary (w_0001)
+        const float rms = rmsRender(e, 256);
+        check(selected && loaded && nameOk && paramOk && rms > 0.0005f,
+              "T15: EOS loads decoded EIII/e3b velocity layers from .abdbank into part 17 and renders audio");
+        e.allNotesOff();
     }
     std::printf("\n=== Results: %d passed, %d failed ===\n", gPassed, gFailed); return (gFailed == 0) ? 0 : 1;
 }

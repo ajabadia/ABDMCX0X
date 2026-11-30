@@ -1,0 +1,705 @@
+{
+  "machine": "roland_s550",
+  "folder": "Roland S-550",
+  "bank": "Roland_S550_Drums.abdbank",
+  "id": "roland_s550_drums",
+  "bankId": "roland_s550_drums",
+  "bankName": "Roland S-550",
+  "name": "Roland S-550",
+  "author": "Roland / ABDSynths",
+  "description": "86 sonidos del S-550, 78 a 30 kHz y 8 a 15 kHz, 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Stereo Drums2/Clak   R.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Clak R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Clak  L.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Clak L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Jz Ohh.wav",
+      "note": 3,
+      "family": "hh_open",
+      "name": "Jz Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/K 7a.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "K 7A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Ko K  1a.wav",
+      "note": 5,
+      "family": "perc",
+      "name": "Ko K 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/R&R Sn 2.wav",
+      "note": 6,
+      "family": "perc",
+      "name": "R&R Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Sn2 L.wav",
+      "note": 7,
+      "family": "perc",
+      "name": "Sn2 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Sn2 R.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Sn2 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/T 1 L.wav",
+      "note": 9,
+      "family": "perc",
+      "name": "T 1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/T 1 R.wav",
+      "note": 10,
+      "family": "perc",
+      "name": "T 1 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/T 2 L.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "T 2 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/T 2 R.wav",
+      "note": 12,
+      "family": "perc",
+      "name": "T 2 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Crash 1.wav",
+      "note": 24,
+      "family": "crash",
+      "name": "Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/Crsh Rb.wav",
+      "note": 25,
+      "family": "crash",
+      "name": "Crsh Rb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Crsh Rb.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "Crsh Rb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Chbgo 3.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Chbgo 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Clbgo 1.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Clbgo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Dryhi Oc.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Dryhi Oc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Lick Bgo.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Lick Bgo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Ohbgo 1.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Ohbgo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Ohbgo 2.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Ohbgo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Olbgo 1.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Olbgo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Olbgo 2.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Olbgo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 2.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "S 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Dry Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Dry Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Sd 16a.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 16A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Clapz.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clapz",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Closdhat.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Closdhat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Tom 1a.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums2/Chh Tap1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh Tap1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Tom 2a.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Tom 3a.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 3A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Jz Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Jz Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Tom 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Dry Tom2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Dry Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crashes/Crsh 1 L.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crsh 1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Ridebell.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ridebell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Crsh Rb.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Crsh Rb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crashes/Crsh 1 R.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crsh 1 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Chbgo 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Chbgo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Chbgo 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Chbgo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 3.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "S 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 4.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "S 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 5.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "S 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 6.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "S 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 7.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "S 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 8.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "S 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S 9.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "S 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S10.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "S10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S11.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "S11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S12.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "S12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/S13.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "S13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Slbgo 1.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Slbgo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congas+Bongos/Stik 1.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Stik 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crashes/Splsh1 L.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Splsh1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crashes/Splsh1 R.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Splsh1 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Dynsn 2.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Dynsn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Grind K2.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Grind K2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Impact !.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Impact !",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/K 13a.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "K 13A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/K 15a.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "K 15A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/La Sn 2.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "La Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Lofi K 2.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Lofi K 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Snap 2a.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Snap 2A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Tek Sn 2.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Tek Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Ult K 2.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Ult K 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "EQ Drum Kit/Whak 1a.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Whak 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/3 Tri.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "3 Tri",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/8o8 Cbsa.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "8O8 Cbsa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Congra.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Congra",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Noiz1.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Noiz1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Openhat1.wav",
+      "note": 115,
+      "family": "hh_open",
+      "name": "Openhat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Openhat2.wav",
+      "note": 116,
+      "family": "hh_open",
+      "name": "Openhat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Pow Snr.wav",
+      "note": 117,
+      "family": "snare",
+      "name": "Pow Snr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GT Drums/Sidstick.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Sidstick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/Jz Ohh.wav",
+      "note": 119,
+      "family": "hh_open",
+      "name": "Jz Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/K L  1.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "K L 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/K R 1.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "K R 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/Sn1 L.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Sn1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/Sn1 R.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Sn1 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/T 1 L.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "T 1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/T 1 R.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "T 1 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/T 2 L.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "T 2 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stereo Drums1/T 2 R.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "T 2 R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

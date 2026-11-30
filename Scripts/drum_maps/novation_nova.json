@@ -1,0 +1,185 @@
+{
+  "machine": "novation_nova",
+  "folder": "Novation Nova",
+  "bank": "Novation_Nova_Drums.abdbank",
+  "id": "novation_nova_drums",
+  "bankId": "novation_nova_drums",
+  "bankName": "Novation Nova",
+  "name": "Novation Nova",
+  "author": "Novation / ABDSynths",
+  "description": "21 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap2.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap3.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap4.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap5.wav",
+      "note": 27,
+      "family": "clap",
+      "name": "Clap5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap6.wav",
+      "note": 28,
+      "family": "clap",
+      "name": "Clap6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Bassdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum4.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Bassdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum5.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Bassdrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_3.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn1.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Sn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom5.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom6.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

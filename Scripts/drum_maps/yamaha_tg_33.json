@@ -1,0 +1,425 @@
+{
+  "machine": "yamaha_tg_33",
+  "folder": "Yamaha TG-33",
+  "bank": "Yamaha_TG_33_Drums.abdbank",
+  "id": "yamaha_tg_33_drums",
+  "bankId": "yamaha_tg_33_drums",
+  "bankName": "Yamaha TG 33",
+  "name": "Yamaha TG 33",
+  "author": "Yamaha / ABDSynths",
+  "description": "51 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell L.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-03.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snaredrum 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-04.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snaredrum 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-05.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snaredrum 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-01.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Bassdrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-02.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Bassdrum 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-03.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Bassdrum 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-04.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Bassdrum 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glass-02.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Glass 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-01.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Sfx 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-02.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Sfx 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-06.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Reverse.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Reverse",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-07.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride-01.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash-02.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Crash 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell H.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash-01.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride-02.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo-01.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo-02.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle-01.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle-02.wav",
+      "note": 72,
+      "family": "whistle",
+      "name": "Whistle 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glass-01.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Glass 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Flute.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Flute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle-01.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle-02.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Triangle 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-03.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Sfx 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-04.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Sfx 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-05.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Sfx 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-06.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Sfx 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-07.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Sfx 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX-08.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Sfx 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snap.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Snap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Unknown.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Unknown",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Woodblock.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Woodblock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

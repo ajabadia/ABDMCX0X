@@ -1,0 +1,457 @@
+{
+  "machine": "ensoniq_sqrplus",
+  "folder": "Ensoniq SQ-R-Plus",
+  "bank": "Ensoniq_SQRPlus_Drums.abdbank",
+  "id": "ensoniq_sqrplus_drums",
+  "bankId": "ensoniq_sqrplus_drums",
+  "bankName": "Ensoniq SQ-R Plus",
+  "name": "Ensoniq SQ-R Plus",
+  "author": "Ensoniq / ABDSynths",
+  "description": "55 sonidos estéreo del Ensoniq SQ-R Plus a 48 kHz.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Closed Hi-Hat 2.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dinky Hit.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Dinky Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Doorbell.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Doorbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Big Blast.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Big Blast",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cluster Loop.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Cluster Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fingersnaps.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Fingersnaps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gated Kick.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Gated Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metallic Dink.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Metallic Dink",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Musician's Tape.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Musician'S Tape",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noise Loop.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Noise Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orchestra Hit.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Orchestra Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electric Kick.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Electric Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dynamic Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Dynamic Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim Shot Snare.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim Shot Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brushed Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Brushed Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claps.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Room Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom High.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Dry Tom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed Hi-Hat 1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom Low.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Dry Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pedal Hi-Hat.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pedal Hi Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Tom High.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Room Tom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hi-Hat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hi Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Tom Low.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Room Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Ride Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongos.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongos",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo Bell.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Anvil Loop.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Anvil Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Anvil Hit.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Anvil Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle Loop.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pot Lid Hit.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Pot Lid Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rack Bell.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Rack Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Kick.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Room Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side Stick Snare.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Side Stick Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slinky Pop.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Slinky Pop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Spray Can.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Spray Can",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Steam Drum.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Steam Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Steel Drum.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Steel Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synth Closed Hat.wav",
+      "note": 92,
+      "family": "hh_closed",
+      "name": "Synth Closed Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synth Snare.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Synth Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synth Thump.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Synth Thump",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Temple Block.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Temple Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thump Kick.wav",
+      "note": 96,
+      "family": "kick",
+      "name": "Thump Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thump Snare.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Thump Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tight Kick.wav",
+      "note": 98,
+      "family": "kick",
+      "name": "Tight Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Toy Hammer.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Toy Hammer",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tubular Loop.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Tubular Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vocal Percussion.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Vocal Percussion",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood Block.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Wood Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wooden Hit.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Wooden Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

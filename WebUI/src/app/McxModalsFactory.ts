@@ -7,13 +7,11 @@ import { createDiagnosticProbeModal } from '@abdsynths/shared/diagnostic-probe';
 import { MultiBusFxRackModal, GlobalLfoModal, PianoRollModal, GrooveShuffleModal } from '@abdsynths/shared/components';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { getLocale, t } from '../i18n/mcxI18n';
-import { McxBankDrawer } from '../ui/McxBankDrawer';
-import { formatSlotLabel, SLOTS_PER_BANK } from '../ui/McxBankLayout';
 import { McxSavePresetModal } from '../ui/McxSavePresetModal';
 import type { McxAppState } from './McxAppState';
 import { createGlobalLfoBridgeAdapter, GLOBAL_LFO1_DESTS, GLOBAL_LFO2_DESTS } from './McxPianoRollSync';
 import { mountPianoRollSequenceBar } from './McxSequenceLibraryWiring';
-import { createFxRackBridge, loadBankDrawerItem, loadUserPresetsLocal, persistAndNotifyPresetSave } from './McxSessionHydrator';
+import { createFxRackBridge, persistAndNotifyPresetSave } from './McxSessionHydrator';
 
 export const buildProbeDestinations = () => [
   { id: 1, label: t('mcx.probePostMaster'), hint: t('mcx.probePostMasterHint') },
@@ -48,38 +46,6 @@ export function openSavePresetModal(bridge: McxHostBridge, state: McxAppState, t
     type, partIndex: idx, initialName: state.partsState[idx].name, initialCategory: state.partsState[idx].categoryId,
     onSave: (payload) => persistAndNotifyPresetSave(bridge, state, payload),
   }).open();
-}
-
-export function createBankDrawer(bridge: McxHostBridge, state: McxAppState): McxBankDrawer {
-  const drawer = new McxBankDrawer(bridge, {
-    getTargetPart: () => state.focusedPart,
-    setTargetPart: (idx) => state.focusPart(idx),
-    getPlacedParts: () => {
-      const out: Array<{ partId: number; label: string }> = [];
-      for (let b = 0; b < state.bankLayout.bankCount; ++b) {
-        for (let s = 0; s < SLOTS_PER_BANK; ++s) {
-          const pid = state.bankLayout.banks[b][s];
-          if (pid === null) continue;
-          const pName = state.partsState[pid]?.name ?? 'Init Tone';
-          out.push({ partId: pid, label: `${formatSlotLabel(b, s)} · P${String(pid + 1).padStart(2, '0')} (${pName})` });
-        }
-      }
-      return out;
-    },
-    onSelectModel: (pIdx, item) => loadBankDrawerItem(bridge, state, pIdx, item),
-    onSelectPartPreset: (pIdx, item) => loadBankDrawerItem(bridge, state, pIdx, item),
-    onSelectMultiPreset: (item) => loadBankDrawerItem(bridge, state, 0, item),
-    onAudition: (pIdx, item) => {
-      loadBankDrawerItem(bridge, state, pIdx, item);
-      void bridge.enableAudio();
-      const note = item.engineKind?.includes('drum') ? 36 : 60;
-      bridge.noteOn(pIdx, note, 0.85);
-      setTimeout(() => bridge.noteOff(pIdx, note), 350);
-    },
-    onOpenSaveModal: (type) => openSavePresetModal(bridge, state, type),
-  });
-  drawer.setUserItems(loadUserPresetsLocal());
-  return drawer;
 }
 
 export function createStudioModals(bridge: McxHostBridge, state: McxAppState) {

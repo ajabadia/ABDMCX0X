@@ -1,0 +1,118 @@
+{
+  "machine": "yamaha_ps_1",
+  "folder": "Yamaha PS-1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7512
+      }
+    },
+    {
+      "file": "BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47486
+      }
+    },
+    {
+      "file": "HH1.wav",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6156
+      }
+    },
+    {
+      "file": "HH2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7024
+      }
+    },
+    {
+      "file": "Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21446
+      }
+    },
+    {
+      "file": "Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15320
+      }
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "family": "snare",
+      "display": "Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30130
+      }
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "family": "snare",
+      "display": "Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7670
+      }
+    },
+    {
+      "file": "SnareDrum3.wav",
+      "family": "snare",
+      "display": "Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61372
+      }
+    }
+  ]
+}

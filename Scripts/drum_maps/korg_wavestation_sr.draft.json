@@ -1,0 +1,1246 @@
+{
+  "machine": "korg_wavestation_sr",
+  "folder": "Korg Wavestation-SR",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por banco de ondas; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Wave 455 - Drum Kit/''Cap''.wav",
+      "family": null,
+      "display": "''Cap''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 170760
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Cap''2.wav",
+      "family": null,
+      "display": "''Cap''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 196640
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Chhl''.wav",
+      "family": "hh_closed",
+      "display": "''Chhl''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 201388
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Chhl''2.wav",
+      "family": "hh_closed",
+      "display": "''Chhl''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 216728
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Haaa''.wav",
+      "family": null,
+      "display": "''Haaa''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 265344
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Haaa''2.wav",
+      "family": null,
+      "display": "''Haaa''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 224412
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Kaahh''.wav",
+      "family": null,
+      "display": "''Kaahh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 210444
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Kaahh''2.wav",
+      "family": null,
+      "display": "''Kaahh''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 170800
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Pan''.wav",
+      "family": null,
+      "display": "''Pan''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 229152
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Pan''2.wav",
+      "family": null,
+      "display": "''Pan''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 230336
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Pehh''.wav",
+      "family": null,
+      "display": "''Pehh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 209196
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Pehh''2.wav",
+      "family": null,
+      "display": "''Pehh''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 188160
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Tchh''.wav",
+      "family": "hh_closed",
+      "display": "''Tchh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 206108
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Tchh''2.wav",
+      "family": "hh_closed",
+      "display": "''Tchh''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 206500
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Thuum''.wav",
+      "family": null,
+      "display": "''Thuum''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 251476
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Ti''.wav",
+      "family": null,
+      "display": "''Ti''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 191920
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Tinn''.wav",
+      "family": null,
+      "display": "''Tinn''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 243560
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Tuunn''.wav",
+      "family": null,
+      "display": "''Tuunn''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 287948
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/''Tuunn''2.wav",
+      "family": null,
+      "display": "''Tuunn''2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 270084
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/100 Noise 2 High.wav",
+      "family": "perc",
+      "display": "100 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 947832
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/101 Noise 2 High.wav",
+      "family": "perc",
+      "display": "101 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 948228
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/102 Noise 2 High.wav",
+      "family": "perc",
+      "display": "102 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 940588
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/103 Noise 2 High.wav",
+      "family": "perc",
+      "display": "103 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 985000
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/104 Noise 2 High.wav",
+      "family": "perc",
+      "display": "104 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 967812
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/105 Noise 2 High.wav",
+      "family": "perc",
+      "display": "105 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 1033136
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/106 Noise 2 High.wav",
+      "family": "perc",
+      "display": "106 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 921924
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/107 Noise 2 High.wav",
+      "family": "perc",
+      "display": "107 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 1194696
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/108 Noise 2 High.wav",
+      "family": "perc",
+      "display": "108 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 1037800
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/97 Noise 2 High.wav",
+      "family": "perc",
+      "display": "97 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 1018928
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/98 Noise 2 High.wav",
+      "family": "perc",
+      "display": "98 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 901840
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/99 Noise 2 High.wav",
+      "family": "perc",
+      "display": "99 Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 888932
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/AmbiKick.wav",
+      "family": "kick",
+      "display": "Ambikick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 255092
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/AmbiKick2.wav",
+      "family": "kick",
+      "display": "Ambikick2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 232096
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Claves High.wav",
+      "family": "clave",
+      "display": "Claves High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 130488
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 169848
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Claves2.wav",
+      "family": "clave",
+      "display": "Claves2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 157968
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Conga High.wav",
+      "family": "conga",
+      "display": "Conga High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 155272
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Conga Low.wav",
+      "family": "conga",
+      "display": "Conga Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 184292
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Conga Low2.wav",
+      "family": "conga",
+      "display": "Conga Low2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 150512
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Conga Mid.wav",
+      "family": "conga",
+      "display": "Conga Mid",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 193648
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Crack Snar Low.wav",
+      "family": null,
+      "display": "Crack Snar Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 176000
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Crack Snar.wav",
+      "family": null,
+      "display": "Crack Snar",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 171644
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Crickets.wav",
+      "family": null,
+      "display": "Crickets",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 911988
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Crickets2.wav",
+      "family": null,
+      "display": "Crickets2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 920664
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Hammer.wav",
+      "family": null,
+      "display": "Hammer",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 175604
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Hammer2.wav",
+      "family": null,
+      "display": "Hammer2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 191404
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/HiHat Closed Low.wav",
+      "family": "hh_closed",
+      "display": "Hihat Closed Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 160436
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/HiHat Closed.wav",
+      "family": "hh_closed",
+      "display": "Hihat Closed",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 159212
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/HiHat Open Low.wav",
+      "family": "hh_open",
+      "display": "Hihat Open Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 258816
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/HiHat Open.wav",
+      "family": "hh_open",
+      "display": "Hihat Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 222444
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 181652
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Noise 2 High.wav",
+      "family": "perc",
+      "display": "Noise 2 High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 1005984
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Noise 2 Low.wav",
+      "family": "perc",
+      "display": "Noise 2 Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 947564
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Noise 2 Mid.wav",
+      "family": "perc",
+      "display": "Noise 2 Mid",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 933940
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Noise Vibe.wav",
+      "family": "perc",
+      "display": "Noise Vibe",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 221628
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Noise Vibe2.wav",
+      "family": "perc",
+      "display": "Noise Vibe2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 254532
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Piano Hit.wav",
+      "family": null,
+      "display": "Piano Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 260112
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Pot Hit.wav",
+      "family": null,
+      "display": "Pot Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 145948
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Sidestick High.wav",
+      "family": "rim",
+      "display": "Sidestick High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 156032
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Sidestick.wav",
+      "family": "rim",
+      "display": "Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 149572
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Snare High.wav",
+      "family": "snare",
+      "display": "Snare High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 162340
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 165000
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tenny Hit High.wav",
+      "family": null,
+      "display": "Tenny Hit High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 224452
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tenny Hit.wav",
+      "family": null,
+      "display": "Tenny Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 223064
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Thonk.wav",
+      "family": null,
+      "display": "Thonk",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 158220
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Thonk2.wav",
+      "family": null,
+      "display": "Thonk2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 172012
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tick Hit.wav",
+      "family": null,
+      "display": "Tick Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 176732
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom High.wav",
+      "family": "tom",
+      "display": "Tom High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 196460
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Lo-Mid.wav",
+      "family": "tom",
+      "display": "Tom Lo Mid",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 231040
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Lo-Mid2.wav",
+      "family": "tom",
+      "display": "Tom Lo Mid2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 229024
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Low.wav",
+      "family": "tom",
+      "display": "Tom Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 330056
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Mid.wav",
+      "family": "tom",
+      "display": "Tom Mid",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 233860
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Mid2.wav",
+      "family": "tom",
+      "display": "Tom Mid2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 222576
+      }
+    },
+    {
+      "file": "Wave 455 - Drum Kit/Tom Mid3.wav",
+      "family": "tom",
+      "display": "Tom Mid3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 202208
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Cap''.wav",
+      "family": null,
+      "display": "''Cap''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 230612
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Chhi''.wav",
+      "family": "hh_closed",
+      "display": "''Chhi''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 240212
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Haaa''.wav",
+      "family": null,
+      "display": "''Haaa''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 286316
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Kaahh''.wav",
+      "family": null,
+      "display": "''Kaahh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 209488
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Pan''.wav",
+      "family": null,
+      "display": "''Pan''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 232500
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Pehh''.wav",
+      "family": null,
+      "display": "''Pehh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 209468
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Tchh''.wav",
+      "family": "hh_closed",
+      "display": "''Tchh''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 228684
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Thuum''.wav",
+      "family": null,
+      "display": "''Thuum''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 224792
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Ti''.wav",
+      "family": null,
+      "display": "''Ti''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 219024
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Tinn''.wav",
+      "family": null,
+      "display": "''Tinn''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 284432
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/''Tuunn''.wav",
+      "family": null,
+      "display": "''Tuunn''",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 247816
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/AmbIKick.wav",
+      "family": "kick",
+      "display": "Ambikick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 207372
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 232340
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Conga Loop.wav",
+      "family": "conga",
+      "display": "Conga Loop",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 916288
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Conga.wav",
+      "family": "conga",
+      "display": "Conga",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 230412
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Crack Snar.wav",
+      "family": null,
+      "display": "Crack Snar",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 181308
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Hammer.wav",
+      "family": null,
+      "display": "Hammer",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 190036
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/HiHat Clos.wav",
+      "family": "hh_closed",
+      "display": "Hihat Clos",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 187156
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/HiHat Open.wav",
+      "family": "hh_open",
+      "display": "Hihat Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 209220
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 218868
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/NoiseVibe.wav",
+      "family": "perc",
+      "display": "Noisevibe",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 234312
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/PianoHit.wav",
+      "family": null,
+      "display": "Pianohit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 233248
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Pot Hit.wav",
+      "family": null,
+      "display": "Pot Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 199648
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Sidestick.wav",
+      "family": "rim",
+      "display": "Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 132504
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 159400
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Tenny Hit.wav",
+      "family": null,
+      "display": "Tenny Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 253412
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Thonk.wav",
+      "family": null,
+      "display": "Thonk",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 188104
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Tick Hit.wav",
+      "family": null,
+      "display": "Tick Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 182380
+      }
+    },
+    {
+      "file": "Waves 456-484 - Single Hits/Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 249640
+      }
+    }
+  ]
+}

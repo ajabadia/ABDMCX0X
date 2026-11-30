@@ -1,0 +1,161 @@
+{
+  "machine": "roland_d_110_l_a",
+  "folder": "Roland D-110 L.A",
+  "bank": "Roland_D_110_L_A_Drums.abdbank",
+  "id": "roland_d_110_l_a_drums",
+  "bankId": "roland_d_110_l_a_drums",
+  "bankName": "Roland D 110 L.A",
+  "name": "Roland D 110 L.A",
+  "author": "Roland / ABDSynths",
+  "description": "18 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell L.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-03.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snare 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BDrum.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hat Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell H.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Woodblock.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Woodblock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

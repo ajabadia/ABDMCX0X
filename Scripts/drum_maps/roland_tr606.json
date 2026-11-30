@@ -1,0 +1,401 @@
+{
+  "machine": "roland_tr606",
+  "folder": "Roland TR606",
+  "bank": "Roland_TR606_Drums.abdbank",
+  "id": "roland_tr606_drums",
+  "bankId": "roland_tr606_drums",
+  "bankName": "Roland TR-606 Drumatix",
+  "name": "Roland TR-606 Drumatix",
+  "author": "Roland / ABDSynths",
+  "description": "48 muestras de la TR-606 con variantes de ataque y los modelos OD.",
+  "mode": "hardware_native",
+  "sources": [
+    "Mapa Roland clásico: BD36 SD38 CH42 OH46; variantes en notas libres."
+  ],
+  "assignments": [
+    {
+      "file": "Hat_C02.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "Hat C02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C03.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Hat C03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C04.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hat C04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C05.wav",
+      "note": 27,
+      "family": "hh_closed",
+      "name": "Hat C05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C_OD.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Hat C Od",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O02.wav",
+      "note": 29,
+      "family": "hh_open",
+      "name": "Hat O02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O03.wav",
+      "note": 30,
+      "family": "hh_open",
+      "name": "Hat O03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O04.wav",
+      "note": 31,
+      "family": "hh_open",
+      "name": "Hat O04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O05.wav",
+      "note": 32,
+      "family": "hh_open",
+      "name": "Hat O05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O_OD.wav",
+      "note": 33,
+      "family": "hh_open",
+      "name": "Hat O Od",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick03.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Kick03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomhi01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat C01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tomhi02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tomhi03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O01.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat O01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tomhi04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi05.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tomhi05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi_OD.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tomhi Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cymb02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cymb01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick04.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Kick04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick05.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Kick05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_OD.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare03.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snare03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare04.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snare04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare05.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Snare05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_OD.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Snare Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo01.wav",
+      "note": 91,
+      "family": "tom",
+      "name": "Tomlo01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo02.wav",
+      "note": 92,
+      "family": "tom",
+      "name": "Tomlo02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo03.wav",
+      "note": 93,
+      "family": "tom",
+      "name": "Tomlo03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo04.wav",
+      "note": 94,
+      "family": "tom",
+      "name": "Tomlo04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo05.wav",
+      "note": 95,
+      "family": "tom",
+      "name": "Tomlo05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo_OD.wav",
+      "note": 96,
+      "family": "tom",
+      "name": "Tomlo Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb03.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Cymb03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb04.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Cymb04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb05.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Cymb05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb_OD.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Cymb Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P01.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Hat P01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P02.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Hat P02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P03.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Hat P03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P04.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Hat P04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P05.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Hat P05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P_OD.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Hat P Od",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

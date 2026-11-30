@@ -1,0 +1,286 @@
+{
+  "machine": "technics_u90",
+  "folder": "Technics U90",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Agogo High.wav",
+      "family": "agogo",
+      "display": "Agogo High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52710
+      }
+    },
+    {
+      "file": "Agogo Low.wav",
+      "family": "agogo",
+      "display": "Agogo Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52608
+      }
+    },
+    {
+      "file": "Bassdrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52806
+      }
+    },
+    {
+      "file": "Bongo Mute.wav",
+      "family": "bongo",
+      "display": "Bongo Mute",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52734
+      }
+    },
+    {
+      "file": "Bongo Rim.wav",
+      "family": "rim",
+      "display": "Bongo Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52722
+      }
+    },
+    {
+      "file": "Bongo.wav",
+      "family": "bongo",
+      "display": "Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52728
+      }
+    },
+    {
+      "file": "Cabasa.wav",
+      "family": "cabasa",
+      "display": "Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52806
+      }
+    },
+    {
+      "file": "Conga High.wav",
+      "family": "conga",
+      "display": "Conga High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 92358
+      }
+    },
+    {
+      "file": "Conga Low.wav",
+      "family": "conga",
+      "display": "Conga Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 92454
+      }
+    },
+    {
+      "file": "Conga Mute.wav",
+      "family": "conga",
+      "display": "Conga Mute",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52704
+      }
+    },
+    {
+      "file": "Conga Rim.wav",
+      "family": "rim",
+      "display": "Conga Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52704
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52902
+      }
+    },
+    {
+      "file": "Handclap.wav",
+      "family": "clap",
+      "display": "Handclap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52710
+      }
+    },
+    {
+      "file": "Hihat Closed.wav",
+      "family": "hh_closed",
+      "display": "Hihat Closed",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52710
+      }
+    },
+    {
+      "file": "Hihat Open.wav",
+      "family": "hh_open",
+      "display": "Hihat Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 158214
+      }
+    },
+    {
+      "file": "Hihat Pedal.wav",
+      "family": "hh_pedal",
+      "display": "Hihat Pedal",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 79110
+      }
+    },
+    {
+      "file": "Maracas.wav",
+      "family": "maracas",
+      "display": "Maracas",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52620
+      }
+    },
+    {
+      "file": "Rimshot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52812
+      }
+    },
+    {
+      "file": "Snaredrum Roll.wav",
+      "family": "snare",
+      "display": "Snaredrum Roll",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 132126
+      }
+    },
+    {
+      "file": "Snaredrum.wav",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 105840
+      }
+    },
+    {
+      "file": "Tomtom High.wav",
+      "family": "tom",
+      "display": "Tomtom High",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 131724
+      }
+    },
+    {
+      "file": "Tomtom Low.wav",
+      "family": "tom",
+      "display": "Tomtom Low",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 131724
+      }
+    },
+    {
+      "file": "Tomtom Mid.wav",
+      "family": "tom",
+      "display": "Tomtom Mid",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 132108
+      }
+    }
+  ]
+}

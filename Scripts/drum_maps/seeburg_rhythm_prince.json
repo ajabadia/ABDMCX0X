@@ -1,0 +1,73 @@
+{
+  "machine": "seeburg_rhythm_prince",
+  "folder": "Seeburg Rhythm Prince",
+  "bank": "Seeburg_Rhythm_Prince_Drums.abdbank",
+  "id": "seeburg_rhythm_prince_drums",
+  "bankId": "seeburg_rhythm_prince_drums",
+  "bankName": "Seeburg Rhythm Prince",
+  "name": "Seeburg Rhythm Prince",
+  "author": "Seeburg / ABDSynths",
+  "description": "7 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BassDrum2.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HAT1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HAT2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CYM.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

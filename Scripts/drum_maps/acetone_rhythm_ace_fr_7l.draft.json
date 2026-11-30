@@ -1,0 +1,178 @@
+{
+  "machine": "acetone_rhythm_ace_fr_7l",
+  "folder": "Acetone Rhythm-Ace-FR-7L",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12288
+      }
+    },
+    {
+      "file": "BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15712
+      }
+    },
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15680
+      }
+    },
+    {
+      "file": "Cow.wav",
+      "family": "cowbell",
+      "display": "Cow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17568
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 122112
+      }
+    },
+    {
+      "file": "HHCL.wav",
+      "family": "hh_closed",
+      "display": "Hhcl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8576
+      }
+    },
+    {
+      "file": "HHOP.wav",
+      "family": "hh_open",
+      "display": "Hhop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31744
+      }
+    },
+    {
+      "file": "Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 112640
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6736
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26752
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16512
+      }
+    },
+    {
+      "file": "Tamb.wav",
+      "family": "tambourine",
+      "display": "Tamb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16286
+      }
+    },
+    {
+      "file": "Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59648
+      }
+    },
+    {
+      "file": "Tom2.wav",
+      "family": "tom",
+      "display": "Tom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52864
+      }
+    }
+  ]
+}

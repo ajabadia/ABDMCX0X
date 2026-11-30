@@ -1,0 +1,586 @@
+{
+  "machine": "casio_ca100",
+  "folder": "Casio CA-100",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "CasioCA100/notes/clean/C-phase.wav",
+      "family": null,
+      "display": "C Phase",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 560904
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-bloop-long.wav",
+      "family": null,
+      "display": "C Bloop Long",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 416256
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-bloop.wav",
+      "family": null,
+      "display": "C Bloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 64416
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-Chug.wav",
+      "family": null,
+      "display": "C Chug",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 624939
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-electric.wav",
+      "family": null,
+      "display": "C Electric",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 302208
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-flutter.wav",
+      "family": null,
+      "display": "C Flutter",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 154368
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-helicopter.wav",
+      "family": null,
+      "display": "C Helicopter",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 285696
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-high-flutter.wav",
+      "family": null,
+      "display": "C High Flutter",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 172032
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-inject.wav",
+      "family": null,
+      "display": "C Inject",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 264192
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-internet.wav",
+      "family": null,
+      "display": "C Internet",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 317880
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-dirty.wav",
+      "family": null,
+      "display": "C Low Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 818304
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-flutter.wav",
+      "family": null,
+      "display": "C Low Flutter",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 108456
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-flutter2.wav",
+      "family": null,
+      "display": "C Low Flutter2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 284544
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-mid-dirty.wav",
+      "family": null,
+      "display": "C Mid Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 737280
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-mid-dirty2.wav",
+      "family": null,
+      "display": "C Mid Dirty2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 266496
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-rumble.wav",
+      "family": null,
+      "display": "C Rumble",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 246144
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-swoop-low.wav",
+      "family": null,
+      "display": "C Swoop Low",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 344064
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-swoop.wav",
+      "family": null,
+      "display": "C Swoop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 740352
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-window-scrub.wav",
+      "family": null,
+      "display": "C Window Scrub",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 488448
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/D-tinfoilspaceman.wav",
+      "family": null,
+      "display": "D Tinfoilspaceman",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1296384
+      }
+    },
+    {
+      "file": "CasioCA100/notes/dirty/F-dirty.wav",
+      "family": null,
+      "display": "F Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 568320
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/bleep-bloop.wav",
+      "family": null,
+      "display": "Bleep Bloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 304128
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/BubbleAndPop.wav",
+      "family": null,
+      "display": "Bubbleandpop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1462272
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/chaos.wav",
+      "family": null,
+      "display": "Chaos",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 761856
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/computer_speak.wav",
+      "family": null,
+      "display": "Computer Speak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 322560
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/crash-2-note.wav",
+      "family": "crash",
+      "display": "Crash 2 Note",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 492288
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/eletronic-squid.wav",
+      "family": null,
+      "display": "Eletronic Squid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 976896
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/high_Synth.wav",
+      "family": null,
+      "display": "High Synth",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 165120
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/internet.wav",
+      "family": null,
+      "display": "Internet",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 540672
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 52224
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/LowPots&Pans.wav",
+      "family": null,
+      "display": "Lowpots&Pans",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 332160
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/magic.wav",
+      "family": null,
+      "display": "Magic",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 2168832
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/Powersupply.wav",
+      "family": null,
+      "display": "Powersupply",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 707562
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/Raptor.wav",
+      "family": null,
+      "display": "Raptor",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 313728
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/rave.wav",
+      "family": null,
+      "display": "Rave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 225360
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/scary-beats.wav",
+      "family": null,
+      "display": "Scary Beats",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 611328
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/scratch_swoop.wav",
+      "family": null,
+      "display": "Scratch Swoop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 190464
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/SnareNoise.wav",
+      "family": "snare",
+      "display": "Snarenoise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 91008
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/space_springs.wav",
+      "family": null,
+      "display": "Space Springs",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 307968
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/space_swoop.wav",
+      "family": null,
+      "display": "Space Swoop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 144384
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/sweep_grind.wav",
+      "family": null,
+      "display": "Sweep Grind",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 190464
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/swoop.wav",
+      "family": null,
+      "display": "Swoop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 98304
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/TinfoilSpaceman.wav",
+      "family": null,
+      "display": "Tinfoilspaceman",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 728064
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 48000
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/TrashyFuzz.wav",
+      "family": null,
+      "display": "Trashyfuzz",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 193536
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/whitenoise.wav",
+      "family": "perc",
+      "display": "Whitenoise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 313728
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/wind-flutter.wav",
+      "family": null,
+      "display": "Wind Flutter",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 422400
+      }
+    },
+    {
+      "file": "CasioCA100/sounds/YouLeftTheLightsOn.wav",
+      "family": null,
+      "display": "Youleftthelightson",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 484014
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "machine": "boss_dr_55",
+  "folder": "Boss DR-55",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9636
+      }
+    },
+    {
+      "file": "Hat.wav",
+      "family": null,
+      "display": "Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9678
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11756
+      }
+    },
+    {
+      "file": "Kik.wav",
+      "family": "kick",
+      "display": "Kik",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 2822
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11104
+      }
+    },
+    {
+      "file": "Rim1.wav",
+      "family": "rim",
+      "display": "Rim1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1022
+      }
+    },
+    {
+      "file": "Snar.wav",
+      "family": null,
+      "display": "Snar",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15000
+      }
+    }
+  ]
+}

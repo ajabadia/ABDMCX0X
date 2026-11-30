@@ -17,6 +17,8 @@
   display: flex; justify-content: space-between; align-items: center;
   padding-bottom: 4px; border-bottom: 1px solid var(--color-panel-border-dim); gap: var(--space-1);
 }
+.mcx-master-brand-wrap { display: flex; flex-direction: column; gap: 1px; }
+.mcx-master-brand { font-family: var(--font-mono); font-size: 8.5px; font-weight: 900; letter-spacing: 0.14em; color: var(--color-accent); line-height: 1; }
 .mcx-master-collapse-btn {
   appearance: none; border: 1px solid var(--color-panel-border); background: var(--color-panel-surface);
   color: var(--color-text-muted); width: 20px; height: 20px; padding: 0; cursor: pointer;

@@ -1,0 +1,130 @@
+{
+  "machine": "acetone_rhythm_king",
+  "folder": "Acetone Rhythm-King",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bongo.wav",
+      "family": "bongo",
+      "display": "Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Bongo2.wav",
+      "family": "bongo",
+      "display": "Bongo2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Bongo3.wav",
+      "family": "bongo",
+      "display": "Bongo3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 178677
+      }
+    },
+    {
+      "file": "HH Cl.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "HH Op.wav",
+      "family": "hh_open",
+      "display": "Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 214413
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Wood.wav",
+      "family": null,
+      "display": "Wood",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "machine": "emu_sp1200",
+  "folder": "EMU SP1200",
+  "bank": "Emu_SP1200_Drums.abdbank",
+  "id": "emu_sp1200_drums",
+  "bankId": "emu_sp1200_drums",
+  "bankName": "E-mu SP-1200 Drum Sampler",
+  "name": "E-mu SP-1200 Drum Sampler",
+  "author": "E-mu / ABDSynths",
+  "description": "Biblioteca de sonidos de la E-mu SP-1200; 41 muestras estéreo a 44,1 kHz.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM de percusión."
+  ],
+  "assignments": [
+    {
+      "file": "Cabasa2.wav",
+      "note": 24,
+      "family": "cabasa",
+      "name": "Cabasa2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave2.wav",
+      "note": 25,
+      "family": "clave",
+      "name": "Clave2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell2.wav",
+      "note": 26,
+      "family": "cowbell",
+      "name": "Cowbell2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell3.wav",
+      "note": 27,
+      "family": "cowbell",
+      "name": "Cowbell3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell4.wav",
+      "note": 28,
+      "family": "cowbell",
+      "name": "Cowbell4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per2.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Per2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per3.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Per3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per4.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Per4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per5.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Per5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per6.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Per6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhh1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clhh1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhh2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Clhh2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ophh1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ophh1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "China.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride1.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibra.wav",
+      "note": 58,
+      "family": "vibra",
+      "name": "Vibra",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga1.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga2.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga3.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga4.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timb1.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timb1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timb2.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timb2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo1.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa1.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro1.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guiro1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro2.wav",
+      "note": 74,
+      "family": "guiro",
+      "name": "Guiro2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave1.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per1.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Per1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Finger.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Finger",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

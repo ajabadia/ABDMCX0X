@@ -1,0 +1,106 @@
+{
+  "machine": "casio_pt_68",
+  "folder": "Casio PT-68",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "MaxV - Clave.wav",
+      "family": "clave",
+      "display": "Maxv Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - HH Cl.wav",
+      "family": "hh_closed",
+      "display": "Maxv Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - HH Op.wav",
+      "family": "hh_open",
+      "display": "Maxv Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91262
+      }
+    },
+    {
+      "file": "MaxV - Kick.wav",
+      "family": "kick",
+      "display": "Maxv Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - Snare.wav",
+      "family": "snare",
+      "display": "Maxv Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - Tom Hi.wav",
+      "family": "tom",
+      "display": "Maxv Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - Tom Lo.wav",
+      "family": "tom",
+      "display": "Maxv Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    },
+    {
+      "file": "MaxV - Tom Mi.wav",
+      "family": "tom",
+      "display": "Maxv Tom Mi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68478
+      }
+    }
+  ]
+}

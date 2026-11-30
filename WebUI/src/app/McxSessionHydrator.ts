@@ -5,6 +5,7 @@
  */
 
 import type { FxRackBridgeAdapter } from '@abdsynths/shared/components';
+import { userPresetsStore } from '@abdsynths/shared/components/synthEngines/index.js';
 import type { McxHostBridge, McxParamKey, McxSessionStateDto } from '../bridge/McxHostBridge';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import { findPartLocation } from '../ui/McxBankLayout';
@@ -68,19 +69,24 @@ export function persistAndNotifyPresetSave(bridge: McxHostBridge, state: McxAppS
     const snapshot: Partial<McxPartUiState> = { kind: ps.kind, engineTypeIndex: ps.engineTypeIndex, engineTypeId: ps.engineTypeId };
     SNAP_PARAMS.forEach((k) => { (snapshot as any)[k] = (ps as any)[k]; });
     bridge.savePartPreset(idx, payload.name, payload.sublibrary, payload.categoryId);
-    const items = saveUserPresetLocal({
+    const engTypeId = ps.engineTypeId || 'structured_rompler';
+    userPresetsStore.saveUserPreset(engTypeId, {
+      name: payload.name, author: payload.author || '', subBank: payload.sublibrary || 'User',
+      categoryId: payload.categoryId, playMode: ps.kind === 'drum_map' ? 'drum_map' : 'chromatic',
+      params: { ...(snapshot as any) },
+    });
+    saveUserPresetLocal({
       id: `user_part_${slug}`, name: payload.name, sublibrary: payload.sublibrary || 'User',
       categoryName: payload.sublibrary || 'User', categoryId: payload.categoryId, itemType: 1,
       engineKind: ps.kind === 'drum_map' ? 'rompler_drum_map' : 'rompler_chromatic', snapshot,
     });
-    state.refs.bankDrawer?.setUserItems(items); state.notifyPartMetadataChanged(idx);
+    state.notifyPartMetadataChanged(idx);
   } else {
     bridge.saveMultiPreset(payload.name, payload.sublibrary, payload.categoryId);
-    const items = saveUserPresetLocal({
+    saveUserPresetLocal({
       id: `user_multi_${slug}`, name: payload.name, sublibrary: payload.sublibrary || 'User',
       categoryName: payload.sublibrary || 'User', categoryId: payload.categoryId, itemType: 2, engineKind: 'multi_setup',
     });
-    state.refs.bankDrawer?.setUserItems(items);
   }
   state.setLcdLine2(`SAVED ${payload.name} [${payload.sublibrary}]`);
 }

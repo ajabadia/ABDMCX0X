@@ -1,9 +1,12 @@
+import type { EngineBankProfile } from '@abdsynths/shared/contracts';
 import { classifyBankCategory, getBankCategoryLabel } from '@abdsynths/shared/components/bank/bankCategories.js';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 
 export interface McxWavePoolItem { index: number; id: string; name: string; rootKey: number; oneShot: boolean; }
 export interface McxParsedBankResult {
-  bankId: string; bankName: string; author?: string; description?: string; coverUrl?: string; items: McxCatalogItem[]; waves: McxWavePoolItem[];
+  bankId: string; bankName: string; author?: string; description?: string; coverUrl?: string;
+  bankProfile?: EngineBankProfile; compatibleEngines?: string[];
+  items: McxCatalogItem[]; waves: McxWavePoolItem[];
 }
 
 const MAX_COVER_LEN = 600000;
@@ -137,7 +140,9 @@ export function parseAbdbankArchive(
       }))
     : [];
 
-  return { bankId, bankName, author, description, coverUrl: bankCover, items, waves };
+  const bankProfile = typeof manifest.bankProfile === 'string' ? manifest.bankProfile as EngineBankProfile : undefined;
+  const compatibleEngines = Array.isArray(manifest.compatibleEngines) ? manifest.compatibleEngines.map(String) : undefined;
+  return { bankId, bankName, author, description, coverUrl: bankCover, bankProfile, compatibleEngines, items, waves };
 }
 
 export function parseAbdbankCatalog(arrayBuffer: ArrayBuffer, fileName = 'bank.abdbank', bankSlotIndex = 0): McxCatalogItem[] {

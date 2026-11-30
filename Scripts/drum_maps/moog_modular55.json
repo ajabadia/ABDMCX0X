@@ -1,0 +1,297 @@
+{
+  "machine": "moog_modular55",
+  "folder": "Moog Modular55",
+  "bank": "Moog_Modular55_Drums.abdbank",
+  "id": "moog_modular55_drums",
+  "bankId": "moog_modular55_drums",
+  "bankName": "Moog Modular 55 Drum Sounds",
+  "name": "Moog Modular 55 Drum Sounds",
+  "author": "Moog / ABDSynths",
+  "description": "35 sonidos de batería del Moog Modular 55.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snaredrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum4.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snaredrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum5.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snaredrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum6.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snaredrum6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum7.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snaredrum7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum8.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snaredrum8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum10.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Bassdrum10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum11.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Bassdrum11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum12.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Bassdrum12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Bassdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BL2.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "Bl2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BL1.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "Bl1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum4.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Bassdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum5.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Bassdrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum6.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Bassdrum6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum7.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Bassdrum7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum8.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Bassdrum8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum9.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Bassdrum9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH1.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH2.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH3.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH4.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hh4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "PC1.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Pc1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "PC2.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Pc2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RM1.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Rm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RM2.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Rm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RM3.WAV",
+      "note": 98,
+      "family": "perc",
+      "name": "Rm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ST1.WAV",
+      "note": 99,
+      "family": "perc",
+      "name": "St1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ST2.WAV",
+      "note": 100,
+      "family": "perc",
+      "name": "St2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ST3.WAV",
+      "note": 101,
+      "family": "perc",
+      "name": "St3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ST4.WAV",
+      "note": 102,
+      "family": "perc",
+      "name": "St4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

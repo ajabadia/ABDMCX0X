@@ -1,0 +1,274 @@
+{
+  "machine": "roland_tr909_lofi",
+  "folder": "Roland TR909 lofi set",
+  "mode": "hardware_native",
+  "sources": [
+    "Mapa TR-909 service manual: 35/36 BD, 37 rim, 38/40 SD, 39 CP, 41/43 LT, 42/44 CH, 45/47 MT, 46 OH, 48/50 HT, 49 crash, 51 ride."
+  ],
+  "items": [
+    {
+      "file": "909_Sd.wav",
+      "family": "snare",
+      "display": "909 Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28324
+      }
+    },
+    {
+      "file": "Boing_Bd.wav",
+      "family": "kick",
+      "display": "Boing Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40552
+      }
+    },
+    {
+      "file": "Clap_Sd.wav",
+      "family": "clap",
+      "display": "Clap Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27654
+      }
+    },
+    {
+      "file": "Dark_Bd.wav",
+      "family": "kick",
+      "display": "Dark Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18320
+      }
+    },
+    {
+      "file": "Deep_Sd.wav",
+      "family": "snare",
+      "display": "Deep Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16582
+      }
+    },
+    {
+      "file": "Dirtcrsh.wav",
+      "family": null,
+      "display": "Dirtcrsh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82334
+      }
+    },
+    {
+      "file": "Flnge_Bd.wav",
+      "family": "kick",
+      "display": "Flnge Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40702
+      }
+    },
+    {
+      "file": "Flngesd1.wav",
+      "family": "snare",
+      "display": "Flngesd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28712
+      }
+    },
+    {
+      "file": "Flngesd2.wav",
+      "family": "snare",
+      "display": "Flngesd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27832
+      }
+    },
+    {
+      "file": "Gate_Sd.wav",
+      "family": "snare",
+      "display": "Gate Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18370
+      }
+    },
+    {
+      "file": "Gateclap.wav",
+      "family": "clap",
+      "display": "Gateclap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13156
+      }
+    },
+    {
+      "file": "Hi_Tom.wav",
+      "family": "tom",
+      "display": "Hi Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41328
+      }
+    },
+    {
+      "file": "Knock_Bd.wav",
+      "family": "kick",
+      "display": "Knock Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17852
+      }
+    },
+    {
+      "file": "Lo_Tom.wav",
+      "family": "tom",
+      "display": "Lo Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54546
+      }
+    },
+    {
+      "file": "Metal1.wav",
+      "family": "perc",
+      "display": "Metal1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36342
+      }
+    },
+    {
+      "file": "Metal2.wav",
+      "family": "perc",
+      "display": "Metal2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36342
+      }
+    },
+    {
+      "file": "Mid_Tom.wav",
+      "family": "tom",
+      "display": "Mid Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53380
+      }
+    },
+    {
+      "file": "Noizclhh.wav",
+      "family": "hh_closed",
+      "display": "Noizclhh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14764
+      }
+    },
+    {
+      "file": "Noizcrsh.wav",
+      "family": "perc",
+      "display": "Noizcrsh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 79854
+      }
+    },
+    {
+      "file": "Noizophh.wav",
+      "family": "hh_open",
+      "display": "Noizophh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42746
+      }
+    },
+    {
+      "file": "Rough_Sd.wav",
+      "family": "snare",
+      "display": "Rough Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19236
+      }
+    },
+    {
+      "file": "Syn_Rim.wav",
+      "family": "rim",
+      "display": "Syn Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10362
+      }
+    }
+  ]
+}

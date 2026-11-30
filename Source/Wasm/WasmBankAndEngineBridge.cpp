@@ -144,10 +144,14 @@ const char* getRegisteredEngineCatalogJson()
     const int count = eng.getRegisteredEngineTypeCount();
     std::ostringstream ss;
     ss << "[";
+    bool first = true;
     for (int i = 0; i < count; ++i)
     {
         const auto d = eng.getRegisteredEngineDescriptor(i);
-        if (i > 0) ss << ",";
+        if (d.typeId == nullptr || d.typeId[0] == '\0')
+            continue;
+        if (!first) ss << ",";
+        first = false;
         ss << "{\"index\":" << i
            << ",\"typeId\":\"" << escWasmJson(d.typeId) << "\""
            << ",\"displayName\":\"" << escWasmJson(d.displayName) << "\""

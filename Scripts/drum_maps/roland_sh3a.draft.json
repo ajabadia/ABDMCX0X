@@ -1,0 +1,370 @@
+{
+  "machine": "roland_sh3a",
+  "folder": "Roland SH3A",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "120bmp 1.wav",
+      "family": null,
+      "display": "120Bmp 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45210
+      }
+    },
+    {
+      "file": "120bmp 2.wav",
+      "family": null,
+      "display": "120Bmp 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60258
+      }
+    },
+    {
+      "file": "BassDrum 1.wav",
+      "family": "snare",
+      "display": "Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34010
+      }
+    },
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13626
+      }
+    },
+    {
+      "file": "Cymbal.wav",
+      "family": "crash",
+      "display": "Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 231418
+      }
+    },
+    {
+      "file": "Deep BassDrum.wav",
+      "family": "snare",
+      "display": "Deep Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 260410
+      }
+    },
+    {
+      "file": "Dull Snare.wav",
+      "family": "snare",
+      "display": "Dull Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Hi 1.wav",
+      "family": null,
+      "display": "Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47018
+      }
+    },
+    {
+      "file": "Hi 2.wav",
+      "family": null,
+      "display": "Hi 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63210
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83626
+      }
+    },
+    {
+      "file": "Knatt 1.wav",
+      "family": null,
+      "display": "Knatt 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59530
+      }
+    },
+    {
+      "file": "Knatt 2.wav",
+      "family": null,
+      "display": "Knatt 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5818
+      }
+    },
+    {
+      "file": "Metal 1.wav",
+      "family": "perc",
+      "display": "Metal 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29818
+      }
+    },
+    {
+      "file": "Metal 2.wav",
+      "family": "perc",
+      "display": "Metal 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33914
+      }
+    },
+    {
+      "file": "Metal 3.wav",
+      "family": "perc",
+      "display": "Metal 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27402
+      }
+    },
+    {
+      "file": "Noice 1.wav",
+      "family": null,
+      "display": "Noice 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83530
+      }
+    },
+    {
+      "file": "Noice 2.wav",
+      "family": null,
+      "display": "Noice 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83402
+      }
+    },
+    {
+      "file": "Noice 3.wav",
+      "family": null,
+      "display": "Noice 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 145026
+      }
+    },
+    {
+      "file": "Noice 4.wav",
+      "family": null,
+      "display": "Noice 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 227610
+      }
+    },
+    {
+      "file": "Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55530
+      }
+    },
+    {
+      "file": "R-Tjupp.wav",
+      "family": null,
+      "display": "R Tjupp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36618
+      }
+    },
+    {
+      "file": "Sd 1.wav",
+      "family": "snare",
+      "display": "Sd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83210
+      }
+    },
+    {
+      "file": "Tjupp 1.wav",
+      "family": null,
+      "display": "Tjupp 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51818
+      }
+    },
+    {
+      "file": "Tjupp 2.wav",
+      "family": null,
+      "display": "Tjupp 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16202
+      }
+    },
+    {
+      "file": "Tjupp 3.wav",
+      "family": null,
+      "display": "Tjupp 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27626
+      }
+    },
+    {
+      "file": "Tjupp 4.wav",
+      "family": null,
+      "display": "Tjupp 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19626
+      }
+    },
+    {
+      "file": "Tjupp 5.wav",
+      "family": null,
+      "display": "Tjupp 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6278
+      }
+    },
+    {
+      "file": "Tjupp 6.wav",
+      "family": null,
+      "display": "Tjupp 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "Tjupp.wav",
+      "family": null,
+      "display": "Tjupp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13626
+      }
+    },
+    {
+      "file": "Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50122
+      }
+    }
+  ]
+}

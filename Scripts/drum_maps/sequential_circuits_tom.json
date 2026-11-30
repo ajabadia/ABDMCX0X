@@ -1,0 +1,81 @@
+{
+  "machine": "sequential_circuits_tom",
+  "folder": "Sequential Circuits Tom",
+  "bank": "Sequential_Circuits_Tom_Drums.abdbank",
+  "id": "sequential_circuits_tom_drums",
+  "bankId": "sequential_circuits_tom_drums",
+  "bankName": "Sequential Circuits Tom",
+  "name": "Sequential Circuits Tom",
+  "author": "Sequential / ABDSynths",
+  "description": "8 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Openhat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Openhat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closehat.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Closehat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

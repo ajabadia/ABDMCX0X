@@ -1,0 +1,550 @@
+{
+  "machine": "casio_rapman",
+  "folder": "Casio Rapman",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "00.wav",
+      "family": null,
+      "display": "00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35784
+      }
+    },
+    {
+      "file": "01.wav",
+      "family": null,
+      "display": "01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13546
+      }
+    },
+    {
+      "file": "02.wav",
+      "family": null,
+      "display": "02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5592
+      }
+    },
+    {
+      "file": "03.wav",
+      "family": null,
+      "display": "03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6746
+      }
+    },
+    {
+      "file": "04.wav",
+      "family": null,
+      "display": "04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12548
+      }
+    },
+    {
+      "file": "05.wav",
+      "family": null,
+      "display": "05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5216
+      }
+    },
+    {
+      "file": "06.wav",
+      "family": null,
+      "display": "06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17496
+      }
+    },
+    {
+      "file": "07.wav",
+      "family": null,
+      "display": "07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5446
+      }
+    },
+    {
+      "file": "08.wav",
+      "family": null,
+      "display": "08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6576
+      }
+    },
+    {
+      "file": "09.wav",
+      "family": null,
+      "display": "09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18720
+      }
+    },
+    {
+      "file": "10.wav",
+      "family": null,
+      "display": "10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39220
+      }
+    },
+    {
+      "file": "11.wav",
+      "family": null,
+      "display": "11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38984
+      }
+    },
+    {
+      "file": "12.wav",
+      "family": null,
+      "display": "12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 151596
+      }
+    },
+    {
+      "file": "13.wav",
+      "family": null,
+      "display": "13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 171678
+      }
+    },
+    {
+      "file": "14.wav",
+      "family": null,
+      "display": "14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 151596
+      }
+    },
+    {
+      "file": "15.wav",
+      "family": null,
+      "display": "15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168134
+      }
+    },
+    {
+      "file": "16.wav",
+      "family": null,
+      "display": "16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 151596
+      }
+    },
+    {
+      "file": "BassDrum_12.wav",
+      "family": "snare",
+      "display": "Bassdrum 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6322
+      }
+    },
+    {
+      "file": "BassDrum_16.wav",
+      "family": "snare",
+      "display": "Bassdrum 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6174
+      }
+    },
+    {
+      "file": "BassDrum_4.wav",
+      "family": "snare",
+      "display": "Bassdrum 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7350
+      }
+    },
+    {
+      "file": "BassDrum_8.wav",
+      "family": "snare",
+      "display": "Bassdrum 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5440
+      }
+    },
+    {
+      "file": "Cb12.wav",
+      "family": null,
+      "display": "Cb12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6468
+      }
+    },
+    {
+      "file": "Cb16.wav",
+      "family": null,
+      "display": "Cb16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9408
+      }
+    },
+    {
+      "file": "Cb4.wav",
+      "family": null,
+      "display": "Cb4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5440
+      }
+    },
+    {
+      "file": "Cb8.wav",
+      "family": null,
+      "display": "Cb8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5292
+      }
+    },
+    {
+      "file": "HH_12.wav",
+      "family": null,
+      "display": "Hh 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10290
+      }
+    },
+    {
+      "file": "HH_16.wav",
+      "family": null,
+      "display": "Hh 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11172
+      }
+    },
+    {
+      "file": "HH_4.wav",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3822
+      }
+    },
+    {
+      "file": "HH_8.wav",
+      "family": null,
+      "display": "Hh 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10438
+      }
+    },
+    {
+      "file": "Rs12.wav",
+      "family": null,
+      "display": "Rs12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3382
+      }
+    },
+    {
+      "file": "Rs16.wav",
+      "family": null,
+      "display": "Rs16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3234
+      }
+    },
+    {
+      "file": "Rs4.wav",
+      "family": null,
+      "display": "Rs4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4704
+      }
+    },
+    {
+      "file": "Rs8.wav",
+      "family": null,
+      "display": "Rs8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3382
+      }
+    },
+    {
+      "file": "Sc112.wav",
+      "family": null,
+      "display": "Sc112",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7056
+      }
+    },
+    {
+      "file": "Sc116.wav",
+      "family": null,
+      "display": "Sc116",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7056
+      }
+    },
+    {
+      "file": "Sc14.wav",
+      "family": null,
+      "display": "Sc14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6174
+      }
+    },
+    {
+      "file": "Sc18.wav",
+      "family": null,
+      "display": "Sc18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7056
+      }
+    },
+    {
+      "file": "Sc212.wav",
+      "family": null,
+      "display": "Sc212",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5880
+      }
+    },
+    {
+      "file": "Sc216.wav",
+      "family": null,
+      "display": "Sc216",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6028
+      }
+    },
+    {
+      "file": "Sc24.wav",
+      "family": null,
+      "display": "Sc24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4116
+      }
+    },
+    {
+      "file": "Sc28.wav",
+      "family": null,
+      "display": "Sc28",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5586
+      }
+    },
+    {
+      "file": "SnareDrum_12.wav",
+      "family": "snare",
+      "display": "Snaredrum 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18376
+      }
+    },
+    {
+      "file": "SnareDrum_16.wav",
+      "family": "snare",
+      "display": "Snaredrum 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18522
+      }
+    },
+    {
+      "file": "SnareDrum_4.wav",
+      "family": "snare",
+      "display": "Snaredrum 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13524
+      }
+    },
+    {
+      "file": "SnareDrum_8.wav",
+      "family": "snare",
+      "display": "Snaredrum 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18670
+      }
+    }
+  ]
+}

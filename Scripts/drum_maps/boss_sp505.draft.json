@@ -1,0 +1,586 @@
+{
+  "machine": "boss_sp505",
+  "folder": "Boss SP-505",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con referencias a cajas clásicas; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum_Hip.wav",
+      "family": "snare",
+      "display": "Bassdrum Hip",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19468
+      }
+    },
+    {
+      "file": "BassDrum_Lo-Fi.wav",
+      "family": "snare",
+      "display": "Bassdrum Lo Fi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20584
+      }
+    },
+    {
+      "file": "Clap Funk.wav",
+      "family": "clap",
+      "display": "Clap Funk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16834
+      }
+    },
+    {
+      "file": "Cr-78 Beat.wav",
+      "family": null,
+      "display": "Cr 78 Beat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7018
+      }
+    },
+    {
+      "file": "Cr-78 Guiro.wav",
+      "family": "guiro",
+      "display": "Cr 78 Guiro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34208
+      }
+    },
+    {
+      "file": "Cr-78 Tamb.wav",
+      "family": "tambourine",
+      "display": "Cr 78 Tamb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22486
+      }
+    },
+    {
+      "file": "Crash Natural.wav",
+      "family": "crash",
+      "display": "Crash Natural",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 202820
+      }
+    },
+    {
+      "file": "Finger Sn Ap.wav",
+      "family": null,
+      "display": "Finger Sn Ap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41420
+      }
+    },
+    {
+      "file": "HH 809.wav",
+      "family": null,
+      "display": "Hh 809",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66070
+      }
+    },
+    {
+      "file": "HH Hip Op.wav",
+      "family": null,
+      "display": "Hh Hip Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27496
+      }
+    },
+    {
+      "file": "HH Pop Cl.wav",
+      "family": null,
+      "display": "Hh Pop Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12944
+      }
+    },
+    {
+      "file": "HH Pop Op.wav",
+      "family": null,
+      "display": "Hh Pop Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 134146
+      }
+    },
+    {
+      "file": "HH Real Cl.wav",
+      "family": null,
+      "display": "Hh Real Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12474
+      }
+    },
+    {
+      "file": "HH Real Pdl.wav",
+      "family": "hh_pedal",
+      "display": "Hh Real Pdl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13242
+      }
+    },
+    {
+      "file": "Hit Philly.wav",
+      "family": null,
+      "display": "Hit Philly",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20784
+      }
+    },
+    {
+      "file": "Hit Techno Scene.wav",
+      "family": null,
+      "display": "Hit Techno Scene",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15232
+      }
+    },
+    {
+      "file": "Ride Natural.wav",
+      "family": "ride",
+      "display": "Ride Natural",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161676
+      }
+    },
+    {
+      "file": "Shaker Techno.wav",
+      "family": "shaker",
+      "display": "Shaker Techno",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21722
+      }
+    },
+    {
+      "file": "Sn Hipjazz.wav",
+      "family": null,
+      "display": "Sn Hipjazz",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24316
+      }
+    },
+    {
+      "file": "Sn Jazz.wav",
+      "family": null,
+      "display": "Sn Jazz",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14566
+      }
+    },
+    {
+      "file": "Sn Macho.wav",
+      "family": null,
+      "display": "Sn Macho",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45352
+      }
+    },
+    {
+      "file": "Sn R&B.wav",
+      "family": null,
+      "display": "Sn R&B",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28544
+      }
+    },
+    {
+      "file": "Tambourin.wav",
+      "family": "tambourine",
+      "display": "Tambourin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23000
+      }
+    },
+    {
+      "file": "TR-727 Agogo.wav",
+      "family": "agogo",
+      "display": "Tr 727 Agogo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11580
+      }
+    },
+    {
+      "file": "TR-808 BassDrum_2.wav",
+      "family": "snare",
+      "display": "Tr 808 Bassdrum 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29304
+      }
+    },
+    {
+      "file": "TR-808 Bd.wav",
+      "family": "kick",
+      "display": "Tr 808 Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29152
+      }
+    },
+    {
+      "file": "TR-808 Clap.wav",
+      "family": "clap",
+      "display": "Tr 808 Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8978
+      }
+    },
+    {
+      "file": "TR-808 Conga.wav",
+      "family": "conga",
+      "display": "Tr 808 Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12468
+      }
+    },
+    {
+      "file": "TR-808 Cowbell.wav",
+      "family": "cowbell",
+      "display": "Tr 808 Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24378
+      }
+    },
+    {
+      "file": "TR-808 HH Cl.wav",
+      "family": "hh_closed",
+      "display": "Tr 808 Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6610
+      }
+    },
+    {
+      "file": "TR-808 HH Op.wav",
+      "family": "hh_open",
+      "display": "Tr 808 Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54856
+      }
+    },
+    {
+      "file": "TR-808 Maracas.wav",
+      "family": "maracas",
+      "display": "Tr 808 Maracas",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2988
+      }
+    },
+    {
+      "file": "TR-808 Sn Are.wav",
+      "family": null,
+      "display": "Tr 808 Sn Are",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9802
+      }
+    },
+    {
+      "file": "TR-808 Tom.wav",
+      "family": "tom",
+      "display": "Tr 808 Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19688
+      }
+    },
+    {
+      "file": "TR-909 [Gabba].wav",
+      "family": null,
+      "display": "Tr 909 [Gabba]",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35748
+      }
+    },
+    {
+      "file": "TR-909 BassDrum_1.wav",
+      "family": "snare",
+      "display": "Tr 909 Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14584
+      }
+    },
+    {
+      "file": "TR-909 Clap 2.wav",
+      "family": "clap",
+      "display": "Tr 909 Clap 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10352
+      }
+    },
+    {
+      "file": "TR-909 Clap.wav",
+      "family": "clap",
+      "display": "Tr 909 Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42654
+      }
+    },
+    {
+      "file": "TR-909 Crash Rev.wav",
+      "family": "crash",
+      "display": "Tr 909 Crash Rev",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80552
+      }
+    },
+    {
+      "file": "TR-909 HH Cl.wav",
+      "family": "hh_closed",
+      "display": "Tr 909 Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3764
+      }
+    },
+    {
+      "file": "TR-909 HH Op.wav",
+      "family": "hh_open",
+      "display": "Tr 909 Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35090
+      }
+    },
+    {
+      "file": "TR-909 Rim.wav",
+      "family": "rim",
+      "display": "Tr 909 Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7518
+      }
+    },
+    {
+      "file": "TR-909 Sn 1.wav",
+      "family": null,
+      "display": "Tr 909 Sn 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10410
+      }
+    },
+    {
+      "file": "TR-909 Sn 2.wav",
+      "family": null,
+      "display": "Tr 909 Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15426
+      }
+    },
+    {
+      "file": "TR-909 Sn 3.wav",
+      "family": null,
+      "display": "Tr 909 Sn 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27764
+      }
+    },
+    {
+      "file": "TR-909 Tom.wav",
+      "family": "tom",
+      "display": "Tr 909 Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30386
+      }
+    },
+    {
+      "file": "TR-909 Tomdist.wav",
+      "family": "tom",
+      "display": "Tr 909 Tomdist",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16990
+      }
+    },
+    {
+      "file": "TR606 Cym.wav",
+      "family": "crash",
+      "display": "Tr606 Cym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 79140
+      }
+    }
+  ]
+}

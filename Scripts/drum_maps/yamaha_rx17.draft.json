@@ -1,0 +1,322 @@
+{
+  "machine": "yamaha_rx17",
+  "folder": "Yamaha RX-17",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Agogo H.wav",
+      "family": "agogo",
+      "display": "Agogo H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Agogo L.wav",
+      "family": "agogo",
+      "display": "Agogo L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "Bongo H.wav",
+      "family": "bongo",
+      "display": "Bongo H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Bongo L.wav",
+      "family": "bongo",
+      "display": "Bongo L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "Cl Hh.wav",
+      "family": "hh_closed",
+      "display": "Cl Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Claps.wav",
+      "family": "clap",
+      "display": "Claps",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "Cng H M.wav",
+      "family": null,
+      "display": "Cng H M",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "Cng H O.wav",
+      "family": null,
+      "display": "Cng H O",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Cng L.wav",
+      "family": null,
+      "display": "Cng L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 294912
+      }
+    },
+    {
+      "file": "Cuica H.wav",
+      "family": "cuica",
+      "display": "Cuica H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "Cuica L.wav",
+      "family": "cuica",
+      "display": "Cuica L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "Op Hh.wav",
+      "family": null,
+      "display": "Op Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 142848
+      }
+    },
+    {
+      "file": "Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 290304
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "SnareDrum.wav",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55296
+      }
+    },
+    {
+      "file": "Timbl H.wav",
+      "family": "timbale",
+      "display": "Timbl H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Timbl L.wav",
+      "family": "timbale",
+      "display": "Timbl L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Tmbrn.wav",
+      "family": null,
+      "display": "Tmbrn",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46080
+      }
+    },
+    {
+      "file": "Tom 1.wav",
+      "family": "tom",
+      "display": "Tom 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Tom 2.wav",
+      "family": "tom",
+      "display": "Tom 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Tom 3.wav",
+      "family": "tom",
+      "display": "Tom 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Whistle.wav",
+      "family": "whistle",
+      "display": "Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    }
+  ]
+}

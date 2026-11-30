@@ -1,0 +1,874 @@
+{
+  "machine": "yamaha_rx7",
+  "folder": "Yamaha RX-7",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM. Pendiente contraste con el voice list Yamaha."
+  ],
+  "items": [
+    {
+      "file": "Agogo Hi.wav",
+      "family": "agogo",
+      "display": "Agogo Hi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Agogo Lo.wav",
+      "family": "agogo",
+      "display": "Agogo Lo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Bongo Hi.wav",
+      "family": "bongo",
+      "display": "Bongo Hi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "Bongo Lo.wav",
+      "family": "bongo",
+      "display": "Bongo Lo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    },
+    {
+      "file": "Camera.wav",
+      "family": null,
+      "display": "Camera",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "Cardoor.wav",
+      "family": null,
+      "display": "Cardoor",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Castanet.wav",
+      "family": "clave",
+      "display": "Castanet",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "China.wav",
+      "family": "crash",
+      "display": "China",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 225792
+      }
+    },
+    {
+      "file": "Claps.wav",
+      "family": "clap",
+      "display": "Claps",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "Cong H M.wav",
+      "family": null,
+      "display": "Cong H M",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Cong H O.wav",
+      "family": null,
+      "display": "Cong H O",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73728
+      }
+    },
+    {
+      "file": "Cong Lo.wav",
+      "family": null,
+      "display": "Cong Lo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 225792
+      }
+    },
+    {
+      "file": "Cuica.wav",
+      "family": "cuica",
+      "display": "Cuica",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    },
+    {
+      "file": "Doorslam.wav",
+      "family": null,
+      "display": "Doorslam",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Elec Tm1.wav",
+      "family": null,
+      "display": "Elec Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Elec Tm2.wav",
+      "family": null,
+      "display": "Elec Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Elec Tm3.wav",
+      "family": null,
+      "display": "Elec Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Elec Tm4.wav",
+      "family": null,
+      "display": "Elec Tm4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Fm-Per1.wav",
+      "family": "perc",
+      "display": "Fm Per1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Fm-Per2.wav",
+      "family": "perc",
+      "display": "Fm Per2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Fm-Per3.wav",
+      "family": "perc",
+      "display": "Fm Per3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Fusi BassDrum1.wav",
+      "family": "snare",
+      "display": "Fusi Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46080
+      }
+    },
+    {
+      "file": "Fusi Tm1.wav",
+      "family": null,
+      "display": "Fusi Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Fusi Tm2.wav",
+      "family": null,
+      "display": "Fusi Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 147456
+      }
+    },
+    {
+      "file": "Fusi Tm3.wav",
+      "family": null,
+      "display": "Fusi Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105984
+      }
+    },
+    {
+      "file": "Gls Brk.wav",
+      "family": null,
+      "display": "Gls Brk",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 124416
+      }
+    },
+    {
+      "file": "Heav BassDrum1.wav",
+      "family": "snare",
+      "display": "Heav Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav BassDrum2.wav",
+      "family": "snare",
+      "display": "Heav Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav SnareDrum1.wav",
+      "family": "snare",
+      "display": "Heav Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav SnareDrum2.wav",
+      "family": "snare",
+      "display": "Heav Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav SnareDrum3.wav",
+      "family": "snare",
+      "display": "Heav Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav Tm1.wav",
+      "family": null,
+      "display": "Heav Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Heav Tm2.wav",
+      "family": null,
+      "display": "Heav Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Heav Tm3.wav",
+      "family": null,
+      "display": "Heav Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Heav Tm4.wav",
+      "family": null,
+      "display": "Heav Tm4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Hh Cl.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46080
+      }
+    },
+    {
+      "file": "Hh Op.wav",
+      "family": "hh_open",
+      "display": "Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105984
+      }
+    },
+    {
+      "file": "Hh Pdl.wav",
+      "family": "hh_pedal",
+      "display": "Hh Pdl",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55296
+      }
+    },
+    {
+      "file": "Hh0.25op.wav",
+      "family": null,
+      "display": "Hh0.25Op",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Jazz BassDrum1.wav",
+      "family": "snare",
+      "display": "Jazz Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Norm BassDrum1.wav",
+      "family": "snare",
+      "display": "Norm Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "Norm BassDrum2.wav",
+      "family": "snare",
+      "display": "Norm Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "Norm BassDrum3.wav",
+      "family": "snare",
+      "display": "Norm Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46080
+      }
+    },
+    {
+      "file": "Norm SnareDrum1.wav",
+      "family": "snare",
+      "display": "Norm Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69120
+      }
+    },
+    {
+      "file": "Norm SnareDrum2.wav",
+      "family": "snare",
+      "display": "Norm Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55296
+      }
+    },
+    {
+      "file": "Norm SnareDrum3.wav",
+      "family": "snare",
+      "display": "Norm Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73728
+      }
+    },
+    {
+      "file": "Norm Tm1.wav",
+      "family": null,
+      "display": "Norm Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69120
+      }
+    },
+    {
+      "file": "Norm Tm2.wav",
+      "family": null,
+      "display": "Norm Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    },
+    {
+      "file": "Norm Tm3.wav",
+      "family": null,
+      "display": "Norm Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73728
+      }
+    },
+    {
+      "file": "Norm Tm4.wav",
+      "family": null,
+      "display": "Norm Tm4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Picl SnareDrum1.wav",
+      "family": "snare",
+      "display": "Picl Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "Proc BassDrum1.wav",
+      "family": "snare",
+      "display": "Proc Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Proc BassDrum2.wav",
+      "family": "snare",
+      "display": "Proc Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Proc SnareDrum1.wav",
+      "family": "snare",
+      "display": "Proc Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Proc SnareDrum3.wav",
+      "family": "snare",
+      "display": "Proc Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Proc Tm1.wav",
+      "family": null,
+      "display": "Proc Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Proc Tm2.wav",
+      "family": null,
+      "display": "Proc Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152064
+      }
+    },
+    {
+      "file": "Punch.wav",
+      "family": null,
+      "display": "Punch",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101376
+      }
+    },
+    {
+      "file": "Ridecup.wav",
+      "family": "ride",
+      "display": "Ridecup",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 225792
+      }
+    },
+    {
+      "file": "Rideedge.wav",
+      "family": "ride",
+      "display": "Rideedge",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 225792
+      }
+    },
+    {
+      "file": "Rim 2.wav",
+      "family": "rim",
+      "display": "Rim 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55296
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55296
+      }
+    },
+    {
+      "file": "Tamb.wav",
+      "family": "tambourine",
+      "display": "Tamb",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101376
+      }
+    },
+    {
+      "file": "Timbl Hi.wav",
+      "family": "timbale",
+      "display": "Timbl Hi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Timbl Lo.wav",
+      "family": "timbale",
+      "display": "Timbl Lo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Timpani.wav",
+      "family": null,
+      "display": "Timpani",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129024
+      }
+    },
+    {
+      "file": "Vibraslp.wav",
+      "family": "vibra",
+      "display": "Vibraslp",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Whistle.wav",
+      "family": "whistle",
+      "display": "Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "machine": "denon_crb_90",
+  "folder": "Denon CRB-90",
+  "bank": "Denon_CRB_90_Drums.abdbank",
+  "id": "denon_crb_90_drums",
+  "bankId": "denon_crb_90_drums",
+  "bankName": "Denon CRB 90",
+  "name": "Denon CRB 90",
+  "author": "Denon / ABDSynths",
+  "description": "10 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "PER 2.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Per 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "PER1.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Per1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 3.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "PER 1.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Per 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RIM1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

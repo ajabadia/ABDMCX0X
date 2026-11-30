@@ -1,0 +1,214 @@
+{
+  "machine": "univox_microrhytmer12",
+  "folder": "Univox MicroRhytmer12",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "1.WAV",
+      "family": null,
+      "display": "1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98082
+      }
+    },
+    {
+      "file": "10.WAV",
+      "family": null,
+      "display": "10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 195132
+      }
+    },
+    {
+      "file": "11.WAV",
+      "family": null,
+      "display": "11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 194630
+      }
+    },
+    {
+      "file": "12.WAV",
+      "family": null,
+      "display": "12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 195202
+      }
+    },
+    {
+      "file": "2.WAV",
+      "family": null,
+      "display": "2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 94922
+      }
+    },
+    {
+      "file": "3.WAV",
+      "family": null,
+      "display": "3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96652
+      }
+    },
+    {
+      "file": "4.WAV",
+      "family": null,
+      "display": "4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96792
+      }
+    },
+    {
+      "file": "5.WAV",
+      "family": null,
+      "display": "5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 193040
+      }
+    },
+    {
+      "file": "6.WAV",
+      "family": null,
+      "display": "6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 194660
+      }
+    },
+    {
+      "file": "7.WAV",
+      "family": null,
+      "display": "7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 194576
+      }
+    },
+    {
+      "file": "8.WAV",
+      "family": null,
+      "display": "8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 195210
+      }
+    },
+    {
+      "file": "9.WAV",
+      "family": null,
+      "display": "9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 194590
+      }
+    },
+    {
+      "file": "B1.WAV",
+      "family": null,
+      "display": "B1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19114
+      }
+    },
+    {
+      "file": "BassDrum.WAV",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19114
+      }
+    },
+    {
+      "file": "CH.WAV",
+      "family": null,
+      "display": "Ch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7896
+      }
+    },
+    {
+      "file": "OH.WAV",
+      "family": "hh_open",
+      "display": "Oh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81854
+      }
+    },
+    {
+      "file": "SnareDrum.WAV",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85764
+      }
+    }
+  ]
+}

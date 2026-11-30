@@ -1,0 +1,262 @@
+{
+  "machine": "novation_nova",
+  "folder": "Novation Nova",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 82038
+      }
+    },
+    {
+      "file": "BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 82038
+      }
+    },
+    {
+      "file": "BassDrum3.wav",
+      "family": "snare",
+      "display": "Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 84555
+      }
+    },
+    {
+      "file": "BassDrum4.wav",
+      "family": "snare",
+      "display": "Bassdrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 82446
+      }
+    },
+    {
+      "file": "BassDrum5.wav",
+      "family": "snare",
+      "display": "Bassdrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 82035
+      }
+    },
+    {
+      "file": "Clap1.wav",
+      "family": "clap",
+      "display": "Clap1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 42906
+      }
+    },
+    {
+      "file": "Clap2.wav",
+      "family": "clap",
+      "display": "Clap2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 52950
+      }
+    },
+    {
+      "file": "Clap3.wav",
+      "family": "clap",
+      "display": "Clap3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 53106
+      }
+    },
+    {
+      "file": "Clap4.wav",
+      "family": "clap",
+      "display": "Clap4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 59526
+      }
+    },
+    {
+      "file": "Clap5.wav",
+      "family": "clap",
+      "display": "Clap5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 59883
+      }
+    },
+    {
+      "file": "Clap6.wav",
+      "family": "clap",
+      "display": "Clap6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 58374
+      }
+    },
+    {
+      "file": "HH_1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 56961
+      }
+    },
+    {
+      "file": "HH_2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 91038
+      }
+    },
+    {
+      "file": "HH_3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 85542
+      }
+    },
+    {
+      "file": "Sn1.wav",
+      "family": null,
+      "display": "Sn1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35748
+      }
+    },
+    {
+      "file": "Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 216879
+      }
+    },
+    {
+      "file": "Tom2.wav",
+      "family": "tom",
+      "display": "Tom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 252000
+      }
+    },
+    {
+      "file": "Tom3.wav",
+      "family": "tom",
+      "display": "Tom3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 251997
+      }
+    },
+    {
+      "file": "Tom4.wav",
+      "family": "tom",
+      "display": "Tom4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 251997
+      }
+    },
+    {
+      "file": "Tom5.wav",
+      "family": "tom",
+      "display": "Tom5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 252000
+      }
+    },
+    {
+      "file": "Tom6.wav",
+      "family": "tom",
+      "display": "Tom6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 251919
+      }
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 #include "../DSP/Core/McxEngine.h"
 #include "../Hardware/McxHardwareBridge.h"
 #include "../Sequencer/McxSongAndScenes.h"
+#include "McxDawStateHelpers.h"
 #include "../Sequencer/McxSongJsonCodec.h"
 
 namespace abdmcx
@@ -15,9 +16,17 @@ namespace abdmcx
 /** @brief Serializes APVTS parameters, part/session JSON, song/scenes, and 8-slot rack JSON into one ValueTree. */
 inline juce::ValueTree serializeProcessorStateTree(juce::AudioProcessorValueTreeState& apvts,
                                                    const McxEngine& engine,
-                                                   const McxHardwareBridge& hardwareBridge)
+                                                   const McxHardwareBridge& hardwareBridge, const McxDawStateBankPayload& bankPayload)
 {
     juce::ValueTree root("ABDMCX0XState");
+    root.setProperty("mcxBankStorageMode", bankPayload.mode, nullptr);
+    root.setProperty("mcxBankRefsJson", bankPayload.refsJson, nullptr);
+    root.setProperty("mcxBankBindingsJson", bankPayload.bindingsJson, nullptr);
+    if (bankPayload.portableBase64.isNotEmpty())
+    {
+        root.setProperty("mcxPortableBankBase64", bankPayload.portableBase64, nullptr);
+        root.setProperty("mcxPortableBindingsJson", bankPayload.portableBindingsJson, nullptr);
+    }
     root.addChild(apvts.copyState(), -1, nullptr);
     root.setProperty("mcxPresetJson", juce::String(McxBankManagerBridge::serializeToJson(engine, hardwareBridge, "Session")), nullptr);
     root.setProperty("mcxSongScenesJson", juce::String(serializeSongAndScenesJson(engine.songAndScenes())), nullptr);

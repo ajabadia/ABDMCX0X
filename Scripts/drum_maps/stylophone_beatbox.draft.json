@@ -1,0 +1,622 @@
+{
+  "machine": "stylophone_beatbox",
+  "folder": "Stylophone Beatbox",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Cymbal Hi 1.wav",
+      "family": "crash",
+      "display": "Cymbal Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 124934
+      }
+    },
+    {
+      "file": "Cymbal Hi Speaker 1.wav",
+      "family": "crash",
+      "display": "Cymbal Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35978
+      }
+    },
+    {
+      "file": "Cymbal Lo 1.wav",
+      "family": "crash",
+      "display": "Cymbal Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 150898
+      }
+    },
+    {
+      "file": "Drop Hi 1.wav",
+      "family": null,
+      "display": "Drop Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42274
+      }
+    },
+    {
+      "file": "Drop Hi 2.wav",
+      "family": null,
+      "display": "Drop Hi 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54366
+      }
+    },
+    {
+      "file": "Drop Hi 3.wav",
+      "family": null,
+      "display": "Drop Hi 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78504
+      }
+    },
+    {
+      "file": "Drop Hi Speaker 1.wav",
+      "family": null,
+      "display": "Drop Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38556
+      }
+    },
+    {
+      "file": "Drop Hi Speaker 2.wav",
+      "family": null,
+      "display": "Drop Hi Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74170
+      }
+    },
+    {
+      "file": "Drop Hi Speaker 3.wav",
+      "family": null,
+      "display": "Drop Hi Speaker 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64986
+      }
+    },
+    {
+      "file": "Drop Lo 1.wav",
+      "family": null,
+      "display": "Drop Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65080
+      }
+    },
+    {
+      "file": "Drop Lo 2.wav",
+      "family": null,
+      "display": "Drop Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 147104
+      }
+    },
+    {
+      "file": "Drop Lo 3.wav",
+      "family": null,
+      "display": "Drop Lo 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 135956
+      }
+    },
+    {
+      "file": "Drop Lo Speaker 1.wav",
+      "family": null,
+      "display": "Drop Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67078
+      }
+    },
+    {
+      "file": "Drop Lo Speaker 2.wav",
+      "family": null,
+      "display": "Drop Lo Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91212
+      }
+    },
+    {
+      "file": "Drop Lo Speaker 3.wav",
+      "family": null,
+      "display": "Drop Lo Speaker 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106458
+      }
+    },
+    {
+      "file": "Hat Hi 1.wav",
+      "family": null,
+      "display": "Hat Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23158
+      }
+    },
+    {
+      "file": "Hat Hi Speaker 1.wav",
+      "family": null,
+      "display": "Hat Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39438
+      }
+    },
+    {
+      "file": "Hat Lo 2.wav",
+      "family": null,
+      "display": "Hat Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70474
+      }
+    },
+    {
+      "file": "Hat Lo Speaker 1.wav",
+      "family": null,
+      "display": "Hat Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36960
+      }
+    },
+    {
+      "file": "Kick Hi 1.wav",
+      "family": "kick",
+      "display": "Kick Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98390
+      }
+    },
+    {
+      "file": "Kick Hi 2.wav",
+      "family": "kick",
+      "display": "Kick Hi 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58230
+      }
+    },
+    {
+      "file": "Kick Hi 3.wav",
+      "family": "kick",
+      "display": "Kick Hi 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 138342
+      }
+    },
+    {
+      "file": "Kick Hi Speaker 1.wav",
+      "family": "kick",
+      "display": "Kick Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106248
+      }
+    },
+    {
+      "file": "Kick Hi Speaker 2.wav",
+      "family": "kick",
+      "display": "Kick Hi Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33766
+      }
+    },
+    {
+      "file": "Kick Lo 1.wav",
+      "family": "kick",
+      "display": "Kick Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75366
+      }
+    },
+    {
+      "file": "Kick Lo 2.wav",
+      "family": "kick",
+      "display": "Kick Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 86992
+      }
+    },
+    {
+      "file": "Kick Lo Speaker 1.wav",
+      "family": "kick",
+      "display": "Kick Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28240
+      }
+    },
+    {
+      "file": "Kick Lo Speaker 2.wav",
+      "family": "kick",
+      "display": "Kick Lo Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25038
+      }
+    },
+    {
+      "file": "Perc Hi 1.wav",
+      "family": "perc",
+      "display": "Perc Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41260
+      }
+    },
+    {
+      "file": "Perc Hi 2.wav",
+      "family": "perc",
+      "display": "Perc Hi 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 133694
+      }
+    },
+    {
+      "file": "Perc Hi Speaker 1.wav",
+      "family": "perc",
+      "display": "Perc Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34430
+      }
+    },
+    {
+      "file": "Perc Hi Speaker 2.wav",
+      "family": "perc",
+      "display": "Perc Hi Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58370
+      }
+    },
+    {
+      "file": "Perc Lo 1.wav",
+      "family": "perc",
+      "display": "Perc Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19448
+      }
+    },
+    {
+      "file": "Perc Lo 2.wav",
+      "family": "perc",
+      "display": "Perc Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39260
+      }
+    },
+    {
+      "file": "Perc Lo Speaker 1.wav",
+      "family": "perc",
+      "display": "Perc Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98772
+      }
+    },
+    {
+      "file": "Perc Lo Speaker 2.wav",
+      "family": "perc",
+      "display": "Perc Lo Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105340
+      }
+    },
+    {
+      "file": "Snare Hi 1.wav",
+      "family": "snare",
+      "display": "Snare Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 139482
+      }
+    },
+    {
+      "file": "Snare Hi 2.wav",
+      "family": "snare",
+      "display": "Snare Hi 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18630
+      }
+    },
+    {
+      "file": "Snare Hi Speaker 1.wav",
+      "family": "snare",
+      "display": "Snare Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66962
+      }
+    },
+    {
+      "file": "Snare Hi Speaker 2.wav",
+      "family": "snare",
+      "display": "Snare Hi Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25306
+      }
+    },
+    {
+      "file": "Snare Lo 1.wav",
+      "family": "snare",
+      "display": "Snare Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 166060
+      }
+    },
+    {
+      "file": "Snare Lo 2.wav",
+      "family": "snare",
+      "display": "Snare Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75302
+      }
+    },
+    {
+      "file": "Snare Lo Speaker 1.wav",
+      "family": "snare",
+      "display": "Snare Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 108032
+      }
+    },
+    {
+      "file": "Snare Lo Speaker 3.wav",
+      "family": "snare",
+      "display": "Snare Lo Speaker 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96234
+      }
+    },
+    {
+      "file": "Tom Hi 1.wav",
+      "family": "tom",
+      "display": "Tom Hi 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 167880
+      }
+    },
+    {
+      "file": "Tom Hi Speaker 1.wav",
+      "family": "tom",
+      "display": "Tom Hi Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126656
+      }
+    },
+    {
+      "file": "Tom Hi Speaker 2.wav",
+      "family": "tom",
+      "display": "Tom Hi Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105118
+      }
+    },
+    {
+      "file": "Tom Lo 1.wav",
+      "family": "tom",
+      "display": "Tom Lo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87404
+      }
+    },
+    {
+      "file": "Tom Lo 2.wav",
+      "family": "tom",
+      "display": "Tom Lo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 92626
+      }
+    },
+    {
+      "file": "Tom Lo Speaker 1.wav",
+      "family": "tom",
+      "display": "Tom Lo Speaker 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 116212
+      }
+    },
+    {
+      "file": "Tom Lo Speaker 2.wav",
+      "family": "tom",
+      "display": "Tom Lo Speaker 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61272
+      }
+    }
+  ]
+}

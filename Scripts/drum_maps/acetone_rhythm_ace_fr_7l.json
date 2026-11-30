@@ -1,0 +1,129 @@
+{
+  "machine": "acetone_rhythm_ace_fr_7l",
+  "folder": "Acetone Rhythm-Ace-FR-7L",
+  "bank": "Acetone_Rhythm_Ace_FR_7L_Drums.abdbank",
+  "id": "acetone_rhythm_ace_fr_7l_drums",
+  "bankId": "acetone_rhythm_ace_fr_7l_drums",
+  "bankName": "Acetone Rhythm Ace FR 7L",
+  "name": "Acetone Rhythm Ace FR 7L",
+  "author": "Acetone / ABDSynths",
+  "description": "14 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BassDrum1.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHCL.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hhcl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHOP.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hhop",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

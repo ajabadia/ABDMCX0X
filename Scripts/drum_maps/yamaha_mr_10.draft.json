@@ -1,0 +1,310 @@
+{
+  "machine": "yamaha_mr_10",
+  "folder": "Yamaha MR-10",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "16 Beat.wav",
+      "family": null,
+      "display": "16 Beat",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 409460
+      }
+    },
+    {
+      "file": "Bass Drum.wav",
+      "family": "kick",
+      "display": "Bass Drum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26484
+      }
+    },
+    {
+      "file": "Bossanova.wav",
+      "family": null,
+      "display": "Bossanova",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 817872
+      }
+    },
+    {
+      "file": "Cymbal(High).wav",
+      "family": "crash",
+      "display": "Cymbal(High)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98220
+      }
+    },
+    {
+      "file": "Cymbal(Low).wav",
+      "family": "crash",
+      "display": "Cymbal(Low)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 100700
+      }
+    },
+    {
+      "file": "Cymbal(Medium).wav",
+      "family": "crash",
+      "display": "Cymbal(Medium)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 120820
+      }
+    },
+    {
+      "file": "Disco.wav",
+      "family": null,
+      "display": "Disco",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 204284
+      }
+    },
+    {
+      "file": "High Tom(High).wav",
+      "family": "tom",
+      "display": "High Tom(High)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32456
+      }
+    },
+    {
+      "file": "High Tom(Low).wav",
+      "family": "tom",
+      "display": "High Tom(Low)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40372
+      }
+    },
+    {
+      "file": "High Tom(Medium).wav",
+      "family": "tom",
+      "display": "High Tom(Medium)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43124
+      }
+    },
+    {
+      "file": "Jazz Rock.wav",
+      "family": null,
+      "display": "Jazz Rock",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 409488
+      }
+    },
+    {
+      "file": "Low Tom(High).wav",
+      "family": "tom",
+      "display": "Low Tom(High)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46336
+      }
+    },
+    {
+      "file": "Low Tom(Low).wav",
+      "family": "tom",
+      "display": "Low Tom(Low)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44372
+      }
+    },
+    {
+      "file": "Low Tom(Medium).wav",
+      "family": "tom",
+      "display": "Low Tom(Medium)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41080
+      }
+    },
+    {
+      "file": "Mambo.wav",
+      "family": null,
+      "display": "Mambo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 409380
+      }
+    },
+    {
+      "file": "March.wav",
+      "family": null,
+      "display": "March",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 817672
+      }
+    },
+    {
+      "file": "Rhumba.wav",
+      "family": null,
+      "display": "Rhumba",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 408660
+      }
+    },
+    {
+      "file": "Samba.wav",
+      "family": null,
+      "display": "Samba",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 409268
+      }
+    },
+    {
+      "file": "Slow Rock.wav",
+      "family": null,
+      "display": "Slow Rock",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 204980
+      }
+    },
+    {
+      "file": "Snare(High).wav",
+      "family": "snare",
+      "display": "Snare(High)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23352
+      }
+    },
+    {
+      "file": "Snare(Low).wav",
+      "family": "snare",
+      "display": "Snare(Low)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29228
+      }
+    },
+    {
+      "file": "Snare(Medium).wav",
+      "family": "snare",
+      "display": "Snare(Medium)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35216
+      }
+    },
+    {
+      "file": "Swing.wav",
+      "family": null,
+      "display": "Swing",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 612884
+      }
+    },
+    {
+      "file": "Tango.wav",
+      "family": null,
+      "display": "Tango",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 408548
+      }
+    },
+    {
+      "file": "Waltz.wav",
+      "family": null,
+      "display": "Waltz",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 613400
+      }
+    }
+  ]
+}

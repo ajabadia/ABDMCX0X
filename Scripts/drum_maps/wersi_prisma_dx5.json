@@ -1,0 +1,193 @@
+{
+  "machine": "wersi_prisma_dx5",
+  "folder": "Wersi Prisma-DX5",
+  "bank": "Wersi_Prisma_DX5_Drums.abdbank",
+  "id": "wersi_prisma_dx5_drums",
+  "bankId": "wersi_prisma_dx5_drums",
+  "bankName": "Wersi Prisma DX5",
+  "name": "Wersi Prisma DX5",
+  "author": "Wersi / ABDSynths",
+  "description": "22 sonidos de percussion a 22,05 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick 3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal gekürzt.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cymbal Gekürzt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourin.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourin",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal original.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash Cymbal Original",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga 1.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga 2.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synthe.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Synthe",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

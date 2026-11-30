@@ -1,0 +1,82 @@
+{
+  "machine": "yamaha_ps_3",
+  "folder": "Yamaha PS-3",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15722
+      }
+    },
+    {
+      "file": "HH1.wav",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28466
+      }
+    },
+    {
+      "file": "HH2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29420
+      }
+    },
+    {
+      "file": "Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17680
+      }
+    },
+    {
+      "file": "Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18452
+      }
+    },
+    {
+      "file": "SnareDrum.wav",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23188
+      }
+    }
+  ]
+}

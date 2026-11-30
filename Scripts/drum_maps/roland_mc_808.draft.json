@@ -1,0 +1,382 @@
+{
+  "machine": "roland_mc_808",
+  "folder": "Roland MC-808",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Sample01.WAV",
+      "family": null,
+      "display": "Sample01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 263656
+      }
+    },
+    {
+      "file": "Sample02.WAV",
+      "family": null,
+      "display": "Sample02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 214016
+      }
+    },
+    {
+      "file": "Sample03.WAV",
+      "family": null,
+      "display": "Sample03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 468288
+      }
+    },
+    {
+      "file": "Sample04.WAV",
+      "family": null,
+      "display": "Sample04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152792
+      }
+    },
+    {
+      "file": "Sample05.WAV",
+      "family": null,
+      "display": "Sample05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 159496
+      }
+    },
+    {
+      "file": "Sample06.WAV",
+      "family": null,
+      "display": "Sample06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 170048
+      }
+    },
+    {
+      "file": "Sample07.WAV",
+      "family": null,
+      "display": "Sample07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126240
+      }
+    },
+    {
+      "file": "Sample08.WAV",
+      "family": null,
+      "display": "Sample08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 133096
+      }
+    },
+    {
+      "file": "Sample09.WAV",
+      "family": null,
+      "display": "Sample09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 128696
+      }
+    },
+    {
+      "file": "Sample10.WAV",
+      "family": null,
+      "display": "Sample10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 196448
+      }
+    },
+    {
+      "file": "Sample11.WAV",
+      "family": null,
+      "display": "Sample11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 177104
+      }
+    },
+    {
+      "file": "Sample12.WAV",
+      "family": null,
+      "display": "Sample12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 206112
+      }
+    },
+    {
+      "file": "Sample13.WAV",
+      "family": null,
+      "display": "Sample13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 205240
+      }
+    },
+    {
+      "file": "Sample14.WAV",
+      "family": null,
+      "display": "Sample14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 248696
+      }
+    },
+    {
+      "file": "Sample15.WAV",
+      "family": null,
+      "display": "Sample15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 199072
+      }
+    },
+    {
+      "file": "Sample16.WAV",
+      "family": null,
+      "display": "Sample16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 185176
+      }
+    },
+    {
+      "file": "Sample17.WAV",
+      "family": null,
+      "display": "Sample17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 237800
+      }
+    },
+    {
+      "file": "Sample18.WAV",
+      "family": null,
+      "display": "Sample18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 149824
+      }
+    },
+    {
+      "file": "Sample19.WAV",
+      "family": null,
+      "display": "Sample19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 477968
+      }
+    },
+    {
+      "file": "Sample20.WAV",
+      "family": null,
+      "display": "Sample20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 156848
+      }
+    },
+    {
+      "file": "Sample21.WAV",
+      "family": null,
+      "display": "Sample21",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 201208
+      }
+    },
+    {
+      "file": "Sample22.WAV",
+      "family": null,
+      "display": "Sample22",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 316088
+      }
+    },
+    {
+      "file": "Sample23.WAV",
+      "family": null,
+      "display": "Sample23",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 270352
+      }
+    },
+    {
+      "file": "Sample31.WAV",
+      "family": null,
+      "display": "Sample31",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129600
+      }
+    },
+    {
+      "file": "Sample32.WAV",
+      "family": null,
+      "display": "Sample32",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 150704
+      }
+    },
+    {
+      "file": "Sample33.WAV",
+      "family": null,
+      "display": "Sample33",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 114640
+      }
+    },
+    {
+      "file": "Sample34.WAV",
+      "family": null,
+      "display": "Sample34",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 145608
+      }
+    },
+    {
+      "file": "Sample35.WAV",
+      "family": null,
+      "display": "Sample35",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85904
+      }
+    },
+    {
+      "file": "Sample36.WAV",
+      "family": null,
+      "display": "Sample36",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88788
+      }
+    },
+    {
+      "file": "Sample58.WAV",
+      "family": null,
+      "display": "Sample58",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 175352
+      }
+    },
+    {
+      "file": "Sample59.WAV",
+      "family": null,
+      "display": "Sample59",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174480
+      }
+    }
+  ]
+}

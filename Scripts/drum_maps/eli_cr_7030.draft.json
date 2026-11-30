@@ -1,0 +1,358 @@
+{
+  "machine": "eli_cr_7030",
+  "folder": "ELI CR-7030",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bajon.wav",
+      "family": null,
+      "display": "Bajon",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164478
+      }
+    },
+    {
+      "file": "Bd1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31192
+      }
+    },
+    {
+      "file": "Bd2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9584
+      }
+    },
+    {
+      "file": "BdSN_1.wav",
+      "family": "kick",
+      "display": "Bdsn 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10232
+      }
+    },
+    {
+      "file": "BdSN_2.wav",
+      "family": "kick",
+      "display": "Bdsn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14820
+      }
+    },
+    {
+      "file": "Chacha.wav",
+      "family": null,
+      "display": "Chacha",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164082
+      }
+    },
+    {
+      "file": "F1.wav",
+      "family": null,
+      "display": "F1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38696
+      }
+    },
+    {
+      "file": "G1.wav",
+      "family": null,
+      "display": "G1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82218
+      }
+    },
+    {
+      "file": "G2.wav",
+      "family": null,
+      "display": "G2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81512
+      }
+    },
+    {
+      "file": "HH_1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10052
+      }
+    },
+    {
+      "file": "HH_2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19524
+      }
+    },
+    {
+      "file": "HH_3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16332
+      }
+    },
+    {
+      "file": "HH_4.wav",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9846
+      }
+    },
+    {
+      "file": "Old Rumba.wav",
+      "family": null,
+      "display": "Old Rumba",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 166320
+      }
+    },
+    {
+      "file": "Rm1.wav",
+      "family": null,
+      "display": "Rm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10232
+      }
+    },
+    {
+      "file": "Rm2.wav",
+      "family": null,
+      "display": "Rm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9880
+      }
+    },
+    {
+      "file": "Samba.wav",
+      "family": null,
+      "display": "Samba",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164574
+      }
+    },
+    {
+      "file": "SN_1.wav",
+      "family": null,
+      "display": "Sn 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38470
+      }
+    },
+    {
+      "file": "SN_2.wav",
+      "family": null,
+      "display": "Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18816
+      }
+    },
+    {
+      "file": "SN_3.wav",
+      "family": null,
+      "display": "Sn 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20396
+      }
+    },
+    {
+      "file": "SN_4.wav",
+      "family": null,
+      "display": "Sn 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16938
+      }
+    },
+    {
+      "file": "Soul1.wav",
+      "family": null,
+      "display": "Soul1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 163898
+      }
+    },
+    {
+      "file": "Souli.wav",
+      "family": null,
+      "display": "Souli",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 144986
+      }
+    },
+    {
+      "file": "Soulii.wav",
+      "family": null,
+      "display": "Soulii",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 144986
+      }
+    },
+    {
+      "file": "Souliii.wav",
+      "family": null,
+      "display": "Souliii",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164890
+      }
+    },
+    {
+      "file": "Souliv.wav",
+      "family": null,
+      "display": "Souliv",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 144280
+      }
+    },
+    {
+      "file": "Swingii.wav",
+      "family": null,
+      "display": "Swingii",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164594
+      }
+    },
+    {
+      "file": "Trot.wav",
+      "family": null,
+      "display": "Trot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 160832
+      }
+    },
+    {
+      "file": "Western.wav",
+      "family": null,
+      "display": "Western",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 164172
+      }
+    }
+  ]
+}

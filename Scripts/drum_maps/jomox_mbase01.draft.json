@@ -1,0 +1,142 @@
+{
+  "machine": "jomox_mbase01",
+  "folder": "Jomox Mbase01",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "01.wav",
+      "family": null,
+      "display": "01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 417000
+      }
+    },
+    {
+      "file": "02.wav",
+      "family": null,
+      "display": "02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 412020
+      }
+    },
+    {
+      "file": "03.wav",
+      "family": null,
+      "display": "03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 128424
+      }
+    },
+    {
+      "file": "04.wav",
+      "family": null,
+      "display": "04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 39288
+      }
+    },
+    {
+      "file": "05.wav",
+      "family": null,
+      "display": "05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 56932
+      }
+    },
+    {
+      "file": "06.wav",
+      "family": null,
+      "display": "06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 123308
+      }
+    },
+    {
+      "file": "07.wav",
+      "family": null,
+      "display": "07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 206724
+      }
+    },
+    {
+      "file": "08.wav",
+      "family": null,
+      "display": "08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 176500
+      }
+    },
+    {
+      "file": "09.wav",
+      "family": null,
+      "display": "09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 370296
+      }
+    },
+    {
+      "file": "10.wav",
+      "family": null,
+      "display": "10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 411564
+      }
+    },
+    {
+      "file": "11.wav",
+      "family": null,
+      "display": "11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 370660
+      }
+    }
+  ]
+}

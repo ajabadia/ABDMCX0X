@@ -177,6 +177,17 @@ bool McxPatternSequencer::recordLiveMotion(int partIdx, std::uint32_t paramHash,
     return true;
 }
 
+bool McxPatternSequencer::copyPartPattern(int partIdx, PartPattern& outPattern) const noexcept
+{
+    if (!storage_ || partIdx < 0 || partIdx >= kNumParts) return false;
+    const auto u = static_cast<std::size_t>(partIdx);
+    const std::uint8_t cur = storage_->activeSlot[u].load(std::memory_order_acquire) & 1u;
+    const bool hasPending = storage_->dirty[u].load(std::memory_order_acquire);
+    const auto slot = static_cast<std::size_t>(hasPending ? (1u - cur) : cur);
+    outPattern = storage_->buffers[u][slot];
+    return true;
+}
+
 int McxPatternSequencer::serializePartPatternJson(int partIdx, char* outBuf, int maxBytes) const noexcept
 {
     if (!storage_ || !outBuf || maxBytes < 64 || partIdx < 0 || partIdx >= kNumParts) return 0;

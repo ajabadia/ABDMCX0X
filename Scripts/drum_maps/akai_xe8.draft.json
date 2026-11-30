@@ -1,0 +1,394 @@
+{
+  "machine": "akai_xe8",
+  "folder": "Akai XE8",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Block 1 Ext_14.wav",
+      "family": null,
+      "display": "Block 1 Ext 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14946
+      }
+    },
+    {
+      "file": "Block 2 Ext_15.wav",
+      "family": null,
+      "display": "Block 2 Ext 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15404
+      }
+    },
+    {
+      "file": "Clap Int_15.wav",
+      "family": "clap",
+      "display": "Clap Int 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49438
+      }
+    },
+    {
+      "file": "Cowbell 1 Ext_12.wav",
+      "family": "cowbell",
+      "display": "Cowbell 1 Ext 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17948
+      }
+    },
+    {
+      "file": "Cowbell 2 Ext_13.wav",
+      "family": "cowbell",
+      "display": "Cowbell 2 Ext 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19996
+      }
+    },
+    {
+      "file": "Crack Int_16.wav",
+      "family": null,
+      "display": "Crack Int 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16238
+      }
+    },
+    {
+      "file": "Crash Ext_11.wav",
+      "family": "crash",
+      "display": "Crash Ext 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 197558
+      }
+    },
+    {
+      "file": "Crash Int_13.wav",
+      "family": "crash",
+      "display": "Crash Int 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 243568
+      }
+    },
+    {
+      "file": "Electrotom Int_4.wav",
+      "family": "tom",
+      "display": "Electrotom Int 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37180
+      }
+    },
+    {
+      "file": "Hat Closed Ext_4.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed Ext 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11986
+      }
+    },
+    {
+      "file": "Hat Closed Int_5.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed Int 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22584
+      }
+    },
+    {
+      "file": "Hat Medium Int_6.wav",
+      "family": null,
+      "display": "Hat Medium Int 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46600
+      }
+    },
+    {
+      "file": "Hat Open Ext_5.wav",
+      "family": "hh_open",
+      "display": "Hat Open Ext 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93072
+      }
+    },
+    {
+      "file": "Hat Open Int_7.wav",
+      "family": "hh_open",
+      "display": "Hat Open Int 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 192318
+      }
+    },
+    {
+      "file": "Kick 1 Int_1.wav",
+      "family": "kick",
+      "display": "Kick 1 Int 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30874
+      }
+    },
+    {
+      "file": "Kick 2 Int_2.wav",
+      "family": "kick",
+      "display": "Kick 2 Int 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18808
+      }
+    },
+    {
+      "file": "Kick 3 Int_3.wav",
+      "family": "kick",
+      "display": "Kick 3 Int 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36436
+      }
+    },
+    {
+      "file": "Kick Ext_1.wav",
+      "family": "kick",
+      "display": "Kick Ext 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16130
+      }
+    },
+    {
+      "file": "Orch Ext_16.wav",
+      "family": null,
+      "display": "Orch Ext 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 154858
+      }
+    },
+    {
+      "file": "Ride Ext_10.wav",
+      "family": "ride",
+      "display": "Ride Ext 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 289074
+      }
+    },
+    {
+      "file": "Ride Int_14.wav",
+      "family": "ride",
+      "display": "Ride Int 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 244460
+      }
+    },
+    {
+      "file": "Sidestick Ext_3.wav",
+      "family": "rim",
+      "display": "Sidestick Ext 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5076
+      }
+    },
+    {
+      "file": "Snare 1 Int_8.wav",
+      "family": "snare",
+      "display": "Snare 1 Int 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26954
+      }
+    },
+    {
+      "file": "Snare 2 Int_9.wav",
+      "family": "snare",
+      "display": "Snare 2 Int 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46816
+      }
+    },
+    {
+      "file": "Snare 3 Int_10.wav",
+      "family": "snare",
+      "display": "Snare 3 Int 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46348
+      }
+    },
+    {
+      "file": "Snare Ext_2.wav",
+      "family": "snare",
+      "display": "Snare Ext 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17720
+      }
+    },
+    {
+      "file": "Tom 1 Ext_6.wav",
+      "family": "tom",
+      "display": "Tom 1 Ext 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56186
+      }
+    },
+    {
+      "file": "Tom 2 Ext_7.wav",
+      "family": "tom",
+      "display": "Tom 2 Ext 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56732
+      }
+    },
+    {
+      "file": "Tom 3 Ext_8.wav",
+      "family": "tom",
+      "display": "Tom 3 Ext 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47018
+      }
+    },
+    {
+      "file": "Tom 4 Ext_9.wav",
+      "family": "tom",
+      "display": "Tom 4 Ext 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47676
+      }
+    },
+    {
+      "file": "Tom High Int_12.wav",
+      "family": "tom",
+      "display": "Tom High Int 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88978
+      }
+    },
+    {
+      "file": "Tom Low Int_11.wav",
+      "family": "tom",
+      "display": "Tom Low Int 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49542
+      }
+    }
+  ]
+}

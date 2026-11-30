@@ -1,0 +1,250 @@
+{
+  "machine": "casio_mt_800",
+  "folder": "Casio MT-800",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "00.wav",
+      "family": null,
+      "display": "00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13570
+      }
+    },
+    {
+      "file": "01.wav",
+      "family": null,
+      "display": "01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7586
+      }
+    },
+    {
+      "file": "02.wav",
+      "family": null,
+      "display": "02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44578
+      }
+    },
+    {
+      "file": "03.wav",
+      "family": null,
+      "display": "03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12688
+      }
+    },
+    {
+      "file": "04.wav",
+      "family": null,
+      "display": "04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3924
+      }
+    },
+    {
+      "file": "05.wav",
+      "family": null,
+      "display": "05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23600
+      }
+    },
+    {
+      "file": "06.wav",
+      "family": null,
+      "display": "06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9560
+      }
+    },
+    {
+      "file": "07.wav",
+      "family": null,
+      "display": "07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 177188
+      }
+    },
+    {
+      "file": "08.wav",
+      "family": null,
+      "display": "08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 155922
+      }
+    },
+    {
+      "file": "09.wav",
+      "family": null,
+      "display": "09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 177188
+      }
+    },
+    {
+      "file": "10.wav",
+      "family": null,
+      "display": "10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 165374
+      }
+    },
+    {
+      "file": "11.wav",
+      "family": null,
+      "display": "11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 177188
+      }
+    },
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13572
+      }
+    },
+    {
+      "file": "Cym.wav",
+      "family": "crash",
+      "display": "Cym",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 115136
+      }
+    },
+    {
+      "file": "HH_c.wav",
+      "family": "hh_closed",
+      "display": "Hh C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9242
+      }
+    },
+    {
+      "file": "HH_o.wav",
+      "family": "hh_open",
+      "display": "Hh O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44580
+      }
+    },
+    {
+      "file": "Sd.wav",
+      "family": "snare",
+      "display": "Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12692
+      }
+    },
+    {
+      "file": "Tomhi.wav",
+      "family": "tom",
+      "display": "Tomhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3926
+      }
+    },
+    {
+      "file": "Tomlo.wav",
+      "family": "tom",
+      "display": "Tomlo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23604
+      }
+    },
+    {
+      "file": "Tommd.wav",
+      "family": "tom",
+      "display": "Tommd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9562
+      }
+    }
+  ]
+}

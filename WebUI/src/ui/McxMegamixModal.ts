@@ -1,48 +1,55 @@
 /**
  * ABDMCX0X -- McxMegamixModal.ts
  * Modeless bar-quantized Megamix UI wrapping McxMegamixController.
- * Strict line limit: < 140 lines. 0 #hex colors.
+ * Canonical WebFrame createModalDialog implementation (< 90 lines).
  */
 
 import '../styles/mcx-megamix.css';
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxMegamixController } from '../app/McxMegamixController';
 import { pickJsonFile } from '../app/McxPerformancePersistence';
 
 export class McxMegamixModal {
-  private readonly dialog: HTMLDialogElement;
+  private readonly shell: ModalDialogInstance;
   private readonly ctrl: McxMegamixController;
   private readonly isPlayingFn: () => boolean;
-  private readonly onEscKey: (ev: KeyboardEvent) => void;
 
   constructor(ctrl: McxMegamixController, isPlayingFn: () => boolean) {
     this.ctrl = ctrl;
     this.isPlayingFn = isPlayingFn;
-    this.dialog = document.createElement('dialog');
-    this.dialog.className = 'mcx-megamix-dialog';
-    this.dialog.setAttribute('aria-label', 'Megamix Live Switcher');
-    document.body.appendChild(this.dialog);
-    this.onEscKey = (ev) => { if (ev.key === 'Escape' && this.dialog.open) this.close(); };
-    this.dialog.addEventListener('close', () => window.removeEventListener('keydown', this.onEscKey));
+    this.shell = createModalDialog({
+      id: 'mcx-megamix-dialog',
+      badge: 'MEGAMIX',
+      title: 'LANZADOR DE PROYECTOS MEGAMIX',
+      subtitle: 'Bar-Quantized Switcher',
+      className: 'mcx-megamix-dialog',
+      closeLabel: 'Cerrar (Esc)',
+    });
     this.bindEvents();
   }
 
-  public isOpen(): boolean { return this.dialog.open; }
-  public toggle(): void { if (this.dialog.open) this.close(); else this.open(); }
+  public isOpen(): boolean { return this.shell.isOpen(); }
+  public toggle(): void { if (this.isOpen()) this.close(); else this.open(); }
   public open(): void {
-    this.syncTheme(); this.render();
-    if (!this.dialog.open) (typeof this.dialog.show === 'function' ? this.dialog.show() : this.dialog.setAttribute('open', ''));
-    window.addEventListener('keydown', this.onEscKey); bringToFront(this.dialog);
+    this.syncTheme();
+    this.render();
+    this.shell.open();
   }
-  public close(): void {
-    window.removeEventListener('keydown', this.onEscKey);
-    if (this.dialog.open) (typeof this.dialog.close === 'function' ? this.dialog.close() : this.dialog.removeAttribute('open'));
+  public close(): void { this.shell.close(); }
+  public syncTheme(): void {
+    const t = document.documentElement.getAttribute('data-theme');
+    if (t) this.shell.dialog.setAttribute('data-theme', t);
   }
-  public syncTheme(): void { const t = document.documentElement.getAttribute('data-theme'); if (t) this.dialog.setAttribute('data-theme', t); }
-  public refresh(): void { if (this.dialog.open) this.render(); }
+  public refresh(): void { if (this.isOpen()) this.render(); }
 
   private render(): void {
     const q = this.ctrl.quantizeBars, lock = this.ctrl.keepTempo;
+    this.shell.actionsWrap.innerHTML = `
+      <button type="button" class="btn btn-xs btn-outline" data-mx-act="qbars">Q: ${q}B</button>
+      <button type="button" class="btn btn-xs btn-outline${lock ? ' is-active' : ''}" data-mx-act="bpm-lock">BPM: ${lock ? 'LOCK' : 'PROJ'}</button>
+    `;
+    this.shell.actionsWrap.appendChild(this.shell.closeBtn);
+
     const cards = this.ctrl.slots.map((s, i) => {
       const cls = ['mcx-megamix-card', this.ctrl.activeIndex === i ? 'is-active' : '', this.ctrl.queuedIndex === i ? 'is-queued' : '', !s ? 'is-empty' : ''].filter(Boolean).join(' ');
       const stateTag = this.ctrl.queuedIndex === i ? 'QUEUED' : (this.ctrl.activeIndex === i ? 'LIVE' : (s ? `${Math.round(s.bpm)} BPM` : 'EMPTY'));
@@ -59,22 +66,11 @@ export class McxMegamixModal {
         </div>`;
     }).join('');
 
-    this.dialog.innerHTML = `
-      <div class="mcx-megamix-head" data-mx-drag>
-        <span class="mcx-megamix-title">MEGAMIX · BAR-QUANTIZED PROJECT LAUNCHER</span>
-        <div class="mcx-megamix-controls">
-          <button type="button" class="btn btn-xs btn-outline" data-mx-act="qbars">Q: ${q}B</button>
-          <button type="button" class="btn btn-xs btn-outline${lock ? ' is-active' : ''}" data-mx-act="bpm-lock">BPM: ${lock ? 'LOCK' : 'PROJ'}</button>
-          <button type="button" class="btn btn-xs btn-outline" data-mx-act="close">✕ Close</button>
-        </div>
-      </div>
-      <div class="mcx-megamix-grid">${cards}</div>`;
-    const head = this.dialog.querySelector<HTMLElement>('[data-mx-drag]');
-    if (head) attachDialogDrag(this.dialog, head);
+    this.shell.body.innerHTML = `<div class="mcx-megamix-grid">${cards}</div>`;
   }
 
   private bindEvents(): void {
-    this.dialog.addEventListener('click', (e) => {
+    this.shell.dialog.addEventListener('click', (e) => {
       const btn = (e.target as HTMLElement).closest<HTMLElement>('[data-mx-act]');
       if (!btn) return;
       const act = btn.dataset.mxAct, idx = Number(btn.dataset.slot ?? -1);
@@ -88,5 +84,5 @@ export class McxMegamixModal {
     });
   }
 
-  public destroy(): void { window.removeEventListener('keydown', this.onEscKey); this.dialog.remove(); }
+  public destroy(): void { this.shell.destroy(); }
 }

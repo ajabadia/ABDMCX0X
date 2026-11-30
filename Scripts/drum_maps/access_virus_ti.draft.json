@@ -1,0 +1,1234 @@
+{
+  "machine": "access_virus_ti",
+  "folder": "Access Virus - TI",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_01.wav",
+      "family": "snare",
+      "display": "Bassdrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 235316
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_02.wav",
+      "family": "snare",
+      "display": "Bassdrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 171864
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_03.wav",
+      "family": "snare",
+      "display": "Bassdrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98928
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_04.wav",
+      "family": "snare",
+      "display": "Bassdrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 249408
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_05.wav",
+      "family": "snare",
+      "display": "Bassdrum 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 179072
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_06.wav",
+      "family": "snare",
+      "display": "Bassdrum 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 111092
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_07.wav",
+      "family": "snare",
+      "display": "Bassdrum 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72760
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_08.wav",
+      "family": "snare",
+      "display": "Bassdrum 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 155716
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_09.wav",
+      "family": "snare",
+      "display": "Bassdrum 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220492
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_10.wav",
+      "family": "snare",
+      "display": "Bassdrum 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47276
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_11.wav",
+      "family": "snare",
+      "display": "Bassdrum 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53560
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_12.wav",
+      "family": "snare",
+      "display": "Bassdrum 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 107644
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_13.wav",
+      "family": "snare",
+      "display": "Bassdrum 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 187452
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_14.wav",
+      "family": "snare",
+      "display": "Bassdrum 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 195960
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_15.wav",
+      "family": "snare",
+      "display": "Bassdrum 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 110764
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_16.wav",
+      "family": "snare",
+      "display": "Bassdrum 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 442892
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_17.wav",
+      "family": "snare",
+      "display": "Bassdrum 17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1468496
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_18.wav",
+      "family": "snare",
+      "display": "Bassdrum 18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 751256
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_19.wav",
+      "family": "snare",
+      "display": "Bassdrum 19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66784
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_20.wav",
+      "family": "snare",
+      "display": "Bassdrum 20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 722020
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_21.wav",
+      "family": "snare",
+      "display": "Bassdrum 21",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 140284
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_22.wav",
+      "family": "snare",
+      "display": "Bassdrum 22",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1891776
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap01.wav",
+      "family": "clap",
+      "display": "Clap01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75196
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap02.wav",
+      "family": "clap",
+      "display": "Clap02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 110124
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap03.wav",
+      "family": "clap",
+      "display": "Clap03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67916
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap04.wav",
+      "family": "clap",
+      "display": "Clap04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 79900
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap05.wav",
+      "family": "clap",
+      "display": "Clap05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106764
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap06.wav",
+      "family": "clap",
+      "display": "Clap06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101436
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat01.wav",
+      "family": "hh_closed",
+      "display": "Hat01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17640
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat02.wav",
+      "family": "hh_closed",
+      "display": "Hat02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45152
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat03.wav",
+      "family": "hh_closed",
+      "display": "Hat03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 465924
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat04.wav",
+      "family": "hh_closed",
+      "display": "Hat04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41336
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat05.wav",
+      "family": "hh_closed",
+      "display": "Hat05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6116
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat06.wav",
+      "family": "hh_closed",
+      "display": "Hat06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37196
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc01.wav",
+      "family": "perc",
+      "display": "Perc01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 94900
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc02.wav",
+      "family": "perc",
+      "display": "Perc02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 138584
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc03.wav",
+      "family": "perc",
+      "display": "Perc03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129992
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc04.wav",
+      "family": "perc",
+      "display": "Perc04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126000
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc05.wav",
+      "family": "perc",
+      "display": "Perc05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60536
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc06.wav",
+      "family": "perc",
+      "display": "Perc06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 154504
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc07.wav",
+      "family": "perc",
+      "display": "Perc07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47528
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc08.wav",
+      "family": "perc",
+      "display": "Perc08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48056
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc09.wav",
+      "family": "perc",
+      "display": "Perc09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73396
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc10.wav",
+      "family": "perc",
+      "display": "Perc10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 128272
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc11.wav",
+      "family": "perc",
+      "display": "Perc11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 117756
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc12.wav",
+      "family": "perc",
+      "display": "Perc12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42800
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc13.wav",
+      "family": "perc",
+      "display": "Perc13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 272076
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc14.wav",
+      "family": "perc",
+      "display": "Perc14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 228056
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc15.wav",
+      "family": "perc",
+      "display": "Perc15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44096
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc16.wav",
+      "family": "perc",
+      "display": "Perc16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 136276
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc17.wav",
+      "family": "perc",
+      "display": "Perc17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64392
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc18.wav",
+      "family": "perc",
+      "display": "Perc18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161012
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Shaker01.wav",
+      "family": "shaker",
+      "display": "Shaker01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8196
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Shaker02.wav",
+      "family": "shaker",
+      "display": "Shaker02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19788
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare01.wav",
+      "family": "snare",
+      "display": "Snare01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 97916
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare02.wav",
+      "family": "snare",
+      "display": "Snare02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21856
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare03.wav",
+      "family": "snare",
+      "display": "Snare03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101376
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare04.wav",
+      "family": "snare",
+      "display": "Snare04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81940
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare05.wav",
+      "family": "snare",
+      "display": "Snare05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 109988
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare07.wav",
+      "family": "snare",
+      "display": "Snare07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 189984
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare08.wav",
+      "family": "snare",
+      "display": "Snare08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52580
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare09.wav",
+      "family": "snare",
+      "display": "Snare09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69340
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare10.wav",
+      "family": "snare",
+      "display": "Snare10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51252
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare11.wav",
+      "family": "snare",
+      "display": "Snare11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 109044
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare12.wav",
+      "family": "snare",
+      "display": "Snare12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101784
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom01.wav",
+      "family": "tom",
+      "display": "Tom01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 156140
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom02.wav",
+      "family": "tom",
+      "display": "Tom02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 370524
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom03.wav",
+      "family": "tom",
+      "display": "Tom03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 158760
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom04.wav",
+      "family": "tom",
+      "display": "Tom04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168248
+      }
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom05.wav",
+      "family": "tom",
+      "display": "Tom05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 236788
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/808Cow.wav",
+      "family": "cowbell",
+      "display": "808Cow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 148486
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/AutHat.wav",
+      "family": null,
+      "display": "Authat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 33574
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Cadmium 0.wav",
+      "family": null,
+      "display": "Cadmium 0",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 548358
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Cl HH.wav",
+      "family": "hh_closed",
+      "display": "Cl Hh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 144316
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Clap 2.wav",
+      "family": "clap",
+      "display": "Clap 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 295392
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/CongaHi.wav",
+      "family": "conga",
+      "display": "Congahi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 404388
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/CongaLo.wav",
+      "family": "conga",
+      "display": "Congalo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 390528
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom1.wav",
+      "family": "tom",
+      "display": "Etom1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 429864
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom2.wav",
+      "family": "tom",
+      "display": "Etom2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 400512
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom3.wav",
+      "family": "tom",
+      "display": "Etom3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 391302
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom4.wav",
+      "family": "tom",
+      "display": "Etom4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 393600
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Fat-Sn.wav",
+      "family": null,
+      "display": "Fat Sn",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 817710
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/FlatHat.wav",
+      "family": null,
+      "display": "Flathat",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26496
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/FM-sticksHi.wav",
+      "family": null,
+      "display": "Fm Stickshi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1150854
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/FM-sticksLo.wav",
+      "family": null,
+      "display": "Fm Stickslo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1054008
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/GateRim Single.wav",
+      "family": "rim",
+      "display": "Gaterim Single",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 133878
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/HldPdHatHi.wav",
+      "family": null,
+      "display": "Hldpdhathi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 341350
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/HldPdHatLo.wav",
+      "family": null,
+      "display": "Hldpdhatlo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 356286
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/IQsnare.wav",
+      "family": "snare",
+      "display": "Iqsnare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 339384
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/KickO.wav",
+      "family": "kick",
+      "display": "Kicko",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 582318
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Klang.wav",
+      "family": null,
+      "display": "Klang",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 659760
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Klunk.wav",
+      "family": null,
+      "display": "Klunk",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 339462
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/NewSnareHi.wav",
+      "family": "snare",
+      "display": "Newsnarehi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 360690
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/PhatKick.wav",
+      "family": "kick",
+      "display": "Phatkick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 73950
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/RimShot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 260430
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/ShakeC.wav",
+      "family": "shaker",
+      "display": "Shakec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20812
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/ShakeO.wav",
+      "family": "shaker",
+      "display": "Shakeo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 18490
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Sleigher.wav",
+      "family": null,
+      "display": "Sleigher",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 450192
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/The-BD2.wav",
+      "family": "kick",
+      "display": "The Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 168714
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/V-Hats SV.wav",
+      "family": null,
+      "display": "V Hats Sv",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 104688
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/VR-78-2.wav",
+      "family": null,
+      "display": "Vr 78 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 324738
+      }
+    },
+    {
+      "file": "Access Virus TI - TRN/Zap.wav",
+      "family": null,
+      "display": "Zap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 568230
+      }
+    }
+  ]
+}

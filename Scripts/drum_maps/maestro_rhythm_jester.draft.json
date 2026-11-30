@@ -1,0 +1,58 @@
+{
+  "machine": "maestro_rhythm_jester",
+  "folder": "Maestro Rhythm-Jester",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13972
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7298
+      }
+    },
+    {
+      "file": "Perc.wav",
+      "family": "perc",
+      "display": "Perc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11384
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20356
+      }
+    }
+  ]
+}

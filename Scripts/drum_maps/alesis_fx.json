@@ -1,0 +1,241 @@
+{
+  "machine": "alesis_fx",
+  "folder": "Alesis FX",
+  "bank": "Alesis_FX_Drums.abdbank",
+  "id": "alesis_fx_drums",
+  "bankId": "alesis_fx_drums",
+  "bankName": "Alesis FX",
+  "name": "Alesis FX",
+  "author": "Alesis / ABDSynths",
+  "description": "28 sonidos de percussion a 39,063 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "alesis-d4fx-04.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Alesis D4Fx 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-05.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Alesis D4Fx 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-06.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Alesis D4Fx 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-02.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Alesis D4Fx 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-03.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Alesis D4Fx 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-07.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Alesis D4Fx 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-08.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Alesis D4Fx 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-09.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Alesis D4Fx 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-10.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Alesis D4Fx 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-11.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Alesis D4Fx 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-12.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Alesis D4Fx 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-13.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Alesis D4Fx 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-01.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Alesis D4Fx 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-00.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Alesis D4Fx 00",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-14.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Alesis D4Fx 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-15.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Alesis D4Fx 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-16.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Alesis D4Fx 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-17.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Alesis D4Fx 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-18.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Alesis D4Fx 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-19.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Alesis D4Fx 19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-20.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Alesis D4Fx 20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-21.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Alesis D4Fx 21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-22.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Alesis D4Fx 22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-23.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Alesis D4Fx 23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-24.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Alesis D4Fx 24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-25.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Alesis D4Fx 25",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-26.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Alesis D4Fx 26",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "alesis-d4fx-27.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Alesis D4Fx 27",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

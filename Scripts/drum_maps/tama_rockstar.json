@@ -1,0 +1,217 @@
+{
+  "machine": "tama_rockstar",
+  "folder": "Tama RockStar",
+  "bank": "Tama_RockStar_Drums.abdbank",
+  "id": "tama_rockstar_drums",
+  "bankId": "tama_rockstar_drums",
+  "bankName": "Tama RockStar",
+  "name": "Tama RockStar",
+  "author": "Tama / ABDSynths",
+  "description": "25 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SoftSnare2.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Softsnare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SoftSnare3.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Softsnare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quinto1.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Quinto1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quinto2.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Quinto2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RimShot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SoftSnare1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Softsnare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiTom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HardHHcl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hardhhcl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LoTom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lotom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SoftHHcl.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Softhhcl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidTom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Midtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OpHH.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ophh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "China.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splash.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Splash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambo.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo1.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo2.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Tumba.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Low Tumba",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CupBell.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cupbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

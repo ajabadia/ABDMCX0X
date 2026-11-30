@@ -1,0 +1,142 @@
+{
+  "machine": "yamaha_ps_55",
+  "folder": "Yamaha PS-55",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Acoustic Bass Drum.wav",
+      "family": "kick",
+      "display": "Acoustic Bass Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4348
+      }
+    },
+    {
+      "file": "Acoustic Snare.wav",
+      "family": "snare",
+      "display": "Acoustic Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7916
+      }
+    },
+    {
+      "file": "Arpeggio1.wav",
+      "family": null,
+      "display": "Arpeggio1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3356
+      }
+    },
+    {
+      "file": "Bass1.wav",
+      "family": "kick",
+      "display": "Bass1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14912
+      }
+    },
+    {
+      "file": "Bass2.wav",
+      "family": "kick",
+      "display": "Bass2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14904
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4456
+      }
+    },
+    {
+      "file": "Hand Clap.wav",
+      "family": "clap",
+      "display": "Hand Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6456
+      }
+    },
+    {
+      "file": "Low Bongo.wav",
+      "family": "bongo",
+      "display": "Low Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10184
+      }
+    },
+    {
+      "file": "Open High Hat.wav",
+      "family": "hh_open",
+      "display": "Open High Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26476
+      }
+    },
+    {
+      "file": "Pedal High Hat.wav",
+      "family": "hh_pedal",
+      "display": "Pedal High Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3004
+      }
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "family": "crash",
+      "display": "Ride Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62900
+      }
+    }
+  ]
+}

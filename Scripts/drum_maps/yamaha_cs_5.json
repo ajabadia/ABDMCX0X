@@ -1,0 +1,97 @@
+{
+  "machine": "yamaha_cs_5",
+  "folder": "Yamaha CS-5",
+  "bank": "Yamaha_CS_5_Drums.abdbank",
+  "id": "yamaha_cs_5_drums",
+  "bankId": "yamaha_cs_5_drums",
+  "bankName": "Yamaha CS 5",
+  "name": "Yamaha CS 5",
+  "author": "Yamaha / ABDSynths",
+  "description": "10 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Random.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Random",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "S_H_1.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "S H 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "S_H_2.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "S H 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Fx",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "G_Sweep.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "G Sweep",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wah.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Wah",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wet_Bass.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Wet Bass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pwm_Bass.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Pwm Bass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dullthud.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Dullthud",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bounce.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bounce",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "machine": "technics_ax5",
+  "folder": "Technics AX5",
+  "bank": "Technics_AX5_Drums.abdbank",
+  "id": "technics_ax5_drums",
+  "bankId": "technics_ax5_drums",
+  "bankName": "Technics AX5",
+  "name": "Technics AX5",
+  "author": "Technics / ABDSynths",
+  "description": "37 sonidos de percussion a 22,05 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bell 5.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Bell 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 6.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Bell 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E Snare.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "E Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 3.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Bell 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 4.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Bell 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ha.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Ha",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hit.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Klack.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Klack",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Klirr.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Klirr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Opn Hihat 3.wav",
+      "note": 33,
+      "family": "hh_closed",
+      "name": "Opn Hihat 3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Opn Hihat 4.wav",
+      "note": 34,
+      "family": "hh_closed",
+      "name": "Opn Hihat 4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidestick.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Sidestick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Handclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Handclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom High.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clsd Hihat 1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clsd Hihat 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Low.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clsd Hihat 2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Clsd Hihat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Medium.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Medium",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E Tom High.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "E Tom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E Tom Low.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "E Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E Tom Medium.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "E Tom Medium",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Big High.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga Big High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Big Low.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga Big Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Big Medium.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga Big Medium",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Small High.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga Small High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Small Low.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga Small Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Bell 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bell 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pop.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Pop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "machine": "hammond_rhythm2",
+  "folder": "Hammond Rhythm2",
+  "bank": "Hammond_Rhythm2_Drums.abdbank",
+  "id": "hammond_rhythm2_drums",
+  "bankId": "hammond_rhythm2_drums",
+  "bankName": "Hammond Rhythm2",
+  "name": "Hammond Rhythm2",
+  "author": "Hammond / ABDSynths",
+  "description": "33 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Sd 04.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Sd 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 05.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Sd 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 07.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Sd 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 08.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Sd 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 13.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Sd 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd02.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Sd02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SdHH01.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Sdhh01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SdHH02.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Sdhh02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SdHH03.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Sdhh03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SdHH04.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Sdhh04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 01.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 02.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Bassdrum 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 02.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 03.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cym02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cym01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 03.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Bassdrum 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 04.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Bassdrum 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum01.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Bassdrum01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Cym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Cym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym3.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Cym3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym4.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Cym4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym5.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Cym5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 01.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 02.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hh 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 05.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Hh 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 06.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hh 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 07.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Hh 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 08.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Hh 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHo01.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Hho01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHo02.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Hho02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHo03.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Hho03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

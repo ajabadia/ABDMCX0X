@@ -1,0 +1,609 @@
+{
+  "machine": "yamaha_dx7",
+  "folder": "Yamaha DX7",
+  "bank": "Yamaha_DX7_Drums.abdbank",
+  "id": "yamaha_dx7_drums",
+  "bankId": "yamaha_dx7_drums",
+  "bankName": "Yamaha DX7",
+  "name": "Yamaha DX7",
+  "author": "Yamaha / ABDSynths",
+  "description": "74 sonidos de percusión del DX7 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Met8.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Met8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Zip1.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Zip1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Zip2.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Zip2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Zip3.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "Zip3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap2.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap3.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap4.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow2.wav",
+      "note": 27,
+      "family": "cowbell",
+      "name": "Cow2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow3.wav",
+      "note": 28,
+      "family": "cowbell",
+      "name": "Cow3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow4.wav",
+      "note": 29,
+      "family": "cowbell",
+      "name": "Cow4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow5.wav",
+      "note": 30,
+      "family": "cowbell",
+      "name": "Cow5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow6.wav",
+      "note": 31,
+      "family": "cowbell",
+      "name": "Cow6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick3.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick4.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Kick4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick5.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Kick5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beep2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Beep2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beep1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Beep1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick6.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Kick6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick7.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Kick7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick8.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim2.wav",
+      "note": 87,
+      "family": "rim",
+      "name": "Rim2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare4.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Snare4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare5.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Snare5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare6.wav",
+      "note": 91,
+      "family": "snare",
+      "name": "Snare6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare7.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "Snare7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare8.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Snare8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beep3.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Beep3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beep4.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Beep4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym1.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Cym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym2.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Cym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx1.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Efx1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx10.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Efx10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx11.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Efx11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx12.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Efx12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx13.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Efx13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx14.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Efx14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx15.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Efx15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx16.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Efx16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx17.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Efx17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx18.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Efx18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx19.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Efx19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx2.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Efx2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx20.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Efx20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx3.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Efx3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx4.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Efx4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx5.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Efx5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx6.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Efx6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx7.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Efx7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx8.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Efx8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efx9.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Efx9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat3.wav",
+      "note": 118,
+      "family": "hh_closed",
+      "name": "Hat3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat4.wav",
+      "note": 119,
+      "family": "hh_closed",
+      "name": "Hat4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat5.wav",
+      "note": 120,
+      "family": "hh_closed",
+      "name": "Hat5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met1.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Met1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met2.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Met2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met3.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Met3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met4.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Met4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met5.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Met5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met6.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Met6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Met7.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Met7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

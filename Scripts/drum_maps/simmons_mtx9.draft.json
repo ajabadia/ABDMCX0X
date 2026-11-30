@@ -1,0 +1,550 @@
+{
+  "machine": "simmons_mtx9",
+  "folder": "Simmons MTX9",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "MTX9_FactoryA/HT1.wav",
+      "family": null,
+      "display": "Ht1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49878
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/HT2.wav",
+      "family": null,
+      "display": "Ht2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44620
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/HT3.wav",
+      "family": null,
+      "display": "Ht3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35684
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/HT4.wav",
+      "family": null,
+      "display": "Ht4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37736
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/HT5.wav",
+      "family": null,
+      "display": "Ht5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36838
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/LT1.wav",
+      "family": null,
+      "display": "Lt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68842
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/LT2.wav",
+      "family": null,
+      "display": "Lt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45852
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/LT3.wav",
+      "family": null,
+      "display": "Lt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48506
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/LT4.wav",
+      "family": null,
+      "display": "Lt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44198
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/LT5.wav",
+      "family": null,
+      "display": "Lt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39204
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/MT1.wav",
+      "family": null,
+      "display": "Mt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62882
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/MT2.wav",
+      "family": null,
+      "display": "Mt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44970
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/MT3.wav",
+      "family": null,
+      "display": "Mt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42466
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/MT4.wav",
+      "family": null,
+      "display": "Mt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39446
+      }
+    },
+    {
+      "file": "MTX9_FactoryA/MT5.wav",
+      "family": null,
+      "display": "Mt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38446
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CB1.WAV",
+      "family": null,
+      "display": "Cb1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68618
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CB2.WAV",
+      "family": null,
+      "display": "Cb2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48266
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CB3.WAV",
+      "family": null,
+      "display": "Cb3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43804
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CL1.WAV",
+      "family": null,
+      "display": "Cl1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36836
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CL2.WAV",
+      "family": null,
+      "display": "Cl2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53442
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CL3.WAV",
+      "family": null,
+      "display": "Cl3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59958
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CP1.WAV",
+      "family": null,
+      "display": "Cp1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43026
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CP2.WAV",
+      "family": null,
+      "display": "Cp2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37248
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/CP3.WAV",
+      "family": null,
+      "display": "Cp3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36330
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/HH1.WAV",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50814
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/HH2.WAV",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53398
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/HH3.WAV",
+      "family": null,
+      "display": "Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71088
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/TM1.WAV",
+      "family": null,
+      "display": "Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47522
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/TM2.WAV",
+      "family": null,
+      "display": "Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29922
+      }
+    },
+    {
+      "file": "MTX9_FactoryB/TM3.WAV",
+      "family": null,
+      "display": "Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36962
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/CB1.WAV",
+      "family": null,
+      "display": "Cb1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42638
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/CB2.WAV",
+      "family": null,
+      "display": "Cb2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55974
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/CB3.WAV",
+      "family": null,
+      "display": "Cb3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27556
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/HH1.WAV",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56412
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/HH2.WAV",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48966
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/HH3.WAV",
+      "family": null,
+      "display": "Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40212
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/HT1.WAV",
+      "family": null,
+      "display": "Ht1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52130
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/HT2.WAV",
+      "family": null,
+      "display": "Ht2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61948
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/LT1.WAV",
+      "family": null,
+      "display": "Lt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70416
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/LT2.WAV",
+      "family": null,
+      "display": "Lt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59592
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/LT3.WAV",
+      "family": null,
+      "display": "Lt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56606
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/MT1.WAV",
+      "family": null,
+      "display": "Mt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43342
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/TM1.WAV",
+      "family": null,
+      "display": "Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29184
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/TM2.WAV",
+      "family": null,
+      "display": "Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50698
+      }
+    },
+    {
+      "file": "MTX9_FactoryC/TM3.WAV",
+      "family": null,
+      "display": "Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50568
+      }
+    }
+  ]
+}

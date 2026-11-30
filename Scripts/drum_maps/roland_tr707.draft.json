@@ -1,0 +1,190 @@
+{
+  "machine": "roland_tr707",
+  "folder": "Roland TR707",
+  "mode": "hardware_native",
+  "sources": [
+    "Abreviaturas de panel TR-707 mapeadas al esquema Roland/GM."
+  ],
+  "items": [
+    {
+      "file": "Bd0.wav",
+      "family": "kick",
+      "display": "Bd0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8686
+      }
+    },
+    {
+      "file": "Bd1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8846
+      }
+    },
+    {
+      "file": "Cow.wav",
+      "family": "cowbell",
+      "display": "Cow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13184
+      }
+    },
+    {
+      "file": "Crs.wav",
+      "family": "crash",
+      "display": "Crs",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 109720
+      }
+    },
+    {
+      "file": "Hcp.wav",
+      "family": "clap",
+      "display": "Hcp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14122
+      }
+    },
+    {
+      "file": "HH_c.wav",
+      "family": "hh_closed",
+      "display": "Hh C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8852
+      }
+    },
+    {
+      "file": "HH_o.wav",
+      "family": "hh_open",
+      "display": "Hh O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28902
+      }
+    },
+    {
+      "file": "Ht.wav",
+      "family": "tom",
+      "display": "Ht",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57448
+      }
+    },
+    {
+      "file": "Lt.wav",
+      "family": "tom",
+      "display": "Lt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57528
+      }
+    },
+    {
+      "file": "Mt.wav",
+      "family": "tom",
+      "display": "Mt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57742
+      }
+    },
+    {
+      "file": "Rid.wav",
+      "family": "ride",
+      "display": "Rid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96136
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6092
+      }
+    },
+    {
+      "file": "Sd0.wav",
+      "family": "snare",
+      "display": "Sd0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12152
+      }
+    },
+    {
+      "file": "Sd1.wav",
+      "family": "snare",
+      "display": "Sd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12666
+      }
+    },
+    {
+      "file": "Tam.wav",
+      "family": "tambourine",
+      "display": "Tam",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14332
+      }
+    }
+  ]
+}

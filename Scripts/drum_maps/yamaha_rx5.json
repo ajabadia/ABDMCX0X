@@ -1,0 +1,521 @@
+{
+  "machine": "yamaha_rx5",
+  "folder": "Yamaha RX-5",
+  "bank": "Yamaha_RX5_Drums.abdbank",
+  "id": "yamaha_rx5_drums",
+  "bankId": "yamaha_rx5_drums",
+  "bankName": "Yamaha RX-5 Rhythm Computer",
+  "name": "Yamaha RX-5 Rhythm Computer",
+  "author": "Yamaha / ABDSynths",
+  "description": "63 sonidos de la Yamaha RX-5 (incluye cartucho) con mapa GM de percusión.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM. Pendiente contrastar el voice list del manual."
+  ],
+  "assignments": [
+    {
+      "file": "Claps.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell2.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cowbell2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick3.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim 2.wav",
+      "note": 27,
+      "family": "rim",
+      "name": "Rim 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum 1.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snaredrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum 2.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snaredrum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum 3.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snaredrum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 1.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Bassdrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 2.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Bassdrum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 3.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim 1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh Cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hh Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh Op 1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom1.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Etom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "China.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom2.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Etom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamburin.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamburin",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 2.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo H.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo L.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga H1.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga H1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga H2.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga H2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga L.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale H.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale L.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timbale L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo H.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo L.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogo L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cup.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Castinet.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Castinet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuica.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "Cuica",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Edge.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Edge",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom3.wav",
+      "note": 85,
+      "family": "tom",
+      "name": "Etom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom4.wav",
+      "note": 86,
+      "family": "tom",
+      "name": "Etom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fmperc1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Fmperc1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fwperc2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Fwperc2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glass.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Glass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy K1.wav",
+      "note": 90,
+      "family": "kick",
+      "name": "Heavy K1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy K2.wav",
+      "note": 91,
+      "family": "kick",
+      "name": "Heavy K2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy K3.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Heavy K3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy S1.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Heavy S1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy S2.wav",
+      "note": 94,
+      "family": "snare",
+      "name": "Heavy S2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy S3.wav",
+      "note": 95,
+      "family": "snare",
+      "name": "Heavy S3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy T1.wav",
+      "note": 96,
+      "family": "tom",
+      "name": "Heavy T1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy T2.wav",
+      "note": 97,
+      "family": "tom",
+      "name": "Heavy T2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy T3.wav",
+      "note": 98,
+      "family": "tom",
+      "name": "Heavy T3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy T4.wav",
+      "note": 99,
+      "family": "tom",
+      "name": "Heavy T4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mallet Crash.wav",
+      "note": 100,
+      "family": "crash",
+      "name": "Mallet Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Timpani",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

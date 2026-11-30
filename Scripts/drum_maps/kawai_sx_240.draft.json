@@ -1,0 +1,178 @@
+{
+  "machine": "kawai_sx_240",
+  "folder": "Kawai SX-240",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bigrez1.wav",
+      "family": null,
+      "display": "Bigrez1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 292864
+      }
+    },
+    {
+      "file": "Bigrez2.wav",
+      "family": null,
+      "display": "Bigrez2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 285184
+      }
+    },
+    {
+      "file": "Fatbass-C2.wav",
+      "family": "kick",
+      "display": "Fatbass C2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 229376
+      }
+    },
+    {
+      "file": "Fatbass-C3.wav",
+      "family": "kick",
+      "display": "Fatbass C3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 239104
+      }
+    },
+    {
+      "file": "Fatbass-C4.wav",
+      "family": "kick",
+      "display": "Fatbass C4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 198144
+      }
+    },
+    {
+      "file": "Fatbass-G2.wav",
+      "family": "kick",
+      "display": "Fatbass G2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 240640
+      }
+    },
+    {
+      "file": "Floortom.wav",
+      "family": "tom",
+      "display": "Floortom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60928
+      }
+    },
+    {
+      "file": "Hightom.wav",
+      "family": "tom",
+      "display": "Hightom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53376
+      }
+    },
+    {
+      "file": "Lowtom.wav",
+      "family": "tom",
+      "display": "Lowtom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60928
+      }
+    },
+    {
+      "file": "Medtom.wav",
+      "family": "tom",
+      "display": "Medtom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54656
+      }
+    },
+    {
+      "file": "Ringmod.wav",
+      "family": null,
+      "display": "Ringmod",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51456
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43776
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39040
+      }
+    },
+    {
+      "file": "Zap.wav",
+      "family": null,
+      "display": "Zap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3664
+      }
+    }
+  ]
+}

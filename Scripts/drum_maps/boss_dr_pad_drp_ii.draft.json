@@ -1,0 +1,82 @@
+{
+  "machine": "boss_dr_pad_drp_ii",
+  "folder": "Boss DR-Pad DRP-II",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62674
+      }
+    },
+    {
+      "file": "BD2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63456
+      }
+    },
+    {
+      "file": "E-Tom.wav",
+      "family": "tom",
+      "display": "E Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60592
+      }
+    },
+    {
+      "file": "Gong-S.wav",
+      "family": null,
+      "display": "Gong S",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 175320
+      }
+    },
+    {
+      "file": "StarChime.wav",
+      "family": null,
+      "display": "Starchime",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 192018
+      }
+    },
+    {
+      "file": "Steel.wav",
+      "family": null,
+      "display": "Steel",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61678
+      }
+    }
+  ]
+}

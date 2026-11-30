@@ -1,0 +1,505 @@
+{
+  "machine": "roland_d_10_l_a",
+  "folder": "Roland D-10 L.A",
+  "bank": "Roland_D_10_L_A_Drums.abdbank",
+  "id": "roland_d_10_l_a_drums",
+  "bankId": "roland_d_10_l_a_drums",
+  "bankName": "Roland D 10 L.A",
+  "name": "Roland D 10 L.A",
+  "author": "Roland / ABDSynths",
+  "description": "61 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cup.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fansd.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Fansd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GtBassDrum.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Gtbassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clav.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Clav",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crsh1.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Crsh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtsd.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Gtsd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hiago.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Hiago",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hibgo.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Hibgo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hinat.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Hinat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitbl.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Hitbl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitm1.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Hitm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitm2.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Hitm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claps.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ophh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ophh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "China.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ridee.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ridee",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb1.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbl.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rideh.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Rideh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hicga.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Hicga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Locga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Locga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mdcga.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Mdcga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Castg.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Castg",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitm3.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Hitm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hpttm.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Hpttm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hrdsd.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Hrdsd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lbrsh.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Lbrsh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Loago.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Loago",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lobgo.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Lobgo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lonat.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Lonat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotbl.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Lotbl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotm1.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Lotm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotm2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Lotm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotm3.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Lotm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lpttm.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Lpttm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lwhsl.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Lwhsl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Marac.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Marac",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mdnat.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Mdnat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mdtm1.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Mdtm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mdtm2.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Mdtm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mpttm.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Mpttm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mride.wav",
+      "note": 102,
+      "family": "ride",
+      "name": "Mride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "NatBassDrum.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Natbassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pdhh.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Pdhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quijd.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Quijd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sbrsh.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Sbrsh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scrsh.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Scrsh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shakr.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Shakr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shtsd.wav",
+      "note": 109,
+      "family": "snare",
+      "name": "Shtsd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snpsd.wav",
+      "note": 110,
+      "family": "snare",
+      "name": "Snpsd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sride.wav",
+      "note": 111,
+      "family": "ride",
+      "name": "Sride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Swhsl.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Swhsl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synsd.wav",
+      "note": 113,
+      "family": "snare",
+      "name": "Synsd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Trian.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Trian",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wdblk.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Wdblk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "WetBassDrum.wav",
+      "note": 116,
+      "family": "snare",
+      "name": "Wetbassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

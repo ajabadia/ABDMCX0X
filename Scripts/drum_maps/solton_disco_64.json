@@ -1,0 +1,217 @@
+{
+  "machine": "solton_disco_64",
+  "folder": "Solton Disco-64",
+  "bank": "Solton_Disco_64_Drums.abdbank",
+  "id": "solton_disco_64_drums",
+  "bankId": "solton_disco_64_drums",
+  "bankName": "Solton Disco 64",
+  "name": "Solton Disco 64",
+  "author": "Solton / ABDSynths",
+  "description": "25 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BD 3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD 4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Bd 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim2.wav",
+      "note": 26,
+      "family": "rim",
+      "name": "Rim2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim3.wav",
+      "note": 27,
+      "family": "rim",
+      "name": "Rim3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 3.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Sd 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 4.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Sd 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym1.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Cym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym2.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Cym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym3.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Cym3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym4.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Cym4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 1.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clav2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Clav2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clav1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Clav1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 2.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 3.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 4.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Hh 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per 1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Per 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per 2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Per 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per 3.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Per 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per 4.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Per 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

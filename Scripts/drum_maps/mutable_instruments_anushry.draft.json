@@ -1,0 +1,574 @@
+{
+  "machine": "mutable_instruments_anushry",
+  "folder": "Mutable-Instruments Anushry",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD-1.aif",
+      "family": "kick",
+      "display": "Bd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 56661
+      }
+    },
+    {
+      "file": "BD-10.aif",
+      "family": "kick",
+      "display": "Bd 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 185514
+      }
+    },
+    {
+      "file": "BD-11.aif",
+      "family": "kick",
+      "display": "Bd 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 188061
+      }
+    },
+    {
+      "file": "BD-12.aif",
+      "family": "kick",
+      "display": "Bd 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 184623
+      }
+    },
+    {
+      "file": "BD-13.aif",
+      "family": "kick",
+      "display": "Bd 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 269295
+      }
+    },
+    {
+      "file": "BD-14.aif",
+      "family": "kick",
+      "display": "Bd 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 264075
+      }
+    },
+    {
+      "file": "BD-15.aif",
+      "family": "kick",
+      "display": "Bd 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 262674
+      }
+    },
+    {
+      "file": "BD-16.aif",
+      "family": "kick",
+      "display": "Bd 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 264201
+      }
+    },
+    {
+      "file": "BD-17.aif",
+      "family": "kick",
+      "display": "Bd 17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 266112
+      }
+    },
+    {
+      "file": "BD-18.aif",
+      "family": "kick",
+      "display": "Bd 18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 137004
+      }
+    },
+    {
+      "file": "BD-19.aif",
+      "family": "kick",
+      "display": "Bd 19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 137004
+      }
+    },
+    {
+      "file": "BD-2.aif",
+      "family": "kick",
+      "display": "Bd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 112176
+      }
+    },
+    {
+      "file": "BD-20.aif",
+      "family": "kick",
+      "display": "Bd 20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 273243
+      }
+    },
+    {
+      "file": "BD-3.aif",
+      "family": "kick",
+      "display": "Bd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 202575
+      }
+    },
+    {
+      "file": "BD-4.aif",
+      "family": "kick",
+      "display": "Bd 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 136623
+      }
+    },
+    {
+      "file": "BD-5.aif",
+      "family": "kick",
+      "display": "Bd 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 57807
+      }
+    },
+    {
+      "file": "BD-6.aif",
+      "family": "kick",
+      "display": "Bd 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 57807
+      }
+    },
+    {
+      "file": "BD-7.aif",
+      "family": "kick",
+      "display": "Bd 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 83781
+      }
+    },
+    {
+      "file": "BD-8.aif",
+      "family": "kick",
+      "display": "Bd 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 91422
+      }
+    },
+    {
+      "file": "BD-9.aif",
+      "family": "kick",
+      "display": "Bd 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 96642
+      }
+    },
+    {
+      "file": "HH-1.aif",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18717
+      }
+    },
+    {
+      "file": "HH-10.aif",
+      "family": null,
+      "display": "Hh 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 22539
+      }
+    },
+    {
+      "file": "HH-11.aif",
+      "family": null,
+      "display": "Hh 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 7260
+      }
+    },
+    {
+      "file": "HH-2.aif",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26232
+      }
+    },
+    {
+      "file": "HH-3.aif",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41001
+      }
+    },
+    {
+      "file": "HH-4.aif",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29541
+      }
+    },
+    {
+      "file": "HH-5.aif",
+      "family": null,
+      "display": "Hh 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 9678
+      }
+    },
+    {
+      "file": "HH-6.aif",
+      "family": null,
+      "display": "Hh 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20118
+      }
+    },
+    {
+      "file": "HH-7.aif",
+      "family": null,
+      "display": "Hh 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19356
+      }
+    },
+    {
+      "file": "HH-8.aif",
+      "family": null,
+      "display": "Hh 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 34380
+      }
+    },
+    {
+      "file": "HH-9.aif",
+      "family": null,
+      "display": "Hh 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23556
+      }
+    },
+    {
+      "file": "SD-1.aif",
+      "family": "snare",
+      "display": "Sd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15408
+      }
+    },
+    {
+      "file": "SD-10.aif",
+      "family": "snare",
+      "display": "Sd 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 30561
+      }
+    },
+    {
+      "file": "SD-11.aif",
+      "family": "snare",
+      "display": "Sd 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26232
+      }
+    },
+    {
+      "file": "SD-12.aif",
+      "family": "snare",
+      "display": "Sd 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26994
+      }
+    },
+    {
+      "file": "SD-13.aif",
+      "family": "snare",
+      "display": "Sd 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20883
+      }
+    },
+    {
+      "file": "SD-14.aif",
+      "family": "snare",
+      "display": "Sd 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 27504
+      }
+    },
+    {
+      "file": "SD-15.aif",
+      "family": "snare",
+      "display": "Sd 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26358
+      }
+    },
+    {
+      "file": "SD-16.aif",
+      "family": "snare",
+      "display": "Sd 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 27123
+      }
+    },
+    {
+      "file": "SD-2.aif",
+      "family": "snare",
+      "display": "Sd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29541
+      }
+    },
+    {
+      "file": "SD-3.aif",
+      "family": "snare",
+      "display": "Sd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 24066
+      }
+    },
+    {
+      "file": "SD-4.aif",
+      "family": "snare",
+      "display": "Sd 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26868
+      }
+    },
+    {
+      "file": "SD-5.aif",
+      "family": "snare",
+      "display": "Sd 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 21519
+      }
+    },
+    {
+      "file": "SD-6.aif",
+      "family": "snare",
+      "display": "Sd 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 24702
+      }
+    },
+    {
+      "file": "SD-7.aif",
+      "family": "snare",
+      "display": "Sd 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15663
+      }
+    },
+    {
+      "file": "SD-8.aif",
+      "family": "snare",
+      "display": "Sd 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 28521
+      }
+    },
+    {
+      "file": "SD-9.aif",
+      "family": "snare",
+      "display": "Sd 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 28650
+      }
+    }
+  ]
+}

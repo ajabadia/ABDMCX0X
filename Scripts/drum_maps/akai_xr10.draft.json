@@ -1,0 +1,694 @@
+{
+  "machine": "akai_xr10",
+  "folder": "Akai XR-10",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassdrums/Bassdrum-01.wav",
+      "family": "snare",
+      "display": "Bassdrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43156
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-02.wav",
+      "family": "snare",
+      "display": "Bassdrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22808
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-03.wav",
+      "family": "snare",
+      "display": "Bassdrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33920
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-04.wav",
+      "family": "snare",
+      "display": "Bassdrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54104
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-05.wav",
+      "family": "snare",
+      "display": "Bassdrum 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18524
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-06.wav",
+      "family": "snare",
+      "display": "Bassdrum 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33580
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-07.wav",
+      "family": "snare",
+      "display": "Bassdrum 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24000
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-08.wav",
+      "family": "snare",
+      "display": "Bassdrum 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36316
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-09.wav",
+      "family": "snare",
+      "display": "Bassdrum 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66420
+      }
+    },
+    {
+      "file": "Bassdrums/Bassdrum-10.wav",
+      "family": "snare",
+      "display": "Bassdrum 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45552
+      }
+    },
+    {
+      "file": "Cymbals/Crash-01.wav",
+      "family": "crash",
+      "display": "Crash 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 239184
+      }
+    },
+    {
+      "file": "Cymbals/Crash-02.wav",
+      "family": "crash",
+      "display": "Crash 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 255264
+      }
+    },
+    {
+      "file": "Cymbals/Crash-03.wav",
+      "family": "crash",
+      "display": "Crash 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80104
+      }
+    },
+    {
+      "file": "Cymbals/Hat Closed.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15448
+      }
+    },
+    {
+      "file": "Cymbals/Hat Middle.wav",
+      "family": null,
+      "display": "Hat Middle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74632
+      }
+    },
+    {
+      "file": "Cymbals/Hat Open.wav",
+      "family": "hh_open",
+      "display": "Hat Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 125264
+      }
+    },
+    {
+      "file": "Cymbals/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 197448
+      }
+    },
+    {
+      "file": "Misc/Hit.wav",
+      "family": null,
+      "display": "Hit",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 111236
+      }
+    },
+    {
+      "file": "Misc/Slap Bass.wav",
+      "family": "kick",
+      "display": "Slap Bass",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76340
+      }
+    },
+    {
+      "file": "Misc/Square Kick-01.wav",
+      "family": "kick",
+      "display": "Square Kick 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59920
+      }
+    },
+    {
+      "file": "Misc/Square Kick-02.wav",
+      "family": "kick",
+      "display": "Square Kick 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37416
+      }
+    },
+    {
+      "file": "Percussion/Agogo.wav",
+      "family": "agogo",
+      "display": "Agogo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55132
+      }
+    },
+    {
+      "file": "Percussion/Cabasa.wav",
+      "family": "cabasa",
+      "display": "Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18524
+      }
+    },
+    {
+      "file": "Percussion/Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81132
+      }
+    },
+    {
+      "file": "Percussion/Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12708
+      }
+    },
+    {
+      "file": "Percussion/Conga-01.wav",
+      "family": "conga",
+      "display": "Conga 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27420
+      }
+    },
+    {
+      "file": "Percussion/Conga-02.wav",
+      "family": "conga",
+      "display": "Conga 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17840
+      }
+    },
+    {
+      "file": "Percussion/Conga-03.wav",
+      "family": "conga",
+      "display": "Conga 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16816
+      }
+    },
+    {
+      "file": "Percussion/Conga-04.wav",
+      "family": "conga",
+      "display": "Conga 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16472
+      }
+    },
+    {
+      "file": "Percussion/Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29132
+      }
+    },
+    {
+      "file": "Percussion/Fingersanp.wav",
+      "family": null,
+      "display": "Fingersanp",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32892
+      }
+    },
+    {
+      "file": "Percussion/Guiro-01.wav",
+      "family": "guiro",
+      "display": "Guiro 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76684
+      }
+    },
+    {
+      "file": "Percussion/Guirro-02.wav",
+      "family": null,
+      "display": "Guirro 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24340
+      }
+    },
+    {
+      "file": "Percussion/Rim Shot-01.wav",
+      "family": "rim",
+      "display": "Rim Shot 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14420
+      }
+    },
+    {
+      "file": "Percussion/Rim Shot-02.wav",
+      "family": "rim",
+      "display": "Rim Shot 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87972
+      }
+    },
+    {
+      "file": "Percussion/Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45208
+      }
+    },
+    {
+      "file": "Percussion/Timbale H.wav",
+      "family": "timbale",
+      "display": "Timbale H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64024
+      }
+    },
+    {
+      "file": "Percussion/Timbale L.wav",
+      "family": "timbale",
+      "display": "Timbale L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54104
+      }
+    },
+    {
+      "file": "Percussion/Tom H-02.wav",
+      "family": "tom",
+      "display": "Tom H 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52396
+      }
+    },
+    {
+      "file": "Percussion/Tom L-01.wav",
+      "family": "tom",
+      "display": "Tom L 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 149212
+      }
+    },
+    {
+      "file": "Percussion/Tom L-02.wav",
+      "family": "tom",
+      "display": "Tom L 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 90712
+      }
+    },
+    {
+      "file": "Percussion/Tom M-01.wav",
+      "family": "tom",
+      "display": "Tom M 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 95500
+      }
+    },
+    {
+      "file": "Percussion/Tom M-02.wav",
+      "family": "tom",
+      "display": "Tom M 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87632
+      }
+    },
+    {
+      "file": "Percussion/Toma H-01.wav",
+      "family": "tom",
+      "display": "Toma H 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 214896
+      }
+    },
+    {
+      "file": "Percussion/Triangle.wav",
+      "family": "triangle",
+      "display": "Triangle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 102656
+      }
+    },
+    {
+      "file": "Percussion/Vibrator.wav",
+      "family": "vibra",
+      "display": "Vibrator",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 234740
+      }
+    },
+    {
+      "file": "Percussion/Whistle.wav",
+      "family": "whistle",
+      "display": "Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42472
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-01.wav",
+      "family": "snare",
+      "display": "Snaredrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49316
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-02.wav",
+      "family": "snare",
+      "display": "Snaredrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70524
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-03.wav",
+      "family": "snare",
+      "display": "Snaredrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54104
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-04.wav",
+      "family": "snare",
+      "display": "Snaredrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82156
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-05.wav",
+      "family": "snare",
+      "display": "Snaredrum 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 108156
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-06.wav",
+      "family": "snare",
+      "display": "Snaredrum 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80104
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-07.wav",
+      "family": "snare",
+      "display": "Snaredrum 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25708
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-08.wav",
+      "family": "snare",
+      "display": "Snaredrum 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59236
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-09.wav",
+      "family": "snare",
+      "display": "Snaredrum 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 107196
+      }
+    },
+    {
+      "file": "Snaredrums/Snaredrum-10.wav",
+      "family": "snare",
+      "display": "Snaredrum 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54224
+      }
+    }
+  ]
+}

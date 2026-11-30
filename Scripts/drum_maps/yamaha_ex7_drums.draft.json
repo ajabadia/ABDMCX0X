@@ -1,0 +1,982 @@
+{
+  "machine": "yamaha_ex7_drums",
+  "folder": "Yamaha EX7 Drums",
+  "mode": "hardware_native",
+  "sources": [
+    "Códigos Glexd01..Glexd81; asignación secuencial pendiente de contraste con el manual."
+  ],
+  "items": [
+    {
+      "file": "Glexd01.WAV",
+      "family": null,
+      "display": "Glexd01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72261
+      }
+    },
+    {
+      "file": "Glexd02.WAV",
+      "family": null,
+      "display": "Glexd02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 43179
+      }
+    },
+    {
+      "file": "Glexd03.WAV",
+      "family": null,
+      "display": "Glexd03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19956
+      }
+    },
+    {
+      "file": "Glexd04.WAV",
+      "family": null,
+      "display": "Glexd04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35355
+      }
+    },
+    {
+      "file": "Glexd05.WAV",
+      "family": null,
+      "display": "Glexd05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19632
+      }
+    },
+    {
+      "file": "Glexd06.WAV",
+      "family": null,
+      "display": "Glexd06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18054
+      }
+    },
+    {
+      "file": "Glexd07.WAV",
+      "family": null,
+      "display": "Glexd07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15708
+      }
+    },
+    {
+      "file": "Glexd08.WAV",
+      "family": null,
+      "display": "Glexd08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 31692
+      }
+    },
+    {
+      "file": "Glexd09.WAV",
+      "family": null,
+      "display": "Glexd09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14439
+      }
+    },
+    {
+      "file": "Glexd10.WAV",
+      "family": null,
+      "display": "Glexd10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 55422
+      }
+    },
+    {
+      "file": "Glexd11.WAV",
+      "family": null,
+      "display": "Glexd11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 181725
+      }
+    },
+    {
+      "file": "Glexd12.WAV",
+      "family": null,
+      "display": "Glexd12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 152088
+      }
+    },
+    {
+      "file": "Glexd13.WAV",
+      "family": null,
+      "display": "Glexd13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 86163
+      }
+    },
+    {
+      "file": "Glexd14.WAV",
+      "family": null,
+      "display": "Glexd14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 12003
+      }
+    },
+    {
+      "file": "Glexd15.WAV",
+      "family": null,
+      "display": "Glexd15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 9711
+      }
+    },
+    {
+      "file": "Glexd16.WAV",
+      "family": null,
+      "display": "Glexd16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 11841
+      }
+    },
+    {
+      "file": "Glexd17.WAV",
+      "family": null,
+      "display": "Glexd17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19410
+      }
+    },
+    {
+      "file": "Glexd18.WAV",
+      "family": null,
+      "display": "Glexd18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 82248
+      }
+    },
+    {
+      "file": "Glexd19.WAV",
+      "family": null,
+      "display": "Glexd19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 43563
+      }
+    },
+    {
+      "file": "Glexd20.WAV",
+      "family": null,
+      "display": "Glexd20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 47370
+      }
+    },
+    {
+      "file": "Glexd21.WAV",
+      "family": null,
+      "display": "Glexd21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 5478
+      }
+    },
+    {
+      "file": "Glexd22.WAV",
+      "family": null,
+      "display": "Glexd22",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26634
+      }
+    },
+    {
+      "file": "Glexd23.WAV",
+      "family": null,
+      "display": "Glexd23",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 172197
+      }
+    },
+    {
+      "file": "Glexd24.WAV",
+      "family": null,
+      "display": "Glexd24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 77607
+      }
+    },
+    {
+      "file": "Glexd25.WAV",
+      "family": null,
+      "display": "Glexd25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41868
+      }
+    },
+    {
+      "file": "Glexd26.WAV",
+      "family": null,
+      "display": "Glexd26",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 98442
+      }
+    },
+    {
+      "file": "Glexd27.WAV",
+      "family": null,
+      "display": "Glexd27",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 60969
+      }
+    },
+    {
+      "file": "Glexd28.WAV",
+      "family": null,
+      "display": "Glexd28",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 21633
+      }
+    },
+    {
+      "file": "Glexd29.WAV",
+      "family": null,
+      "display": "Glexd29",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17367
+      }
+    },
+    {
+      "file": "Glexd30.WAV",
+      "family": null,
+      "display": "Glexd30",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 11664
+      }
+    },
+    {
+      "file": "Glexd31.WAV",
+      "family": null,
+      "display": "Glexd31",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 28677
+      }
+    },
+    {
+      "file": "Glexd32.WAV",
+      "family": null,
+      "display": "Glexd32",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 59721
+      }
+    },
+    {
+      "file": "Glexd33.WAV",
+      "family": null,
+      "display": "Glexd33",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 60855
+      }
+    },
+    {
+      "file": "Glexd34.WAV",
+      "family": null,
+      "display": "Glexd34",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29430
+      }
+    },
+    {
+      "file": "Glexd35.WAV",
+      "family": null,
+      "display": "Glexd35",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 32814
+      }
+    },
+    {
+      "file": "Glexd36.WAV",
+      "family": null,
+      "display": "Glexd36",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15006
+      }
+    },
+    {
+      "file": "Glexd37.WAV",
+      "family": null,
+      "display": "Glexd37",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 21771
+      }
+    },
+    {
+      "file": "Glexd38.WAV",
+      "family": null,
+      "display": "Glexd38",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 12474
+      }
+    },
+    {
+      "file": "Glexd39.WAV",
+      "family": null,
+      "display": "Glexd39",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 7218
+      }
+    },
+    {
+      "file": "Glexd40.WAV",
+      "family": null,
+      "display": "Glexd40",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 5979
+      }
+    },
+    {
+      "file": "Glexd41.WAV",
+      "family": null,
+      "display": "Glexd41",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 6255
+      }
+    },
+    {
+      "file": "Glexd42.WAV",
+      "family": null,
+      "display": "Glexd42",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29832
+      }
+    },
+    {
+      "file": "Glexd43.WAV",
+      "family": null,
+      "display": "Glexd43",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 32922
+      }
+    },
+    {
+      "file": "Glexd44.WAV",
+      "family": null,
+      "display": "Glexd44",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26670
+      }
+    },
+    {
+      "file": "Glexd45.WAV",
+      "family": null,
+      "display": "Glexd45",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70803
+      }
+    },
+    {
+      "file": "Glexd46.WAV",
+      "family": null,
+      "display": "Glexd46",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 88605
+      }
+    },
+    {
+      "file": "Glexd47.WAV",
+      "family": null,
+      "display": "Glexd47",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 190656
+      }
+    },
+    {
+      "file": "Glexd48.WAV",
+      "family": null,
+      "display": "Glexd48",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36174
+      }
+    },
+    {
+      "file": "Glexd49.WAV",
+      "family": null,
+      "display": "Glexd49",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36798
+      }
+    },
+    {
+      "file": "Glexd50.WAV",
+      "family": null,
+      "display": "Glexd50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20982
+      }
+    },
+    {
+      "file": "Glexd51.WAV",
+      "family": null,
+      "display": "Glexd51",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36936
+      }
+    },
+    {
+      "file": "Glexd52.WAV",
+      "family": null,
+      "display": "Glexd52",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36906
+      }
+    },
+    {
+      "file": "Glexd53.WAV",
+      "family": null,
+      "display": "Glexd53",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 105057
+      }
+    },
+    {
+      "file": "Glexd54.WAV",
+      "family": null,
+      "display": "Glexd54",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35745
+      }
+    },
+    {
+      "file": "Glexd55.WAV",
+      "family": null,
+      "display": "Glexd55",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18510
+      }
+    },
+    {
+      "file": "Glexd56.WAV",
+      "family": null,
+      "display": "Glexd56",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 92784
+      }
+    },
+    {
+      "file": "Glexd57.WAV",
+      "family": null,
+      "display": "Glexd57",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36507
+      }
+    },
+    {
+      "file": "Glexd58.WAV",
+      "family": null,
+      "display": "Glexd58",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29745
+      }
+    },
+    {
+      "file": "Glexd59.WAV",
+      "family": null,
+      "display": "Glexd59",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 32601
+      }
+    },
+    {
+      "file": "Glexd60.WAV",
+      "family": null,
+      "display": "Glexd60",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 111765
+      }
+    },
+    {
+      "file": "Glexd61.WAV",
+      "family": null,
+      "display": "Glexd61",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 74229
+      }
+    },
+    {
+      "file": "Glexd62.WAV",
+      "family": null,
+      "display": "Glexd62",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 33690
+      }
+    },
+    {
+      "file": "Glexd63.WAV",
+      "family": null,
+      "display": "Glexd63",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 158517
+      }
+    },
+    {
+      "file": "Glexd64.WAV",
+      "family": null,
+      "display": "Glexd64",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 105657
+      }
+    },
+    {
+      "file": "Glexd65.WAV",
+      "family": null,
+      "display": "Glexd65",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 42129
+      }
+    },
+    {
+      "file": "Glexd66.WAV",
+      "family": null,
+      "display": "Glexd66",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40011
+      }
+    },
+    {
+      "file": "Glexd67.WAV",
+      "family": null,
+      "display": "Glexd67",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 33378
+      }
+    },
+    {
+      "file": "Glexd68.WAV",
+      "family": null,
+      "display": "Glexd68",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 25245
+      }
+    },
+    {
+      "file": "Glexd69.WAV",
+      "family": null,
+      "display": "Glexd69",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45447
+      }
+    },
+    {
+      "file": "Glexd70.WAV",
+      "family": null,
+      "display": "Glexd70",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 38769
+      }
+    },
+    {
+      "file": "Glexd71.WAV",
+      "family": null,
+      "display": "Glexd71",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 57903
+      }
+    },
+    {
+      "file": "Glexd72.WAV",
+      "family": null,
+      "display": "Glexd72",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 22605
+      }
+    },
+    {
+      "file": "Glexd73.WAV",
+      "family": null,
+      "display": "Glexd73",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 31854
+      }
+    },
+    {
+      "file": "Glexd74.WAV",
+      "family": null,
+      "display": "Glexd74",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41490
+      }
+    },
+    {
+      "file": "Glexd75.WAV",
+      "family": null,
+      "display": "Glexd75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15195
+      }
+    },
+    {
+      "file": "Glexd76.WAV",
+      "family": null,
+      "display": "Glexd76",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 121344
+      }
+    },
+    {
+      "file": "Glexd77.WAV",
+      "family": null,
+      "display": "Glexd77",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 12426
+      }
+    },
+    {
+      "file": "Glexd78.WAV",
+      "family": null,
+      "display": "Glexd78",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 55620
+      }
+    },
+    {
+      "file": "Glexd79.WAV",
+      "family": null,
+      "display": "Glexd79",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 9432
+      }
+    },
+    {
+      "file": "Glexd80.WAV",
+      "family": null,
+      "display": "Glexd80",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 33516
+      }
+    },
+    {
+      "file": "Glexd81.WAV",
+      "family": null,
+      "display": "Glexd81",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 94101
+      }
+    }
+  ]
+}

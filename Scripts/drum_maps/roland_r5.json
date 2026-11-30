@@ -1,0 +1,529 @@
+{
+  "machine": "roland_r5",
+  "folder": "Roland R5",
+  "bank": "Roland_R5_Drums.abdbank",
+  "id": "roland_r5_drums",
+  "bankId": "roland_r5_drums",
+  "bankName": "Roland R-5 Rhythm Composer",
+  "name": "Roland R-5 Rhythm Composer",
+  "author": "Roland / ABDSynths",
+  "description": "64 sonidos de la R-5 a 44,1 kHz / 24 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rimshot Snare 2.wav",
+      "note": 24,
+      "family": "rim",
+      "name": "Rimshot Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot Snare 3.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Rimshot Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brush Roll Snare.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Brush Roll Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Kick 1.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Dry Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Kick 2.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Dry Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electronic Kick.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Electronic Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electronic Snare.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Electronic Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fat Snare.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Fat Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX Tom.wav",
+      "note": 32,
+      "family": "tom",
+      "name": "Fx Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Impact Snare.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Impact Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jazz Snare.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Jazz Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Double Head Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Double Head Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Double Head Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Double Head Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot Snare 1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Back Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Back Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808 Hand Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "808 Hand Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brush Hit Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Brush Hit Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Dry Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed Hihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Dry Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pedal Closed Hat.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pedal Closed Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom 3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Dry Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hihat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electronic Tom 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Electronic Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electronic Tom 2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Electronic Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electronic Tom 3.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Electronic Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mallet Crash Cymbal.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Mallet Crash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Back Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Back Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mute High Conga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Mute High Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Low Conga.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Open Low Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slap High Conga.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Slap High Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Can.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Can",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blast.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Blast",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jazz Tom 1.wav",
+      "note": 84,
+      "family": "tom",
+      "name": "Jazz Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jazz Tom 2.wav",
+      "note": 85,
+      "family": "tom",
+      "name": "Jazz Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jazz Tom 3.wav",
+      "note": 86,
+      "family": "tom",
+      "name": "Jazz Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mondo Kick.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Mondo Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Snare.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Open Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ouchi Snare.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Ouchi Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverb Snare.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Reverb Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Bell Cymbal.wav",
+      "note": 91,
+      "family": "crash",
+      "name": "Ride Bell Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal Bell.wav",
+      "note": 92,
+      "family": "crash",
+      "name": "Ride Cymbal Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "note": 93,
+      "family": "crash",
+      "name": "Ride Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Ambient Kick 1.wav",
+      "note": 94,
+      "family": "kick",
+      "name": "Room Ambient Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Ambient Kick 2.wav",
+      "note": 95,
+      "family": "kick",
+      "name": "Room Ambient Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Ambient Tom 1.wav",
+      "note": 96,
+      "family": "tom",
+      "name": "Room Ambient Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Ambient Tom 2.wav",
+      "note": 97,
+      "family": "tom",
+      "name": "Room Ambient Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room Ambient Tom 3.wav",
+      "note": 98,
+      "family": "tom",
+      "name": "Room Ambient Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side Stick.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Side Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Solid Kick.wav",
+      "note": 100,
+      "family": "kick",
+      "name": "Solid Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Surdo.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Surdo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tight Snare.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Tight Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood Kick.wav",
+      "note": 103,
+      "family": "kick",
+      "name": "Wood Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood Snare.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Wood Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

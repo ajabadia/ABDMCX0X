@@ -1,6 +1,7 @@
 #include "../Source/Core/McxPadLayerSelector.h"
 #include "Core/McxMidiLearnDiskLibrary.h"
 #include "DSP/Core/McxEngine.h"
+#include "DSP/Core/McxEngineStemHelpers.h"
 #include "Sequencer/McxPatternSequencer.h"
 #include "Sequencer/McxSongAndScenes.h"
 
@@ -191,6 +192,14 @@ int main()
         seq.processBlock(512, cbs, 0);
         check(cap.calls == McxPatternSequencer::kMaxMotionLanes && cap.lastHash != 0u,
               "T5: 16 hashed motionLanes record RT-safe and dispatch via onMotionHashed");
+        McxPatternSequencer::PartPattern snapshot {};
+        bool allHashes = seq.copyPartPattern(0, snapshot);
+        for (int i = 0; i < McxPatternSequencer::kMaxMotionLanes; ++i)
+        {
+            const auto h = McxPatternSequencer::hashMotionParamId("perfParam" + std::to_string(i));
+            allHashes = allHashes && snapshot.motionLanes[static_cast<std::size_t>(i)].paramHash == h;
+        }
+        check(allHashes, "T5a: copyPartPattern snapshots all 16 hashed lanes without truncation");
     }
 
     // T6: Host Sync vs Internal toggle
@@ -206,6 +215,28 @@ int main()
         const bool syncedWhenHost = std::abs(e.getMasterTempoBpm() - 142.0f) < 0.01f && e.isSequencerRunning();
         check(ignoredWhenInternal && syncedWhenHost,
               "T6: setHostSyncEnabled(false) stays in Internal mode; true follows DAW BPM & transport");
+    }
+
+    // T7: Multi-out stem capture, peak decay and lightweight bank binding metadata
+    {
+        constexpr int kBlock = 64;
+        std::vector<float> stemL(16 * kBlock, -1.0f), stemR(16 * kBlock, -1.0f);
+        std::vector<float> srcL(kBlock, 0.25f), srcR(kBlock, -0.25f);
+        copyPartStem(stemL.data(), stemR.data(), 2, kBlock, 0, kBlock, srcL.data(), srcR.data());
+        bool ok = stemL[2 * kBlock] == 0.25f && stemR[2 * kBlock] == -0.25f
+            && stemL[1 * kBlock] == -1.0f && stemL[3 * kBlock] == -1.0f;
+
+        std::array<float, 4> peaks { 1.0f, 0.0f, 0.0f, 0.0f };
+        decayPartMidiPeaks(peaks, kBlock, 44100.0);
+        ok = ok && peaks[0] < 1.0f && peaks[0] > 0.9f;
+
+        McxBankSourceBinding binding;
+        binding.set(1, 7, McxBankSourceBinding::Tone, "bank_x", "tone_8");
+        ok = ok && binding.bankSlot == 1 && binding.itemIndex == 7
+            && std::string(binding.itemId) == "tone_8";
+        binding.clear();
+        ok = ok && binding.bankSlot == -1 && binding.itemId[0] == '\0';
+        check(ok, "T7: Aux stem offset copy, peak decay and lightweight bank binding metadata");
     }
 
     std::printf("Phase 15 Tests: %d passed, %d failed\n", gPassed, gFailed);

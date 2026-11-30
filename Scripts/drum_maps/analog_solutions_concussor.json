@@ -1,0 +1,801 @@
+{
+  "machine": "analog_solutions_concussor",
+  "folder": "Analog-Solutions Concussor",
+  "bank": "Analog_Solutions_Concussor_Drums.abdbank",
+  "id": "analog_solutions_concussor_drums",
+  "bankId": "analog_solutions_concussor_drums",
+  "bankName": "Analog Solutions Concussor",
+  "name": "Analog Solutions Concussor",
+  "author": "Analog Solutions / ABDSynths",
+  "description": "98 sonidos del Concussor a 44,1 kHz / 16 bit mono, con etiquetas de instrumento y variación.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "OHH_4.WAV",
+      "note": 1,
+      "family": "hh_open",
+      "name": "Ohh 4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH_5.WAV",
+      "note": 2,
+      "family": "hh_open",
+      "name": "Ohh 5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH_6.WAV",
+      "note": 3,
+      "family": "hh_open",
+      "name": "Ohh 6",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim_2.WAV",
+      "note": 4,
+      "family": "rim",
+      "name": "Rim 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_4.WAV",
+      "note": 5,
+      "family": "tom",
+      "name": "Tom 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_5.WAV",
+      "note": 6,
+      "family": "tom",
+      "name": "Tom 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_6.WAV",
+      "note": 7,
+      "family": "tom",
+      "name": "Tom 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_7.WAV",
+      "note": 8,
+      "family": "tom",
+      "name": "Tom 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_8.WAV",
+      "note": 9,
+      "family": "tom",
+      "name": "Tom 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_9.WAV",
+      "note": 10,
+      "family": "tom",
+      "name": "Tom 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congo_3.WAV",
+      "note": 11,
+      "family": "perc",
+      "name": "Congo 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congo_4.WAV",
+      "note": 12,
+      "family": "perc",
+      "name": "Congo 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_1.WAV",
+      "note": 13,
+      "family": "perc",
+      "name": "Sn 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_10.WAV",
+      "note": 14,
+      "family": "perc",
+      "name": "Sn 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_11.WAV",
+      "note": 15,
+      "family": "perc",
+      "name": "Sn 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_12.WAV",
+      "note": 16,
+      "family": "perc",
+      "name": "Sn 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_13.WAV",
+      "note": 17,
+      "family": "perc",
+      "name": "Sn 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_14.WAV",
+      "note": 18,
+      "family": "perc",
+      "name": "Sn 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_15.WAV",
+      "note": 19,
+      "family": "perc",
+      "name": "Sn 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_16.WAV",
+      "note": 20,
+      "family": "perc",
+      "name": "Sn 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_2.WAV",
+      "note": 21,
+      "family": "perc",
+      "name": "Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_3.WAV",
+      "note": 22,
+      "family": "perc",
+      "name": "Sn 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_4.WAV",
+      "note": 23,
+      "family": "perc",
+      "name": "Sn 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_3.WAV",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd78 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_4.WAV",
+      "note": 25,
+      "family": "kick",
+      "name": "Bd78 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_5.WAV",
+      "note": 26,
+      "family": "kick",
+      "name": "Bd78 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_6.WAV",
+      "note": 27,
+      "family": "kick",
+      "name": "Bd78 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_7.WAV",
+      "note": 28,
+      "family": "kick",
+      "name": "Bd78 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_1.WAV",
+      "note": 29,
+      "family": "kick",
+      "name": "Bd88 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_2.WAV",
+      "note": 30,
+      "family": "kick",
+      "name": "Bd88 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_3.WAV",
+      "note": 31,
+      "family": "kick",
+      "name": "Bd88 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_4.WAV",
+      "note": 32,
+      "family": "kick",
+      "name": "Bd88 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_5.WAV",
+      "note": 33,
+      "family": "kick",
+      "name": "Bd88 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_6.WAV",
+      "note": 34,
+      "family": "kick",
+      "name": "Bd88 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_2.WAV",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd78 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD78_1.WAV",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd78 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim_1.WAV",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_5.WAV",
+      "note": 38,
+      "family": "perc",
+      "name": "Sn 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_1.WAV",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_6.WAV",
+      "note": 40,
+      "family": "perc",
+      "name": "Sn 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_1.WAV",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_1.WAV",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_10.WAV",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_2.WAV",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Chh 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_11.WAV",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH_1.WAV",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_12.WAV",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_2.WAV",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_7.WAV",
+      "note": 49,
+      "family": "perc",
+      "name": "Sn 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_3.WAV",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_8.WAV",
+      "note": 51,
+      "family": "perc",
+      "name": "Sn 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN_9.WAV",
+      "note": 52,
+      "family": "perc",
+      "name": "Sn 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congo_2.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "Congo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congo_1.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "Congo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_7.WAV",
+      "note": 84,
+      "family": "kick",
+      "name": "Bd88 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD88_8.WAV",
+      "note": 85,
+      "family": "kick",
+      "name": "Bd88 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_1.WAV",
+      "note": 86,
+      "family": "kick",
+      "name": "Bd99 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_10.WAV",
+      "note": 87,
+      "family": "kick",
+      "name": "Bd99 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_11.WAV",
+      "note": 88,
+      "family": "kick",
+      "name": "Bd99 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_12.WAV",
+      "note": 89,
+      "family": "kick",
+      "name": "Bd99 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_13.WAV",
+      "note": 90,
+      "family": "kick",
+      "name": "Bd99 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_14.WAV",
+      "note": 91,
+      "family": "kick",
+      "name": "Bd99 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_15.WAV",
+      "note": 92,
+      "family": "kick",
+      "name": "Bd99 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_16.WAV",
+      "note": 93,
+      "family": "kick",
+      "name": "Bd99 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_17.WAV",
+      "note": 94,
+      "family": "kick",
+      "name": "Bd99 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_18.WAV",
+      "note": 95,
+      "family": "kick",
+      "name": "Bd99 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_19.WAV",
+      "note": 96,
+      "family": "kick",
+      "name": "Bd99 19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_2.WAV",
+      "note": 97,
+      "family": "kick",
+      "name": "Bd99 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_20.WAV",
+      "note": 98,
+      "family": "kick",
+      "name": "Bd99 20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_21.WAV",
+      "note": 99,
+      "family": "kick",
+      "name": "Bd99 21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_22.WAV",
+      "note": 100,
+      "family": "kick",
+      "name": "Bd99 22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_23.WAV",
+      "note": 101,
+      "family": "kick",
+      "name": "Bd99 23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_24.WAV",
+      "note": 102,
+      "family": "kick",
+      "name": "Bd99 24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_3.WAV",
+      "note": 103,
+      "family": "kick",
+      "name": "Bd99 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_4.WAV",
+      "note": 104,
+      "family": "kick",
+      "name": "Bd99 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_5.WAV",
+      "note": 105,
+      "family": "kick",
+      "name": "Bd99 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_7.WAV",
+      "note": 106,
+      "family": "kick",
+      "name": "Bd99 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_8.WAV",
+      "note": 107,
+      "family": "kick",
+      "name": "Bd99 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD99_9.WAV",
+      "note": 108,
+      "family": "kick",
+      "name": "Bd99 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_3.WAV",
+      "note": 109,
+      "family": "hh_closed",
+      "name": "Chh 3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_4.WAV",
+      "note": 110,
+      "family": "hh_closed",
+      "name": "Chh 4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_5.WAV",
+      "note": 111,
+      "family": "hh_closed",
+      "name": "Chh 5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH_6.WAV",
+      "note": 112,
+      "family": "hh_closed",
+      "name": "Chh 6",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_10.WAV",
+      "note": 113,
+      "family": "clap",
+      "name": "Clap 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_11.WAV",
+      "note": 114,
+      "family": "clap",
+      "name": "Clap 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_12.WAV",
+      "note": 115,
+      "family": "clap",
+      "name": "Clap 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_13.WAV",
+      "note": 116,
+      "family": "clap",
+      "name": "Clap 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_14.WAV",
+      "note": 117,
+      "family": "clap",
+      "name": "Clap 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_2.WAV",
+      "note": 118,
+      "family": "clap",
+      "name": "Clap 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_3.WAV",
+      "note": 119,
+      "family": "clap",
+      "name": "Clap 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_4.WAV",
+      "note": 120,
+      "family": "clap",
+      "name": "Clap 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_5.WAV",
+      "note": 121,
+      "family": "clap",
+      "name": "Clap 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_6.WAV",
+      "note": 122,
+      "family": "clap",
+      "name": "Clap 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_7.WAV",
+      "note": 123,
+      "family": "clap",
+      "name": "Clap 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_8.WAV",
+      "note": 124,
+      "family": "clap",
+      "name": "Clap 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_9.WAV",
+      "note": 125,
+      "family": "clap",
+      "name": "Clap 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH_2.WAV",
+      "note": 126,
+      "family": "hh_open",
+      "name": "Ohh 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH_3.WAV",
+      "note": 127,
+      "family": "hh_open",
+      "name": "Ohh 3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "machine": "korg_sr120",
+  "folder": "Korg SR-120",
+  "mode": "hardware_native",
+  "sources": [
+    "Códigos 01..17; asignación secuencial pendiente de contraste con el manual."
+  ],
+  "items": [
+    {
+      "file": "1.wav",
+      "family": null,
+      "display": "1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72696
+      }
+    },
+    {
+      "file": "10.wav",
+      "family": null,
+      "display": "10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65643
+      }
+    },
+    {
+      "file": "11.wav",
+      "family": null,
+      "display": "11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65370
+      }
+    },
+    {
+      "file": "12.wav",
+      "family": null,
+      "display": "12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 60993
+      }
+    },
+    {
+      "file": "13.wav",
+      "family": null,
+      "display": "13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64590
+      }
+    },
+    {
+      "file": "14.wav",
+      "family": null,
+      "display": "14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65676
+      }
+    },
+    {
+      "file": "15.wav",
+      "family": null,
+      "display": "15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64989
+      }
+    },
+    {
+      "file": "16.wav",
+      "family": null,
+      "display": "16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 37839
+      }
+    },
+    {
+      "file": "17.wav",
+      "family": null,
+      "display": "17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70020
+      }
+    },
+    {
+      "file": "2.wav",
+      "family": null,
+      "display": "2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40500
+      }
+    },
+    {
+      "file": "3.wav",
+      "family": null,
+      "display": "3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 37689
+      }
+    },
+    {
+      "file": "4.wav",
+      "family": null,
+      "display": "4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35145
+      }
+    },
+    {
+      "file": "5.wav",
+      "family": null,
+      "display": "5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 62124
+      }
+    },
+    {
+      "file": "6.wav",
+      "family": null,
+      "display": "6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 58686
+      }
+    },
+    {
+      "file": "7.wav",
+      "family": null,
+      "display": "7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 50565
+      }
+    },
+    {
+      "file": "8.wav",
+      "family": null,
+      "display": "8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 54972
+      }
+    },
+    {
+      "file": "9.wav",
+      "family": null,
+      "display": "9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 25677
+      }
+    }
+  ]
+}

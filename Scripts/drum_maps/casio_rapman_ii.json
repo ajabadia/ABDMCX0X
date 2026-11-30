@@ -1,0 +1,65 @@
+{
+  "machine": "casio_rapman_ii",
+  "folder": "Casio Rapman-II",
+  "bank": "Casio_Rapman_II_Drums.abdbank",
+  "id": "casio_rapman_ii_drums",
+  "bankId": "casio_rapman_ii_drums",
+  "bankName": "Casio Rapman II",
+  "name": "Casio Rapman II",
+  "author": "Casio / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snare3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

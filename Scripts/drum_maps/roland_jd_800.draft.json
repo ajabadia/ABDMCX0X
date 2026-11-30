@@ -1,0 +1,562 @@
+{
+  "machine": "roland_jd_800",
+  "folder": "Roland JD-800",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Drums 001.wav",
+      "family": null,
+      "display": "Drums 001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 19920
+      }
+    },
+    {
+      "file": "Drums 002.wav",
+      "family": null,
+      "display": "Drums 002",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 37750
+      }
+    },
+    {
+      "file": "Drums 003.wav",
+      "family": null,
+      "display": "Drums 003",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 32376
+      }
+    },
+    {
+      "file": "Drums 004.wav",
+      "family": null,
+      "display": "Drums 004",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 7158
+      }
+    },
+    {
+      "file": "Drums 005.wav",
+      "family": null,
+      "display": "Drums 005",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 41178
+      }
+    },
+    {
+      "file": "Drums 006.wav",
+      "family": null,
+      "display": "Drums 006",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 62770
+      }
+    },
+    {
+      "file": "Drums 007.wav",
+      "family": null,
+      "display": "Drums 007",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 11518
+      }
+    },
+    {
+      "file": "Drums 008.wav",
+      "family": null,
+      "display": "Drums 008",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 41856
+      }
+    },
+    {
+      "file": "Drums 009.wav",
+      "family": null,
+      "display": "Drums 009",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29334
+      }
+    },
+    {
+      "file": "Drums 010.wav",
+      "family": null,
+      "display": "Drums 010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 40822
+      }
+    },
+    {
+      "file": "Drums 011.wav",
+      "family": null,
+      "display": "Drums 011",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 64468
+      }
+    },
+    {
+      "file": "Drums 012.wav",
+      "family": null,
+      "display": "Drums 012",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 37600
+      }
+    },
+    {
+      "file": "Drums 013.wav",
+      "family": null,
+      "display": "Drums 013",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21064
+      }
+    },
+    {
+      "file": "Drums 014.wav",
+      "family": null,
+      "display": "Drums 014",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23524
+      }
+    },
+    {
+      "file": "Drums 015.wav",
+      "family": null,
+      "display": "Drums 015",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 33732
+      }
+    },
+    {
+      "file": "Drums 016.wav",
+      "family": null,
+      "display": "Drums 016",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 65358
+      }
+    },
+    {
+      "file": "Drums 017.wav",
+      "family": null,
+      "display": "Drums 017",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 180684
+      }
+    },
+    {
+      "file": "Drums 018.wav",
+      "family": null,
+      "display": "Drums 018",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 195016
+      }
+    },
+    {
+      "file": "Drums 019.wav",
+      "family": null,
+      "display": "Drums 019",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29166
+      }
+    },
+    {
+      "file": "Drums 020.wav",
+      "family": null,
+      "display": "Drums 020",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 184756
+      }
+    },
+    {
+      "file": "Drums 021.wav",
+      "family": null,
+      "display": "Drums 021",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 33916
+      }
+    },
+    {
+      "file": "Drums 022.wav",
+      "family": null,
+      "display": "Drums 022",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 155758
+      }
+    },
+    {
+      "file": "Drums 023.wav",
+      "family": null,
+      "display": "Drums 023",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 7722
+      }
+    },
+    {
+      "file": "Drums 024.wav",
+      "family": null,
+      "display": "Drums 024",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 132940
+      }
+    },
+    {
+      "file": "Drums 025.wav",
+      "family": null,
+      "display": "Drums 025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 175890
+      }
+    },
+    {
+      "file": "Drums 026.wav",
+      "family": null,
+      "display": "Drums 026",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 268722
+      }
+    },
+    {
+      "file": "Drums 027.wav",
+      "family": null,
+      "display": "Drums 027",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 54784
+      }
+    },
+    {
+      "file": "Drums 028.wav",
+      "family": null,
+      "display": "Drums 028",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 57981
+      }
+    },
+    {
+      "file": "Drums 029.wav",
+      "family": null,
+      "display": "Drums 029",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 6624
+      }
+    },
+    {
+      "file": "Drums 030.wav",
+      "family": null,
+      "display": "Drums 030",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 40384
+      }
+    },
+    {
+      "file": "Drums 031.wav",
+      "family": null,
+      "display": "Drums 031",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 364080
+      }
+    },
+    {
+      "file": "Drums 032.wav",
+      "family": null,
+      "display": "Drums 032",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 292684
+      }
+    },
+    {
+      "file": "Drums 033.wav",
+      "family": null,
+      "display": "Drums 033",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 354946
+      }
+    },
+    {
+      "file": "Drums 034.wav",
+      "family": null,
+      "display": "Drums 034",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 191022
+      }
+    },
+    {
+      "file": "Drums 035.wav",
+      "family": null,
+      "display": "Drums 035",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 6460
+      }
+    },
+    {
+      "file": "Drums 036.wav",
+      "family": null,
+      "display": "Drums 036",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 41664
+      }
+    },
+    {
+      "file": "Drums 037.wav",
+      "family": null,
+      "display": "Drums 037",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 56902
+      }
+    },
+    {
+      "file": "Drums 038.wav",
+      "family": null,
+      "display": "Drums 038",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 46824
+      }
+    },
+    {
+      "file": "Drums 039.wav",
+      "family": null,
+      "display": "Drums 039",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29949
+      }
+    },
+    {
+      "file": "Drums 040.wav",
+      "family": null,
+      "display": "Drums 040",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 6264
+      }
+    },
+    {
+      "file": "Drums 041.wav",
+      "family": null,
+      "display": "Drums 041",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22002
+      }
+    },
+    {
+      "file": "Drums 042.wav",
+      "family": null,
+      "display": "Drums 042",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23742
+      }
+    },
+    {
+      "file": "Drums 043.wav",
+      "family": null,
+      "display": "Drums 043",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 43006
+      }
+    },
+    {
+      "file": "Drums 044.wav",
+      "family": null,
+      "display": "Drums 044",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 73030
+      }
+    },
+    {
+      "file": "Drums 045.wav",
+      "family": null,
+      "display": "Drums 045",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22248
+      }
+    },
+    {
+      "file": "Drums 046.wav",
+      "family": null,
+      "display": "Drums 046",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 7588
+      }
+    }
+  ]
+}

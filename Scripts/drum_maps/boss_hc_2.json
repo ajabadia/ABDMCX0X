@@ -1,0 +1,129 @@
+{
+  "machine": "boss_hc_2",
+  "folder": "Boss HC-2",
+  "bank": "Boss_HC_2_Drums.abdbank",
+  "id": "boss_hc_2_drums",
+  "bankId": "boss_hc_2_drums",
+  "bankName": "Boss HC 2",
+  "name": "Boss HC 2",
+  "author": "Boss / ABDSynths",
+  "description": "14 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap10.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap11.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap12.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap13.wav",
+      "note": 27,
+      "family": "clap",
+      "name": "Clap13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap14.wav",
+      "note": 28,
+      "family": "clap",
+      "name": "Clap14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap2.wav",
+      "note": 29,
+      "family": "clap",
+      "name": "Clap2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap3.wav",
+      "note": 30,
+      "family": "clap",
+      "name": "Clap3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap4.wav",
+      "note": 31,
+      "family": "clap",
+      "name": "Clap4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap5.wav",
+      "note": 32,
+      "family": "clap",
+      "name": "Clap5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap6.wav",
+      "note": 33,
+      "family": "clap",
+      "name": "Clap6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap7.wav",
+      "note": 34,
+      "family": "clap",
+      "name": "Clap7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap8.wav",
+      "note": 35,
+      "family": "clap",
+      "name": "Clap8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap9.wav",
+      "note": 84,
+      "family": "clap",
+      "name": "Clap9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

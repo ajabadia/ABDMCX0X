@@ -61,7 +61,7 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
     expect(jvCard?.querySelector('[data-cover-engine]')?.getAttribute('data-cover-engine')).toBe('jv880_synth');
     expect(jvCard?.querySelector('img')?.getAttribute('src')).toBe('/assets/models/roland-jv880.webp');
     jvCard?.click();
-    expect(b.selectPartEngineType).toHaveBeenCalledWith(0, 5);
+    expect(b.selectPartEngineType).toHaveBeenCalledWith(0, 5, 'jv880_synth');
     const editBtns = document.querySelectorAll<HTMLElement>('.mcx-route-dialog [data-act="open-tone"]');
     expect(editBtns.length).toBe(1);
     const sectionLabels = [...document.querySelectorAll('.mcx-route-section > .mcx-route-label, .mcx-route-midi-head-row .mcx-route-label')]

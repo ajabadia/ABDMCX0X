@@ -1,0 +1,49 @@
+{
+  "machine": "digitech_rp200",
+  "folder": "DigiTech RP200",
+  "bank": "DigiTech_RP200_Drums.abdbank",
+  "id": "digitech_rp200_drums",
+  "bankId": "digitech_rp200_drums",
+  "bankName": "DigiTech RP200",
+  "name": "DigiTech RP200",
+  "author": "DigiTech / ABDSynths",
+  "description": "4 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat (Closed).wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat (Closed)",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat (Open).wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hat (Open)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

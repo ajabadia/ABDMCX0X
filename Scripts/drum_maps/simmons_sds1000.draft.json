@@ -1,0 +1,466 @@
+{
+  "machine": "simmons_sds1000",
+  "folder": "Simmons SDS1000",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "K1-01.wav",
+      "family": null,
+      "display": "K1 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 129189
+      }
+    },
+    {
+      "file": "K1.wav",
+      "family": null,
+      "display": "K1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61692
+      }
+    },
+    {
+      "file": "S1.wav",
+      "family": null,
+      "display": "S1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 36531
+      }
+    },
+    {
+      "file": "S2.wav",
+      "family": null,
+      "display": "S2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 36531
+      }
+    },
+    {
+      "file": "S3.wav",
+      "family": null,
+      "display": "S3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 36531
+      }
+    },
+    {
+      "file": "S4.wav",
+      "family": null,
+      "display": "S4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 46464
+      }
+    },
+    {
+      "file": "S5.wav",
+      "family": null,
+      "display": "S5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "S6.wav",
+      "family": null,
+      "display": "S6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "S7.wav",
+      "family": null,
+      "display": "S7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 35112
+      }
+    },
+    {
+      "file": "S8.wav",
+      "family": null,
+      "display": "S8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "SDS1000_Factory1/BD1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7084
+      }
+    },
+    {
+      "file": "SDS1000_Factory1/HT1.wav",
+      "family": null,
+      "display": "Ht1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30634
+      }
+    },
+    {
+      "file": "SDS1000_Factory1/LT1.wav",
+      "family": null,
+      "display": "Lt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27860
+      }
+    },
+    {
+      "file": "SDS1000_Factory1/MT1.wav",
+      "family": null,
+      "display": "Mt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35380
+      }
+    },
+    {
+      "file": "SDS1000_Factory1/SN1.wav",
+      "family": null,
+      "display": "Sn1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18728
+      }
+    },
+    {
+      "file": "SDS1000_Factory2/BD2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7126
+      }
+    },
+    {
+      "file": "SDS1000_Factory2/HT2.wav",
+      "family": null,
+      "display": "Ht2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29460
+      }
+    },
+    {
+      "file": "SDS1000_Factory2/LT2.wav",
+      "family": null,
+      "display": "Lt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31168
+      }
+    },
+    {
+      "file": "SDS1000_Factory2/MT2.wav",
+      "family": null,
+      "display": "Mt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32658
+      }
+    },
+    {
+      "file": "SDS1000_Factory2/SN2.wav",
+      "family": null,
+      "display": "Sn2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15602
+      }
+    },
+    {
+      "file": "SDS1000_Factory3/BD3.wav",
+      "family": "kick",
+      "display": "Bd3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7024
+      }
+    },
+    {
+      "file": "SDS1000_Factory3/HT3.wav",
+      "family": null,
+      "display": "Ht3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30440
+      }
+    },
+    {
+      "file": "SDS1000_Factory3/LT3.wav",
+      "family": null,
+      "display": "Lt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29392
+      }
+    },
+    {
+      "file": "SDS1000_Factory3/MT3.wav",
+      "family": null,
+      "display": "Mt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29376
+      }
+    },
+    {
+      "file": "SDS1000_Factory3/SN3.wav",
+      "family": null,
+      "display": "Sn3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36926
+      }
+    },
+    {
+      "file": "SDS1000_Factory4/BD4.wav",
+      "family": "kick",
+      "display": "Bd4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7102
+      }
+    },
+    {
+      "file": "SDS1000_Factory4/HT4.wav",
+      "family": null,
+      "display": "Ht4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50826
+      }
+    },
+    {
+      "file": "SDS1000_Factory4/LT4.wav",
+      "family": null,
+      "display": "Lt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45758
+      }
+    },
+    {
+      "file": "SDS1000_Factory4/MT4.wav",
+      "family": null,
+      "display": "Mt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39486
+      }
+    },
+    {
+      "file": "SDS1000_Factory4/SN4.wav",
+      "family": null,
+      "display": "Sn4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25698
+      }
+    },
+    {
+      "file": "SDS1000_Factory5/BD5.wav",
+      "family": "kick",
+      "display": "Bd5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7086
+      }
+    },
+    {
+      "file": "SDS1000_Factory5/HT5.wav",
+      "family": null,
+      "display": "Ht5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38078
+      }
+    },
+    {
+      "file": "SDS1000_Factory5/LT5.wav",
+      "family": null,
+      "display": "Lt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37486
+      }
+    },
+    {
+      "file": "SDS1000_Factory5/MT5.wav",
+      "family": null,
+      "display": "Mt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38058
+      }
+    },
+    {
+      "file": "SDS1000_Factory5/SN5.wav",
+      "family": null,
+      "display": "Sn5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21280
+      }
+    },
+    {
+      "file": "T1.wav",
+      "family": null,
+      "display": "T1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 110793
+      }
+    },
+    {
+      "file": "T2.wav",
+      "family": null,
+      "display": "T2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 50088
+      }
+    },
+    {
+      "file": "T3.wav",
+      "family": null,
+      "display": "T3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 108303
+      }
+    }
+  ]
+}

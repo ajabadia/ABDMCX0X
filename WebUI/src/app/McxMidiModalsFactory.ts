@@ -5,6 +5,7 @@
  */
 
 import { MpcPadModal, GrooveArpeggiatorModal } from '@abdsynths/shared/components';
+import { McxChordModal } from '../ui/McxChordModal';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxAppState } from './McxAppState';
 import type { ChordEvent } from './McxPrintArpToPattern';
@@ -167,6 +168,7 @@ export function createMidiModals(bridge: McxHostBridge, state: McxAppState) {
     onOpen: (partIdx) => state.syncArpModalForPart(partIdx),
   };
   const arpModal = new GrooveArpeggiatorModal(arpOptions as ArpModalCtor);
+  const chordModal = new McxChordModal({ bridge, state });
 
-  return { padModal, arpModal };
+  return { padModal, arpModal, chordModal };
 }

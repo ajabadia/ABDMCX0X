@@ -1,0 +1,513 @@
+{
+  "machine": "roland_jd_990",
+  "folder": "Roland JD-990",
+  "bank": "Roland_JD_990_Drums.abdbank",
+  "id": "roland_jd_990_drums",
+  "bankId": "roland_jd_990_drums",
+  "bankName": "Roland JD 990",
+  "name": "Roland JD 990",
+  "author": "Roland / ABDSynths",
+  "description": "62 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rim-Tom2.wav",
+      "note": 24,
+      "family": "rim",
+      "name": "Rim Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim-Tom3.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Rim Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim-Tom4.wav",
+      "note": 26,
+      "family": "rim",
+      "name": "Rim Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blast-Tm.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Blast Tm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Boosh-Tm.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Boosh Tm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bottlhit.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Bottlhit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bryt-Kck.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Bryt Kck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Butt-Kck.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Butt Kck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crystal.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Crystal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dance-Cl.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Dance Cl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dance-S1.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Dance S1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dance-S2.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Dance S2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim-Tom1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "90's-Sd.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "90'S Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Combo-Sd.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Combo Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E-Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "E Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh_1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh_2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Chh 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crsh-Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crsh Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride_Cym.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourn.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo_Bl.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo Bl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bigshots.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Bigshots",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Attack_S.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Attack S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Digibels.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Digibels",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Digichim.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Digichim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Disco-Sd.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Disco Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fingbell.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Fingbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gamelan.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Gamelan",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gate-Kck.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Gate Kck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hard-Sd.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Hard Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hiphop-S.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hiphop S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "House-Sd.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "House Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Indstr-K.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Indstr K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kalimba.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Kalimba",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lite-Ch1.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Lite Ch1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lite-Ch2.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Lite Ch2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lite-Ohh.wav",
+      "note": 97,
+      "family": "hh_open",
+      "name": "Lite Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mach-Kck.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Mach Kck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Marimwav.wav",
+      "note": 99,
+      "family": "rim",
+      "name": "Marimwav",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mondo-K.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Mondo K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Org_Bell.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Org Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Plink.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Plink",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Plunk.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Plunk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Power_Sd.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Power Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Power_Tm.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Power Tm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rap-Sd.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Rap Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rattles.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Rattles",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room-Kck.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Room Kck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sm_Metal.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Sm Metal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Smash-K.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Smash K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaps.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Snaps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Solid-K.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Solid K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splat-Sd.wav",
+      "note": 113,
+      "family": "snare",
+      "name": "Splat Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Swing-Sd.wav",
+      "note": 114,
+      "family": "snare",
+      "name": "Swing Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tekno-K.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Tekno K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibes.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Vibes",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Video-Sd.wav",
+      "note": 117,
+      "family": "snare",
+      "name": "Video Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Woodcrak.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Woodcrak",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Xylo.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Xylo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

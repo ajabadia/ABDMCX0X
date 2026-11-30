@@ -1,0 +1,274 @@
+{
+  "machine": "wersi_prisma_dx5",
+  "folder": "Wersi Prisma-DX5",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 4724
+      }
+    },
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 1502
+      }
+    },
+    {
+      "file": "Conga 1.wav",
+      "family": "conga",
+      "display": "Conga 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 6718
+      }
+    },
+    {
+      "file": "Conga 2.wav",
+      "family": "conga",
+      "display": "Conga 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 6210
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 3026
+      }
+    },
+    {
+      "file": "Crash Cymbal gekürzt.wav",
+      "family": "crash",
+      "display": "Crash Cymbal Gekürzt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 57630
+      }
+    },
+    {
+      "file": "Crash Cymbal original.wav",
+      "family": "crash",
+      "display": "Crash Cymbal Original",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 65536
+      }
+    },
+    {
+      "file": "HH closed.wav",
+      "family": "hh_closed",
+      "display": "Hh Closed",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 3254
+      }
+    },
+    {
+      "file": "HH open.wav",
+      "family": "hh_open",
+      "display": "Hh Open",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 12812
+      }
+    },
+    {
+      "file": "Kick 1.wav",
+      "family": "kick",
+      "display": "Kick 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 2332
+      }
+    },
+    {
+      "file": "Kick 2.wav",
+      "family": "kick",
+      "display": "Kick 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 2358
+      }
+    },
+    {
+      "file": "Kick 3.wav",
+      "family": "kick",
+      "display": "Kick 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 3034
+      }
+    },
+    {
+      "file": "Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 31766
+      }
+    },
+    {
+      "file": "Rimshot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 2078
+      }
+    },
+    {
+      "file": "Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 2104
+      }
+    },
+    {
+      "file": "Snare 1.wav",
+      "family": "snare",
+      "display": "Snare 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 4800
+      }
+    },
+    {
+      "file": "Snare 2.wav",
+      "family": "snare",
+      "display": "Snare 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 4302
+      }
+    },
+    {
+      "file": "Synthe.wav",
+      "family": null,
+      "display": "Synthe",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 13290
+      }
+    },
+    {
+      "file": "Tambourin.wav",
+      "family": "tambourine",
+      "display": "Tambourin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 6650
+      }
+    },
+    {
+      "file": "Tom 1.wav",
+      "family": "tom",
+      "display": "Tom 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 6006
+      }
+    },
+    {
+      "file": "Tom 2.wav",
+      "family": "tom",
+      "display": "Tom 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 7850
+      }
+    },
+    {
+      "file": "Whistle.wav",
+      "family": "whistle",
+      "display": "Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 6114
+      }
+    }
+  ]
+}

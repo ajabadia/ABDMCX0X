@@ -50,7 +50,10 @@ export class McxMasterPanel {
       </div>
       <div class="mcx-master-content">
         <div class="mcx-master-head">
-          <span class="mcx-master-title" data-i18n="mcx.masterTitle">${t('mcx.masterTitle') || 'MASTER'}</span>
+          <div class="mcx-master-brand-wrap">
+            <span class="mcx-master-brand">ABDMCX0X</span>
+            <span class="mcx-master-title" data-i18n="mcx.masterTitle">${t('mcx.masterTitle') || 'MASTER'}</span>
+          </div>
           <button type="button" class="mcx-master-collapse-btn" id="mcx-master-collapse" title="Ocultar Master" aria-label="Ocultar Master">${ICON_CHEVRON_RIGHT}</button>
         </div>
         <div class="mcx-master-body">

@@ -1,0 +1,281 @@
+{
+  "machine": "gulbransen_sar_1",
+  "folder": "Gulbransen SAR-1",
+  "bank": "Gulbransen_SAR_1_Drums.abdbank",
+  "id": "gulbransen_sar_1_drums",
+  "bankId": "gulbransen_sar_1_drums",
+  "bankName": "Gulbransen SAR 1",
+  "name": "Gulbransen SAR 1",
+  "author": "Gulbransen / ABDSynths",
+  "description": "33 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BD_3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim2.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Rim2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim3.wav",
+      "note": 26,
+      "family": "rim",
+      "name": "Rim3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim4.wav",
+      "note": 27,
+      "family": "rim",
+      "name": "Rim4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim5.wav",
+      "note": 28,
+      "family": "rim",
+      "name": "Rim5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_03.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Sd 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_04.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Sd 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_05.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Sd 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_06.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Sd 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_07.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Sd 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_08.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Sd 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD_2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD_1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_09.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Sd 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_10.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Sd 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD_11.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Sd 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_3.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_4.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Hh 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_5.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hh 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o1.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hh O1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o2.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hh O2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per1.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Per1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Per2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per3.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Per3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per4.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Per4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per6.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Per6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per7.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Per7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Per8.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Per8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

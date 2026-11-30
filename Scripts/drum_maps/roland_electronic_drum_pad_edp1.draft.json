@@ -1,0 +1,130 @@
+{
+  "machine": "roland_electronic_drum_pad_edp1",
+  "folder": "Roland Electronic-Drum-Pad-EDP1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17408
+      }
+    },
+    {
+      "file": "Blip01.wav",
+      "family": null,
+      "display": "Blip01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27160
+      }
+    },
+    {
+      "file": "Blip02.wav",
+      "family": null,
+      "display": "Blip02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18370
+      }
+    },
+    {
+      "file": "Bongo.wav",
+      "family": "bongo",
+      "display": "Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21194
+      }
+    },
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2978
+      }
+    },
+    {
+      "file": "Conga.wav",
+      "family": "conga",
+      "display": "Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10658
+      }
+    },
+    {
+      "file": "Perc01.wav",
+      "family": "perc",
+      "display": "Perc01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9472
+      }
+    },
+    {
+      "file": "Perc02.wav",
+      "family": "perc",
+      "display": "Perc02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39518
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18656
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7232
+      }
+    }
+  ]
+}

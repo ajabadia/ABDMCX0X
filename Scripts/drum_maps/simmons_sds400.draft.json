@@ -1,0 +1,250 @@
+{
+  "machine": "simmons_sds400",
+  "folder": "Simmons SDS400",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Slap-1.wav",
+      "family": null,
+      "display": "Slap 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87288
+      }
+    },
+    {
+      "file": "Slap-2.wav",
+      "family": null,
+      "display": "Slap 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 190948
+      }
+    },
+    {
+      "file": "Slap-3.wav",
+      "family": null,
+      "display": "Slap 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 190948
+      }
+    },
+    {
+      "file": "Tom-01.wav",
+      "family": "tom",
+      "display": "Tom 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 123896
+      }
+    },
+    {
+      "file": "Tom-02.wav",
+      "family": "tom",
+      "display": "Tom 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56156
+      }
+    },
+    {
+      "file": "Tom-03.wav",
+      "family": "tom",
+      "display": "Tom 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 138604
+      }
+    },
+    {
+      "file": "Tom-04.wav",
+      "family": "tom",
+      "display": "Tom 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 180684
+      }
+    },
+    {
+      "file": "Tom-05.wav",
+      "family": "tom",
+      "display": "Tom 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57184
+      }
+    },
+    {
+      "file": "Tom-06.wav",
+      "family": "tom",
+      "display": "Tom 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55472
+      }
+    },
+    {
+      "file": "Tom-07.wav",
+      "family": "tom",
+      "display": "Tom 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41104
+      }
+    },
+    {
+      "file": "Tom-08.wav",
+      "family": "tom",
+      "display": "Tom 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 156652
+      }
+    },
+    {
+      "file": "Tom-09.wav",
+      "family": "tom",
+      "display": "Tom 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 186160
+      }
+    },
+    {
+      "file": "Tom-10.wav",
+      "family": "tom",
+      "display": "Tom 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 195396
+      }
+    },
+    {
+      "file": "Tom-11.wav",
+      "family": "tom",
+      "display": "Tom 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 102872
+      }
+    },
+    {
+      "file": "Tom-12.wav",
+      "family": "tom",
+      "display": "Tom 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84552
+      }
+    },
+    {
+      "file": "Tom-13.wav",
+      "family": "tom",
+      "display": "Tom 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81132
+      }
+    },
+    {
+      "file": "Tom-14.wav",
+      "family": "tom",
+      "display": "Tom 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 113280
+      }
+    },
+    {
+      "file": "Tom-15.wav",
+      "family": "tom",
+      "display": "Tom 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129376
+      }
+    },
+    {
+      "file": "Tom-16.wav",
+      "family": "tom",
+      "display": "Tom 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 204976
+      }
+    },
+    {
+      "file": "Tom-17.wav",
+      "family": "tom",
+      "display": "Tom 17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 100296
+      }
+    }
+  ]
+}

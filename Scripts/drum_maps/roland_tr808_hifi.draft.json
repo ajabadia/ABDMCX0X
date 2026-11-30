@@ -1,0 +1,1402 @@
+{
+  "machine": "roland_tr808_hifi",
+  "folder": "Roland TR808 hifi set",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD0000.WAV",
+      "family": "kick",
+      "display": "Bd0000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "BD0010.WAV",
+      "family": "kick",
+      "display": "Bd0010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264602
+      }
+    },
+    {
+      "file": "BD0025.WAV",
+      "family": "kick",
+      "display": "Bd0025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "BD0050.WAV",
+      "family": "kick",
+      "display": "Bd0050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "BD0075.WAV",
+      "family": "kick",
+      "display": "Bd0075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "BD1000.WAV",
+      "family": "kick",
+      "display": "Bd1000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "BD1010.WAV",
+      "family": "kick",
+      "display": "Bd1010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264602
+      }
+    },
+    {
+      "file": "BD1025.WAV",
+      "family": "kick",
+      "display": "Bd1025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "BD1050.WAV",
+      "family": "kick",
+      "display": "Bd1050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "BD1075.WAV",
+      "family": "kick",
+      "display": "Bd1075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "BD2500.WAV",
+      "family": "kick",
+      "display": "Bd2500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "BD2510.WAV",
+      "family": "kick",
+      "display": "Bd2510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264602
+      }
+    },
+    {
+      "file": "BD2525.WAV",
+      "family": "kick",
+      "display": "Bd2525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "BD2550.WAV",
+      "family": "kick",
+      "display": "Bd2550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "BD2575.WAV",
+      "family": "kick",
+      "display": "Bd2575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "BD5000.WAV",
+      "family": "kick",
+      "display": "Bd5000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "BD5010.WAV",
+      "family": "kick",
+      "display": "Bd5010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264602
+      }
+    },
+    {
+      "file": "BD5025.WAV",
+      "family": "kick",
+      "display": "Bd5025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "BD5050.WAV",
+      "family": "kick",
+      "display": "Bd5050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "BD5075.WAV",
+      "family": "kick",
+      "display": "Bd5075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "BD7500.WAV",
+      "family": "kick",
+      "display": "Bd7500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "BD7510.WAV",
+      "family": "kick",
+      "display": "Bd7510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264602
+      }
+    },
+    {
+      "file": "BD7525.WAV",
+      "family": "kick",
+      "display": "Bd7525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "BD7550.WAV",
+      "family": "kick",
+      "display": "Bd7550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "BD7575.WAV",
+      "family": "kick",
+      "display": "Bd7575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CB.WAV",
+      "family": null,
+      "display": "Cb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CH.WAV",
+      "family": null,
+      "display": "Ch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "CL.WAV",
+      "family": null,
+      "display": "Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "CP.WAV",
+      "family": null,
+      "display": "Cp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY0000.WAV",
+      "family": null,
+      "display": "Cy0000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CY0010.WAV",
+      "family": null,
+      "display": "Cy0010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 352802
+      }
+    },
+    {
+      "file": "CY0025.WAV",
+      "family": null,
+      "display": "Cy0025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY0050.WAV",
+      "family": null,
+      "display": "Cy0050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220502
+      }
+    },
+    {
+      "file": "CY0075.WAV",
+      "family": null,
+      "display": "Cy0075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 308702
+      }
+    },
+    {
+      "file": "CY1000.WAV",
+      "family": null,
+      "display": "Cy1000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CY1010.WAV",
+      "family": null,
+      "display": "Cy1010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 352802
+      }
+    },
+    {
+      "file": "CY1025.WAV",
+      "family": null,
+      "display": "Cy1025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY1050.WAV",
+      "family": null,
+      "display": "Cy1050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220502
+      }
+    },
+    {
+      "file": "CY1075.WAV",
+      "family": null,
+      "display": "Cy1075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 308702
+      }
+    },
+    {
+      "file": "CY2500.WAV",
+      "family": null,
+      "display": "Cy2500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CY2510.WAV",
+      "family": null,
+      "display": "Cy2510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 352802
+      }
+    },
+    {
+      "file": "CY2525.WAV",
+      "family": null,
+      "display": "Cy2525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY2550.WAV",
+      "family": null,
+      "display": "Cy2550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220502
+      }
+    },
+    {
+      "file": "CY2575.WAV",
+      "family": null,
+      "display": "Cy2575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 308702
+      }
+    },
+    {
+      "file": "CY5000.WAV",
+      "family": null,
+      "display": "Cy5000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CY5010.WAV",
+      "family": null,
+      "display": "Cy5010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 352802
+      }
+    },
+    {
+      "file": "CY5025.WAV",
+      "family": null,
+      "display": "Cy5025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY5050.WAV",
+      "family": null,
+      "display": "Cy5050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220502
+      }
+    },
+    {
+      "file": "CY5075.WAV",
+      "family": null,
+      "display": "Cy5075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 308702
+      }
+    },
+    {
+      "file": "CY7500.WAV",
+      "family": null,
+      "display": "Cy7500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132302
+      }
+    },
+    {
+      "file": "CY7510.WAV",
+      "family": null,
+      "display": "Cy7510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 352802
+      }
+    },
+    {
+      "file": "CY7525.WAV",
+      "family": null,
+      "display": "Cy7525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 176402
+      }
+    },
+    {
+      "file": "CY7550.WAV",
+      "family": null,
+      "display": "Cy7550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 220502
+      }
+    },
+    {
+      "file": "CY7575.WAV",
+      "family": null,
+      "display": "Cy7575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 308702
+      }
+    },
+    {
+      "file": "HC00.WAV",
+      "family": null,
+      "display": "Hc00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "HC10.WAV",
+      "family": null,
+      "display": "Hc10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "HC25.WAV",
+      "family": null,
+      "display": "Hc25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "HC50.WAV",
+      "family": null,
+      "display": "Hc50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "HC75.WAV",
+      "family": null,
+      "display": "Hc75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "HT00.WAV",
+      "family": null,
+      "display": "Ht00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "HT10.WAV",
+      "family": null,
+      "display": "Ht10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "HT25.WAV",
+      "family": null,
+      "display": "Ht25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "HT50.WAV",
+      "family": null,
+      "display": "Ht50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "HT75.WAV",
+      "family": null,
+      "display": "Ht75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "LC00.WAV",
+      "family": null,
+      "display": "Lc00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "LC10.WAV",
+      "family": null,
+      "display": "Lc10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "LC25.WAV",
+      "family": null,
+      "display": "Lc25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "LC50.WAV",
+      "family": null,
+      "display": "Lc50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "LC75.WAV",
+      "family": null,
+      "display": "Lc75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "LT00.WAV",
+      "family": null,
+      "display": "Lt00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "LT10.WAV",
+      "family": null,
+      "display": "Lt10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "LT25.WAV",
+      "family": null,
+      "display": "Lt25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "LT50.WAV",
+      "family": null,
+      "display": "Lt50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "LT75.WAV",
+      "family": null,
+      "display": "Lt75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "MA.WAV",
+      "family": null,
+      "display": "Ma",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "MC00.WAV",
+      "family": null,
+      "display": "Mc00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "MC10.WAV",
+      "family": null,
+      "display": "Mc10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "MC25.WAV",
+      "family": null,
+      "display": "Mc25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "MC50.WAV",
+      "family": null,
+      "display": "Mc50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "MC75.WAV",
+      "family": null,
+      "display": "Mc75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "MT00.WAV",
+      "family": null,
+      "display": "Mt00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "MT10.WAV",
+      "family": null,
+      "display": "Mt10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "MT25.WAV",
+      "family": null,
+      "display": "Mt25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "MT50.WAV",
+      "family": null,
+      "display": "Mt50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "MT75.WAV",
+      "family": null,
+      "display": "Mt75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "OH00.WAV",
+      "family": null,
+      "display": "Oh00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "OH10.WAV",
+      "family": null,
+      "display": "Oh10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66152
+      }
+    },
+    {
+      "file": "OH25.WAV",
+      "family": null,
+      "display": "Oh25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "OH50.WAV",
+      "family": null,
+      "display": "Oh50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "OH75.WAV",
+      "family": null,
+      "display": "Oh75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66152
+      }
+    },
+    {
+      "file": "RS.WAV",
+      "family": "rim",
+      "display": "Rs",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD0000.WAV",
+      "family": "snare",
+      "display": "Sd0000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "SD0010.WAV",
+      "family": "snare",
+      "display": "Sd0010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD0025.WAV",
+      "family": "snare",
+      "display": "Sd0025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD0050.WAV",
+      "family": "snare",
+      "display": "Sd0050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD0075.WAV",
+      "family": "snare",
+      "display": "Sd0075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD1000.WAV",
+      "family": "snare",
+      "display": "Sd1000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "SD1010.WAV",
+      "family": "snare",
+      "display": "Sd1010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD1025.WAV",
+      "family": "snare",
+      "display": "Sd1025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "SD1050.WAV",
+      "family": "snare",
+      "display": "Sd1050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD1075.WAV",
+      "family": "snare",
+      "display": "Sd1075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD2500.WAV",
+      "family": "snare",
+      "display": "Sd2500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD2510.WAV",
+      "family": "snare",
+      "display": "Sd2510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD2525.WAV",
+      "family": "snare",
+      "display": "Sd2525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD2550.WAV",
+      "family": "snare",
+      "display": "Sd2550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD2575.WAV",
+      "family": "snare",
+      "display": "Sd2575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD5000.WAV",
+      "family": "snare",
+      "display": "Sd5000",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD5010.WAV",
+      "family": "snare",
+      "display": "Sd5010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD5025.WAV",
+      "family": "snare",
+      "display": "Sd5025",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD5050.WAV",
+      "family": "snare",
+      "display": "Sd5050",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD5075.WAV",
+      "family": "snare",
+      "display": "Sd5075",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD7500.WAV",
+      "family": "snare",
+      "display": "Sd7500",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22052
+      }
+    },
+    {
+      "file": "SD7510.WAV",
+      "family": "snare",
+      "display": "Sd7510",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD7525.WAV",
+      "family": "snare",
+      "display": "Sd7525",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22050
+      }
+    },
+    {
+      "file": "SD7550.WAV",
+      "family": "snare",
+      "display": "Sd7550",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "SD7575.WAV",
+      "family": "snare",
+      "display": "Sd7575",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    }
+  ]
+}

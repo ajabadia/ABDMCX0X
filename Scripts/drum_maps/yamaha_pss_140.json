@@ -1,0 +1,57 @@
+{
+  "machine": "yamaha_pss_140",
+  "folder": "Yamaha PSS-140",
+  "bank": "Yamaha_PSS_140_Drums.abdbank",
+  "id": "yamaha_pss_140_drums",
+  "bankId": "yamaha_pss_140_drums",
+  "bankName": "Yamaha PSS 140",
+  "name": "Yamaha PSS 140",
+  "author": "Yamaha / ABDSynths",
+  "description": "5 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CYM.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

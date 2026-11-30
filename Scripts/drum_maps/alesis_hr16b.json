@@ -1,0 +1,393 @@
+{
+  "machine": "alesis_hr16b",
+  "folder": "Alesis HR16B",
+  "bank": "Alesis_HR16B_Drums.abdbank",
+  "id": "alesis_hr16b_drums",
+  "bankId": "alesis_hr16b_drums",
+  "bankName": "Alesis HR-16:B",
+  "name": "Alesis HR-16:B",
+  "author": "Alesis / ABDSynths",
+  "description": "47 sonidos de la Alesis HR-16:B (float32 convertidos a PCM24 a 48 kHz).",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Combination Snare.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Combination Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fast Cabasa.wav",
+      "note": 25,
+      "family": "cabasa",
+      "name": "Fast Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fat Snare.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Fat Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bottles.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Bottles",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glass Break.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Glass Break",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Picolo Rim.wav",
+      "note": 29,
+      "family": "rim",
+      "name": "Hi Picolo Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HI Picolo Snare.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Hi Picolo Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jam Block.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Jam Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lip Pop.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Lip Pop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mid Punch Snare.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Mid Punch Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pipe.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Pipe",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Monster Kick.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Monster Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Deep Wood Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Deep Wood Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gated Sidestick.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Gated Sidestick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "90s Gated Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "90S Gated Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gated Claps.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Gated Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Aggressive Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Aggressive Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Aggressive Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Aggressive Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed Hihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Power Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Hi Power Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mid Hihat.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Mid Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mid Power Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mid Power Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hihat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Ride Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Slap.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ambient Bongo.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Ambient Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Conga.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Open Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Agogo Bell.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Hi Agogo Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Big Foot.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Big Foot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ambient Puh.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Ambient Puh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "R&B Closed Hat.wav",
+      "note": 84,
+      "family": "hh_closed",
+      "name": "R&B Closed Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rap Kick.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Rap Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rap Snare.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Rap Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverb Snare.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Reverb Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rock Hihat.wav",
+      "note": 88,
+      "family": "hh_closed",
+      "name": "Rock Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Scratch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidestick.wav",
+      "note": 90,
+      "family": "rim",
+      "name": "Sidestick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synth Block.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Synth Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Techno Kick.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Techno Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Techno Snare.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Techno Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tight Kick.wav",
+      "note": 94,
+      "family": "kick",
+      "name": "Tight Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tiled Room Kick.wav",
+      "note": 95,
+      "family": "kick",
+      "name": "Tiled Room Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Torque Wrench.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Torque Wrench",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Trash Can.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Trash Can",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

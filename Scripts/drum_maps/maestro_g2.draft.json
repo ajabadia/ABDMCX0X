@@ -1,0 +1,106 @@
+{
+  "machine": "maestro_g2",
+  "folder": "Maestro G2",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bongo.wav",
+      "family": "bongo",
+      "display": "Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25510
+      }
+    },
+    {
+      "file": "Bongo24_96.wav",
+      "family": "bongo",
+      "display": "Bongo24 96",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 83295
+      }
+    },
+    {
+      "file": "Brush.wav",
+      "family": null,
+      "display": "Brush",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93696
+      }
+    },
+    {
+      "file": "Brush24_96.wav",
+      "family": null,
+      "display": "Brush24 96",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 305943
+      }
+    },
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2806
+      }
+    },
+    {
+      "file": "Clave24_96.wav",
+      "family": "clave",
+      "display": "Clave24 96",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 25587
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80766
+      }
+    },
+    {
+      "file": "Tambourine24_96.wav",
+      "family": "tambourine",
+      "display": "Tambourine24 96",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 263724
+      }
+    }
+  ]
+}

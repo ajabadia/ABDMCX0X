@@ -1,0 +1,82 @@
+{
+  "machine": "panasonic_rd_9844",
+  "folder": "Panasonic RD-9844",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BDrum1.WAV",
+      "family": "kick",
+      "display": "Bdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43112
+      }
+    },
+    {
+      "file": "BDrum2.WAV",
+      "family": "kick",
+      "display": "Bdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45370
+      }
+    },
+    {
+      "file": "BDrum3.WAV",
+      "family": "kick",
+      "display": "Bdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82670
+      }
+    },
+    {
+      "file": "Cymbal.WAV",
+      "family": "crash",
+      "display": "Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55188
+      }
+    },
+    {
+      "file": "Snare1.WAV",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57022
+      }
+    },
+    {
+      "file": "Snare2.WAV",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13456
+      }
+    }
+  ]
+}

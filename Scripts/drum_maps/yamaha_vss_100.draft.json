@@ -1,0 +1,70 @@
+{
+  "machine": "yamaha_vss_100",
+  "folder": "Yamaha VSS-100",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Closed Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Closed Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23814
+      }
+    },
+    {
+      "file": "Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29238
+      }
+    },
+    {
+      "file": "Open Hihat1.wav",
+      "family": "hh_open",
+      "display": "Open Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 100542
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 27972
+      }
+    },
+    {
+      "file": "Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 19248
+      }
+    }
+  ]
+}

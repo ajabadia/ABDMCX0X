@@ -1,0 +1,166 @@
+{
+  "machine": "roland_cr80",
+  "folder": "Roland CR-80",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Ahh.wav",
+      "family": null,
+      "display": "Ahh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26234
+      }
+    },
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54262
+      }
+    },
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29748
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59738
+      }
+    },
+    {
+      "file": "Ha.wav",
+      "family": null,
+      "display": "Ha",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54350
+      }
+    },
+    {
+      "file": "Hey.wav",
+      "family": null,
+      "display": "Hey",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55634
+      }
+    },
+    {
+      "file": "Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47466
+      }
+    },
+    {
+      "file": "Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54894
+      }
+    },
+    {
+      "file": "Scratch1.wav",
+      "family": null,
+      "display": "Scratch1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42296
+      }
+    },
+    {
+      "file": "Scratch2.wav",
+      "family": null,
+      "display": "Scratch2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50272
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39554
+      }
+    },
+    {
+      "file": "Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25932
+      }
+    },
+    {
+      "file": "Uuh.wav",
+      "family": null,
+      "display": "Uuh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50880
+      }
+    }
+  ]
+}

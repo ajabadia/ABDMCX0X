@@ -1,14 +1,14 @@
 /**
  * ABDMCX0X -- McxSynthModal.ts
- * Dedicated Modeless Instrument Modal (<dialog>) hosting the active part's embeddable synth engine
- * interface decoupled from specific engines. Strictly < 200 lines.
+ * Dedicated Modeless Instrument Modal hosting the active part's embeddable synth engine.
+ * Canonical WebFrame createModalDialog implementation (< 160 lines).
  */
 
 import { EnginePanelHost } from '@abdsynths/shared/components/synth-engines';
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxEngineDescriptorDto, McxHostBridge, McxPartEngineStateDto, McxPartPresetsDto } from '../bridge/McxHostBridge';
 import { McxPartEngineBridge } from '../bridge/McxPartEngineBridge';
-import { DEFAULT_ENGINE_CATALOG } from './McxEngineCatalogDefaults';
+import { DEFAULT_ENGINE_CATALOG, mergeEngineCatalog } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
 import { getLocale, t } from '../i18n/mcxI18n';
@@ -22,25 +22,50 @@ export interface McxSynthModalOptions {
 }
 
 export class McxSynthModal {
-  private readonly dialog: HTMLDialogElement; private readonly opts: McxSynthModalOptions;
-  private currentPart = 0; private catalog: McxEngineDescriptorDto[] = [...DEFAULT_ENGINE_CATALOG];
+  private readonly shell: ModalDialogInstance;
+  private readonly opts: McxSynthModalOptions;
+  private currentPart = 0;
+  private catalog: McxEngineDescriptorDto[] = [...DEFAULT_ENGINE_CATALOG];
   private presetsByPart = new Map<number, McxPartPresetsDto>();
   private partBridges = new Map<number, McxPartEngineBridge>();
-  private mountedPart = -1; private mountedEngineTypeId = '';
-  private enginePanelHost: EnginePanelHost | null = null; private slotEl: HTMLElement | null = null;
-  private readonly onEscKey = (ev: KeyboardEvent) => { if (ev.key === 'Escape' && this.dialog.open) this.close(); };
+  private mountedPart = -1;
+  private mountedEngineTypeId = '';
+  private enginePanelHost: EnginePanelHost | null = null;
+  private slotEl: HTMLElement | null = null;
 
   constructor(opts: McxSynthModalOptions) {
-    this.opts = opts; this.dialog = document.createElement('dialog');
-    this.dialog.className = 'mcx-synth-dialog'; this.dialog.setAttribute('aria-labelledby', 'mcx-synth-title');
-    document.body.appendChild(this.dialog);
-    this.dialog.addEventListener('close', () => {
-      this.dialog.returnValue = ''; window.removeEventListener('keydown', this.onEscKey); this.opts.onPartUpdated(this.currentPart);
+    this.opts = opts;
+    this.shell = createModalDialog({
+      id: 'mcx-synth-dialog',
+      badge: 'P01',
+      title: 'SOUND ENGINE',
+      className: 'mcx-synth-dialog',
+      closeLabel: t('mcx.closeDrawer'),
     });
-    this.dialog.addEventListener('click', (ev) => {
+    this.shell.head.classList.add('mcx-synth-head');
+
+    this.shell.actionsWrap.innerHTML = `
+      <button type="button" class="mcx-synth-route-btn" data-act="open-route" title="${t('mcx.synthChangeRouteTitle')}">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+        <span>${t('mcx.synthChangeRoute')}</span>
+      </button>
+    `;
+    this.shell.actionsWrap.appendChild(this.shell.closeBtn);
+
+    const slot = document.createElement('div');
+    slot.className = 'mcx-synth-slot';
+    slot.id = 'mcx-synth-slot';
+    this.shell.body.appendChild(slot);
+    this.slotEl = slot;
+    this.enginePanelHost = new EnginePanelHost(this.slotEl, { locale: getLocale() === 'es' ? 'es' : 'en', skin: 'ms2000' });
+
+    this.shell.dialog.addEventListener('close', () => {
+      this.opts.onPartUpdated(this.currentPart);
+    });
+
+    this.shell.dialog.addEventListener('click', (ev) => {
       const act = (ev.target as HTMLElement | null)?.closest<HTMLElement>('[data-act]')?.dataset.act;
-      if (act === 'close') { ev.stopPropagation(); this.close(); }
-      else if (act === 'open-route') { ev.stopPropagation(); this.close(); this.opts.onOpenRouteModal(this.currentPart); }
+      if (act === 'open-route') { ev.stopPropagation(); this.close(); this.opts.onOpenRouteModal(this.currentPart); }
       else if (act === 'open-hw-performance') { ev.stopPropagation(); this.close(); this.opts.onOpenPerformance?.(); }
       else if (act === 'open-hw-sysex') { ev.stopPropagation(); this.close(); this.opts.onOpenSysExInspector?.(this.currentPart); }
     });
@@ -60,81 +85,79 @@ export class McxSynthModal {
     return pb;
   }
 
-  public setEngineCatalog(engines: McxEngineDescriptorDto[]): void { if (engines.length > 0) this.catalog = engines; if (this.dialog.open) this.syncHeader(); }
-  public refreshBrowser(): void { if (this.dialog.open) this.enginePanelHost?.refreshBrowser?.(); }
-  public setPartPresets(dto: McxPartPresetsDto): void { this.presetsByPart.set(dto.part, dto); if (this.dialog.open && dto.part === this.currentPart) this.syncEnginePanel(); }
+  public setEngineCatalog(engines: McxEngineDescriptorDto[]): void {
+    if (engines.length > 0) this.catalog = mergeEngineCatalog(engines);
+    if (this.isOpen()) this.syncHeader();
+  }
+
+  public refreshBrowser(): void { if (this.isOpen()) this.enginePanelHost?.refreshBrowser?.(); }
+  public setPartPresets(dto: McxPartPresetsDto): void {
+    this.presetsByPart.set(dto.part, dto);
+    if (this.isOpen() && dto.part === this.currentPart) this.syncEnginePanel();
+  }
+
   public applyPartEngineState(dto: McxPartEngineStateDto): void {
     this.getOrCreatePartBridge(dto.part).applyRemoteState(dto.engineTypeId, dto.stateJson, dto.presetName, dto.coverDataUrl);
-    if (this.dialog.open && dto.part === this.currentPart) this.syncEnginePanel();
+    if (this.isOpen() && dto.part === this.currentPart) this.syncEnginePanel();
   }
+
   public setLocale(locale: 'en' | 'es'): void {
-    if (this.dialog.open) { this.render(); this.syncEnginePanel(); } else this.enginePanelHost?.setLocale(locale);
+    if (this.isOpen()) { this.syncHeader(); this.syncEnginePanel(); }
+    else this.enginePanelHost?.setLocale(locale);
   }
+
   public getCurrentPart(): number { return this.currentPart; }
 
   public getPlayableNotesForPart(partIdx: number): number[] | null {
     const ps = this.opts.getPartState(partIdx), pb = this.partBridges.get(partIdx);
-    if (!ps || !pb || !pb.hasRemoteEngineState()) return null;
+    if (!ps) return null;
+    if (ps.engineTypeId === 'tr808_synth') return [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 56, 70, 75];
+    if (ps.engineTypeId === 'tr909_synth') return [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51];
+    if (ps.engineTypeId === 'tr_digital_synth') {
+      const is727 = (ps.name || '').includes('727');
+      return is727
+        ? [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]
+        : [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 54, 56];
+    }
+    if (ps.engineTypeId === 'minimoog_synth') return null;
+    if (!pb || !pb.hasRemoteEngineState()) return null;
     const meta = pb.getPatchMeta();
-    return (ps.kind === 'drum_map' || meta.isDrumKit) ? meta.populatedDrumNotes.map((s) => s.note) : null;
+    const notes = (ps.kind === 'drum_map' || meta.isDrumKit) ? meta.populatedDrumNotes.map((s) => s.note) : null;
+    return (notes && notes.length > 0) ? notes : null;
   }
 
   public open(partIdx: number): void {
-    this.currentPart = partIdx; this.syncTheme();
-    this.opts.bridge.requestPartPresets(partIdx); this.opts.bridge.requestPartEngineState(partIdx);
-    this.render();
-    if (!this.dialog.open) { if (typeof this.dialog.show === 'function') this.dialog.show(); else this.dialog.setAttribute('open', ''); }
-    window.addEventListener('keydown', this.onEscKey); bringToFront(this.dialog); this.syncEnginePanel();
+    this.currentPart = partIdx;
+    this.syncTheme();
+    this.opts.bridge.requestPartPresets(partIdx);
+    this.opts.bridge.requestPartEngineState(partIdx);
+    this.syncHeader();
+    this.shell.open();
+    this.syncEnginePanel();
     const ps = this.opts.getPartState(partIdx);
     this.opts.setLcdLine2(`INSTRUMENT [P${String(partIdx + 1).padStart(2, '0')}] ${ps.name || 'Tone'}`);
   }
 
-  public close(): void {
-    window.removeEventListener('keydown', this.onEscKey); if (!this.dialog.open) return;
-    if (typeof this.dialog.close === 'function') this.dialog.close(); else this.dialog.removeAttribute('open');
-  }
-  public toggle(partIdx: number): void { if (this.dialog.open && this.currentPart === partIdx) this.close(); else this.open(partIdx); }
-  public isOpen(): boolean { return this.dialog.open; }
+  public close(): void { this.shell.close(); }
+  public toggle(partIdx: number): void { if (this.isOpen() && this.currentPart === partIdx) this.close(); else this.open(partIdx); }
+  public isOpen(): boolean { return this.shell.isOpen(); }
+
   public updateTelemetry(tel: { partPeaks?: number[]; partMidiPeaks?: number[] }): void {
-    if (!this.dialog.open) return;
+    if (!this.isOpen()) return;
     this.partBridges.get(this.currentPart)?.updateTelemetry(tel.partPeaks?.[this.currentPart] ?? 0, tel.partMidiPeaks?.[this.currentPart] ?? 0);
   }
+
   public syncTheme(): void {
     const theme = document.documentElement.getAttribute('data-theme');
-    if (theme) this.dialog.setAttribute('data-theme', theme);
-    if (this.dialog.open) { this.render(); this.syncEnginePanel(); }
-  }
-
-  private render(): void {
-    this.enginePanelHost?.destroy(); this.enginePanelHost = null; this.mountedPart = -1; this.mountedEngineTypeId = '';
-    const p = this.currentPart, ps = this.opts.getPartState(p), isExt = ps.routeMode === 1;
-    const desc = this.catalog.find((e) => e.index === ps.engineTypeIndex);
-    const engineTitle = isExt ? t('mcx.synthExtTitle') : (desc?.displayName || ps.engineTypeId || 'Sound Engine');
-
-    this.dialog.innerHTML = `
-      <div class="mcx-synth-shell">
-        <header class="mcx-synth-head" data-drag-handle>
-          <div class="mcx-synth-head-left">
-            <span class="mcx-synth-part-badge" id="mcx-synth-part-badge">P${String(p + 1).padStart(2, '0')}</span>
-            <h2 class="mcx-synth-title" id="mcx-synth-title">${engineTitle}</h2>
-          </div>
-          <div class="mcx-synth-head-actions">
-            <button type="button" class="mcx-synth-route-btn" data-act="open-route" title="${t('mcx.synthChangeRouteTitle')}"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg> <span>${t('mcx.synthChangeRoute')}</span></button>
-            <button type="button" class="mcx-synth-close-btn" data-act="close" aria-label="${t('mcx.closeDrawer')}"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-          </div>
-        </header>
-        <div class="mcx-synth-body"><div class="mcx-synth-slot" id="mcx-synth-slot"></div></div>
-      </div>`;
-
-    const head = this.dialog.querySelector<HTMLElement>('.mcx-synth-head'); if (head) attachDialogDrag(this.dialog, head);
-    this.slotEl = this.dialog.querySelector<HTMLElement>('#mcx-synth-slot');
-    if (this.slotEl) this.enginePanelHost = new EnginePanelHost(this.slotEl, { locale: getLocale() === 'es' ? 'es' : 'en', skin: 'ms2000' });
+    if (theme) this.shell.dialog.setAttribute('data-theme', theme);
   }
 
   private syncHeader(): void {
-    const titleEl = this.dialog.querySelector<HTMLElement>('#mcx-synth-title'); if (!titleEl) return;
-    const ps = this.opts.getPartState(this.currentPart), desc = this.catalog.find((c) => c.index === ps.engineTypeIndex);
-    titleEl.textContent = ps.routeMode === 1 ? t('mcx.synthExtTitle') : (desc?.displayName || ps.engineTypeId || 'Sound Engine');
+    const p = this.currentPart, ps = this.opts.getPartState(p), isExt = ps.routeMode === 1;
+    const desc = this.catalog.find((e) => e.index === ps.engineTypeIndex);
+    const engineTitle = isExt ? t('mcx.synthExtTitle') : (desc?.displayName || ps.engineTypeId || 'Sound Engine');
+    this.shell.badgeEl.textContent = `P${String(p + 1).padStart(2, '0')}`;
+    this.shell.titleEl.textContent = engineTitle;
   }
 
   private syncEnginePanel(): void {
@@ -153,5 +176,5 @@ export class McxSynthModal {
     } else this.enginePanelHost?.sync();
   }
 
-  public destroy(): void { window.removeEventListener('keydown', this.onEscKey); this.enginePanelHost?.destroy(); this.dialog.remove(); }
+  public destroy(): void { this.enginePanelHost?.destroy(); this.shell.destroy(); }
 }

@@ -1,0 +1,249 @@
+{
+  "machine": "roland_spd8",
+  "folder": "Roland SPD-8",
+  "bank": "Roland_SPD8_Drums.abdbank",
+  "id": "roland_spd8_drums",
+  "bankId": "roland_spd8_drums",
+  "bankName": "Roland SPD-8 Octapad",
+  "name": "Roland SPD-8 Octapad",
+  "author": "Roland / ABDSynths",
+  "description": "29 sonidos del SPD-8 (22 FORM/AIFF convertidos a WAV sin cambiar Hz/bits ni canales).",
+  "mode": "hardware_native",
+  "sources": [
+    "AIFF COMM IEEE-80 + SSND via WavAiffDecoder.ts; nombres descriptivos."
+  ],
+  "assignments": [
+    {
+      "file": "Kick 003.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick 003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 004.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick 004",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 005.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick 005",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 006.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick 006",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 007.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick 007",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 008.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick 008",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 003.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare 003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 004.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare 004",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 005.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare 005",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 006.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare 006",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 005.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Percussion 005",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 002.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 001.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 001.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 002.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 007.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 007",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CL HH 001.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Cl Hh 001",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OH 002.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Oh 002",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 004.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Percussion 004",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 003.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Percussion 003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 006.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Percussion 006",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 007.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Percussion 007",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 008.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Percussion 008",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 009.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Percussion 009",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 010.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Percussion 010",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 011.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Percussion 011",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 012.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Percussion 012",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 013.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Percussion 013",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Percussion 014.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Percussion 014",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

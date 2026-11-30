@@ -1,0 +1,49 @@
+{
+  "machine": "yamaha_psr_16",
+  "folder": "Yamaha PSR-16",
+  "bank": "Yamaha_PSR_16_Drums.abdbank",
+  "id": "yamaha_psr_16_drums",
+  "bankId": "yamaha_psr_16_drums",
+  "bankName": "Yamaha PSR 16",
+  "name": "Yamaha PSR 16",
+  "author": "Yamaha / ABDSynths",
+  "description": "4 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

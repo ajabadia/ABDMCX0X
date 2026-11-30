@@ -1,0 +1,250 @@
+{
+  "machine": "kent_k_200",
+  "folder": "Kent K-200",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD_01.wav",
+      "family": "kick",
+      "display": "Bd 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40360
+      }
+    },
+    {
+      "file": "BD_02.wav",
+      "family": "kick",
+      "display": "Bd 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21504
+      }
+    },
+    {
+      "file": "BD_03.wav",
+      "family": "kick",
+      "display": "Bd 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39760
+      }
+    },
+    {
+      "file": "BD_04.wav",
+      "family": "kick",
+      "display": "Bd 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15180
+      }
+    },
+    {
+      "file": "BD_05.wav",
+      "family": "kick",
+      "display": "Bd 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6080
+      }
+    },
+    {
+      "file": "BD_06.wav",
+      "family": "kick",
+      "display": "Bd 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19928
+      }
+    },
+    {
+      "file": "HH_1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41664
+      }
+    },
+    {
+      "file": "HH_2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38208
+      }
+    },
+    {
+      "file": "HH_3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39408
+      }
+    },
+    {
+      "file": "HH_4.wav",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37872
+      }
+    },
+    {
+      "file": "HH_5.wav",
+      "family": null,
+      "display": "Hh 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36952
+      }
+    },
+    {
+      "file": "HH_o1.wav",
+      "family": null,
+      "display": "Hh O1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 120064
+      }
+    },
+    {
+      "file": "Per01.wav",
+      "family": "perc",
+      "display": "Per01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1576
+      }
+    },
+    {
+      "file": "RiHH_1.wav",
+      "family": null,
+      "display": "Rihh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 464
+      }
+    },
+    {
+      "file": "SD_1.wav",
+      "family": "snare",
+      "display": "Sd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40384
+      }
+    },
+    {
+      "file": "SD_2.wav",
+      "family": "snare",
+      "display": "Sd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39936
+      }
+    },
+    {
+      "file": "SD_3.wav",
+      "family": "snare",
+      "display": "Sd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41112
+      }
+    },
+    {
+      "file": "SD_4.wav",
+      "family": "snare",
+      "display": "Sd 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126464
+      }
+    },
+    {
+      "file": "Trig1.wav",
+      "family": null,
+      "display": "Trig1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 684
+      }
+    },
+    {
+      "file": "Trig2.wav",
+      "family": null,
+      "display": "Trig2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 456
+      }
+    }
+  ]
+}

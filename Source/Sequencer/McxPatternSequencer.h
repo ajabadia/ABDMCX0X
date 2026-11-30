@@ -87,6 +87,7 @@ public:
     // UI/Message thread lock-free pattern staging & swap
     void clearPart(int partIdx) noexcept;
     void replacePartPattern(int partIdx, const PartPattern& pattern) noexcept;
+    [[nodiscard]] bool copyPartPattern(int partIdx, PartPattern& outPattern) const noexcept;
     void clearStagingPart(int partIdx) noexcept;
     bool addStagingEvent(int partIdx, int startTick, int durationTicks,
                          std::uint8_t note, std::uint8_t velocity, bool slide) noexcept;

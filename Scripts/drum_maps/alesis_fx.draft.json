@@ -1,0 +1,346 @@
+{
+  "machine": "alesis_fx",
+  "folder": "Alesis FX",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "alesis-d4fx-00.wav",
+      "family": null,
+      "display": "Alesis D4Fx 00",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 27484
+      }
+    },
+    {
+      "file": "alesis-d4fx-01.wav",
+      "family": null,
+      "display": "Alesis D4Fx 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 31424
+      }
+    },
+    {
+      "file": "alesis-d4fx-02.wav",
+      "family": null,
+      "display": "Alesis D4Fx 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 45884
+      }
+    },
+    {
+      "file": "alesis-d4fx-03.wav",
+      "family": null,
+      "display": "Alesis D4Fx 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 20100
+      }
+    },
+    {
+      "file": "alesis-d4fx-04.wav",
+      "family": null,
+      "display": "Alesis D4Fx 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 11352
+      }
+    },
+    {
+      "file": "alesis-d4fx-05.wav",
+      "family": null,
+      "display": "Alesis D4Fx 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 37854
+      }
+    },
+    {
+      "file": "alesis-d4fx-06.wav",
+      "family": null,
+      "display": "Alesis D4Fx 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 34726
+      }
+    },
+    {
+      "file": "alesis-d4fx-07.wav",
+      "family": null,
+      "display": "Alesis D4Fx 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 14210
+      }
+    },
+    {
+      "file": "alesis-d4fx-08.wav",
+      "family": null,
+      "display": "Alesis D4Fx 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 73020
+      }
+    },
+    {
+      "file": "alesis-d4fx-09.wav",
+      "family": null,
+      "display": "Alesis D4Fx 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 12194
+      }
+    },
+    {
+      "file": "alesis-d4fx-10.wav",
+      "family": null,
+      "display": "Alesis D4Fx 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 10686
+      }
+    },
+    {
+      "file": "alesis-d4fx-11.wav",
+      "family": null,
+      "display": "Alesis D4Fx 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 15644
+      }
+    },
+    {
+      "file": "alesis-d4fx-12.wav",
+      "family": null,
+      "display": "Alesis D4Fx 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 10526
+      }
+    },
+    {
+      "file": "alesis-d4fx-13.wav",
+      "family": null,
+      "display": "Alesis D4Fx 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 25096
+      }
+    },
+    {
+      "file": "alesis-d4fx-14.wav",
+      "family": null,
+      "display": "Alesis D4Fx 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 7650
+      }
+    },
+    {
+      "file": "alesis-d4fx-15.wav",
+      "family": null,
+      "display": "Alesis D4Fx 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 57636
+      }
+    },
+    {
+      "file": "alesis-d4fx-16.wav",
+      "family": null,
+      "display": "Alesis D4Fx 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 13724
+      }
+    },
+    {
+      "file": "alesis-d4fx-17.wav",
+      "family": null,
+      "display": "Alesis D4Fx 17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 52472
+      }
+    },
+    {
+      "file": "alesis-d4fx-18.wav",
+      "family": null,
+      "display": "Alesis D4Fx 18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 20394
+      }
+    },
+    {
+      "file": "alesis-d4fx-19.wav",
+      "family": null,
+      "display": "Alesis D4Fx 19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 39174
+      }
+    },
+    {
+      "file": "alesis-d4fx-20.wav",
+      "family": null,
+      "display": "Alesis D4Fx 20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 22990
+      }
+    },
+    {
+      "file": "alesis-d4fx-21.wav",
+      "family": null,
+      "display": "Alesis D4Fx 21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 42178
+      }
+    },
+    {
+      "file": "alesis-d4fx-22.wav",
+      "family": null,
+      "display": "Alesis D4Fx 22",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 33374
+      }
+    },
+    {
+      "file": "alesis-d4fx-23.wav",
+      "family": null,
+      "display": "Alesis D4Fx 23",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 10878
+      }
+    },
+    {
+      "file": "alesis-d4fx-24.wav",
+      "family": null,
+      "display": "Alesis D4Fx 24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 11836
+      }
+    },
+    {
+      "file": "alesis-d4fx-25.wav",
+      "family": null,
+      "display": "Alesis D4Fx 25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 55104
+      }
+    },
+    {
+      "file": "alesis-d4fx-26.wav",
+      "family": null,
+      "display": "Alesis D4Fx 26",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 11028
+      }
+    },
+    {
+      "file": "alesis-d4fx-27.wav",
+      "family": null,
+      "display": "Alesis D4Fx 27",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 39063,
+        "bits": 16,
+        "dataBytes": 47174
+      }
+    }
+  ]
+}

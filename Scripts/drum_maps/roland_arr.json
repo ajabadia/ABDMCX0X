@@ -1,0 +1,81 @@
+{
+  "machine": "roland_arr",
+  "folder": "Roland ARR",
+  "bank": "Roland_ARR_Drums.abdbank",
+  "id": "roland_arr_drums",
+  "bankId": "roland_arr_drums",
+  "bankName": "Roland ARR",
+  "name": "Roland ARR",
+  "author": "Roland / ABDSynths",
+  "description": "8 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_c2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh C2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_c1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh C1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

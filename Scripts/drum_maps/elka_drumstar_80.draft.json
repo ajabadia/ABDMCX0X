@@ -1,0 +1,382 @@
+{
+  "machine": "elka_drumstar_80",
+  "folder": "Elka Drumstar-80",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BigTom.wav",
+      "family": "tom",
+      "display": "Bigtom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 94740
+      }
+    },
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26976
+      }
+    },
+    {
+      "file": "ClosedHat.wav",
+      "family": "hh_closed",
+      "display": "Closedhat",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17500
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57766
+      }
+    },
+    {
+      "file": "GatorTambourine.wav",
+      "family": "tambourine",
+      "display": "Gatortambourine",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44892
+      }
+    },
+    {
+      "file": "Guiro.wav",
+      "family": "guiro",
+      "display": "Guiro",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65804
+      }
+    },
+    {
+      "file": "HiAgogoThing.wav",
+      "family": "agogo",
+      "display": "Hiagogothing",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34808
+      }
+    },
+    {
+      "file": "HiBongo.wav",
+      "family": "bongo",
+      "display": "Hibongo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51084
+      }
+    },
+    {
+      "file": "HiBongo2.wav",
+      "family": "bongo",
+      "display": "Hibongo2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26816
+      }
+    },
+    {
+      "file": "HiTom.wav",
+      "family": "tom",
+      "display": "Hitom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58368
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16298
+      }
+    },
+    {
+      "file": "Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27028
+      }
+    },
+    {
+      "file": "LongTriangle.wav",
+      "family": "triangle",
+      "display": "Longtriangle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34748
+      }
+    },
+    {
+      "file": "LowAgogoThing.wav",
+      "family": "agogo",
+      "display": "Lowagogothing",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29000
+      }
+    },
+    {
+      "file": "LowBongo.wav",
+      "family": "bongo",
+      "display": "Lowbongo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105732
+      }
+    },
+    {
+      "file": "LowBongo2.wav",
+      "family": "bongo",
+      "display": "Lowbongo2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33340
+      }
+    },
+    {
+      "file": "LowTom.wav",
+      "family": "tom",
+      "display": "Lowtom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63540
+      }
+    },
+    {
+      "file": "MidAgogoThing.wav",
+      "family": "agogo",
+      "display": "Midagogothing",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27848
+      }
+    },
+    {
+      "file": "MidBongo.wav",
+      "family": "bongo",
+      "display": "Midbongo",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 104576
+      }
+    },
+    {
+      "file": "MidBongo2.wav",
+      "family": "bongo",
+      "display": "Midbongo2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34080
+      }
+    },
+    {
+      "file": "MidTom.wav",
+      "family": "tom",
+      "display": "Midtom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83160
+      }
+    },
+    {
+      "file": "OnceUGoRimshot.wav",
+      "family": "rim",
+      "display": "Onceugorimshot",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20148
+      }
+    },
+    {
+      "file": "OpenHat.wav",
+      "family": "hh_open",
+      "display": "Openhat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85762
+      }
+    },
+    {
+      "file": "OpenHat2.wav",
+      "family": "hh_open",
+      "display": "Openhat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80180
+      }
+    },
+    {
+      "file": "Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10966
+      }
+    },
+    {
+      "file": "Shaker2.wav",
+      "family": "shaker",
+      "display": "Shaker2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27224
+      }
+    },
+    {
+      "file": "ShitClap.wav",
+      "family": "clap",
+      "display": "Shitclap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17692
+      }
+    },
+    {
+      "file": "ShortTriangle.wav",
+      "family": "triangle",
+      "display": "Shorttriangle",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14368
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18776
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28036
+      }
+    },
+    {
+      "file": "Snare3.wav",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93568
+      }
+    }
+  ]
+}

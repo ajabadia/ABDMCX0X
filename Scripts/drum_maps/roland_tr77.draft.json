@@ -1,0 +1,154 @@
+{
+  "machine": "roland_tr77",
+  "folder": "Roland TR77",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Guiro.wav",
+      "family": "guiro",
+      "display": "Guiro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 142941
+      }
+    },
+    {
+      "file": "Guiro2.wav",
+      "family": "guiro",
+      "display": "Guiro2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "HH Cl.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "HH Op.wav",
+      "family": "hh_open",
+      "display": "Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Tom Hi.wav",
+      "family": "tom",
+      "display": "Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Tom Lo.wav",
+      "family": "tom",
+      "display": "Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    },
+    {
+      "file": "Tom Mi.wav",
+      "family": "tom",
+      "display": "Tom Mi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107205
+      }
+    }
+  ]
+}

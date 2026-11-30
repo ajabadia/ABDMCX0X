@@ -104,11 +104,17 @@
   border: 1px solid var(--color-panel-border-dim); border-radius: var(--radius-xs);
   padding: 1px 4px; background: var(--color-panel-surface);
 }
-.navbar .nav-center { min-width: 0; overflow: visible; }
-.mcx-navbar-transport {
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: visible;
+.navbar.abd-synth-navbar {
+  overflow: hidden; gap: var(--space-2); position: relative;
 }
-.mcx-nav-hist-group { display: inline-flex; align-items: center; gap: 3px; margin-right: 4px; }
+.navbar .nav-left { flex: 0 0 auto; display: flex; align-items: center; gap: var(--space-2); }
+.navbar .nav-center { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.navbar .nav-right { flex: 0 0 auto; display: flex; align-items: center; gap: var(--space-2); }
+.navbar .nav-brand { display: none !important; }
+.mcx-navbar-transport {
+  display: flex; align-items: center; justify-content: center; flex-shrink: 1; min-width: 0; overflow: hidden;
+}
+.mcx-nav-hist-group { display: inline-flex; align-items: center; gap: 3px; margin-right: 2px; }
 .mcx-nav-hist-btn {
   appearance: none; height: 24px; min-width: 24px; padding: 0 6px;
   border: 1px solid var(--color-panel-border); border-radius: var(--radius-xs);
@@ -122,6 +128,45 @@
 .mcx-nav-hist-btn.is-compare-b {
   border-color: var(--color-warning); color: var(--color-warning);
   background: color-mix(in srgb, var(--color-warning) 16%, var(--color-panel-surface));
+}
+
+#btn-audio.mcx-btn, .mcx-btn--audio {
+  height: 24px; min-height: 24px; max-height: 24px; padding: 0 6px; gap: 4px;
+  font-family: var(--font-mono); font-size: 9px; font-weight: 800; border-radius: var(--radius-xs);
+  display: inline-flex; align-items: center; justify-content: center; white-space: nowrap;
+  background: var(--color-panel-surface); border: 1px solid var(--color-panel-border); color: var(--color-text-main);
+  cursor: pointer; transition: all var(--transition-fast);
+}
+.mcx-btn--audio:hover { border-color: var(--color-accent); }
+.mcx-audio-led { width: 6px; height: 6px; border-radius: 50%; background: var(--color-text-dim); flex-shrink: 0; }
+.mcx-btn--audio.is-ready { border-color: color-mix(in srgb, var(--color-success) 60%, var(--color-panel-border)); }
+.mcx-btn--audio.is-ready .mcx-audio-led { background: var(--color-success); box-shadow: 0 0 5px var(--color-success); }
+.mcx-btn--audio.is-loading .mcx-audio-led { background: var(--color-warning); box-shadow: 0 0 5px var(--color-warning); }
+.mcx-btn--audio.is-error .mcx-audio-led { background: var(--color-danger); box-shadow: 0 0 5px var(--color-danger); }
+
+.mcx-nav-voices {
+  height: 24px; padding: 0 6px; font-family: var(--font-mono); font-size: 9.5px; font-weight: 800;
+  color: var(--color-text-dim); background: var(--color-panel-surface); border: 1px solid var(--color-panel-border-dim);
+  border-radius: var(--radius-xs); display: inline-flex; align-items: center; justify-content: center;
+  user-select: none; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.mcx-nav-voices.is-busy { color: var(--color-accent); border-color: var(--color-accent); }
+
+@media (max-width: 1380px) {
+  .abd-transport.abd-transport--navbar { gap: 3px; padding: 2px 4px; }
+  .abd-transport.abd-transport--navbar .abd-transport__group { padding-right: 4px; gap: 2px; }
+  .abd-transport.abd-transport--navbar .abd-transport__group:first-child { display: none !important; }
+  .abd-transport.abd-transport--navbar button[data-act="rewind"],
+  .abd-transport.abd-transport--navbar button[data-act="forward"],
+  .abd-transport.abd-transport--navbar button[data-act="countin"] { display: none !important; }
+  .mcx-nav-voices { padding: 0 4px; font-size: 9px; }
+}
+@media (max-width: 1140px) {
+  .abd-transport.abd-transport--navbar button[data-act="pause"] { display: none !important; }
+  .mcx-nav-hist-group { display: none !important; }
+}
+@media (max-width: 960px) {
+  .abd-transport.abd-transport--navbar .abd-transport__group:nth-child(2) { display: none !important; }
 }
 
 .mcx-step-strip-host.abd-step-strip {

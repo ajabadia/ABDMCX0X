@@ -1,0 +1,1234 @@
+{
+  "machine": "clavia_nord_modular",
+  "folder": "Clavia Nord-Modular",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por parche; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Another Kit/GatedRezBurst.wav",
+      "family": null,
+      "display": "Gatedrezburst",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57174
+      }
+    },
+    {
+      "file": "Another Kit/Long 808ish.wav",
+      "family": null,
+      "display": "Long 808Ish",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 356082
+      }
+    },
+    {
+      "file": "Another Kit/Nord Descending Kick (ST).wav",
+      "family": "kick",
+      "display": "Nord Descending Kick (St)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 686196
+      }
+    },
+    {
+      "file": "Another Kit/Nord HH Closed (ST).wav",
+      "family": "hh_closed",
+      "display": "Nord Hh Closed (St)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9824
+      }
+    },
+    {
+      "file": "Another Kit/Nord HH Open (ST).wav",
+      "family": "hh_open",
+      "display": "Nord Hh Open (St)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 210260
+      }
+    },
+    {
+      "file": "Another Kit/Nord Metalic Snare (ST).wav",
+      "family": "snare",
+      "display": "Nord Metalic Snare (St)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 142336
+      }
+    },
+    {
+      "file": "Another Kit/Nord Noise Snare (ST).wav",
+      "family": "snare",
+      "display": "Nord Noise Snare (St)",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 113152
+      }
+    },
+    {
+      "file": "Another Kit/NordCymb1.wav",
+      "family": null,
+      "display": "Nordcymb1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17640
+      }
+    },
+    {
+      "file": "Another Kit/NordCymb2.wav",
+      "family": null,
+      "display": "Nordcymb2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44100
+      }
+    },
+    {
+      "file": "Another Kit/NordCymb3.wav",
+      "family": null,
+      "display": "Nordcymb3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35280
+      }
+    },
+    {
+      "file": "Another Kit/NordCymb4.wav",
+      "family": null,
+      "display": "Nordcymb4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "Another Kit/NordCymb5.wav",
+      "family": null,
+      "display": "Nordcymb5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88200
+      }
+    },
+    {
+      "file": "Another Kit/NordKick-ShortCompressed.wav",
+      "family": "kick",
+      "display": "Nordkick Shortcompressed",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45940
+      }
+    },
+    {
+      "file": "Another Kit/NordKick1.wav",
+      "family": "kick",
+      "display": "Nordkick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53134
+      }
+    },
+    {
+      "file": "Another Kit/NordKick2.wav",
+      "family": "kick",
+      "display": "Nordkick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69144
+      }
+    },
+    {
+      "file": "Another Kit/NordKick3.wav",
+      "family": "kick",
+      "display": "Nordkick3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33878
+      }
+    },
+    {
+      "file": "Another Kit/NordKick4.wav",
+      "family": "kick",
+      "display": "Nordkick4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72104
+      }
+    },
+    {
+      "file": "Another Kit/NordKick5.wav",
+      "family": "kick",
+      "display": "Nordkick5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35280
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc1.wav",
+      "family": "perc",
+      "display": "Nordperc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16116
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc2.wav",
+      "family": "perc",
+      "display": "Nordperc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34468
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc3.wav",
+      "family": "perc",
+      "display": "Nordperc3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13436
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc4.wav",
+      "family": "perc",
+      "display": "Nordperc4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60992
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc5.wav",
+      "family": "perc",
+      "display": "Nordperc5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 223374
+      }
+    },
+    {
+      "file": "Another Kit/NordPerc6.wav",
+      "family": "perc",
+      "display": "Nordperc6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132828
+      }
+    },
+    {
+      "file": "Another Kit/NordSnare1.wav",
+      "family": "snare",
+      "display": "Nordsnare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8820
+      }
+    },
+    {
+      "file": "Another Kit/NordSnare2.wav",
+      "family": "snare",
+      "display": "Nordsnare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16504
+      }
+    },
+    {
+      "file": "Another Kit/NordSnare3.wav",
+      "family": "snare",
+      "display": "Nordsnare3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15846
+      }
+    },
+    {
+      "file": "Another Kit/NordSnare4.wav",
+      "family": "snare",
+      "display": "Nordsnare4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "Another Kit/NordSnare5.wav",
+      "family": "snare",
+      "display": "Nordsnare5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16176
+      }
+    },
+    {
+      "file": "Another Kit/NordTom1-1.wav",
+      "family": "tom",
+      "display": "Nordtom1 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50960
+      }
+    },
+    {
+      "file": "Another Kit/NordTom1-2.wav",
+      "family": "tom",
+      "display": "Nordtom1 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52920
+      }
+    },
+    {
+      "file": "Another Kit/NordTom1-3.wav",
+      "family": "tom",
+      "display": "Nordtom1 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60860
+      }
+    },
+    {
+      "file": "Another Kit/NordTom2-1.wav",
+      "family": "tom",
+      "display": "Nordtom2 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44100
+      }
+    },
+    {
+      "file": "Another Kit/NordTom2-2.wav",
+      "family": "tom",
+      "display": "Nordtom2 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42132
+      }
+    },
+    {
+      "file": "Another Kit/NordTom2-3.wav",
+      "family": "tom",
+      "display": "Nordtom2 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51904
+      }
+    },
+    {
+      "file": "Another Kit/NordTom3-1.wav",
+      "family": "tom",
+      "display": "Nordtom3 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "Another Kit/NordTom3-2.wav",
+      "family": "tom",
+      "display": "Nordtom3 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26460
+      }
+    },
+    {
+      "file": "Another Kit/NordTom3-3.wav",
+      "family": "tom",
+      "display": "Nordtom3 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35280
+      }
+    },
+    {
+      "file": "Kit I/Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10714
+      }
+    },
+    {
+      "file": "Kit I/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26278
+      }
+    },
+    {
+      "file": "Kit I/Noise.wav",
+      "family": "perc",
+      "display": "Noise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42602
+      }
+    },
+    {
+      "file": "Kit I/Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14834
+      }
+    },
+    {
+      "file": "Kit I/Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17638
+      }
+    },
+    {
+      "file": "Kit I/Perc3.wav",
+      "family": "perc",
+      "display": "Perc3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20476
+      }
+    },
+    {
+      "file": "Kit I/Perc4.wav",
+      "family": "perc",
+      "display": "Perc4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29378
+      }
+    },
+    {
+      "file": "Kit I/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25776
+      }
+    },
+    {
+      "file": "Kit II/Block.wav",
+      "family": null,
+      "display": "Block",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62524
+      }
+    },
+    {
+      "file": "Kit II/Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10062
+      }
+    },
+    {
+      "file": "Kit II/Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24710
+      }
+    },
+    {
+      "file": "Kit II/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21002
+      }
+    },
+    {
+      "file": "Kit II/Noise.wav",
+      "family": "perc",
+      "display": "Noise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48504
+      }
+    },
+    {
+      "file": "Kit II/Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36026
+      }
+    },
+    {
+      "file": "Kit II/Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11660
+      }
+    },
+    {
+      "file": "Kit II/Synth.wav",
+      "family": null,
+      "display": "Synth",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47882
+      }
+    },
+    {
+      "file": "Kit III/Bell.wav",
+      "family": null,
+      "display": "Bell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 90378
+      }
+    },
+    {
+      "file": "Kit III/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 354408
+      }
+    },
+    {
+      "file": "Kit III/Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14880
+      }
+    },
+    {
+      "file": "Kit III/Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51776
+      }
+    },
+    {
+      "file": "Kit III/Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7552
+      }
+    },
+    {
+      "file": "Kit III/Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21248
+      }
+    },
+    {
+      "file": "Kit III/Perc3.wav",
+      "family": "perc",
+      "display": "Perc3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1516
+      }
+    },
+    {
+      "file": "Kit III/Stab.wav",
+      "family": null,
+      "display": "Stab",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 196608
+      }
+    },
+    {
+      "file": "Kit IV/Block.wav",
+      "family": null,
+      "display": "Block",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14324
+      }
+    },
+    {
+      "file": "Kit IV/Key.wav",
+      "family": null,
+      "display": "Key",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9394
+      }
+    },
+    {
+      "file": "Kit IV/Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70572
+      }
+    },
+    {
+      "file": "Kit IV/Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6062
+      }
+    },
+    {
+      "file": "Kit IV/Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14442
+      }
+    },
+    {
+      "file": "Kit IV/Perc3.wav",
+      "family": "perc",
+      "display": "Perc3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33424
+      }
+    },
+    {
+      "file": "Kit IV/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29056
+      }
+    },
+    {
+      "file": "Kit IV/Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22886
+      }
+    },
+    {
+      "file": "Kit V/Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11986
+      }
+    },
+    {
+      "file": "Kit V/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83998
+      }
+    },
+    {
+      "file": "Kit V/Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4478
+      }
+    },
+    {
+      "file": "Kit V/Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49234
+      }
+    },
+    {
+      "file": "Kit V/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24684
+      }
+    },
+    {
+      "file": "Kit V/Metal.wav",
+      "family": "perc",
+      "display": "Metal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27218
+      }
+    },
+    {
+      "file": "Kit V/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52414
+      }
+    },
+    {
+      "file": "Kit V/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10932
+      }
+    },
+    {
+      "file": "Kit VI/Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15488
+      }
+    },
+    {
+      "file": "Kit VI/Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18688
+      }
+    },
+    {
+      "file": "Kit VI/Hihat3.wav",
+      "family": "hh_closed",
+      "display": "Hihat3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19840
+      }
+    },
+    {
+      "file": "Kit VI/Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12800
+      }
+    },
+    {
+      "file": "Kit VI/Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25088
+      }
+    },
+    {
+      "file": "Kit VI/Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23744
+      }
+    },
+    {
+      "file": "Kit VI/Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14464
+      }
+    },
+    {
+      "file": "Kit VI/Snare3.wav",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21056
+      }
+    },
+    {
+      "file": "Kit VII/Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29632
+      }
+    },
+    {
+      "file": "Kit VII/Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6906
+      }
+    },
+    {
+      "file": "Kit VII/Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22144
+      }
+    },
+    {
+      "file": "Kit VII/Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40192
+      }
+    },
+    {
+      "file": "Kit VII/Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29056
+      }
+    },
+    {
+      "file": "Kit VII/Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15516
+      }
+    },
+    {
+      "file": "Kit VII/Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24192
+      }
+    },
+    {
+      "file": "Kit VII/Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8472
+      }
+    },
+    {
+      "file": "Kit VIII/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 851010
+      }
+    },
+    {
+      "file": "Kit VIII/Cymbal.wav",
+      "family": "crash",
+      "display": "Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81002
+      }
+    },
+    {
+      "file": "Kit VIII/Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39408
+      }
+    },
+    {
+      "file": "Kit VIII/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69402
+      }
+    },
+    {
+      "file": "Kit VIII/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 215010
+      }
+    },
+    {
+      "file": "Kit VIII/Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52702
+      }
+    },
+    {
+      "file": "Kit VIII/Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 94860
+      }
+    },
+    {
+      "file": "Kit VIII/Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 104114
+      }
+    }
+  ]
+}

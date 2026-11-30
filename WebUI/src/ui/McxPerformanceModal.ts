@@ -1,7 +1,7 @@
 /**
  * ABDMCX0X -- McxPerformanceModal.ts
  * Modeless PerformanceDeck dialog reactive to Banks A-H, 16 tracks, MIDI Learn & Motion Rec.
- * Strict line limit: < 195 lines. 0 #hex colors.
+ * Line limit: < 200 (exception 2026-11-28 — single class wrapping PerformanceDeck; see DOCS/AUDITORIA_LIMITES_LINEAS.md). 0 #hex colors.
  */
 
 import '@abdsynths/shared/components/PerformanceDeck/performanceDeck.css';

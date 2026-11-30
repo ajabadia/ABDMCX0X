@@ -1,0 +1,1054 @@
+{
+  "machine": "roland_u110",
+  "folder": "Roland U110",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Drums_A#1.wav",
+      "family": null,
+      "display": "Drums A#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37506
+      }
+    },
+    {
+      "file": "Drums_A#2.wav",
+      "family": null,
+      "display": "Drums A#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42580
+      }
+    },
+    {
+      "file": "Drums_A#5.wav",
+      "family": null,
+      "display": "Drums A#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 388168
+      }
+    },
+    {
+      "file": "Drums_A1.wav",
+      "family": null,
+      "display": "Drums A1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69376
+      }
+    },
+    {
+      "file": "Drums_A2.wav",
+      "family": null,
+      "display": "Drums A2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 377884
+      }
+    },
+    {
+      "file": "Drums_A3.wav",
+      "family": null,
+      "display": "Drums A3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12838
+      }
+    },
+    {
+      "file": "Drums_A4.wav",
+      "family": null,
+      "display": "Drums A4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28852
+      }
+    },
+    {
+      "file": "Drums_A5.wav",
+      "family": null,
+      "display": "Drums A5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55208
+      }
+    },
+    {
+      "file": "Drums_B1.wav",
+      "family": null,
+      "display": "Drums B1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61784
+      }
+    },
+    {
+      "file": "Drums_B2.wav",
+      "family": null,
+      "display": "Drums B2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 380242
+      }
+    },
+    {
+      "file": "Drums_C#1.wav",
+      "family": null,
+      "display": "Drums C#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9448
+      }
+    },
+    {
+      "file": "Drums_C#2.wav",
+      "family": null,
+      "display": "Drums C#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 364276
+      }
+    },
+    {
+      "file": "Drums_C#5.wav",
+      "family": null,
+      "display": "Drums C#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23868
+      }
+    },
+    {
+      "file": "Drums_C1.wav",
+      "family": null,
+      "display": "Drums C1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25366
+      }
+    },
+    {
+      "file": "Drums_C2.wav",
+      "family": null,
+      "display": "Drums C2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51894
+      }
+    },
+    {
+      "file": "Drums_C5.wav",
+      "family": null,
+      "display": "Drums C5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22218
+      }
+    },
+    {
+      "file": "Drums_D#1.wav",
+      "family": null,
+      "display": "Drums D#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31390
+      }
+    },
+    {
+      "file": "Drums_D#2.wav",
+      "family": null,
+      "display": "Drums D#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 367438
+      }
+    },
+    {
+      "file": "Drums_D#5.wav",
+      "family": null,
+      "display": "Drums D#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26134
+      }
+    },
+    {
+      "file": "Drums_D1.wav",
+      "family": null,
+      "display": "Drums D1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35968
+      }
+    },
+    {
+      "file": "Drums_D2.wav",
+      "family": null,
+      "display": "Drums D2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46586
+      }
+    },
+    {
+      "file": "Drums_D5.wav",
+      "family": null,
+      "display": "Drums D5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46306
+      }
+    },
+    {
+      "file": "Drums_E1.wav",
+      "family": null,
+      "display": "Drums E1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24406
+      }
+    },
+    {
+      "file": "Drums_E2.wav",
+      "family": null,
+      "display": "Drums E2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 359538
+      }
+    },
+    {
+      "file": "Drums_E5.wav",
+      "family": null,
+      "display": "Drums E5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48762
+      }
+    },
+    {
+      "file": "Drums_F#1.wav",
+      "family": null,
+      "display": "Drums F#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10050
+      }
+    },
+    {
+      "file": "Drums_F#5.wav",
+      "family": null,
+      "display": "Drums F#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10844
+      }
+    },
+    {
+      "file": "Drums_F1.wav",
+      "family": null,
+      "display": "Drums F1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91988
+      }
+    },
+    {
+      "file": "Drums_F2.wav",
+      "family": null,
+      "display": "Drums F2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24228
+      }
+    },
+    {
+      "file": "Drums_F5.wav",
+      "family": null,
+      "display": "Drums F5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93778
+      }
+    },
+    {
+      "file": "Drums_G#1.wav",
+      "family": null,
+      "display": "Drums G#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26388
+      }
+    },
+    {
+      "file": "Drums_G#2.wav",
+      "family": null,
+      "display": "Drums G#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13598
+      }
+    },
+    {
+      "file": "Drums_G#5.wav",
+      "family": null,
+      "display": "Drums G#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 372616
+      }
+    },
+    {
+      "file": "Drums_G1.wav",
+      "family": null,
+      "display": "Drums G1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82038
+      }
+    },
+    {
+      "file": "Drums_G4.wav",
+      "family": null,
+      "display": "Drums G4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38652
+      }
+    },
+    {
+      "file": "Drums_G5.wav",
+      "family": null,
+      "display": "Drums G5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71614
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_A#1.wav",
+      "family": null,
+      "display": "Elecdrums A#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69524
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_A1.wav",
+      "family": null,
+      "display": "Elecdrums A1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27170
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_B0.wav",
+      "family": null,
+      "display": "Elecdrums B0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24284
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_B1.wav",
+      "family": null,
+      "display": "Elecdrums B1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28158
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_C#1.wav",
+      "family": null,
+      "display": "Elecdrums C#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20910
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_C#2.wav",
+      "family": null,
+      "display": "Elecdrums C#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 254332
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_C1.wav",
+      "family": null,
+      "display": "Elecdrums C1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34346
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_C2.wav",
+      "family": null,
+      "display": "Elecdrums C2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23998
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_D#1.wav",
+      "family": null,
+      "display": "Elecdrums D#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15158
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_D#2.wav",
+      "family": null,
+      "display": "Elecdrums D#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178516
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_D1.wav",
+      "family": null,
+      "display": "Elecdrums D1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25922
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_D2.wav",
+      "family": null,
+      "display": "Elecdrums D2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23374
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_E1.wav",
+      "family": null,
+      "display": "Elecdrums E1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30394
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_F#1.wav",
+      "family": null,
+      "display": "Elecdrums F#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24024
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_F1.wav",
+      "family": null,
+      "display": "Elecdrums F1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34346
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_G#1.wav",
+      "family": null,
+      "display": "Elecdrums G#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25688
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/ElecDrums_G1.wav",
+      "family": null,
+      "display": "Elecdrums G1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35542
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A#1.wav",
+      "family": null,
+      "display": "Rockdrums A#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 521054
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A#2.wav",
+      "family": null,
+      "display": "Rockdrums A#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47138
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A#5.wav",
+      "family": null,
+      "display": "Rockdrums A#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 458510
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A1.wav",
+      "family": null,
+      "display": "Rockdrums A1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98540
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A2.wav",
+      "family": null,
+      "display": "Rockdrums A2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 605332
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A4.wav",
+      "family": null,
+      "display": "Rockdrums A4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61360
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_A5.wav",
+      "family": null,
+      "display": "Rockdrums A5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60736
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_B0.wav",
+      "family": null,
+      "display": "Rockdrums B0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38376
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_B1.wav",
+      "family": null,
+      "display": "Rockdrums B1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 110526
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_B2.wav",
+      "family": null,
+      "display": "Rockdrums B2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 479206
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C#1.wav",
+      "family": null,
+      "display": "Rockdrums C#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51376
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C#2.wav",
+      "family": null,
+      "display": "Rockdrums C#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 660426
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C#5.wav",
+      "family": null,
+      "display": "Rockdrums C#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43680
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C1.wav",
+      "family": null,
+      "display": "Rockdrums C1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53768
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C2.wav",
+      "family": null,
+      "display": "Rockdrums C2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93522
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_C5.wav",
+      "family": null,
+      "display": "Rockdrums C5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20774
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D#1.wav",
+      "family": null,
+      "display": "Rockdrums D#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40482
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D#2.wav",
+      "family": null,
+      "display": "Rockdrums D#2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 497822
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D#5.wav",
+      "family": null,
+      "display": "Rockdrums D#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40092
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D1.wav",
+      "family": null,
+      "display": "Rockdrums D1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75244
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D2.wav",
+      "family": null,
+      "display": "Rockdrums D2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88478
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_D5.wav",
+      "family": null,
+      "display": "Rockdrums D5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49400
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_E1.wav",
+      "family": null,
+      "display": "Rockdrums E1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47398
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_E2.wav",
+      "family": null,
+      "display": "Rockdrums E2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 796172
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_E5.wav",
+      "family": null,
+      "display": "Rockdrums E5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37362
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_F#1.wav",
+      "family": null,
+      "display": "Rockdrums F#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 170978
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_F#5.wav",
+      "family": null,
+      "display": "Rockdrums F#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25558
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_F1.wav",
+      "family": null,
+      "display": "Rockdrums F1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98436
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_F5.wav",
+      "family": null,
+      "display": "Rockdrums F5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105482
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_G#1.wav",
+      "family": null,
+      "display": "Rockdrums G#1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 212368
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_G#5.wav",
+      "family": null,
+      "display": "Rockdrums G#5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 628420
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_G1.wav",
+      "family": null,
+      "display": "Rockdrums G1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 143260
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_G4.wav",
+      "family": null,
+      "display": "Rockdrums G4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76336
+      }
+    },
+    {
+      "file": "U110_RockDrums(Card_SN_U110_10)/RockDrums_G5.wav",
+      "family": null,
+      "display": "Rockdrums G5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 77870
+      }
+    }
+  ]
+}

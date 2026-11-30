@@ -1,0 +1,370 @@
+{
+  "machine": "clavia_micro_modular",
+  "folder": "Clavia Micro-Modular",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Cymb 1.wav",
+      "family": "crash",
+      "display": "Cymb 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 78804
+      }
+    },
+    {
+      "file": "Cymb 2.wav",
+      "family": "crash",
+      "display": "Cymb 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 112254
+      }
+    },
+    {
+      "file": "Cymb 3.wav",
+      "family": "crash",
+      "display": "Cymb 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 91926
+      }
+    },
+    {
+      "file": "Cymb 4.wav",
+      "family": "crash",
+      "display": "Cymb 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 96354
+      }
+    },
+    {
+      "file": "Cymb 5.wav",
+      "family": "crash",
+      "display": "Cymb 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 328956
+      }
+    },
+    {
+      "file": "Kick 1.wav",
+      "family": "kick",
+      "display": "Kick 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 128460
+      }
+    },
+    {
+      "file": "Kick 2.wav",
+      "family": "kick",
+      "display": "Kick 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 223668
+      }
+    },
+    {
+      "file": "Kick 3.wav",
+      "family": "kick",
+      "display": "Kick 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 121590
+      }
+    },
+    {
+      "file": "Kick 4.wav",
+      "family": "kick",
+      "display": "Kick 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 241644
+      }
+    },
+    {
+      "file": "Kick 5.wav",
+      "family": "kick",
+      "display": "Kick 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 145458
+      }
+    },
+    {
+      "file": "Perc 1.wav",
+      "family": "perc",
+      "display": "Perc 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 107814
+      }
+    },
+    {
+      "file": "Perc 2.wav",
+      "family": "perc",
+      "display": "Perc 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 103932
+      }
+    },
+    {
+      "file": "Perc 3.wav",
+      "family": "perc",
+      "display": "Perc 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64476
+      }
+    },
+    {
+      "file": "Perc 4.wav",
+      "family": "perc",
+      "display": "Perc 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 53502
+      }
+    },
+    {
+      "file": "Perc 5.wav",
+      "family": "perc",
+      "display": "Perc 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 567678
+      }
+    },
+    {
+      "file": "Perc 6.wav",
+      "family": "perc",
+      "display": "Perc 6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 449898
+      }
+    },
+    {
+      "file": "Snare 1.wav",
+      "family": "snare",
+      "display": "Snare 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 52146
+      }
+    },
+    {
+      "file": "Snare 2.wav",
+      "family": "snare",
+      "display": "Snare 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 73836
+      }
+    },
+    {
+      "file": "Snare 3.wav",
+      "family": "snare",
+      "display": "Snare 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 54210
+      }
+    },
+    {
+      "file": "Snare 4.wav",
+      "family": "snare",
+      "display": "Snare 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 118962
+      }
+    },
+    {
+      "file": "Snare 5.wav",
+      "family": "snare",
+      "display": "Snare 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 126534
+      }
+    },
+    {
+      "file": "Tom1 1.wav",
+      "family": "tom",
+      "display": "Tom1 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 226410
+      }
+    },
+    {
+      "file": "Tom1 2.wav",
+      "family": "tom",
+      "display": "Tom1 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 248706
+      }
+    },
+    {
+      "file": "Tom1 3.wav",
+      "family": "tom",
+      "display": "Tom1 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 288168
+      }
+    },
+    {
+      "file": "Tom2 1.wav",
+      "family": "tom",
+      "display": "Tom2 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 184434
+      }
+    },
+    {
+      "file": "Tom2 2.wav",
+      "family": "tom",
+      "display": "Tom2 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 230928
+      }
+    },
+    {
+      "file": "Tom2 3.wav",
+      "family": "tom",
+      "display": "Tom2 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 240612
+      }
+    },
+    {
+      "file": "Tom3 1.wav",
+      "family": "tom",
+      "display": "Tom3 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 162702
+      }
+    },
+    {
+      "file": "Tom3 2.wav",
+      "family": "tom",
+      "display": "Tom3 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 170652
+      }
+    },
+    {
+      "file": "Tom3 3.wav",
+      "family": "tom",
+      "display": "Tom3 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 177798
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "machine": "korg_ddm110",
+  "folder": "Korg DDM110",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres abreviados; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6606
+      }
+    },
+    {
+      "file": "Ch.wav",
+      "family": null,
+      "display": "Ch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5762
+      }
+    },
+    {
+      "file": "Cp.wav",
+      "family": null,
+      "display": "Cp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6128
+      }
+    },
+    {
+      "file": "Cy.wav",
+      "family": null,
+      "display": "Cy",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67504
+      }
+    },
+    {
+      "file": "Ht.wav",
+      "family": "tom",
+      "display": "Ht",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17334
+      }
+    },
+    {
+      "file": "Lt.wav",
+      "family": "tom",
+      "display": "Lt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22934
+      }
+    },
+    {
+      "file": "Oh.wav",
+      "family": "hh_open",
+      "display": "Oh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30416
+      }
+    },
+    {
+      "file": "Rs.wav",
+      "family": "rim",
+      "display": "Rs",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5896
+      }
+    },
+    {
+      "file": "Sd.wav",
+      "family": "snare",
+      "display": "Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11792
+      }
+    }
+  ]
+}

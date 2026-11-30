@@ -1,0 +1,82 @@
+{
+  "machine": "boss_dr_pad_drp_iii",
+  "folder": "Boss DR-Pad DRP-III",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58774
+      }
+    },
+    {
+      "file": "Glass.wav",
+      "family": "perc",
+      "display": "Glass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57488
+      }
+    },
+    {
+      "file": "Gong.wav",
+      "family": null,
+      "display": "Gong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 107360
+      }
+    },
+    {
+      "file": "Quijada.wav",
+      "family": null,
+      "display": "Quijada",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 207126
+      }
+    },
+    {
+      "file": "Scratch.wav",
+      "family": null,
+      "display": "Scratch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62344
+      }
+    },
+    {
+      "file": "Timbale.wav",
+      "family": "timbale",
+      "display": "Timbale",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55452
+      }
+    }
+  ]
+}

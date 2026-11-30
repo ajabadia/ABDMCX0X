@@ -2,7 +2,10 @@
 
 #include "PluginProcessor.h"
 #include "McxPatternJsonAdapter.h"
+#include "../Sequencer/McxChordEngine.h"
 #include <juce_core/juce_core.h>
+#include <algorithm>
+#include <cmath>
 
 namespace abdmcx
 {
@@ -102,6 +105,96 @@ inline juce::var buildTelemetryPayload(const McxTelemetrySnapshot& snap)
     return juce::var(payload.get());
 }
 
+namespace chord_bridge
+{
+[[nodiscard]] inline McxChordQuality clampQuality(int value) noexcept
+{
+    const int last = static_cast<int>(McxChordQuality::Count) - 1;
+    return static_cast<McxChordQuality>(std::clamp(value, 0, last));
+}
+[[nodiscard]] inline McxChordVoicing clampVoicing(int value) noexcept
+{
+    const int last = static_cast<int>(McxChordVoicing::Count) - 1;
+    return static_cast<McxChordVoicing>(std::clamp(value, 0, last));
+}
+[[nodiscard]] inline McxStrumDirection mapDirection(const juce::String& name) noexcept
+{
+    if (name.equalsIgnoreCase("up")) return McxStrumDirection::Up;
+    if (name.equalsIgnoreCase("alternate")) return McxStrumDirection::Alternate;
+    return McxStrumDirection::Down;
+}
+} // namespace chord_bridge
+
+/**
+ * @brief Chord-memory and chord-pad messages from the WebUI. UI-thread only; audio path
+ *        receives trivial note-on commands through the existing lock-free SPSC queue.
+ */
+inline bool handleChordJsEvent(McxAudioProcessor& proc, const juce::String& type, const juce::DynamicObject& obj)
+{
+    if (type == "setChordMemorySlot")
+    {
+        const int slot = static_cast<int>(obj.getProperty("slot"));
+        const int chordType = static_cast<int>(obj.getProperty("chordType"));
+        if (slot < 0 || slot >= static_cast<int>(kMcxChordMemorySlots)
+            || chordType < 0 || chordType >= static_cast<int>(McxChordQuality::Count)) return true;
+
+        McxChordDefinition def {};
+        def.rootMidiNote = static_cast<uint8_t>(std::clamp<int>(static_cast<int>(obj.getProperty("root")), 0, 127));
+        def.quality = chord_bridge::clampQuality(chordType);
+        def.voicing = chord_bridge::clampVoicing(static_cast<int>(obj.getProperty("voicing")));
+        def.inversion = static_cast<int8_t>(std::clamp<int>(static_cast<int>(obj.getProperty("inversion")), 0, 2));
+        const auto notes = McxChordEngine::generateChordNotes(def.rootMidiNote, def.quality, def.voicing, def.inversion);
+        (void)proc.chordMemory().store(static_cast<uint8_t>(slot), def, &notes);
+        return true;
+    }
+    if (type == "triggerChordPads")
+    {
+        const int part = static_cast<int>(obj.getProperty("part"));
+        if (part < 0 || part >= McxEngine::kNumParts) return true;
+        const auto notesVar = obj.getProperty("notes");
+        McxChordNotes chord {};
+        if (notesVar.isArray())
+        {
+            if (const auto* arr = notesVar.getArray())
+                for (const auto& noteVar : *arr)
+                {
+                    if (chord.count >= kMcxChordMaxNotes) break;
+                    chord.notes[chord.count++] = static_cast<uint8_t>(
+                        std::clamp<int>(static_cast<int>(noteVar), 0, 127));
+                }
+        }
+        if (chord.count == 0) return true;
+        std::sort(chord.notes.begin(), chord.notes.begin() + chord.count);
+
+        McxStrumConfig cfg {};
+        cfg.direction = chord_bridge::mapDirection(obj.getProperty("direction").toString());
+        cfg.spacingMs = std::clamp(static_cast<float>(obj.getProperty("strumMs")), 0.0f, 2000.0f);
+        cfg.humanizeMs = std::clamp(static_cast<float>(obj.getProperty("humanize")), 0.0f, 50.0f);
+        cfg.velocitySpread = 0.08f;
+        cfg.seed = 0x5EED1234u;
+        McxChordEngine strummer;
+        const auto sequence = strummer.strum(chord, cfg, 100);
+
+        const double sampleRate = std::max(1.0, proc.getSampleRate());
+        const int maxOffset = static_cast<int>(sampleRate * 10.0);
+        for (uint8_t i = 0; i < sequence.count; ++i)
+        {
+            const auto& ev = sequence.events[i];
+            McxUiCommand cmd {};
+            cmd.type = McxUiCommand::Type::PartNoteOn;
+            cmd.partIdx = static_cast<uint8_t>(part);
+            cmd.argU8 = ev.note;
+            cmd.value = static_cast<float>(ev.velocity) / 127.0f;
+            const auto offset = static_cast<long long>(std::lround(
+                static_cast<double>(ev.delayMs) * sampleRate / 1000.0));
+            cmd.sampleOffset = static_cast<int32_t>(std::clamp<long long>(offset, 0, maxOffset));
+            proc.enqueueUiCommand(cmd);
+        }
+        return true;
+    }
+    return false;
+}
+
 /**
  * @brief Dispatches WebView2 sequencer & transport messages cleanly into McxAudioProcessor.
  */
@@ -115,7 +208,15 @@ inline bool handleSequencerJsEvent(McxAudioProcessor& proc, const juce::String& 
     }
     if (type == "setHostSync")
     {
-        proc.engine().setHostSyncEnabled(static_cast<bool>(obj.getProperty("enabled")));
+        const bool enabled = static_cast<bool>(obj.getProperty("enabled"));
+        proc.engine().setHostSyncEnabled(enabled);
+        if (!enabled) proc.setTempoBpm(proc.systemSettings().standaloneBpm);
+        return true;
+    }
+    if (type == "setMasterTempo")
+    {
+        const double bpm = static_cast<double>(obj.getProperty("bpm"));
+        if (std::isfinite(bpm)) proc.setTempoBpm(bpm);
         return true;
     }
     if (type == "seqSeekBars")

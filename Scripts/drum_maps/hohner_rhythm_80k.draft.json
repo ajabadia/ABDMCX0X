@@ -1,0 +1,178 @@
+{
+  "machine": "hohner_rhythm_80k",
+  "folder": "Hohner Rhythm-80K",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12930
+      }
+    },
+    {
+      "file": "BD2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16490
+      }
+    },
+    {
+      "file": "Clave1.wav",
+      "family": "clave",
+      "display": "Clave1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20838
+      }
+    },
+    {
+      "file": "Clave2.wav",
+      "family": "clave",
+      "display": "Clave2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20078
+      }
+    },
+    {
+      "file": "Clave3.wav",
+      "family": "clave",
+      "display": "Clave3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19464
+      }
+    },
+    {
+      "file": "Conga1.wav",
+      "family": "conga",
+      "display": "Conga1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4302
+      }
+    },
+    {
+      "file": "Conga2.wav",
+      "family": "conga",
+      "display": "Conga2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17602
+      }
+    },
+    {
+      "file": "DFill.wav",
+      "family": null,
+      "display": "Dfill",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29382
+      }
+    },
+    {
+      "file": "Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11222
+      }
+    },
+    {
+      "file": "Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14426
+      }
+    },
+    {
+      "file": "Hihat3.wav",
+      "family": "hh_closed",
+      "display": "Hihat3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28882
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21680
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24730
+      }
+    },
+    {
+      "file": "Snare3.wav",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21484
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "machine": "korg_minipops",
+  "folder": "Korg Minipops",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15360
+      }
+    },
+    {
+      "file": "BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13504
+      }
+    },
+    {
+      "file": "BassDrum3.wav",
+      "family": "snare",
+      "display": "Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29950
+      }
+    },
+    {
+      "file": "Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6464
+      }
+    },
+    {
+      "file": "Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26304
+      }
+    },
+    {
+      "file": "Sd1.wav",
+      "family": "snare",
+      "display": "Sd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9504
+      }
+    },
+    {
+      "file": "Sd2.wav",
+      "family": "snare",
+      "display": "Sd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7328
+      }
+    },
+    {
+      "file": "Sd3.wav",
+      "family": "snare",
+      "display": "Sd3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14048
+      }
+    },
+    {
+      "file": "Sdfx.wav",
+      "family": "snare",
+      "display": "Sdfx",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3680
+      }
+    },
+    {
+      "file": "Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2392
+      }
+    },
+    {
+      "file": "Tom2.wav",
+      "family": "tom",
+      "display": "Tom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1352
+      }
+    },
+    {
+      "file": "Wood1.wav",
+      "family": null,
+      "display": "Wood1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3824
+      }
+    },
+    {
+      "file": "Wood2.wav",
+      "family": null,
+      "display": "Wood2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5088
+      }
+    }
+  ]
+}

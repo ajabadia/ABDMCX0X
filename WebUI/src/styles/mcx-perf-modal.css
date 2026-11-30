@@ -71,18 +71,23 @@
 }
 
 .mcx-nav-perf-btn {
+  appearance: none;
+  height: 24px;
+  min-width: 44px;
+  padding: 0 8px;
+  border-radius: var(--radius-xs);
   font-family: var(--font-mono);
   font-size: 10px;
-  font-weight: 700;
-  padding: 3px 8px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--color-panel-border-strong, var(--color-border));
-  background: var(--color-panel-surface-elevated, var(--color-surface));
-  color: var(--color-text-main);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+  border: 1px solid var(--color-accent);
   cursor: pointer;
+  transition: opacity var(--transition-fast), filter var(--transition-fast);
 }
 
-.mcx-nav-perf-btn.is-active {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
-}
+.mcx-nav-perf-btn:hover { filter: brightness(1.12); }
+.mcx-nav-perf-btn.is-active { box-shadow: 0 0 6px var(--color-accent); }

@@ -1,0 +1,202 @@
+{
+  "machine": "korg_mp7",
+  "folder": "Korg MP7",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "808 Kick.wav",
+      "family": "kick",
+      "display": "808 Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23874
+      }
+    },
+    {
+      "file": "Bongo1.wav",
+      "family": "bongo",
+      "display": "Bongo1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12870
+      }
+    },
+    {
+      "file": "Bongo2.wav",
+      "family": "bongo",
+      "display": "Bongo2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14284
+      }
+    },
+    {
+      "file": "Bongo3.wav",
+      "family": "bongo",
+      "display": "Bongo3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46478
+      }
+    },
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14806
+      }
+    },
+    {
+      "file": "Cow.wav",
+      "family": "cowbell",
+      "display": "Cow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21086
+      }
+    },
+    {
+      "file": "Cymbal1.wav",
+      "family": "crash",
+      "display": "Cymbal1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26822
+      }
+    },
+    {
+      "file": "Cymbal2.wav",
+      "family": "crash",
+      "display": "Cymbal2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80210
+      }
+    },
+    {
+      "file": "Guira.wav",
+      "family": null,
+      "display": "Guira",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84402
+      }
+    },
+    {
+      "file": "Kickdrum.wav",
+      "family": "kick",
+      "display": "Kickdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38604
+      }
+    },
+    {
+      "file": "Maracas.wav",
+      "family": "maracas",
+      "display": "Maracas",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4416
+      }
+    },
+    {
+      "file": "Quijada.wav",
+      "family": null,
+      "display": "Quijada",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72144
+      }
+    },
+    {
+      "file": "Rimshot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 452
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34134
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29762
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19514
+      }
+    }
+  ]
+}

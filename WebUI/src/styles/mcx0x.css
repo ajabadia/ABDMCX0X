@@ -29,6 +29,51 @@
 @import './mcx-song-scenes.css';
 @import './mcx-rack-column.css';
 @import './mcx-export-modal.css';
+@import './mcx-rompler-bar.css';
 @import './mcx-soundbank-modal.css';
+@import './mcx-midilearn-modal.css';
 @import './mcx-live-perf.css';
+
+/* Full uncropped view in cover & preset lightbox modals */
+.abd-cover-modal-stage,
+.mcx-tcp-modal-stage {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: var(--space-2) !important;
+  background: var(--color-panel-bg) !important;
+  border: 1px solid var(--color-border-subtle) !important;
+  border-radius: var(--radius-md) !important;
+  min-height: 180px !important;
+  max-height: 240px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+.abd-cover-modal-stage .abd-cover-art-box,
+.abd-cover-modal-stage .abd-engine-cover-box,
+.mcx-tcp-modal-stage .abd-cover-art-box,
+.mcx-tcp-modal-stage .abd-engine-cover-box {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 180px !important;
+  border: none !important;
+  background: transparent !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.abd-cover-modal-stage img,
+.abd-cover-modal-stage .abd-cover-art-img,
+.abd-cover-modal-stage .abd-engine-cover-img,
+.mcx-tcp-modal-stage img,
+.mcx-tcp-modal-stage .abd-cover-art-img,
+.mcx-tcp-modal-stage .abd-engine-cover-img {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 180px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
 

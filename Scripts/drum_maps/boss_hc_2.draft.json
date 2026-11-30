@@ -1,0 +1,178 @@
+{
+  "machine": "boss_hc_2",
+  "folder": "Boss HC-2",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Clap1.wav",
+      "family": "clap",
+      "display": "Clap1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27472
+      }
+    },
+    {
+      "file": "Clap10.wav",
+      "family": "clap",
+      "display": "Clap10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50380
+      }
+    },
+    {
+      "file": "Clap11.wav",
+      "family": "clap",
+      "display": "Clap11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49464
+      }
+    },
+    {
+      "file": "Clap12.wav",
+      "family": "clap",
+      "display": "Clap12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20854
+      }
+    },
+    {
+      "file": "Clap13.wav",
+      "family": "clap",
+      "display": "Clap13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43136
+      }
+    },
+    {
+      "file": "Clap14.wav",
+      "family": "clap",
+      "display": "Clap14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18870
+      }
+    },
+    {
+      "file": "Clap2.wav",
+      "family": "clap",
+      "display": "Clap2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27974
+      }
+    },
+    {
+      "file": "Clap3.wav",
+      "family": "clap",
+      "display": "Clap3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31016
+      }
+    },
+    {
+      "file": "Clap4.wav",
+      "family": "clap",
+      "display": "Clap4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34192
+      }
+    },
+    {
+      "file": "Clap5.wav",
+      "family": "clap",
+      "display": "Clap5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20676
+      }
+    },
+    {
+      "file": "Clap6.wav",
+      "family": "clap",
+      "display": "Clap6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35200
+      }
+    },
+    {
+      "file": "Clap7.wav",
+      "family": "clap",
+      "display": "Clap7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13894
+      }
+    },
+    {
+      "file": "Clap8.wav",
+      "family": "clap",
+      "display": "Clap8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12504
+      }
+    },
+    {
+      "file": "Clap9.wav",
+      "family": "clap",
+      "display": "Clap9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19916
+      }
+    }
+  ]
+}

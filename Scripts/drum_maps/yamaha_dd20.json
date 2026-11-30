@@ -1,0 +1,457 @@
+{
+  "machine": "yamaha_dd20",
+  "folder": "Yamaha DD-20",
+  "bank": "Yamaha_DD20_Drums.abdbank",
+  "id": "yamaha_dd20_drums",
+  "bankId": "yamaha_dd20_drums",
+  "bankName": "Yamaha DD-20 Digital Drums",
+  "name": "Yamaha DD-20 Digital Drums",
+  "author": "Yamaha / ABDSynths",
+  "description": "55 sonidos de la Yamaha DD-20.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap 02.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 03.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Hat 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 04.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hat 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 03.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim 02.wav",
+      "note": 28,
+      "family": "rim",
+      "name": "Rim 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim 03.wav",
+      "note": 29,
+      "family": "rim",
+      "name": "Rim 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 03.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 04.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Animal 03.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Animal 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Animal 04.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Animal 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 01.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Bell 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim 01.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap 01.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 02.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 05.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 01.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride 01.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 02.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Animal 02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Animal 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Animal 01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Animal 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shake 01.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shake 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 02.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Bell 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 03.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Bell 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell 04.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Bell 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 01.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Misc 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 02.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Misc 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 03.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Misc 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 04.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Misc 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 05.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Misc 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 06.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Misc 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 07.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Misc 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 08.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Misc 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 09.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Misc 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 10.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Misc 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 11.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Misc 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc 12.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Misc 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tabla 01.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Tabla 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tabla 02.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Tabla 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tabla 03.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Tabla 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vox 01.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Vox 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vox 02.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Vox 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vox 03.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Vox 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vox 04.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Vox 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vox 05.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Vox 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "World 01.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "World 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "World 02.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "World 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

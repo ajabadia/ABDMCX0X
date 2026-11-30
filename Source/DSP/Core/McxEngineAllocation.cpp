@@ -249,7 +249,9 @@ void McxEngine::setPartPresetName(int partIndex, const char* name) noexcept
         p.customPresetName[i] = '\0';
     }
     if (engineSlots_[static_cast<std::size_t>(idx)] == &engineRegistry_.rompler(idx))
-        engineRegistry_.rompler(idx).setCurrentPresetName(name ? name : "");
+        // `name` puede apuntar al propio currentPresetName_ del rompler; copiarlo
+        // primero evita que setCurrentPresetName() lo borre antes de leerlo.
+        engineRegistry_.rompler(idx).setCurrentPresetName(p.customPresetName);
 }
 
 const char* McxEngine::getPartDisplayPresetName(int partIndex) const noexcept

@@ -6,53 +6,56 @@
  */
 
 import type { McxEngineDescriptorDto, McxHostBridge, McxPartEngineStateDto, McxPartPresetsDto, McxParamKey } from '../bridge/McxHostBridge';
-import { DEFAULT_ENGINE_CATALOG } from './McxEngineCatalogDefaults';
+import { DEFAULT_ENGINE_CATALOG, mergeEngineCatalog } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxMixerConsole';
 import type { McxDrawerTabId } from './McxToneDrawerViews';
 import { bindDrawerSendButtons, buildToneDrawerShellHtml, resetPartSemanticOffsets, syncInsertSelectOptions, syncToneDrawerDom, updateDrawerSendLabels, updateDrawerSendTelemetry } from './McxToneDrawerSync';
+import { bindDrawerFxPickers, syncInsertButtonUi, syncSendTargetButtons } from './McxToneDrawerFxPicker';
 import { McxToneDrawerKnobsManager } from './McxToneDrawerKnobs';
+import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
 
 export interface McxToneDrawerOptions {
   hostEl: HTMLElement; bridge: McxHostBridge; getPartState: (idx: number) => McxPartUiState; setLcdLine2: (text: string) => void;
-  getRackSlots?: () => any[]; onClose?: () => void; onChangePartChannel?: (idx: number, ch: number) => void;
-  onToggleFollowTranspose?: (idx: number) => void; onToggleMute?: (idx: number) => void; onToggleSolo?: (idx: number) => void;
-  onRouteModeChange?: (idx: number, mode: number) => void; onOpenSynth?: (idx: number) => void;
-  onOpenRouteModal?: (idx: number) => void; onOpenPianoRoll?: (idx: number) => void;
-  onOpenGroove?: (idx: number) => void; onOpenArp?: (idx: number) => void;
-  onOpenPads?: (idx: number) => void; onPartChanged?: (idx: number) => void;
+  getRackSlots?: () => any[]; getSendTargets?: () => number[]; onMountSlotEffect?: (slot: number, chosen: any) => void;
+  onSetSendTarget?: (bus: number, bay: number) => void; onOpen?: (idx: number) => void; onClose?: () => void;
+  onChangePartChannel?: (idx: number, ch: number) => void; onToggleFollowTranspose?: (idx: number) => void;
+  onToggleMute?: (idx: number) => void; onToggleSolo?: (idx: number) => void; onRouteModeChange?: (idx: number, mode: number) => void;
+  onOpenSynth?: (idx: number) => void; onOpenRouteModal?: (idx: number) => void; onOpenPianoRoll?: (idx: number) => void;
+  onOpenGroove?: (idx: number) => void; onOpenArp?: (idx: number) => void; onOpenPads?: (idx: number) => void;
+  onOpenChords?: (idx: number) => void; onPartChanged?: (idx: number) => void;
 }
 
 const TAB_ORDER: McxDrawerTabId[] = ['mix', 'midifx'];
 const mapSectionToTab = (s?: string): McxDrawerTabId | null => !s ? null : (['midifx', 'arp', 'scale', 'seq-links', 'offsets'].includes(s) ? 'midifx' : 'mix');
 
 export class McxToneDrawer {
-  private el: HTMLElement; private currentPart = 0; private opened = false;
-  private activeTab: McxDrawerTabId = 'mix';
-  private catalog: McxEngineDescriptorDto[] = [...DEFAULT_ENGINE_CATALOG];
-  private bridge: McxHostBridge; private getPartState: (idx: number) => McxPartUiState;
-  private setLcdLine2: (text: string) => void; private opts: McxToneDrawerOptions;
-  private knobsMgr = new McxToneDrawerKnobsManager();
+  private el: HTMLDialogElement; private currentPart = 0; private opened = false; private activeTab: McxDrawerTabId = 'mix';
+  private catalog: McxEngineDescriptorDto[] = [...DEFAULT_ENGINE_CATALOG]; private bridge: McxHostBridge;
+  private getPartState: (idx: number) => McxPartUiState; private setLcdLine2: (text: string) => void;
+  private opts: McxToneDrawerOptions; private knobsMgr = new McxToneDrawerKnobsManager();
   private lastSendLabels?: { sendA: string; sendB: string; sendC: string; sendD: string };
   private onEscKey = (ev: KeyboardEvent): void => { if (ev.key === 'Escape' && this.opened) this.close(); };
 
   constructor(opts: McxToneDrawerOptions) {
     this.opts = opts; this.bridge = opts.bridge; this.getPartState = opts.getPartState; this.setLcdLine2 = opts.setLcdLine2;
-    this.el = document.createElement('div');
-    this.el.className = 'mcx-bottom-drawer'; this.el.id = 'mcx-tone-drawer';
-    this.el.setAttribute('role', 'region'); this.el.setAttribute('aria-label', 'Consola de Canal de Pista');
-    this.bindShellClicksOnce();
-    this.el.innerHTML = buildToneDrawerShellHtml();
-    opts.hostEl.appendChild(this.el);
-    this.bindDomChildren();
+    this.el = document.createElement('dialog'); this.el.className = 'mcx-part-dialog mcx-tone-dialog';
+    this.el.id = 'mcx-tone-drawer'; this.el.setAttribute('aria-label', 'Consola de Canal de Pista');
+    this.el.addEventListener('mousedown', () => bringToFront(this.el));
+    this.bindShellClicksOnce(); this.el.innerHTML = buildToneDrawerShellHtml();
+    const handle = this.el.querySelector<HTMLElement>('.mcx-drawer-head');
+    if (handle) attachDialogDrag(this.el, handle);
+    document.body.appendChild(this.el); this.bindDomChildren();
   }
 
-  public setEngineCatalog(engines: McxEngineDescriptorDto[]): void { if (engines.length > 0) this.catalog = engines; if (this.opened) this.syncPart(this.currentPart, this.getPartState(this.currentPart)); }
+  public setEngineCatalog(engines: McxEngineDescriptorDto[]): void { if (engines.length > 0) this.catalog = mergeEngineCatalog(engines); if (this.opened) this.syncPart(this.currentPart, this.getPartState(this.currentPart)); }
   public setPartPresets(_dto: McxPartPresetsDto): void {}
   public applyPartEngineState(_dto: McxPartEngineStateDto): void {}
   public setLocale(_locale: 'en' | 'es'): void {
     const prevTab = this.activeTab;
     this.knobsMgr.destroy();
     this.el.innerHTML = buildToneDrawerShellHtml();
+    const handle = this.el.querySelector<HTMLElement>('.mcx-drawer-head');
+    if (handle) attachDialogDrag(this.el, handle);
     this.bindDomChildren();
     this.setActiveTab(prevTab);
     this.syncPart(this.currentPart, this.getPartState(this.currentPart));
@@ -75,14 +78,20 @@ export class McxToneDrawer {
   }
 
   public open(partIdx: number, focusSection?: string): void {
-    this.currentPart = partIdx; this.opened = true; this.el.classList.add('is-open');
+    this.currentPart = partIdx; this.opened = true;
+    if (!this.el.open) { if (typeof this.el.show === 'function') this.el.show(); else this.el.setAttribute('open', ''); }
+    bringToFront(this.el);
+    this.el.classList.add('is-open');
     window.addEventListener('keydown', this.onEscKey);
     this.syncPart(partIdx, this.getPartState(partIdx)); this.highlightSection(focusSection);
+    this.opts.onOpen?.(partIdx);
     this.setLcdLine2(`TRACK MIXER [P${String(partIdx + 1).padStart(2, '0')}]${focusSection ? ` -> ${focusSection.toUpperCase()}` : ''}`);
   }
   public close(): void {
     if (!this.opened) return;
-    this.opened = false; this.el.classList.remove('is-open'); window.removeEventListener('keydown', this.onEscKey);
+    this.opened = false;
+    if (this.el.open) { if (typeof this.el.close === 'function') this.el.close(); else this.el.removeAttribute('open'); }
+    this.el.classList.remove('is-open'); window.removeEventListener('keydown', this.onEscKey);
     this.highlightSection(); this.opts.onClose?.();
   }
   public toggle(partIdx: number, focusSection?: string): void { if (this.opened && this.currentPart === partIdx && !focusSection) this.close(); else this.open(partIdx, focusSection); }
@@ -91,7 +100,7 @@ export class McxToneDrawer {
     const tab = mapSectionToTab(sec); if (tab) this.setActiveTab(tab);
     if (sec) { const c = this.el.querySelector(`.mcx-card-${sec}`); if (c) { c.classList.add('is-highlighted'); setTimeout(() => c.classList.remove('is-highlighted'), 4500); } }
   }
-  public isOpen(): boolean { return this.opened; }
+  public isOpen(): boolean { return this.opened && this.el.open; }
   public getPart(): number { return this.currentPart; }
   public updateParamLive(param: McxParamKey, rawVal: number): void {
     (this.getPartState(this.currentPart) as any)[param] = rawVal;
@@ -107,22 +116,26 @@ export class McxToneDrawer {
     this.currentPart = partIdx;
     syncToneDrawerDom(this.el, partIdx, ps, this.catalog, this.knobsMgr);
     this.knobsMgr.syncValues(ps);
-    syncInsertSelectOptions(this.el, this.opts.getRackSlots?.(), ps.insertSlot ?? -1);
+    const slots = this.opts.getRackSlots?.();
+    syncInsertSelectOptions(this.el, slots, ps.insertSlot ?? -1);
+    syncInsertButtonUi(this.el, ps.insertSlot ?? -1, slots);
+    syncSendTargetButtons(this.el, this.opts.getSendTargets?.(), slots, this.knobsMgr);
   }
   public updateInsertOptions(rackSlots?: any[]): void {
-    const ps = this.getPartState(this.currentPart);
-    syncInsertSelectOptions(this.el, rackSlots ?? this.opts.getRackSlots?.(), ps?.insertSlot ?? -1);
+    const ps = this.getPartState(this.currentPart), slots = rackSlots ?? this.opts.getRackSlots?.();
+    syncInsertSelectOptions(this.el, slots, ps?.insertSlot ?? -1);
+    syncInsertButtonUi(this.el, ps?.insertSlot ?? -1, slots);
+    syncSendTargetButtons(this.el, this.opts.getSendTargets?.(), slots, this.knobsMgr);
   }
 
   private handleAction(act: string, ps: McxPartUiState): void {
     const p = this.currentPart, tag = `P${String(p + 1).padStart(2, '0')}`;
     if (act === 'close') { this.close(); return; }
-    if (act === 'open-synth') { this.opts.onOpenSynth?.(p); return; }
-    if (act === 'open-route') { this.opts.onOpenRouteModal?.(p); return; }
-    if (act === 'open-seq') { this.opts.onOpenPianoRoll?.(p); return; }
-    if (act === 'open-groove') { this.opts.onOpenGroove?.(p); return; }
-    if (act === 'open-arp') { this.opts.onOpenArp?.(p); return; }
-    if (act === 'open-pads') { this.opts.onOpenPads?.(p); return; }
+    const openActs: Record<string, ((id: number) => void) | undefined> = {
+      'open-synth': this.opts.onOpenSynth, 'open-route': this.opts.onOpenRouteModal, 'open-seq': this.opts.onOpenPianoRoll,
+      'open-groove': this.opts.onOpenGroove, 'open-arp': this.opts.onOpenArp, 'open-pads': this.opts.onOpenPads, 'open-chords': this.opts.onOpenChords,
+    };
+    if (openActs[act]) { openActs[act]?.(p); return; }
     if (act === 'drawer-arp') {
       ps.arpEnabled = !ps.arpEnabled; this.bridge.setParam(p, 'arpEnabled', ps.arpEnabled ? 1 : 0);
       this.syncPart(p, ps); this.setLcdLine2(`${tag} ARP: ${ps.arpEnabled ? 'ON' : 'OFF'}`);
@@ -132,7 +145,12 @@ export class McxToneDrawer {
       const ch = Math.min(16, Math.max(1, (ps.midiChannel || 1) + (act === 'drawer-ch-inc' ? 1 : -1)));
       ps.midiChannel = ch; this.bridge.setParam(p, 'partMidiChannel', ch); this.opts.onChangePartChannel?.(p, ch); this.syncPart(p, ps);
     } else if (act === 'drawer-tr') { this.opts.onToggleFollowTranspose?.(p); this.syncPart(p, this.getPartState(p)); }
-    else if (act === 'drawer-mute') { this.opts.onToggleMute?.(p); this.syncPart(p, this.getPartState(p)); }
+    else if (act === 'drawer-stem' && p > 0) {
+      ps.stemOutBus = ps.stemOutBus === 0 ? p : 0;
+      this.bridge.setParam(p, 'stemOutBus' as any, ps.stemOutBus);
+      this.syncPart(p, ps);
+      this.setLcdLine2(`${tag} DAW: ${ps.stemOutBus === 0 ? 'MAIN L/R' : `AUX STEM ${String(p + 1).padStart(2, '0')}`}`);
+    } else if (act === 'drawer-mute') { this.opts.onToggleMute?.(p); this.syncPart(p, this.getPartState(p)); }
     else if (act === 'drawer-solo') { this.opts.onToggleSolo?.(p); this.syncPart(p, this.getPartState(p)); }
   }
 
@@ -168,12 +186,11 @@ export class McxToneDrawer {
       this.bridge.setParam(this.currentPart, param, val); this.setLcdLine2(`P${String(this.currentPart + 1).padStart(2, '0')} ${param}: ${fmtTxt}`);
     });
     bindDrawerSendButtons(this.el, this.bridge, () => this.currentPart, this.getPartState, this.knobsMgr, this.setLcdLine2);
-    this.el.querySelector<HTMLSelectElement>('#mcx-track-insert-select')?.addEventListener('change', (e) => {
-      const slot = parseInt((e.target as HTMLSelectElement).value, 10);
-      const ps = this.getPartState(this.currentPart);
-      ps.insertSlot = slot;
-      this.bridge.setPartInsertSlot(this.currentPart, slot);
-      this.setLcdLine2(`P${String(this.currentPart + 1).padStart(2, '0')} INSERT FX: ${slot < 0 ? 'OFF' : `BAY ${slot + 1}`}`);
+    bindDrawerFxPickers(this.el, {
+      bridge: this.bridge, getPartIdx: () => this.currentPart, getPartState: this.getPartState,
+      getRackSlots: () => this.opts.getRackSlots?.() ?? [], getSendTargets: () => this.opts.getSendTargets?.() ?? [0, 1, -1, -1],
+      knobsMgr: this.knobsMgr, onSetSendTarget: this.opts.onSetSendTarget,
+      onPartUpdated: (p, ps) => this.syncPart(p, ps), setLcdLine2: this.setLcdLine2,
     });
   }
 

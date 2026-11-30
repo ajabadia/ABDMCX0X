@@ -1,0 +1,689 @@
+{
+  "machine": "soundmaster_sm8",
+  "folder": "SoundMaster SM-8",
+  "bank": "SoundMaster_SM8_Drums.abdbank",
+  "id": "soundmaster_sm8_drums",
+  "bankId": "soundmaster_sm8_drums",
+  "bankName": "SoundMaster SM-8",
+  "name": "SoundMaster SM-8",
+  "author": "SoundMaster / ABDSynths",
+  "description": "84 sonidos del SM-8 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Closed_Hi-Hat_18.wav",
+      "note": 1,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 18",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_19.wav",
+      "note": 2,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 19",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_20.wav",
+      "note": 3,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 20",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_21.wav",
+      "note": 4,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 21",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_22.wav",
+      "note": 5,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 22",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_23.wav",
+      "note": 6,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 23",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_24.wav",
+      "note": 7,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 24",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_25.wav",
+      "note": 8,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 25",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_26.wav",
+      "note": 9,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 26",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_27.wav",
+      "note": 10,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 27",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_28.wav",
+      "note": 11,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 28",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_29.wav",
+      "note": 12,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 29",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_30.wav",
+      "note": 13,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 30",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_31.wav",
+      "note": 14,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 31",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_32.wav",
+      "note": 15,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 32",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_33.wav",
+      "note": 16,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 33",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_34.wav",
+      "note": 17,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 34",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_35.wav",
+      "note": 18,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 35",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_36.wav",
+      "note": 19,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 36",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_04.wav",
+      "note": 24,
+      "family": "crash",
+      "name": "Cymbal 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_05.wav",
+      "note": 25,
+      "family": "crash",
+      "name": "Cymbal 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_06.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "Cymbal 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_07.wav",
+      "note": 27,
+      "family": "crash",
+      "name": "Cymbal 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_08.wav",
+      "note": 28,
+      "family": "crash",
+      "name": "Cymbal 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_03.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_04.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_05.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Kick 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_06.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Kick 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_07.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Kick 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_08.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Kick 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_01.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_02.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_01.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_03.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_02.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_09.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Kick 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_10.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Kick 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_11.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_12.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Kick 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_13.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Kick 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_14.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "Kick 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_15.wav",
+      "note": 90,
+      "family": "kick",
+      "name": "Kick 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_16.wav",
+      "note": 91,
+      "family": "kick",
+      "name": "Kick 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_02.wav",
+      "note": 92,
+      "family": "rim",
+      "name": "Rimshot 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_03.wav",
+      "note": 93,
+      "family": "rim",
+      "name": "Rimshot 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_04.wav",
+      "note": 94,
+      "family": "rim",
+      "name": "Rimshot 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_05.wav",
+      "note": 95,
+      "family": "rim",
+      "name": "Rimshot 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_06.wav",
+      "note": 96,
+      "family": "rim",
+      "name": "Rimshot 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_07.wav",
+      "note": 97,
+      "family": "rim",
+      "name": "Rimshot 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_08.wav",
+      "note": 98,
+      "family": "rim",
+      "name": "Rimshot 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_03.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Snare 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_04.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Snare 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_05.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Snare 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_06.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Snare 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_07.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Snare 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_08.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Snare 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_09.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Snare 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_10.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Snare 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_11.wav",
+      "note": 107,
+      "family": "snare",
+      "name": "Snare 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_12.wav",
+      "note": 108,
+      "family": "snare",
+      "name": "Snare 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_13.wav",
+      "note": 109,
+      "family": "snare",
+      "name": "Snare 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_14.wav",
+      "note": 110,
+      "family": "snare",
+      "name": "Snare 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_15.wav",
+      "note": 111,
+      "family": "snare",
+      "name": "Snare 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_16.wav",
+      "note": 112,
+      "family": "snare",
+      "name": "Snare 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_03.wav",
+      "note": 113,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_04.wav",
+      "note": 114,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_05.wav",
+      "note": 115,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_06.wav",
+      "note": 116,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 06",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_07.wav",
+      "note": 117,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 07",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_08.wav",
+      "note": 118,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 08",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_09.wav",
+      "note": 119,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 09",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_10.wav",
+      "note": 120,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 10",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_11.wav",
+      "note": 121,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 11",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_12.wav",
+      "note": 122,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 12",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_13.wav",
+      "note": 123,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 13",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_14.wav",
+      "note": 124,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 14",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_15.wav",
+      "note": 125,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 15",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_16.wav",
+      "note": 126,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 16",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed_Hi-Hat_17.wav",
+      "note": 127,
+      "family": "hh_closed",
+      "name": "Closed Hi Hat 17",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
  * ABDMCX0X -- McxStepStrip.ts
  * Integrates the canonical 16-Step Hardware Pad Strip from @abdsynths/shared.
  * Modes: Part Select/Mute/Solo, TR-REC (Drum vs Chromatic), Accent, Slide.
- * Strict line limit: < 200 lines. 100% tokenized.
+ * Line limit: < 200 (debt 2026-11-28 — move handleModeChange/handlePadClick/handlePadLabelClick to McxStepStripHandlers.ts; see DOCS/AUDITORIA_LIMITES_LINEAS.md). 100% tokenized.
  */
 
 import { StepButtonStrip } from '@abdsynths/shared/components/Controls/stepButtonStrip.js';

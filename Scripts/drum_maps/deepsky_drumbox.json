@@ -1,0 +1,233 @@
+{
+  "machine": "deepsky_drumbox",
+  "folder": "DeepSky Drumbox",
+  "bank": "DeepSky_Drumbox_Drums.abdbank",
+  "id": "deepsky_drumbox_drums",
+  "bankId": "deepsky_drumbox_drums",
+  "bankName": "DeepSky Drumbox",
+  "name": "DeepSky Drumbox",
+  "author": "DeepSky / ABDSynths",
+  "description": "27 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "8089095.WAV",
+      "note": 24,
+      "family": "perc",
+      "name": "8089095",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089096.WAV",
+      "note": 25,
+      "family": "perc",
+      "name": "8089096",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089097.WAV",
+      "note": 26,
+      "family": "perc",
+      "name": "8089097",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089093.WAV",
+      "note": 27,
+      "family": "perc",
+      "name": "8089093",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089094.WAV",
+      "note": 28,
+      "family": "perc",
+      "name": "8089094",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089098.WAV",
+      "note": 29,
+      "family": "perc",
+      "name": "8089098",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "909DIST.WAV",
+      "note": 30,
+      "family": "perc",
+      "name": "909Dist",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "909DIST2.WAV",
+      "note": 31,
+      "family": "perc",
+      "name": "909Dist2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "909DIST3.WAV",
+      "note": 32,
+      "family": "perc",
+      "name": "909Dist3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ENV9091.WAV",
+      "note": 33,
+      "family": "perc",
+      "name": "Env9091",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ENV9092.WAV",
+      "note": 34,
+      "family": "perc",
+      "name": "Env9092",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FLHQ.WAV",
+      "note": 35,
+      "family": "perc",
+      "name": "Flhq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "909KICK.WAV",
+      "note": 36,
+      "family": "kick",
+      "name": "909Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089092.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "8089092",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8089091.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "8089091",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FUCK.WAV",
+      "note": 84,
+      "family": "perc",
+      "name": "Fuck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GRUNGE.WAV",
+      "note": 85,
+      "family": "perc",
+      "name": "Grunge",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GRUNGE2.WAV",
+      "note": 86,
+      "family": "perc",
+      "name": "Grunge2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9091.WAV",
+      "note": 87,
+      "family": "perc",
+      "name": "Hq9091",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9092.WAV",
+      "note": 88,
+      "family": "perc",
+      "name": "Hq9092",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9093.WAV",
+      "note": 89,
+      "family": "perc",
+      "name": "Hq9093",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9094.WAV",
+      "note": 90,
+      "family": "perc",
+      "name": "Hq9094",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9095.WAV",
+      "note": 91,
+      "family": "perc",
+      "name": "Hq9095",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9096.WAV",
+      "note": 92,
+      "family": "perc",
+      "name": "Hq9096",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9097.WAV",
+      "note": 93,
+      "family": "perc",
+      "name": "Hq9097",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQ9098.WAV",
+      "note": 94,
+      "family": "perc",
+      "name": "Hq9098",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HQDIST.WAV",
+      "note": 95,
+      "family": "perc",
+      "name": "Hqdist",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

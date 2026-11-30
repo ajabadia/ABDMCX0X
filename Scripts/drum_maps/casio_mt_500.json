@@ -1,0 +1,241 @@
+{
+  "machine": "casio_mt_500",
+  "folder": "Casio MT-500",
+  "bank": "Casio_MT_500_Drums.abdbank",
+  "id": "casio_mt_500_drums",
+  "bankId": "casio_mt_500_drums",
+  "bankName": "Casio MT 500",
+  "name": "Casio MT 500",
+  "author": "Casio / ABDSynths",
+  "description": "28 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "04.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "05.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "06.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "02.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "03.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "07.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "08.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "09.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "10.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "11.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "12.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "13.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomhi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_c.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomlo.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tomlo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "01.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "00.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "00",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "14.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "15.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "16.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bnghi.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Bnghi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bnglo.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Bnglo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

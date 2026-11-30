@@ -1,0 +1,70 @@
+{
+  "machine": "yamaha_pss_140",
+  "folder": "Yamaha PSS-140",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47948
+      }
+    },
+    {
+      "file": "CYM.wav",
+      "family": "crash",
+      "display": "Cym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85068
+      }
+    },
+    {
+      "file": "HH.wav",
+      "family": null,
+      "display": "Hh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51040
+      }
+    },
+    {
+      "file": "SnareDrum.wav",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58774
+      }
+    },
+    {
+      "file": "TOM.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52588
+      }
+    }
+  ]
+}

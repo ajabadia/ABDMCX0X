@@ -1,0 +1,385 @@
+{
+  "machine": "roland_jd_800",
+  "folder": "Roland JD-800",
+  "bank": "Roland_JD_800_Drums.abdbank",
+  "id": "roland_jd_800_drums",
+  "bankId": "roland_jd_800_drums",
+  "bankName": "Roland JD 800",
+  "name": "Roland JD 800",
+  "author": "Roland / ABDSynths",
+  "description": "46 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Drums 005.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Drums 005",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 006.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Drums 006",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 007.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Drums 007",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 003.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Drums 003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 004.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Drums 004",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 008.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Drums 008",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 009.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Drums 009",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 010.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Drums 010",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 011.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Drums 011",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 012.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Drums 012",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 013.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Drums 013",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 014.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Drums 014",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 002.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drums 002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 001.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drums 001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 015.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Drums 015",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 016.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Drums 016",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 017.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Drums 017",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 018.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Drums 018",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 019.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Drums 019",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 020.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Drums 020",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 021.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Drums 021",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 022.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Drums 022",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 023.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Drums 023",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 024.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Drums 024",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 025.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Drums 025",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 026.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Drums 026",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 027.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Drums 027",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 028.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Drums 028",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 029.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Drums 029",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 030.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Drums 030",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 031.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Drums 031",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 032.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Drums 032",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 033.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Drums 033",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 034.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Drums 034",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 035.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Drums 035",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 036.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Drums 036",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 037.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Drums 037",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 038.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Drums 038",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 039.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Drums 039",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 040.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Drums 040",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 041.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Drums 041",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 042.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Drums 042",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 043.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Drums 043",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 044.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Drums 044",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 045.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Drums 045",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drums 046.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Drums 046",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

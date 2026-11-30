@@ -1,0 +1,106 @@
+{
+  "machine": "casio_sk5",
+  "folder": "Casio SK5",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Conga High.wav",
+      "family": "conga",
+      "display": "Conga High",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 24396
+      }
+    },
+    {
+      "file": "Conga Low.wav",
+      "family": "conga",
+      "display": "Conga Low",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 6144
+      }
+    },
+    {
+      "file": "Dog.wav",
+      "family": null,
+      "display": "Dog",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 48000
+      }
+    },
+    {
+      "file": "Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 6336
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 9024
+      }
+    },
+    {
+      "file": "Lazer.wav",
+      "family": null,
+      "display": "Lazer",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 18528
+      }
+    },
+    {
+      "file": "Lion.wav",
+      "family": null,
+      "display": "Lion",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 37200
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 6288
+      }
+    }
+  ]
+}

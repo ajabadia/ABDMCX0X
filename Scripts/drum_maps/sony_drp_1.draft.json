@@ -1,0 +1,94 @@
+{
+  "machine": "sony_drp_1",
+  "folder": "Sony DRP-1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bass Drum.wav",
+      "family": "kick",
+      "display": "Bass Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 34632
+      }
+    },
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 29391
+      }
+    },
+    {
+      "file": "Cow Bell.wav",
+      "family": "cowbell",
+      "display": "Cow Bell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 45408
+      }
+    },
+    {
+      "file": "Hand Clap.wav",
+      "family": "clap",
+      "display": "Hand Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 53592
+      }
+    },
+    {
+      "file": "Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 48849
+      }
+    },
+    {
+      "file": "Snare Drum.wav",
+      "family": "snare",
+      "display": "Snare Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 80352
+      }
+    },
+    {
+      "file": "Synthe Drum.wav",
+      "family": null,
+      "display": "Synthe Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 69213
+      }
+    }
+  ]
+}

@@ -7,7 +7,6 @@
 
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxAppState } from './McxAppState';
-import type { McxBankDrawer } from '../ui/McxBankDrawer';
 import { ensureBankCatalogParsed, soundBankRegistry } from './McxSoundBankManager';
 
 interface BankIndexEntry {
@@ -20,8 +19,7 @@ interface BankIndexEntry {
 
 export async function bootstrapSoundBanks(
   bridge: McxHostBridge,
-  state: McxAppState,
-  bankDrawer: McxBankDrawer
+  state: McxAppState
 ): Promise<void> {
   if (bridge.isNative || typeof fetch !== 'function') return;
 
@@ -32,23 +30,18 @@ export async function bootstrapSoundBanks(
 
     soundBankRegistry.registerBanksFromIndex(bankList);
     await Promise.all(soundBankRegistry.getBanks().map((b) => ensureBankCatalogParsed(b.id)));
-    bankDrawer.setLibraryItems(soundBankRegistry.getAllCatalogItems());
     state.refs.synthModal?.refreshBrowser?.();
   } catch (err) {
     console.warn('[McxSoundBankBootstrap] Warning loading bank index:', err);
-    await fallbackSingleBank(bankDrawer, state);
+    await fallbackSingleBank(state);
   }
 }
 
-async function fallbackSingleBank(
-  bankDrawer: McxBankDrawer,
-  state: McxAppState
-): Promise<void> {
+async function fallbackSingleBank(state: McxAppState): Promise<void> {
   try {
     soundBankRegistry.registerBanksFromIndex([{ id: 'roland_tr_drums', name: 'Roland TR Rhythm Sets', filename: 'Roland_TR_Drums.abdbank' }]);
     const parsed = await ensureBankCatalogParsed('roland_tr_drums');
     if (parsed && parsed.items.length > 0) {
-      bankDrawer.setLibraryItems(soundBankRegistry.getAllCatalogItems());
       state.refs.synthModal?.refreshBrowser?.();
     }
   } catch (e) {

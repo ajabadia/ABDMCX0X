@@ -1,0 +1,337 @@
+{
+  "machine": "kawai_r_50e",
+  "folder": "Kawai R-50e",
+  "bank": "Kawai_R_50e_Drums.abdbank",
+  "id": "kawai_r_50e_drums",
+  "bankId": "kawai_r_50e_drums",
+  "bankName": "Kawai R 50e",
+  "name": "Kawai R 50e",
+  "author": "Kawai / ABDSynths",
+  "description": "40 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bassfnk2.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bassfnk2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_2.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C3.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hat C3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C4.wav",
+      "note": 27,
+      "family": "hh_closed",
+      "name": "Hat C4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C5.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Hat C5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O2.wav",
+      "note": 29,
+      "family": "hh_open",
+      "name": "Hat O2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1_Gate.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snaredrum1 Gate",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2_Flng.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snaredrum2 Flng",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2_Gate.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snaredrum2 Gate",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2_Rev.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snaredrum2 Rev",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum3_Acou.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snaredrum3 Acou",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassfnk1.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bassfnk1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Basselec.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Basselec",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1_Elec.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1 Elec",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1_Flam.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum1 Flam",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom_H.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Etom H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat C1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom_L.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Etom L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat C2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Etom_M.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Etom M",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat O1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Revtom_H.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Revtom H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Revtom_L.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Revtom L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click_2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Click 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click_1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Click 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum4_Gate.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snaredrum4 Gate",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1_Elec.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Bassdrum1 Elec",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2_Rev.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Bassdrum2 Rev",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3_Acou.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Bassdrum3 Acou",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click_3.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Click 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Flanged.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Flanged",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hit_Elec.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hit Elec",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hit_Flng.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hit Flng",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hit_Gate.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hit Gate",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hit_Orch.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hit Orch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snap.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Snap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Timpani",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

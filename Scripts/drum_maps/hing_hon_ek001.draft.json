@@ -1,0 +1,154 @@
+{
+  "machine": "hing_hon_ek001",
+  "folder": "Hing-Hon EK001",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "01March_HinHongEK001.wav",
+      "family": null,
+      "display": "01March Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 323090
+      }
+    },
+    {
+      "file": "02Rhumba_HinHongEK001.wav",
+      "family": null,
+      "display": "02Rhumba Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161516
+      }
+    },
+    {
+      "file": "03Disco_HinHongEK001.wav",
+      "family": null,
+      "display": "03Disco Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 162430
+      }
+    },
+    {
+      "file": "04Pop_HinHongEK001.wav",
+      "family": null,
+      "display": "04Pop Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161694
+      }
+    },
+    {
+      "file": "05Ballad_HinHongEK001.wav",
+      "family": null,
+      "display": "05Ballad Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 242500
+      }
+    },
+    {
+      "file": "06Waltz_HinHongEK001.wav",
+      "family": null,
+      "display": "06Waltz Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 121182
+      }
+    },
+    {
+      "file": "07Tango_HinHongEK001.wav",
+      "family": null,
+      "display": "07Tango Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161990
+      }
+    },
+    {
+      "file": "08Swing_HinHongEK001.wav",
+      "family": null,
+      "display": "08Swing Hinhongek001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80876
+      }
+    },
+    {
+      "file": "Cowbell-Hin Hong.wav",
+      "family": "cowbell",
+      "display": "Cowbell Hin Hong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16352
+      }
+    },
+    {
+      "file": "Hat-Hin Hong.wav",
+      "family": null,
+      "display": "Hat Hin Hong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14750
+      }
+    },
+    {
+      "file": "Kick-Hin Hong.wav",
+      "family": "kick",
+      "display": "Kick Hin Hong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38656
+      }
+    },
+    {
+      "file": "Snare-Hin Hong.wav",
+      "family": "snare",
+      "display": "Snare Hin Hong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20182
+      }
+    }
+  ]
+}

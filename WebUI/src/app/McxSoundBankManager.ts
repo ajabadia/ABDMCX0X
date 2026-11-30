@@ -4,6 +4,7 @@
  * Strictly < 200 lines.
  */
 
+import type { EngineBankProfile } from '@abdsynths/shared/contracts';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import type { McxAppState } from './McxAppState';
@@ -13,7 +14,8 @@ import { parseAbdbankArchive, type McxWavePoolItem } from './McxAbdbankParser';
 export interface McxSoundBankEntry {
   id: string; name: string; filename: string; slotIndex: number;
   description?: string; author?: string; sizeBytes?: number; coverUrl?: string; items: McxCatalogItem[];
-  waves?: McxWavePoolItem[]; isCatalogParsed?: boolean; isLoaded?: boolean; isLoading?: boolean;
+  waves?: McxWavePoolItem[]; bankProfile?: EngineBankProfile; compatibleEngines?: string[];
+  isCatalogParsed?: boolean; isLoaded?: boolean; isLoading?: boolean;
 }
 
 class SoundBankRegistry {
@@ -30,10 +32,10 @@ class SoundBankRegistry {
     });
   }
 
-  public registerBanksFromIndex(entries: Array<{ id?: string; name: string; filename: string; author?: string; description?: string; sizeBytes?: number; coverUrl?: string }>): void {
+  public registerBanksFromIndex(entries: Array<{ id?: string; name: string; filename: string; author?: string; description?: string; sizeBytes?: number; coverUrl?: string; bankProfile?: EngineBankProfile; compatibleEngines?: string[] }>): void {
     entries.forEach((e, idx) => {
       const id = e.id || e.filename.replace(/\.abdbank$/i, '').toLowerCase();
-      if (!this.banks.has(id)) this.banks.set(id, { id, name: e.name, filename: e.filename, slotIndex: idx, author: e.author, description: e.description, sizeBytes: e.sizeBytes, coverUrl: e.coverUrl, items: [], waves: [], isCatalogParsed: false, isLoaded: false });
+      if (!this.banks.has(id)) this.banks.set(id, { id, name: e.name, filename: e.filename, slotIndex: idx, author: e.author, description: e.description, sizeBytes: e.sizeBytes, coverUrl: e.coverUrl, bankProfile: e.bankProfile, compatibleEngines: e.compatibleEngines, items: [], waves: [], isCatalogParsed: false, isLoaded: false });
     });
   }
   public ingestLibraryItems(items: McxCatalogItem[]): void {
@@ -88,7 +90,9 @@ export async function ensureBankCatalogParsed(bankIdOrName: string): Promise<Mcx
     parsed.items.forEach((it) => { it.bankId = bank.id; });
     const entry: McxSoundBankEntry = {
       ...bank, author: parsed.author || bank.author, description: parsed.description || bank.description,
-      coverUrl: parsed.coverUrl || bank.coverUrl, items: parsed.items, waves: parsed.waves, isCatalogParsed: true, isLoaded: Boolean(bank.isLoaded),
+      coverUrl: parsed.coverUrl || bank.coverUrl, bankProfile: parsed.bankProfile || bank.bankProfile,
+      compatibleEngines: parsed.compatibleEngines || bank.compatibleEngines, items: parsed.items, waves: parsed.waves,
+      isCatalogParsed: true, isLoaded: Boolean(bank.isLoaded),
     };
     soundBankRegistry.registerBank(entry);
     return entry;
@@ -108,7 +112,8 @@ export async function indexAndStoreBankBuffer(
   const entry: McxSoundBankEntry = {
     id: entryId, name: bankMeta.name || parsed.bankName, filename: bankMeta.filename,
     author: bankMeta.author || parsed.author, description: bankMeta.description || parsed.description,
-    sizeBytes: bankMeta.sizeBytes ?? buf.byteLength, coverUrl: parsed.coverUrl, slotIndex: slot,
+    sizeBytes: bankMeta.sizeBytes ?? buf.byteLength, coverUrl: parsed.coverUrl,
+    bankProfile: parsed.bankProfile, compatibleEngines: parsed.compatibleEngines, slotIndex: slot,
     items: parsed.items, waves: parsed.waves, isCatalogParsed: true, isLoaded: true, isLoading: false,
   };
   soundBankRegistry.registerBank(entry);

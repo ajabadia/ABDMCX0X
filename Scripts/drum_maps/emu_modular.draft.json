@@ -1,0 +1,70 @@
+{
+  "machine": "emu_modular",
+  "folder": "EMU Modular",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassdrum-01.wav",
+      "family": "snare",
+      "display": "Bassdrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 159460
+      }
+    },
+    {
+      "file": "Bassdrum-02.wav",
+      "family": "snare",
+      "display": "Bassdrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 130780
+      }
+    },
+    {
+      "file": "EmuPong.wav",
+      "family": null,
+      "display": "Emupong",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25972
+      }
+    },
+    {
+      "file": "Flick-02.wav",
+      "family": null,
+      "display": "Flick 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9704
+      }
+    },
+    {
+      "file": "Flick01.wav",
+      "family": null,
+      "display": "Flick01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20780
+      }
+    }
+  ]
+}

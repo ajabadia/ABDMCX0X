@@ -1,0 +1,94 @@
+{
+  "machine": "luxor_passat",
+  "folder": "Luxor Passat",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2386
+      }
+    },
+    {
+      "file": "HHC.wav",
+      "family": "hh_closed",
+      "display": "Hhc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10482
+      }
+    },
+    {
+      "file": "HHO.wav",
+      "family": "hh_open",
+      "display": "Hho",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12250
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8374
+      }
+    },
+    {
+      "file": "Snap.wav",
+      "family": null,
+      "display": "Snap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8926
+      }
+    },
+    {
+      "file": "Snare 01.wav",
+      "family": "snare",
+      "display": "Snare 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15342
+      }
+    },
+    {
+      "file": "Snare 02.wav",
+      "family": "snare",
+      "display": "Snare 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21146
+      }
+    }
+  ]
+}

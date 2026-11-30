@@ -1,0 +1,497 @@
+{
+  "machine": "quintronics_drum_buddy",
+  "folder": "Quintronics Drum-Buddy",
+  "bank": "Quintronics_Drum_Buddy_Drums.abdbank",
+  "id": "quintronics_drum_buddy_drums",
+  "bankId": "quintronics_drum_buddy_drums",
+  "bankName": "Quintronics Drum Buddy",
+  "name": "Quintronics Drum Buddy",
+  "author": "Quintronics / ABDSynths",
+  "description": "60 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bass11.WAV",
+      "note": 24,
+      "family": "kick",
+      "name": "Bass11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass12.WAV",
+      "note": 25,
+      "family": "kick",
+      "name": "Bass12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass13.WAV",
+      "note": 26,
+      "family": "kick",
+      "name": "Bass13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass2.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Bass2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass3.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Bass3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass4.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Bass4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass5.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Bass5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass6.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Bass6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass7.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Bass7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass8.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Bass8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass9.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Bass9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass10.WAV",
+      "note": 35,
+      "family": "kick",
+      "name": "Bass10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Low2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Low1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick10.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Kick10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick11.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick12.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Kick12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick13.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Kick13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick3.wav",
+      "note": 90,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick4.wav",
+      "note": 91,
+      "family": "kick",
+      "name": "Kick4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick5.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Kick5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick6.wav",
+      "note": 93,
+      "family": "kick",
+      "name": "Kick6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick7.WAV",
+      "note": 94,
+      "family": "kick",
+      "name": "Kick7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick8.wav",
+      "note": 95,
+      "family": "kick",
+      "name": "Kick8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick9.wav",
+      "note": 96,
+      "family": "kick",
+      "name": "Kick9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare4.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Snare4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare5.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Snare5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare6.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Snare6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare7.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Snare7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare8.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Snare8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low3.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Low3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low4.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Low4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low5.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Low5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low6.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Low6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc1.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Misc1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Misc2.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Misc2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch1.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Scratch1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch2.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Scratch2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch3.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Scratch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch4.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Scratch4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch5.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Scratch5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch6.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Scratch6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch7.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Scratch7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch8.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Scratch8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space1.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Space1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space10.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Space10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space2.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Space2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space3.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Space3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space4.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Space4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space5.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Space5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space6.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Space6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space7.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Space7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space8.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Space8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Space9.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Space9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

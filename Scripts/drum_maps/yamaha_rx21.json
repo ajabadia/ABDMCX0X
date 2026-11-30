@@ -1,0 +1,217 @@
+{
+  "machine": "yamaha_rx21",
+  "folder": "Yamaha RX-21",
+  "bank": "Yamaha_RX21_Drums.abdbank",
+  "id": "yamaha_rx21_drums",
+  "bankId": "yamaha_rx21_drums",
+  "bankName": "Yamaha RX-21 Rhythm Composer",
+  "name": "Yamaha RX-21 Rhythm Composer",
+  "author": "Yamaha / ABDSynths",
+  "description": "25 sonidos de la RX-21 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos y códigos de voz; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "HORX21.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Horx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "KIRX21.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Kirx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Metal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CLRX21.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Clrx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HCRX21.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Hcrx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slap.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SqueakHi.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Squeakhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SqueakLo.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Squeaklo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TMRX211.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Tmrx211",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TMRX212.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Tmrx212",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TMRX213.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Tmrx213",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SNRX21.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snrx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbHi.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbLo.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timblo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "AgogoHi.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogohi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "AgogoLo.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogolo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "WhistleLong.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistlelong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "WhistleShort.wav",
+      "note": 72,
+      "family": "whistle",
+      "name": "Whistleshort",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Click",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CCRX21.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Ccrx21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

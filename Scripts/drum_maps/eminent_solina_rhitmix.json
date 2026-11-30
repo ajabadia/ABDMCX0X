@@ -1,0 +1,233 @@
+{
+  "machine": "eminent_solina_rhitmix",
+  "folder": "Eminent-Solina Rhitmix",
+  "bank": "Eminent_Solina_Rhitmix_Drums.abdbank",
+  "id": "eminent_solina_rhitmix_drums",
+  "bankId": "eminent_solina_rhitmix_drums",
+  "bankName": "Eminent Solina Rhitmix",
+  "name": "Eminent Solina Rhitmix",
+  "author": "Eminent / ABDSynths",
+  "description": "27 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bdperc.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bdperc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BdsnHH.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Bdsnhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH open2.wav",
+      "note": 26,
+      "family": "hh_open",
+      "name": "Hh Open2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "003march.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "003March",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "004rock.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "004Rock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "005samba.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "005Samba",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "006slowrock.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "006Slowrock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "007swing.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "007Swing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "008waltz.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "008Waltz",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BdHH open.wav",
+      "note": 33,
+      "family": "hh_open",
+      "name": "Bdhh Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BdHH open2.wav",
+      "note": 34,
+      "family": "hh_open",
+      "name": "Bdhh Open2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH close.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Close",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "002chacha.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "002Chacha",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "001bossanova.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "001Bossanova",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BdrimHH.wav",
+      "note": 84,
+      "family": "rim",
+      "name": "Bdrimhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Donghi.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Donghi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc1.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Perc1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc2.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Perc2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc3.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Perc3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc4.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Perc4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn2.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Sn2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

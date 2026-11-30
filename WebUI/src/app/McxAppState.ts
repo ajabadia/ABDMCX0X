@@ -34,7 +34,6 @@ import type { McxStepStrip } from '../ui/McxStepStrip';
 import type { McxToneDrawer } from '../ui/McxToneDrawer';
 import type { McxSongDrawer } from '../ui/McxSongDrawer';
 import type { McxSceneBar } from '../ui/McxSceneBar';
-import type { McxBankDrawer } from '../ui/McxBankDrawer';
 import type { McxMasterPanel } from '../ui/McxMasterPanel';
 import type { McxInstrumentRouteModal } from '../ui/McxInstrumentRouteModal';
 import type { McxSynthModal } from '../ui/McxSynthModal';
@@ -42,23 +41,28 @@ import type { McxRackColumn } from '../ui/McxRackColumn';
 import type { McxGlobalDrawer } from '../ui/McxGlobalDrawer';
 import type { McxSettingsModal } from '../ui/McxSettingsModal';
 import type { McxPerformanceModal } from '../ui/McxPerformanceModal';
+import type { McxSysExInspectorModal } from '../ui/McxSysExInspectorModal';
+import type { McxChordModal } from '../ui/McxChordModal';
 import type { McxQLinksBar } from '../ui/McxQLinksBar';
 import type { McxMegamixModal } from '../ui/McxMegamixModal';
+import type { McxNavbar } from '../ui/McxNavbar';
 import type { PerformanceMapState } from '@abdsynths/shared/components/performance-map';
 import { createMixerCallbacks } from './McxMixerCallbacksFactory';
 import type { McxLiveTransposeHandle } from './McxLiveTranspose';
 import { syncPianoRollPart } from './McxPianoRollSync';
 
 export interface McxUiRefs {
+  navbar?: McxNavbar | null;
   stepStrip?: McxStepStrip | null; bankRail?: McxBankRail | null; toneDrawer?: McxToneDrawer | null;
-  songDrawer?: McxSongDrawer | null; sceneBar?: McxSceneBar | null; bankDrawer?: McxBankDrawer | null;
+  songDrawer?: McxSongDrawer | null; sceneBar?: McxSceneBar | null;
   masterPanel?: McxMasterPanel | null; routeModal?: McxInstrumentRouteModal | null;
   synthModal?: McxSynthModal | null; rackColumn?: McxRackColumn | null;
   globalDrawer?: McxGlobalDrawer | null; settingsModal?: McxSettingsModal | null;
   fxRackModal?: MultiBusFxRackModal | null; globalLfoModal?: GlobalLfoModal | null;
   pianoRollModal?: PianoRollModal | null; grooveModal?: GrooveShuffleModal | null;
-  padModal?: MpcPadModal | null; arpModal?: GrooveArpeggiatorModal | null;
+  padModal?: MpcPadModal | null; arpModal?: GrooveArpeggiatorModal | null; chordModal?: McxChordModal | null;
   performanceModal?: McxPerformanceModal | null;
+  sysexInspector?: McxSysExInspectorModal | null;
   qlinksBar?: McxQLinksBar | null;
   megamixModal?: McxMegamixModal | null;
   keyboard?: {
@@ -207,6 +211,7 @@ export class McxAppState {
     if (this.refs.synthModal?.isOpen()) this.refs.synthModal.open(idx);
     if (this.refs.performanceModal?.isOpen()) this.refs.performanceModal.syncFromAppState();
     this.refs.qlinksBar?.syncAutoContextFromUi();
+    this.refs.qlinksBar?.syncValues();
   }
 
   public setSequencerRecording(rec: boolean): void {
@@ -538,7 +543,6 @@ export class McxAppState {
     if (this.refs.pianoRollModal?.isOpen() && this.focusedPart === idx) this.syncPianoRollForPart(idx);
     if (this.focusedPart === idx) this.syncFocusedKeyboardPlayableNotes();
     if (this.refs.performanceModal?.isOpen()) this.refs.performanceModal.syncFromAppState();
-    this.refs.bankDrawer?.syncToolbar();
   }
 
   public getPanelCallbacks(): McxMixerCallbacks {

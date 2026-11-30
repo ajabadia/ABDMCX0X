@@ -1,0 +1,454 @@
+{
+  "machine": "zoom_rt_234",
+  "folder": "Zoom RT-234",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Kit A/Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 16512
+      }
+    },
+    {
+      "file": "Kit A/Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 94008
+      }
+    },
+    {
+      "file": "Kit A/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 442000
+      }
+    },
+    {
+      "file": "Kit A/Cup.wav",
+      "family": "perc",
+      "display": "Cup",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 541600
+      }
+    },
+    {
+      "file": "Kit A/Hi tom.wav",
+      "family": "tom",
+      "display": "Hi Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 113100
+      }
+    },
+    {
+      "file": "Kit A/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 85200
+      }
+    },
+    {
+      "file": "Kit A/Low Tom.wav",
+      "family": "tom",
+      "display": "Low Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 134132
+      }
+    },
+    {
+      "file": "Kit A/Mid Tom.wav",
+      "family": "tom",
+      "display": "Mid Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 126080
+      }
+    },
+    {
+      "file": "Kit A/Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 289200
+      }
+    },
+    {
+      "file": "Kit A/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 369600
+      }
+    },
+    {
+      "file": "Kit A/Rimshot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 55352
+      }
+    },
+    {
+      "file": "Kit A/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 141600
+      }
+    },
+    {
+      "file": "Kit A/Tamburine.wav",
+      "family": "tambourine",
+      "display": "Tamburine",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 33660
+      }
+    },
+    {
+      "file": "Kit B/Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 28760
+      }
+    },
+    {
+      "file": "Kit B/Cup.wav",
+      "family": "perc",
+      "display": "Cup",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 409600
+      }
+    },
+    {
+      "file": "Kit B/Handclap.wav",
+      "family": "clap",
+      "display": "Handclap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 47136
+      }
+    },
+    {
+      "file": "Kit B/Hi Tom.wav",
+      "family": "tom",
+      "display": "Hi Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 64940
+      }
+    },
+    {
+      "file": "Kit B/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 26716
+      }
+    },
+    {
+      "file": "Kit B/Low Tom.wav",
+      "family": "tom",
+      "display": "Low Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 121924
+      }
+    },
+    {
+      "file": "Kit B/Mid Tom.wav",
+      "family": "tom",
+      "display": "Mid Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 113264
+      }
+    },
+    {
+      "file": "Kit B/Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 151212
+      }
+    },
+    {
+      "file": "Kit B/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 450000
+      }
+    },
+    {
+      "file": "Kit B/Rimshot.wav",
+      "family": "rim",
+      "display": "Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 69840
+      }
+    },
+    {
+      "file": "Kit B/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 160512
+      }
+    },
+    {
+      "file": "Kit B/Splash.wav",
+      "family": "crash",
+      "display": "Splash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 229628
+      }
+    },
+    {
+      "file": "Kit C/China 1.wav",
+      "family": "crash",
+      "display": "China 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 166302
+      }
+    },
+    {
+      "file": "Kit C/China 2.wav",
+      "family": "crash",
+      "display": "China 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 196456
+      }
+    },
+    {
+      "file": "Kit C/Crash 2.wav",
+      "family": "crash",
+      "display": "Crash 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 244800
+      }
+    },
+    {
+      "file": "Kit C/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 164800
+      }
+    },
+    {
+      "file": "Kit C/Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 8256
+      }
+    },
+    {
+      "file": "Kit C/Splash 1.wav",
+      "family": "crash",
+      "display": "Splash 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 155290
+      }
+    },
+    {
+      "file": "Kit C/Splash 2.wav",
+      "family": "crash",
+      "display": "Splash 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 143846
+      }
+    },
+    {
+      "file": "Kit C/Splash 3.wav",
+      "family": "crash",
+      "display": "Splash 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 167268
+      }
+    },
+    {
+      "file": "Kit C/Splash 4.wav",
+      "family": "crash",
+      "display": "Splash 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 82968
+      }
+    },
+    {
+      "file": "Kit C/Syn Crash.wav",
+      "family": "crash",
+      "display": "Syn Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 99604
+      }
+    },
+    {
+      "file": "Kit C/Tamburine 1.wav",
+      "family": "tambourine",
+      "display": "Tamburine 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 43986
+      }
+    },
+    {
+      "file": "Kit C/Tamburine 2.wav",
+      "family": "tambourine",
+      "display": "Tamburine 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 50920
+      }
+    }
+  ]
+}

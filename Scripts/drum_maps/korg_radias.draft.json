@@ -1,0 +1,394 @@
+{
+  "machine": "korg_radias",
+  "folder": "Korg Radias",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "01-BassDrum-Analog1.wav",
+      "family": "snare",
+      "display": "01 Bassdrum Analog1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44544
+      }
+    },
+    {
+      "file": "01-BassDrum-Rubber.wav",
+      "family": "snare",
+      "display": "01 Bassdrum Rubber",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34176
+      }
+    },
+    {
+      "file": "02-BassDrum-Analog2.wav",
+      "family": "snare",
+      "display": "02 Bassdrum Analog2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40768
+      }
+    },
+    {
+      "file": "02-BassDrum-Arcade.wav",
+      "family": "snare",
+      "display": "02 Bassdrum Arcade",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22016
+      }
+    },
+    {
+      "file": "03-SD-Analog1.wav",
+      "family": "snare",
+      "display": "03 Sd Analog1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22464
+      }
+    },
+    {
+      "file": "03-SD-Scrape.wav",
+      "family": "snare",
+      "display": "03 Sd Scrape",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15104
+      }
+    },
+    {
+      "file": "04-Clap-WS.wav",
+      "family": "clap",
+      "display": "04 Clap Ws",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20224
+      }
+    },
+    {
+      "file": "04-Rim-Analog.wav",
+      "family": "rim",
+      "display": "04 Rim Analog",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5440
+      }
+    },
+    {
+      "file": "05-SD-Analog2.wav",
+      "family": "snare",
+      "display": "05 Sd Analog2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30336
+      }
+    },
+    {
+      "file": "05-SD-Needle.wav",
+      "family": "snare",
+      "display": "05 Sd Needle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6976
+      }
+    },
+    {
+      "file": "06-SD-Analog3.wav",
+      "family": "snare",
+      "display": "06 Sd Analog3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17408
+      }
+    },
+    {
+      "file": "06-SD-Burst.wav",
+      "family": "snare",
+      "display": "06 Sd Burst",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34048
+      }
+    },
+    {
+      "file": "07-HH-Analog1 C.wav",
+      "family": null,
+      "display": "07 Hh Analog1 C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9536
+      }
+    },
+    {
+      "file": "07-HH-Syn C.wav",
+      "family": null,
+      "display": "07 Hh Syn C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6784
+      }
+    },
+    {
+      "file": "08-Tom-Analog L.wav",
+      "family": "tom",
+      "display": "08 Tom Analog L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65920
+      }
+    },
+    {
+      "file": "08-Tom-LektraLo.wav",
+      "family": "tom",
+      "display": "08 Tom Lektralo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24128
+      }
+    },
+    {
+      "file": "09-HH-Analog2 C.wav",
+      "family": null,
+      "display": "09 Hh Analog2 C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15488
+      }
+    },
+    {
+      "file": "09-HH-Syn P.wav",
+      "family": null,
+      "display": "09 Hh Syn P",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18944
+      }
+    },
+    {
+      "file": "10-Tom-Analog H.wav",
+      "family": "tom",
+      "display": "10 Tom Analog H",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54016
+      }
+    },
+    {
+      "file": "10-Tom-LketraHi.wav",
+      "family": "tom",
+      "display": "10 Tom Lketrahi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8256
+      }
+    },
+    {
+      "file": "11-HH-Analog O.wav",
+      "family": null,
+      "display": "11 Hh Analog O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 92032
+      }
+    },
+    {
+      "file": "11-HH-Syn O.wav",
+      "family": null,
+      "display": "11 Hh Syn O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53632
+      }
+    },
+    {
+      "file": "12-Retroshot.wav",
+      "family": null,
+      "display": "12 Retroshot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54144
+      }
+    },
+    {
+      "file": "12-Wavedrum 1.wav",
+      "family": null,
+      "display": "12 Wavedrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82502
+      }
+    },
+    {
+      "file": "13-Perc-Comb.wav",
+      "family": "perc",
+      "display": "13 Perc Comb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34304
+      }
+    },
+    {
+      "file": "13-Tom-PlnkHi.wav",
+      "family": "tom",
+      "display": "13 Tom Plnkhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20224
+      }
+    },
+    {
+      "file": "14-Crash-Analog.wav",
+      "family": "crash",
+      "display": "14 Crash Analog",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 206064
+      }
+    },
+    {
+      "file": "14-CrashElectro.wav",
+      "family": "crash",
+      "display": "14 Crashelectro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70976
+      }
+    },
+    {
+      "file": "15-ModBel.wav",
+      "family": null,
+      "display": "15 Modbel",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55034
+      }
+    },
+    {
+      "file": "15-Perc-Analog.wav",
+      "family": "perc",
+      "display": "15 Perc Analog",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19456
+      }
+    },
+    {
+      "file": "16-Noise.wav",
+      "family": "perc",
+      "display": "16 Noise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 281344
+      }
+    },
+    {
+      "file": "16-Ride-Elektro.wav",
+      "family": "ride",
+      "display": "16 Ride Elektro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 100864
+      }
+    }
+  ]
+}

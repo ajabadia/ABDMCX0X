@@ -9,7 +9,7 @@ import type { McxHostBridge } from './McxHostBridge';
 import type { McxPartUiState } from '../ui/McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
 import { assignWaveIntoPart, ensureBankLoaded, soundBankRegistry } from '../app/McxSoundBankManager';
-import { extractRomplerPatchMeta, flattenEngineStateJson } from './McxRomplerStateFlatten';
+import { extractRomplerPatchMeta, flattenEngineStateJson, resolveTrDigitalCover } from './McxRomplerStateFlatten';
 
 export interface McxWaveOpsCtx {
   partIndex: number;
@@ -114,6 +114,10 @@ export function applyRemotePartStateSync(
   if (engineChanged) { ps.engineTypeId = engineTypeId; ps.name = presetName || ''; if (hadOtherEngine && !coverUrl) ps.coverUrl = undefined; metadataChanged = true; }
   else if (presetName && presetName !== ps.name) { ps.name = presetName; metadataChanged = true; }
   if (coverUrl && coverUrl !== ps.coverUrl) { ps.coverUrl = coverUrl; metadataChanged = true; }
+  if (ps.engineTypeId === 'tr_digital_synth') {
+    const dyn = resolveTrDigitalCover(ps.name, ps.factoryPresetIndex);
+    if (ps.coverUrl !== dyn) { ps.coverUrl = dyn; metadataChanged = true; }
+  }
   let flatState: Record<string, number> | undefined;
   if (stateJson) {
     flatState = flattenEngineStateJson(engineTypeId || defaultEngineTypeId, stateJson);

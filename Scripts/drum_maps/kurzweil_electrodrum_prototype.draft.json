@@ -1,0 +1,166 @@
+{
+  "machine": "kurzweil_electrodrum_prototype",
+  "folder": "Kurzweil ElectroDrum Prototype",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Drum1.wav",
+      "family": null,
+      "display": "Drum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 4869
+      }
+    },
+    {
+      "file": "Drum10.wav",
+      "family": null,
+      "display": "Drum10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 91650
+      }
+    },
+    {
+      "file": "Drum11.wav",
+      "family": null,
+      "display": "Drum11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 100722
+      }
+    },
+    {
+      "file": "Drum12.wav",
+      "family": null,
+      "display": "Drum12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 102462
+      }
+    },
+    {
+      "file": "Drum2.wav",
+      "family": null,
+      "display": "Drum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13929
+      }
+    },
+    {
+      "file": "Drum3.wav",
+      "family": null,
+      "display": "Drum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15225
+      }
+    },
+    {
+      "file": "Drum4.wav",
+      "family": null,
+      "display": "Drum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15978
+      }
+    },
+    {
+      "file": "Drum5.wav",
+      "family": null,
+      "display": "Drum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17607
+      }
+    },
+    {
+      "file": "Drum6.wav",
+      "family": null,
+      "display": "Drum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17826
+      }
+    },
+    {
+      "file": "Drum7.wav",
+      "family": null,
+      "display": "Drum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35328
+      }
+    },
+    {
+      "file": "Drum8.wav",
+      "family": null,
+      "display": "Drum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 35940
+      }
+    },
+    {
+      "file": "Drum9.wav",
+      "family": null,
+      "display": "Drum9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72519
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 54999
+      }
+    }
+  ]
+}

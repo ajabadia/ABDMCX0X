@@ -1,0 +1,569 @@
+{
+  "machine": "yamaha_rm1x",
+  "folder": "Yamaha RM1X",
+  "bank": "Yamaha_RM1X_Drums.abdbank",
+  "id": "yamaha_rm1x_drums",
+  "bankId": "yamaha_rm1x_drums",
+  "bankName": "Yamaha RM1x Groovebox",
+  "name": "Yamaha RM1x Groovebox",
+  "author": "Yamaha / ABDSynths",
+  "description": "69 sonidos de percusión del RM1x a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Op Hard Short H.wav",
+      "note": 25,
+      "family": "hh_open",
+      "name": "Hh Op Hard Short H",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH OP Hard Short.wav",
+      "note": 26,
+      "family": "hh_open",
+      "name": "Hh Op Hard Short",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH OP Hard.wav",
+      "note": 27,
+      "family": "hh_open",
+      "name": "Hh Op Hard",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Analog 2.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snare Analog 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Analog 2Q.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare Analog 2Q",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Roll.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 4.wav",
+      "note": 31,
+      "family": "tom",
+      "name": "Tom Analog 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 5.wav",
+      "note": 32,
+      "family": "tom",
+      "name": "Tom Analog 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 6.wav",
+      "note": 33,
+      "family": "tom",
+      "name": "Tom Analog 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum Ana Hard 1.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum Ana Hard 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum Ana Hard 2.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Bassdrum Ana Hard 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Ana Gate.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Ana Gate",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gand Clap Ana.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Gand Clap Ana",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Analog 1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare Analog 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Ana Dist 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Ana Dist 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Cl Hard H.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl Hard H",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Ana Dist 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Ana Dist 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Cl Hard.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hh Cl Hard",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Ana Dist 3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Ana Dist 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Op Hard H.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op Hard H",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom Analog 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom Analog 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal 2.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cymbal 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Analog 3.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom Analog 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Hard.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splash Cymbal.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Splash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell Analog 1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell Analog 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Hard.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo H.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo L.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga H Mute.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga H Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga H Open.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga H Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga L.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale H.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale L.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timbale L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo H.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo L.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogo L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Finger Snap.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Finger Snap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell Tree.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bell Tree",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle Mute.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle Open.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Triangle Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker Analog.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker Analog",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum Ana Tight.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Bassdrum Ana Tight",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum Analog Comp.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Bassdrum Analog Comp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chinese Cymbal.wav",
+      "note": 86,
+      "family": "crash",
+      "name": "Chinese Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hand Clap Small.wav",
+      "note": 87,
+      "family": "clap",
+      "name": "Hand Clap Small",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Q 1 H.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Hi Q 1 H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Q 1 L.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hi Q 1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Q 2.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hi Q 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jingle Bell.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Jingle Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rev Low Noise.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Rev Low Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rev Syn Cymbal.wav",
+      "note": 93,
+      "family": "crash",
+      "name": "Rev Syn Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverse Cymbal.wav",
+      "note": 94,
+      "family": "crash",
+      "name": "Reverse Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverse Hi-hat.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Reverse Hi Hat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverse Roll.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Reverse Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reverse Snare.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Reverse Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal 1.wav",
+      "note": 98,
+      "family": "crash",
+      "name": "Ride Cymbal 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal Cup.wav",
+      "note": 99,
+      "family": "crash",
+      "name": "Ride Cymbal Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 1 H.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Scratch 1 H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 1 L.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Scratch 1 L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 2.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Scratch 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 3.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Scratch 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX Gun 1.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Sfx Gun 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SFX Gun 2.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Sfx Gun 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side Stick Ana 3.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Side Stick Ana 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

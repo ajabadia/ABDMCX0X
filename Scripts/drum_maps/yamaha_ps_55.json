@@ -1,0 +1,105 @@
+{
+  "machine": "yamaha_ps_55",
+  "folder": "Yamaha PS-55",
+  "bank": "Yamaha_PS_55_Drums.abdbank",
+  "id": "yamaha_ps_55_drums",
+  "bankId": "yamaha_ps_55_drums",
+  "bankName": "Yamaha PS 55",
+  "name": "Yamaha PS 55",
+  "author": "Yamaha / ABDSynths",
+  "description": "11 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Acoustic Bass Drum.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Acoustic Bass Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bass2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Acoustic Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Acoustic Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hand Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Hand Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pedal High Hat.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pedal High Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open High Hat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open High Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Ride Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Low Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Arpeggio1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Arpeggio1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

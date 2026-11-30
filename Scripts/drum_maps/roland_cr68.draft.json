@@ -1,0 +1,286 @@
+{
+  "machine": "roland_cr68",
+  "folder": "Roland CR68",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos y códigos P01..P14; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "KICK1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "KICK2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "KICK3.wav",
+      "family": "kick",
+      "display": "Kick3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "KICK4.wav",
+      "family": "kick",
+      "display": "Kick4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "LOOP.wav",
+      "family": null,
+      "display": "Loop",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 359424
+      }
+    },
+    {
+      "file": "OHH.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73728
+      }
+    },
+    {
+      "file": "P01.wav",
+      "family": null,
+      "display": "P01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9216
+      }
+    },
+    {
+      "file": "P02.wav",
+      "family": null,
+      "display": "P02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "P03.wav",
+      "family": null,
+      "display": "P03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18432
+      }
+    },
+    {
+      "file": "P04.wav",
+      "family": null,
+      "display": "P04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13824
+      }
+    },
+    {
+      "file": "P05.wav",
+      "family": null,
+      "display": "P05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "P06.wav",
+      "family": null,
+      "display": "P06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13824
+      }
+    },
+    {
+      "file": "P07.wav",
+      "family": null,
+      "display": "P07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41472
+      }
+    },
+    {
+      "file": "P08.wav",
+      "family": null,
+      "display": "P08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "P09.wav",
+      "family": null,
+      "display": "P09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "P10.wav",
+      "family": null,
+      "display": "P10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "P11.wav",
+      "family": null,
+      "display": "P11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "P12.wav",
+      "family": null,
+      "display": "P12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "P13.wav",
+      "family": null,
+      "display": "P13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "P14.wav",
+      "family": null,
+      "display": "P14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "family": "snare",
+      "display": "Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "family": "snare",
+      "display": "Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32256
+      }
+    },
+    {
+      "file": "TOM.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    }
+  ]
+}

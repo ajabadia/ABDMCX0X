@@ -1,0 +1,401 @@
+{
+  "machine": "boss_dr550",
+  "folder": "Boss DR-550",
+  "bank": "Boss_DR550_Drums.abdbank",
+  "id": "boss_dr550_drums",
+  "bankId": "boss_dr550_drums",
+  "bankName": "Boss DR-550 Rhythm Composer",
+  "name": "Boss DR-550 Rhythm Composer",
+  "author": "Boss / ABDSynths",
+  "description": "48 sonidos de la DR-550 a 44,1 kHz / 16 bit estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "808chh.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "808Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808cow.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "808Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808ohh.wav",
+      "note": 26,
+      "family": "hh_open",
+      "name": "808Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Birchs.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Birchs",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brit S.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Brit S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry K.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Dry K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Face K.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Face K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H Agog.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "H Agog",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H At T.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "H At T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H Bong.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "H Bong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H El T.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "H El T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H Rm T.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "H Rm T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim S.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pdlhh.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pdlhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ophh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ophh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambrn.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambrn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbel.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbel",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ridebl.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ridebl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "H Timb.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "H Timb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L Timb.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "L Timb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808 S.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "808 S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8008cp.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "8008Cp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi-Q.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Hi Q",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L Agog.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "L Agog",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L At T.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "L At T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L Bong.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "L Bong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L El T.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "L El T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "L Rm T.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "L Rm T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "M At T.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "M At T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "M H Cg.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "M H Cg",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "M Rm T.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "M Rm T",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "O L Cg.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "O L Cg",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Real S.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Real S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Revb S.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Revb S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Room K.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Room K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "S H Cg.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "S H Cg",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scrt H.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Scrt H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scrt L.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Scrt L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidstk.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Sidstk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sold K.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Sold K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tekn K.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Tekn K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistl.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Whistl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "machine": "roland_cr68",
+  "folder": "Roland CR68",
+  "bank": "Roland_CR68_Drums.abdbank",
+  "id": "roland_cr68_drums",
+  "bankId": "roland_cr68_drums",
+  "bankName": "Roland CR-68 Rhythm Composer",
+  "name": "Roland CR-68 Rhythm Composer",
+  "author": "Roland / ABDSynths",
+  "description": "23 sonidos de la CR-68 a 44,1 kHz / 16 bit estéreo, incluidos los programados P01-P14.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos y códigos P01..P14; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "KICK3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "KICK4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P04.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "P04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P02.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "P02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P03.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "P03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P05.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "P05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P06.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "P06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P07.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "P07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P08.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "P08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P09.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "P09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P10.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "P10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "KICK2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "KICK1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P01.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "P01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LOOP.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P11.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "P11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P12.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "P12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P13.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "P13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P14.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "P14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

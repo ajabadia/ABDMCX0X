@@ -1,0 +1,425 @@
+{
+  "machine": "stylophone_beatbox",
+  "folder": "Stylophone Beatbox",
+  "bank": "Stylophone_Beatbox_Drums.abdbank",
+  "id": "stylophone_beatbox_drums",
+  "bankId": "stylophone_beatbox_drums",
+  "bankName": "Stylophone Beatbox",
+  "name": "Stylophone Beatbox",
+  "author": "Stylophone / ABDSynths",
+  "description": "51 sonidos del Beatbox a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick Hi 3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick Hi 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hi Speaker 1.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hi Speaker 2.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick Hi Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Lo 1.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Lo 2.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Lo Speaker 1.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Lo Speaker 2.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick Lo Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hi Speaker 1.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hi Speaker 2.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare Hi Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Lo 1.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Lo 2.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hi 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick Hi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hi 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hi 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hi 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare Hi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi Speaker 1.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi Speaker 2.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Hi Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo 2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal Hi 1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo Speaker 1.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal Lo 1.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal Hi Speaker 1.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drop Hi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drop Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Lo Speaker 1.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Lo Speaker 3.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare Lo Speaker 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo Speaker 2.wav",
+      "note": 86,
+      "family": "tom",
+      "name": "Tom Lo Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi 3.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Drop Hi 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi Speaker 1.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Drop Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi Speaker 2.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Drop Hi Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Hi Speaker 3.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Drop Hi Speaker 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo 1.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Drop Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo 2.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Drop Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo 3.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Drop Lo 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo Speaker 1.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Drop Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo Speaker 2.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Drop Lo Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drop Lo Speaker 3.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Drop Lo Speaker 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Hi 1.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Hat Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Hi Speaker 1.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Hat Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Lo 2.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Hat Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Lo Speaker 1.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Hat Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hi 1.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Perc Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hi 2.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Perc Hi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hi Speaker 1.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Perc Hi Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hi Speaker 2.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Perc Hi Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Lo 1.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Perc Lo 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Lo 2.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Perc Lo 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Lo Speaker 1.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Perc Lo Speaker 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Lo Speaker 2.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Perc Lo Speaker 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

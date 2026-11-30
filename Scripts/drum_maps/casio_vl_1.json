@@ -1,0 +1,49 @@
+{
+  "machine": "casio_vl_1",
+  "folder": "Casio VL-1",
+  "bank": "Casio_VL_1_Drums.abdbank",
+  "id": "casio_vl_1_drums",
+  "bankId": "casio_vl_1_drums",
+  "bankName": "Casio VL 1",
+  "name": "Casio VL 1",
+  "author": "Casio / ABDSynths",
+  "description": "4 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bassdrum.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SNARE2.WAV",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum-01.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hi Hat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

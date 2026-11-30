@@ -1,0 +1,257 @@
+{
+  "machine": "elka_x1000",
+  "folder": "Elka X1000",
+  "bank": "Elka_X1000_Drums.abdbank",
+  "id": "elka_x1000_drums",
+  "bankId": "elka_x1000_drums",
+  "bankName": "Elka X1000",
+  "name": "Elka X1000",
+  "author": "Elka / ABDSynths",
+  "description": "30 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum_3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snaredrum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum_4.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snaredrum 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cwbell3.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Cwbell3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbell.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Cymbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guirrosht.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Guirrosht",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Oooh.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Oooh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stick.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum_1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum_2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHclose.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hhclose",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHopen.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hhopen",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymcrash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymcrash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Cymride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congahi.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Congahi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congalo.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Congalo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbal.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Prcwhistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Prcwhistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guirolng.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guirolng",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cwbell2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cwbell2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cwbell1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cwbell1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ import { t } from '../i18n/mcxI18n';
 import { ICON_CLOSE, ICON_REFRESH } from './mcxIcons';
 import type { McxPartUiState } from './McxMixerConsole';
 
-const esc = (s: string): string => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const esc = (s: any): string => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function renderMidiInOptions(inputs: McxMidiDeviceInfoDto[], selected: number, savedName?: string): string {
   const opts = [
@@ -81,7 +81,7 @@ export function buildRouteModalHtml(
   const engIdx = ps.engineTypeIndex ?? (isExt ? 1 : 0);
   const curEngine = catalog.find((e) => e.index === engIdx);
   const supportsBoth = Boolean(curEngine && curEngine.supportsDrumMode !== false && curEngine.supportsChromaticMode !== false);
-  const internalEngines = catalog.filter((e) => e.typeId !== 'external_midi');
+  const internalEngines = catalog.filter((e) => Boolean(e.typeId) && e.typeId !== 'external_midi' && e.typeId !== 'abyssmind_synth');
   const inPortIdx = ps.midiInPortIndex ?? 0, outPortIdx = ps.midiPortIndex ?? 0;
   const trLabel = isDrum ? t('mcx.routeTrFixed') : (ps.followTranspose !== false ? t('mcx.routeTrOn') : t('mcx.routeTrOff'));
   const activeSound = ps.name || `${t('mcx.routeTrackName')} ${partIdx + 1}`;
@@ -94,15 +94,7 @@ export function buildRouteModalHtml(
 
   return `
     <div class="mcx-route-shell">
-      <div class="mcx-route-head" data-drag-handle>
-        <div class="mcx-route-head-left">
-          <span class="mcx-route-part-badge">P${String(partIdx + 1).padStart(2, '0')}</span>
-          <h2 class="mcx-route-title" id="mcx-route-title">${esc(t('mcx.routeHeading'))}</h2>
-          <span class="mcx-route-name-pill">${esc(activeSound)}</span>
-        </div>
-        <button type="button" class="mcx-route-close" data-act="close" aria-label="${esc(t('mcx.closeDrawer'))}">${ICON_CLOSE}</button>
-      </div>
-      <div class="mcx-route-body">
+      <div class="mcx-route-body" style="padding: 10px 14px 14px;">
         <div class="mcx-route-section">
           <span class="mcx-route-label">${esc(t('mcx.routeDestLabel'))}</span>
           <div class="mcx-route-btn-group">

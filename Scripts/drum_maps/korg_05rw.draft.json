@@ -1,0 +1,1186 @@
+{
+  "machine": "korg_05rw",
+  "folder": "Korg 05R-W",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Korg Cymbals/Cym China.wav",
+      "family": "crash",
+      "display": "Cym China",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 692822
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym ChinaLoop.wav",
+      "family": "crash",
+      "display": "Cym Chinaloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 700402
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym Crash Orch.wav",
+      "family": "crash",
+      "display": "Cym Crash Orch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 604546
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym Crash.wav",
+      "family": "crash",
+      "display": "Cym Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 787688
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym CrashLoop.wav",
+      "family": "crash",
+      "display": "Cym Crashloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 592840
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym Orch Loop.wav",
+      "family": "crash",
+      "display": "Cym Orch Loop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 609762
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym Splash.wav",
+      "family": "crash",
+      "display": "Cym Splash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 569734
+      }
+    },
+    {
+      "file": "Korg Cymbals/Cym SplashLoop.wav",
+      "family": "crash",
+      "display": "Cym Splashloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 589196
+      }
+    },
+    {
+      "file": "Korg Cymbals/Ride Cup.wav",
+      "family": "ride",
+      "display": "Ride Cup",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58442
+      }
+    },
+    {
+      "file": "Korg Cymbals/Ride Cym 01.wav",
+      "family": "crash",
+      "display": "Ride Cym 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 411042
+      }
+    },
+    {
+      "file": "Korg Cymbals/Ride Cym 02.wav",
+      "family": "crash",
+      "display": "Ride Cym 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 402446
+      }
+    },
+    {
+      "file": "Korg Cymbals/Ride Edge.wav",
+      "family": "ride",
+      "display": "Ride Edge",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76268
+      }
+    },
+    {
+      "file": "Korg Cymbals/Sagat.wav",
+      "family": null,
+      "display": "Sagat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6708
+      }
+    },
+    {
+      "file": "Korg Hihats/Hat Cl Syn.wav",
+      "family": "hh_closed",
+      "display": "Hat Cl Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8934
+      }
+    },
+    {
+      "file": "Korg Hihats/Hat Open Syn.wav",
+      "family": "hh_open",
+      "display": "Hat Open Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 263286
+      }
+    },
+    {
+      "file": "Korg Hihats/Hat Open.wav",
+      "family": "hh_open",
+      "display": "Hat Open",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48922
+      }
+    },
+    {
+      "file": "Korg Hihats/Hat Pedal.wav",
+      "family": "hh_pedal",
+      "display": "Hat Pedal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7544
+      }
+    },
+    {
+      "file": "Korg Hihats/Hat Tite.wav",
+      "family": null,
+      "display": "Hat Tite",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4384
+      }
+    },
+    {
+      "file": "Korg Kicks/BassDrum Orch.wav",
+      "family": "snare",
+      "display": "Bassdrum Orch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 497384
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Ambi.wav",
+      "family": "kick",
+      "display": "Kick Ambi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28590
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Crisp.wav",
+      "family": "kick",
+      "display": "Kick Crisp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7164
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Dance.wav",
+      "family": "kick",
+      "display": "Kick Dance",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19236
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Fat.wav",
+      "family": "kick",
+      "display": "Kick Fat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9626
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Gated.wav",
+      "family": "kick",
+      "display": "Kick Gated",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21582
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Metal.wav",
+      "family": "kick",
+      "display": "Kick Metal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28492
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Processed.wav",
+      "family": "kick",
+      "display": "Kick Processed",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14074
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Punch.wav",
+      "family": "kick",
+      "display": "Kick Punch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11444
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Real.wav",
+      "family": "kick",
+      "display": "Kick Real",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13354
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Rock.wav",
+      "family": "kick",
+      "display": "Kick Rock",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13442
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 01.wav",
+      "family": "kick",
+      "display": "Kick Syn 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38054
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 02.wav",
+      "family": "kick",
+      "display": "Kick Syn 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27288
+      }
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 03.wav",
+      "family": "kick",
+      "display": "Kick Syn 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30770
+      }
+    },
+    {
+      "file": "Korg Percussion/Agogo.wav",
+      "family": "agogo",
+      "display": "Agogo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19804
+      }
+    },
+    {
+      "file": "Korg Percussion/BellTree.wav",
+      "family": null,
+      "display": "Belltree",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 611380
+      }
+    },
+    {
+      "file": "Korg Percussion/Bongo Hi.wav",
+      "family": "bongo",
+      "display": "Bongo Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10870
+      }
+    },
+    {
+      "file": "Korg Percussion/Bongo Lo.wav",
+      "family": "bongo",
+      "display": "Bongo Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15456
+      }
+    },
+    {
+      "file": "Korg Percussion/Bongo Slap.wav",
+      "family": "bongo",
+      "display": "Bongo Slap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11608
+      }
+    },
+    {
+      "file": "Korg Percussion/Claps Syn.wav",
+      "family": "clap",
+      "display": "Claps Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19864
+      }
+    },
+    {
+      "file": "Korg Percussion/Claps.wav",
+      "family": "clap",
+      "display": "Claps",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21752
+      }
+    },
+    {
+      "file": "Korg Percussion/Claves Syn.wav",
+      "family": "clave",
+      "display": "Claves Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2776
+      }
+    },
+    {
+      "file": "Korg Percussion/Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4600
+      }
+    },
+    {
+      "file": "Korg Percussion/Conga Mute.wav",
+      "family": "conga",
+      "display": "Conga Mute",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16774
+      }
+    },
+    {
+      "file": "Korg Percussion/Conga Open.wav",
+      "family": "conga",
+      "display": "Conga Open",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22082
+      }
+    },
+    {
+      "file": "Korg Percussion/Conga Palm.wav",
+      "family": "conga",
+      "display": "Conga Palm",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7048
+      }
+    },
+    {
+      "file": "Korg Percussion/Conga Slap.wav",
+      "family": "conga",
+      "display": "Conga Slap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13288
+      }
+    },
+    {
+      "file": "Korg Percussion/Cowbell Syn.wav",
+      "family": "cowbell",
+      "display": "Cowbell Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 527628
+      }
+    },
+    {
+      "file": "Korg Percussion/Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15730
+      }
+    },
+    {
+      "file": "Korg Percussion/FingerSnap.wav",
+      "family": null,
+      "display": "Fingersnap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3550
+      }
+    },
+    {
+      "file": "Korg Percussion/Guiro Long.wav",
+      "family": "guiro",
+      "display": "Guiro Long",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24702
+      }
+    },
+    {
+      "file": "Korg Percussion/Guiro Short.wav",
+      "family": "guiro",
+      "display": "Guiro Short",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5362
+      }
+    },
+    {
+      "file": "Korg Percussion/JingleBell.wav",
+      "family": null,
+      "display": "Jinglebell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40004
+      }
+    },
+    {
+      "file": "Korg Percussion/Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23190
+      }
+    },
+    {
+      "file": "Korg Percussion/Thing.wav",
+      "family": null,
+      "display": "Thing",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 633050
+      }
+    },
+    {
+      "file": "Korg Percussion/Timbale Hi.wav",
+      "family": "timbale",
+      "display": "Timbale Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18774
+      }
+    },
+    {
+      "file": "Korg Percussion/Timbale Lo.wav",
+      "family": "timbale",
+      "display": "Timbale Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26594
+      }
+    },
+    {
+      "file": "Korg Percussion/Timbale-R.wav",
+      "family": "timbale",
+      "display": "Timbale R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21332
+      }
+    },
+    {
+      "file": "Korg Percussion/Timbales.wav",
+      "family": "timbale",
+      "display": "Timbales",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8024
+      }
+    },
+    {
+      "file": "Korg Percussion/Triangle Mute.wav",
+      "family": "triangle",
+      "display": "Triangle Mute",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4110
+      }
+    },
+    {
+      "file": "Korg Percussion/Triangle Open.wav",
+      "family": "triangle",
+      "display": "Triangle Open",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 327994
+      }
+    },
+    {
+      "file": "Korg Percussion/TriangleRoll.wav",
+      "family": "triangle",
+      "display": "Triangleroll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 609516
+      }
+    },
+    {
+      "file": "Korg Percussion/Whistle Long.wav",
+      "family": "whistle",
+      "display": "Whistle Long",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24078
+      }
+    },
+    {
+      "file": "Korg Percussion/Whistle Short.wav",
+      "family": "whistle",
+      "display": "Whistle Short",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11882
+      }
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 01.wav",
+      "family": null,
+      "display": "Woodblock 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5014
+      }
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 02.wav",
+      "family": null,
+      "display": "Woodblock 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12178
+      }
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 03.wav",
+      "family": null,
+      "display": "Woodblock 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6530
+      }
+    },
+    {
+      "file": "Korg Snares/BrushSlap.wav",
+      "family": null,
+      "display": "Brushslap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19242
+      }
+    },
+    {
+      "file": "Korg Snares/BrushSwirl.wav",
+      "family": null,
+      "display": "Brushswirl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 562644
+      }
+    },
+    {
+      "file": "Korg Snares/BrushSwish.wav",
+      "family": null,
+      "display": "Brushswish",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 95664
+      }
+    },
+    {
+      "file": "Korg Snares/BrushTap.wav",
+      "family": null,
+      "display": "Brushtap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13898
+      }
+    },
+    {
+      "file": "Korg Snares/Rim Syn.wav",
+      "family": "rim",
+      "display": "Rim Syn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2240
+      }
+    },
+    {
+      "file": "Korg Snares/SideStick.wav",
+      "family": "rim",
+      "display": "Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10690
+      }
+    },
+    {
+      "file": "Korg Snares/Snare 01.wav",
+      "family": "snare",
+      "display": "Snare 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Korg Snares/Snare 02.wav",
+      "family": "snare",
+      "display": "Snare 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24890
+      }
+    },
+    {
+      "file": "Korg Snares/Snare 03.wav",
+      "family": "snare",
+      "display": "Snare 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15840
+      }
+    },
+    {
+      "file": "Korg Snares/Snare 04.wav",
+      "family": "snare",
+      "display": "Snare 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38076
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Ambi.wav",
+      "family": "snare",
+      "display": "Snare Ambi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39838
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Gated.wav",
+      "family": "snare",
+      "display": "Snare Gated",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41244
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Light.wav",
+      "family": "snare",
+      "display": "Snare Light",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27736
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Piccolo.wav",
+      "family": "snare",
+      "display": "Snare Piccolo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13394
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Power.wav",
+      "family": "snare",
+      "display": "Snare Power",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55644
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Rev.wav",
+      "family": "snare",
+      "display": "Snare Rev",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33812
+      }
+    },
+    {
+      "file": "Korg Snares/Snare RevRev.wav",
+      "family": "snare",
+      "display": "Snare Revrev",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31538
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Rock.wav",
+      "family": "snare",
+      "display": "Snare Rock",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35230
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Roll.wav",
+      "family": "snare",
+      "display": "Snare Roll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13290
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Soft.wav",
+      "family": "snare",
+      "display": "Snare Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15522
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Syn 01.wav",
+      "family": "snare",
+      "display": "Snare Syn 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11470
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Syn 02.wav",
+      "family": "snare",
+      "display": "Snare Syn 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28794
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Tight.wav",
+      "family": "snare",
+      "display": "Snare Tight",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28898
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Vocal 01.wav",
+      "family": "snare",
+      "display": "Snare Vocal 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21526
+      }
+    },
+    {
+      "file": "Korg Snares/Snare Vocal 02.wav",
+      "family": "snare",
+      "display": "Snare Vocal 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4782
+      }
+    },
+    {
+      "file": "Korg Snares/SnareRoll.wav",
+      "family": "snare",
+      "display": "Snareroll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 667054
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Brush.wav",
+      "family": "tom",
+      "display": "Tom Brush",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 492122
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Hi.wav",
+      "family": "tom",
+      "display": "Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60504
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Lo.wav",
+      "family": "tom",
+      "display": "Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49984
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Process.wav",
+      "family": "tom",
+      "display": "Tom Process",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51712
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Syn 01 Hi.wav",
+      "family": "tom",
+      "display": "Tom Syn 01 Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 369316
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Syn 01 Lo.wav",
+      "family": "tom",
+      "display": "Tom Syn 01 Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 196752
+      }
+    },
+    {
+      "file": "Korg Toms/Tom Syn 02.wav",
+      "family": "tom",
+      "display": "Tom Syn 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23890
+      }
+    }
+  ]
+}

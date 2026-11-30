@@ -1,0 +1,337 @@
+{
+  "machine": "visco_space_drum",
+  "folder": "Visco Space Drum",
+  "bank": "Visco_Space_Drum_Drums.abdbank",
+  "id": "visco_space_drum_drums",
+  "bankId": "visco_space_drum_drums",
+  "bankName": "Visco Space Drum",
+  "name": "Visco Space Drum",
+  "author": "Visco / ABDSynths",
+  "description": "40 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bass3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bass3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Bass4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum1.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Bdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum10.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Bdrum10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum11.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Bdrum11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum2.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Bdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum3.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Bdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum4.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Bdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum5.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Bdrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum6.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Bdrum6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum7.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Bdrum7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bass2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHclose1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hhclose1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHclose2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hhclose2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHopen1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hhopen1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom5.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom6.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Seq1.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Seq1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reversed.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Reversed",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum8.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Bdrum8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bdrum9.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Bdrum9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom7.wav",
+      "note": 87,
+      "family": "tom",
+      "name": "Tom7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHclose3.wav",
+      "note": 88,
+      "family": "hh_closed",
+      "name": "Hhclose3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHclose4.wav",
+      "note": 89,
+      "family": "hh_closed",
+      "name": "Hhclose4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHopen2.wav",
+      "note": 90,
+      "family": "hh_open",
+      "name": "Hhopen2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHopen3.wav",
+      "note": 91,
+      "family": "hh_open",
+      "name": "Hhopen3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHpedal1.wav",
+      "note": 92,
+      "family": "hh_pedal",
+      "name": "Hhpedal1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Seq2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Seq2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood1.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Wood1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood2.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Wood2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

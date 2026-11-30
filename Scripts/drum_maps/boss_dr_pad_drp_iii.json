@@ -1,0 +1,65 @@
+{
+  "machine": "boss_dr_pad_drp_iii",
+  "folder": "Boss DR-Pad DRP-III",
+  "bank": "Boss_DR_Pad_DRP_III_Drums.abdbank",
+  "id": "boss_dr_pad_drp_iii_drums",
+  "bankId": "boss_dr_pad_drp_iii_drums",
+  "bankName": "Boss DR Pad DRP III",
+  "name": "Boss DR Pad DRP III",
+  "author": "Boss / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Quijada.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Quijada",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Scratch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gong.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Gong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glass.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Glass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

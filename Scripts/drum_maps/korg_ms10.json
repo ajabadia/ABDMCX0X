@@ -1,0 +1,97 @@
+{
+  "machine": "korg_ms10",
+  "folder": "Korg MS-10",
+  "bank": "Korg_MS10_Drums.abdbank",
+  "id": "korg_ms10_drums",
+  "bankId": "korg_ms10_drums",
+  "bankName": "Korg MS-10",
+  "name": "Korg MS-10",
+  "author": "Korg / ABDSynths",
+  "description": "10 sonidos de percussion a 44,1 kHz / 16 bit mono; una muestra etiquetada erroneamente como float32 corregida a PCM16.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM. Solo se corrige la etiqueta fmt."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHC.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hhc",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHO.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hho",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "machine": "univox_sr95",
+  "folder": "Univox SR-95",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Closed HH_1.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174512
+      }
+    },
+    {
+      "file": "Closed HH_10.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_11.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_12.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_2.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174512
+      }
+    },
+    {
+      "file": "Closed HH_3.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174512
+      }
+    },
+    {
+      "file": "Closed HH_4.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_5.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_6.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_7.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_8.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Closed HH_9.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh 9",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Delayed Click1.wav",
+      "family": null,
+      "display": "Delayed Click1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 582120
+      }
+    },
+    {
+      "file": "Delayed Click2.wav",
+      "family": null,
+      "display": "Delayed Click2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 582120
+      }
+    },
+    {
+      "file": "Delayed Click3.wav",
+      "family": null,
+      "display": "Delayed Click3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 582120
+      }
+    },
+    {
+      "file": "Delayed Click4.wav",
+      "family": null,
+      "display": "Delayed Click4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 582120
+      }
+    },
+    {
+      "file": "Dry Click1.wav",
+      "family": null,
+      "display": "Dry Click1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 265380
+      }
+    },
+    {
+      "file": "Dry Click2.wav",
+      "family": null,
+      "display": "Dry Click2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 265380
+      }
+    },
+    {
+      "file": "Dry Click3.wav",
+      "family": null,
+      "display": "Dry Click3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 265380
+      }
+    },
+    {
+      "file": "Dry Click4.wav",
+      "family": null,
+      "display": "Dry Click4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 265380
+      }
+    },
+    {
+      "file": "FX_1.wav",
+      "family": null,
+      "display": "Fx 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_10.wav",
+      "family": null,
+      "display": "Fx 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_11.wav",
+      "family": null,
+      "display": "Fx 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_12.wav",
+      "family": null,
+      "display": "Fx 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_2.wav",
+      "family": null,
+      "display": "Fx 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_3.wav",
+      "family": null,
+      "display": "Fx 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_4.wav",
+      "family": null,
+      "display": "Fx 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_5.wav",
+      "family": null,
+      "display": "Fx 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_6.wav",
+      "family": null,
+      "display": "Fx 6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_7.wav",
+      "family": null,
+      "display": "Fx 7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_8.wav",
+      "family": null,
+      "display": "Fx 8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "FX_9.wav",
+      "family": null,
+      "display": "Fx 9",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Ping1.wav",
+      "family": null,
+      "display": "Ping1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174652
+      }
+    },
+    {
+      "file": "Ping2.wav",
+      "family": null,
+      "display": "Ping2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174652
+      }
+    },
+    {
+      "file": "Ping3.wav",
+      "family": null,
+      "display": "Ping3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174652
+      }
+    },
+    {
+      "file": "Ping4.wav",
+      "family": null,
+      "display": "Ping4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174652
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare10.wav",
+      "family": "snare",
+      "display": "Snare10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare11.wav",
+      "family": "snare",
+      "display": "Snare11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare12.wav",
+      "family": "snare",
+      "display": "Snare12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare13.wav",
+      "family": "snare",
+      "display": "Snare13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare14.wav",
+      "family": "snare",
+      "display": "Snare14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare15.wav",
+      "family": "snare",
+      "display": "Snare15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare16.wav",
+      "family": "snare",
+      "display": "Snare16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare17.wav",
+      "family": "snare",
+      "display": "Snare17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare18.wav",
+      "family": "snare",
+      "display": "Snare18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare19.wav",
+      "family": "snare",
+      "display": "Snare19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare20.wav",
+      "family": "snare",
+      "display": "Snare20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare21.wav",
+      "family": "snare",
+      "display": "Snare21",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare22.wav",
+      "family": "snare",
+      "display": "Snare22",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare23.wav",
+      "family": "snare",
+      "display": "Snare23",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare24.wav",
+      "family": "snare",
+      "display": "Snare24",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare25.wav",
+      "family": "snare",
+      "display": "Snare25",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare26.wav",
+      "family": "snare",
+      "display": "Snare26",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare27.wav",
+      "family": "snare",
+      "display": "Snare27",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare28.wav",
+      "family": "snare",
+      "display": "Snare28",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare29.wav",
+      "family": "snare",
+      "display": "Snare29",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare3.wav",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare30.wav",
+      "family": "snare",
+      "display": "Snare30",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare31.wav",
+      "family": "snare",
+      "display": "Snare31",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare32.wav",
+      "family": "snare",
+      "display": "Snare32",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare33.wav",
+      "family": "snare",
+      "display": "Snare33",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 264412
+      }
+    },
+    {
+      "file": "Snare34.wav",
+      "family": "snare",
+      "display": "Snare34",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 178108
+      }
+    },
+    {
+      "file": "Snare4.wav",
+      "family": "snare",
+      "display": "Snare4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare5.wav",
+      "family": "snare",
+      "display": "Snare5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare6.wav",
+      "family": "snare",
+      "display": "Snare6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare7.wav",
+      "family": "snare",
+      "display": "Snare7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare8.wav",
+      "family": "snare",
+      "display": "Snare8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Snare9.wav",
+      "family": "snare",
+      "display": "Snare9",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 392504
+      }
+    },
+    {
+      "file": "Subbass1.wav",
+      "family": "kick",
+      "display": "Subbass1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 366972
+      }
+    },
+    {
+      "file": "Subbass2.wav",
+      "family": "kick",
+      "display": "Subbass2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 366972
+      }
+    },
+    {
+      "file": "Subbass3.wav",
+      "family": "kick",
+      "display": "Subbass3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 366972
+      }
+    },
+    {
+      "file": "Subbass4.wav",
+      "family": "kick",
+      "display": "Subbass4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 366972
+      }
+    },
+    {
+      "file": "Wood1.wav",
+      "family": null,
+      "display": "Wood1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Wood2.wav",
+      "family": null,
+      "display": "Wood2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Wood3.wav",
+      "family": null,
+      "display": "Wood3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Wood4.wav",
+      "family": null,
+      "display": "Wood4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Wood5.wav",
+      "family": null,
+      "display": "Wood5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    },
+    {
+      "file": "Wood6.wav",
+      "family": null,
+      "display": "Wood6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 275404
+      }
+    }
+  ]
+}

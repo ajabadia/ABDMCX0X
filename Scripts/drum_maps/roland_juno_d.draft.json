@@ -1,0 +1,1318 @@
+{
+  "machine": "roland_juno_d",
+  "folder": "Roland Juno-D",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "01. Perc.Menu Kit/Perc_00.wav",
+      "family": "perc",
+      "display": "Perc 00",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59368
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_01.wav",
+      "family": "perc",
+      "display": "Perc 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42768
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_02.wav",
+      "family": "perc",
+      "display": "Perc 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 86044
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_03.wav",
+      "family": "perc",
+      "display": "Perc 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 206312
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_04.wav",
+      "family": "perc",
+      "display": "Perc 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26400
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_05.wav",
+      "family": "perc",
+      "display": "Perc 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 149292
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_06.wav",
+      "family": "perc",
+      "display": "Perc 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2361664
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_07.wav",
+      "family": "perc",
+      "display": "Perc 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80568
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_08.wav",
+      "family": "perc",
+      "display": "Perc 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 116424
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_09.wav",
+      "family": "perc",
+      "display": "Perc 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 94000
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_10.wav",
+      "family": "perc",
+      "display": "Perc 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69768
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_11.wav",
+      "family": "perc",
+      "display": "Perc 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 134208
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_12.wav",
+      "family": "perc",
+      "display": "Perc 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91840
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_13.wav",
+      "family": "perc",
+      "display": "Perc 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 200288
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_14.wav",
+      "family": "perc",
+      "display": "Perc 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87648
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_15.wav",
+      "family": "perc",
+      "display": "Perc 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51612
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_16.wav",
+      "family": "perc",
+      "display": "Perc 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61056
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_17.wav",
+      "family": "perc",
+      "display": "Perc 17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 137220
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_18.wav",
+      "family": "perc",
+      "display": "Perc 18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 147456
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_19.wav",
+      "family": "perc",
+      "display": "Perc 19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 741024
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_20.wav",
+      "family": "perc",
+      "display": "Perc 20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35416
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_21.wav",
+      "family": "perc",
+      "display": "Perc 21",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 111888
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_22.wav",
+      "family": "perc",
+      "display": "Perc 22",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67800
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_23.wav",
+      "family": "perc",
+      "display": "Perc 23",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70200
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_24.wav",
+      "family": "perc",
+      "display": "Perc 24",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42480
+      }
+    },
+    {
+      "file": "01. Perc.Menu Kit/Perc_25.wav",
+      "family": "perc",
+      "display": "Perc 25",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71400
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_00.wav",
+      "family": null,
+      "display": "Fx 00",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 927744
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_01.wav",
+      "family": null,
+      "display": "Fx 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70312
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_02.wav",
+      "family": null,
+      "display": "Fx 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 294288
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_03.wav",
+      "family": null,
+      "display": "Fx 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 268032
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_04.wav",
+      "family": null,
+      "display": "Fx 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 141504
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_05.wav",
+      "family": null,
+      "display": "Fx 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 136640
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_06.wav",
+      "family": null,
+      "display": "Fx 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 281728
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_07.wav",
+      "family": null,
+      "display": "Fx 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 181248
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_08.wav",
+      "family": null,
+      "display": "Fx 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 440440
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_09.wav",
+      "family": null,
+      "display": "Fx 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2623488
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_10.wav",
+      "family": null,
+      "display": "Fx 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1053440
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_11.wav",
+      "family": null,
+      "display": "Fx 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 122152
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_12.wav",
+      "family": null,
+      "display": "Fx 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1012008
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_13.wav",
+      "family": null,
+      "display": "Fx 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 90856
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_14.wav",
+      "family": null,
+      "display": "Fx 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1414400
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_15.wav",
+      "family": null,
+      "display": "Fx 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 519424
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_16.wav",
+      "family": null,
+      "display": "Fx 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1643200
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_17.wav",
+      "family": null,
+      "display": "Fx 17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 992192
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_18.wav",
+      "family": null,
+      "display": "Fx 18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 829464
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_19.wav",
+      "family": null,
+      "display": "Fx 19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 259728
+      }
+    },
+    {
+      "file": "02. GM2 SFX Kit/FX_20.wav",
+      "family": null,
+      "display": "Fx 20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 249088
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Analog.Pop.wav",
+      "family": null,
+      "display": "Analog.Pop",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26316
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Bd.wav",
+      "family": "kick",
+      "display": "Bd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 357668
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Bd2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105792
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 119488
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Clap2.wav",
+      "family": "clap",
+      "display": "Clap2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105860
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Clap3.wav",
+      "family": "clap",
+      "display": "Clap3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69984
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Classic Snare.wav",
+      "family": "snare",
+      "display": "Classic Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37384
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Classic Snare2.wav",
+      "family": "snare",
+      "display": "Classic Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70400
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Classic Snare3.wav",
+      "family": "snare",
+      "display": "Classic Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105000
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48224
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Closed_HH.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70392
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Closed_HH2.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44016
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Closed_HH3.wav",
+      "family": "hh_closed",
+      "display": "Closed Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25376
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 122052
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 244840
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Crash2.wav",
+      "family": "crash",
+      "display": "Crash2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 177204
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Crash3.wav",
+      "family": "crash",
+      "display": "Crash3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 174804
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Crash4.wav",
+      "family": "crash",
+      "display": "Crash4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 216328
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Hi.Tom.wav",
+      "family": "tom",
+      "display": "Hi.Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39776
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Low.Tom.wav",
+      "family": "tom",
+      "display": "Low.Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 137536
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Open_HH.wav",
+      "family": "hh_open",
+      "display": "Open Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 114596
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Rev.Crash.wav",
+      "family": "crash",
+      "display": "Rev.Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 137520
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 551580
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49764
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 199596
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Teleph01.wav",
+      "family": null,
+      "display": "Teleph01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26432
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Teleph02.wav",
+      "family": null,
+      "display": "Teleph02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26240
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36992
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Zap.wav",
+      "family": null,
+      "display": "Zap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 56364
+      }
+    },
+    {
+      "file": "03. 808 & 909 Kit/Zap2.wav",
+      "family": null,
+      "display": "Zap2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70080
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Bd.wav",
+      "family": "kick",
+      "display": "Bd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85560
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Bd2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 119904
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Big.Tom.wav",
+      "family": "tom",
+      "display": "Big.Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 115776
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Cowb.wav",
+      "family": "cowbell",
+      "display": "Cowb",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 103424
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 446080
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Fingers.wav",
+      "family": null,
+      "display": "Fingers",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85248
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/HH1.wav",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106644
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/HH2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 111632
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/HH3.wav",
+      "family": null,
+      "display": "Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 117464
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Maracas.Drop.wav",
+      "family": "maracas",
+      "display": "Maracas.Drop",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 340480
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Oldschool.Closed.HH.wav",
+      "family": "hh_closed",
+      "display": "Oldschool.Closed.Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85136
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Oldschool.Closed.Rev.wav",
+      "family": "hh_closed",
+      "display": "Oldschool.Closed.Rev",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 331084
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Orch.Tom.wav",
+      "family": "tom",
+      "display": "Orch.Tom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48288
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Ping-Pong.wav",
+      "family": null,
+      "display": "Ping Pong",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87968
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Scratch.wav",
+      "family": null,
+      "display": "Scratch",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35244
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Scratch2.wav",
+      "family": null,
+      "display": "Scratch2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35056
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Scratch3.wav",
+      "family": null,
+      "display": "Scratch3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 119160
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 158720
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 134040
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Stab.wav",
+      "family": null,
+      "display": "Stab",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105056
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Stick.wav",
+      "family": null,
+      "display": "Stick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32704
+      }
+    },
+    {
+      "file": "04. Hip-Hop Kit/Tamb.wav",
+      "family": "tambourine",
+      "display": "Tamb",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 86904
+      }
+    },
+    {
+      "file": "05. Brush Kit/BD.wav",
+      "family": "kick",
+      "display": "Bd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 115456
+      }
+    },
+    {
+      "file": "05. Brush Kit/Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 201728
+      }
+    },
+    {
+      "file": "05. Brush Kit/Hh.wav",
+      "family": null,
+      "display": "Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93696
+      }
+    },
+    {
+      "file": "05. Brush Kit/Hh2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 117312
+      }
+    },
+    {
+      "file": "05. Brush Kit/Noise.wav",
+      "family": "perc",
+      "display": "Noise",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 202752
+      }
+    },
+    {
+      "file": "05. Brush Kit/Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 313744
+      }
+    },
+    {
+      "file": "05. Brush Kit/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44080
+      }
+    },
+    {
+      "file": "05. Brush Kit/Softy Snare.wav",
+      "family": "snare",
+      "display": "Softy Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72192
+      }
+    },
+    {
+      "file": "05. Brush Kit/Stick.wav",
+      "family": null,
+      "display": "Stick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22272
+      }
+    },
+    {
+      "file": "05. Brush Kit/Tommy.Brush.wav",
+      "family": "tom",
+      "display": "Tommy.Brush",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 296064
+      }
+    }
+  ]
+}

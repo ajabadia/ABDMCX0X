@@ -1,0 +1,321 @@
+{
+  "machine": "zoom_rt123",
+  "folder": "Zoom RT-123",
+  "bank": "Zoom_RT123_Drums.abdbank",
+  "id": "zoom_rt123_drums",
+  "bankId": "zoom_rt123_drums",
+  "bankName": "Zoom RT-123",
+  "name": "Zoom RT-123",
+  "author": "Zoom / ABDSynths",
+  "description": "38 sonidos de percussion a 48 kHz / 24 bit estereo; cabecera WAVE_FORMAT_EXTENSIBLE PCM normalizada a PCM.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM. Solo se normaliza la cabecera fmt."
+  ],
+  "assignments": [
+    {
+      "file": "Claves.wav",
+      "note": 24,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jingle Bell.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Jingle Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lo Wood Block.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Lo Wood Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Wood Block.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Hi Wood Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Q.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "High Q",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metronome Bell.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Metronome Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metronome Click.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Metronome Click",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mute Surdo.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Mute Surdo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Surdo.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Open Surdo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch Pull.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Scratch Pull",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch Push.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Scratch Push",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slap.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hi Conga.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hi Conga",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Cymbal 2.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Ride Cymbal 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibraslap.wav",
+      "note": 58,
+      "family": "vibra",
+      "name": "Vibraslap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "High Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Bongo.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Low Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Conga.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Low Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mute Hi Conga.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Mute Hi Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lo Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Lo Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Agogo.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Hi Agogo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lo Agogo.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Lo Agogo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Long Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Long Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Short Whistle.wav",
+      "note": 72,
+      "family": "whistle",
+      "name": "Short Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Long Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Long Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Short Guiro.wav",
+      "note": 74,
+      "family": "guiro",
+      "name": "Short Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Castanets.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Castanets",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Timabale.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hi Timabale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bell Tree.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bell Tree",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mute Cuica.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "Mute Cuica",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Cuica.wav",
+      "note": 79,
+      "family": "cuica",
+      "name": "Open Cuica",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mute Triangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Mute Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Triangle.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Open Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Square Click.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Square Click",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sticks.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Sticks",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

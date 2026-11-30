@@ -1,0 +1,454 @@
+{
+  "machine": "dave_smith_instruments",
+  "folder": "Dave Smith Instruments",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 01.wav",
+      "family": "kick",
+      "display": "808 Kick 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1481316
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 02.wav",
+      "family": "kick",
+      "display": "808 Kick 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1506636
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 03.wav",
+      "family": "kick",
+      "display": "808 Kick 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1649808
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 01.wav",
+      "family": "kick",
+      "display": "808 Style Kick 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1265976
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 02.wav",
+      "family": "kick",
+      "display": "808 Style Kick 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 256800
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 03.wav",
+      "family": "kick",
+      "display": "808 Style Kick 03",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 254796
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 04.wav",
+      "family": "kick",
+      "display": "808 Style Kick 04",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 852762
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 05.wav",
+      "family": "kick",
+      "display": "808 Style Kick 05",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 176226
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 06.wav",
+      "family": "kick",
+      "display": "808 Style Kick 06",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 235104
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 07.wav",
+      "family": "kick",
+      "display": "808 Style Kick 07",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 77082
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 08.wav",
+      "family": "kick",
+      "display": "808 Style Kick 08",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 83382
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 09.wav",
+      "family": "kick",
+      "display": "808 Style Kick 09",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 261582
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 10.wav",
+      "family": "kick",
+      "display": "808 Style Kick 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 207918
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 11.wav",
+      "family": "kick",
+      "display": "808 Style Kick 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 263940
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 12.wav",
+      "family": "kick",
+      "display": "808 Style Kick 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 238008
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 13.wav",
+      "family": "kick",
+      "display": "808 Style Kick 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 333660
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 14.wav",
+      "family": "kick",
+      "display": "808 Style Kick 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 331806
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 15.wav",
+      "family": "kick",
+      "display": "808 Style Kick 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 186948
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 16.wav",
+      "family": "kick",
+      "display": "808 Style Kick 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 167418
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 1.wav",
+      "family": "snare",
+      "display": "Analog Snare 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73700
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 10.wav",
+      "family": "snare",
+      "display": "Analog Snare 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 119728
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 11.wav",
+      "family": "snare",
+      "display": "Analog Snare 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 120932
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 12.wav",
+      "family": "snare",
+      "display": "Analog Snare 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 131784
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 13.wav",
+      "family": "snare",
+      "display": "Analog Snare 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81484
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 14.wav",
+      "family": "snare",
+      "display": "Analog Snare 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101984
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 15.wav",
+      "family": "snare",
+      "display": "Analog Snare 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 102844
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 16.wav",
+      "family": "snare",
+      "display": "Analog Snare 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83404
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 2.wav",
+      "family": "snare",
+      "display": "Analog Snare 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 171604
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 3.wav",
+      "family": "snare",
+      "display": "Analog Snare 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 100460
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 4.wav",
+      "family": "snare",
+      "display": "Analog Snare 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 130772
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 5.wav",
+      "family": "snare",
+      "display": "Analog Snare 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 133852
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 6.wav",
+      "family": "snare",
+      "display": "Analog Snare 6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 125928
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 7.wav",
+      "family": "snare",
+      "display": "Analog Snare 7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64436
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 8.wav",
+      "family": "snare",
+      "display": "Analog Snare 8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 135188
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 9.wav",
+      "family": "snare",
+      "display": "Analog Snare 9",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 112492
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Kick 01.wav",
+      "family": "kick",
+      "display": "Kick 01",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 669432
+      }
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Kick 02.wav",
+      "family": "kick",
+      "display": "Kick 02",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 208548
+      }
+    }
+  ]
+}

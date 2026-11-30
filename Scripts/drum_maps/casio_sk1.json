@@ -1,0 +1,177 @@
+{
+  "machine": "casio_sk1",
+  "folder": "Casio SK1",
+  "bank": "Casio_SK1_Drums.abdbank",
+  "id": "casio_sk1_drums",
+  "bankId": "casio_sk1_drums",
+  "bankName": "Casio SK1",
+  "name": "Casio SK1",
+  "author": "Casio / ABDSynths",
+  "description": "20 sonidos de percussion a 44,1 kHz / 16 bit y 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell_Lo.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Hat_C.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Sk1Hat C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Hat_O.wav",
+      "note": 26,
+      "family": "hh_open",
+      "name": "Sk1Hat O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Kick.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Sk1Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synth Drums.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Synth Drums",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cz-Bass1.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Cz Bass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sk1Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Hitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhat.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Clhat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Lotom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Tom_Hi.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Sk1Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SK1Tom_Lo.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Sk1Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell_Hi.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ophat.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Ophat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Loop.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

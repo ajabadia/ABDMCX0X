@@ -5,7 +5,8 @@
 
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { McxSceneSlotDto, McxSongScenesStateDto } from '../bridge/BridgeWasmTypes';
-import { addBank, createDefaultBankLayout, deletePart, unpinBank } from './McxBankLayout';
+import { createDefaultBankLayout } from './McxBankLayout';
+import { addBank, deletePart, unpinBank } from './McxBankLayoutOps';
 import { McxBankRail } from './McxBankRail';
 import { createDefaultPartState } from './McxPartState';
 import { McxSongDrawer } from './McxSongDrawer';

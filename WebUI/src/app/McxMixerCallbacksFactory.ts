@@ -46,7 +46,6 @@ export function createMixerCallbacks(state: McxAppState, bridge: McxHostBridge):
     onToggleMute: (idx, immediate) => state.togglePartMute(idx, immediate),
     onToggleSolo: (idx) => state.togglePartSolo(idx),
     onOpenSynthForPart: (idx) => { state.focusPart(idx); state.refs.synthModal?.open(idx); },
-    onOpenBankForPart: (idx) => { state.focusPart(idx); state.refs.bankDrawer?.open(idx); },
     onOpenToneForPart: (idx, sec) => {
       state.focusPart(idx);
       if (state.refs.songDrawer?.isOpen()) state.refs.songDrawer.close();

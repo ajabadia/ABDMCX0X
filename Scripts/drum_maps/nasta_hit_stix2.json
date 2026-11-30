@@ -1,0 +1,145 @@
+{
+  "machine": "nasta_hit_stix2",
+  "folder": "Nasta Hit-Stix2",
+  "bank": "Nasta_Hit_Stix2_Drums.abdbank",
+  "id": "nasta_hit_stix2_drums",
+  "bankId": "nasta_hit_stix2_drums",
+  "bankName": "Nasta Hit Stix2",
+  "name": "Nasta Hit Stix2",
+  "author": "Varios / ABDSynths",
+  "description": "16 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Lectra.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Lectra",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Phaser.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Phaser",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rock-It.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Rock It",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Hi Hat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lazer Drum.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Lazer Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Short S.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Short S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syndrum.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Syndrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thunder K.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Thunder K",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibro.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Vibro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Zip S.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Zip S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fuzz Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Fuzz Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Foot Drum.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Foot Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbol.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cymbol",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

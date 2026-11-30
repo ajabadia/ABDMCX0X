@@ -1,0 +1,113 @@
+{
+  "machine": "yamaha_dd_5",
+  "folder": "Yamaha DD-5",
+  "bank": "Yamaha_DD_5_Drums.abdbank",
+  "id": "yamaha_dd_5_drums",
+  "bankId": "yamaha_dd_5_drums",
+  "bankName": "Yamaha DD 5",
+  "name": "Yamaha DD 5",
+  "author": "Yamaha / ABDSynths",
+  "description": "12 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_1Hi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_CL.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_2Mi.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2Mi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_3Lo.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 3Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

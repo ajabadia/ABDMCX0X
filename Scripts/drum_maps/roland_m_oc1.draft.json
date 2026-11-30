@@ -1,0 +1,394 @@
+{
+  "machine": "roland_m_oc1",
+  "folder": "Roland M-OC1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum Roll.wav",
+      "family": "snare",
+      "display": "Bassdrum Roll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1107804
+      }
+    },
+    {
+      "file": "Castanets 1.wav",
+      "family": "clave",
+      "display": "Castanets 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8190
+      }
+    },
+    {
+      "file": "Castanets 2.wav",
+      "family": "clave",
+      "display": "Castanets 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 970728
+      }
+    },
+    {
+      "file": "Church Bells.wav",
+      "family": null,
+      "display": "Church Bells",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 761706
+      }
+    },
+    {
+      "file": "Concert BassDrum 1.wav",
+      "family": "snare",
+      "display": "Concert Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 157896
+      }
+    },
+    {
+      "file": "Concert BassDrum 2.wav",
+      "family": "snare",
+      "display": "Concert Bassdrum 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 151956
+      }
+    },
+    {
+      "file": "Concert BassDrum 3.wav",
+      "family": "snare",
+      "display": "Concert Bassdrum 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 441726
+      }
+    },
+    {
+      "file": "Concert SNR1.wav",
+      "family": "snare",
+      "display": "Concert Snr1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 125094
+      }
+    },
+    {
+      "file": "Concert SNR2.wav",
+      "family": "snare",
+      "display": "Concert Snr2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 136944
+      }
+    },
+    {
+      "file": "Concert SNR3.wav",
+      "family": "snare",
+      "display": "Concert Snr3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 121836
+      }
+    },
+    {
+      "file": "Crash Cym Lp.wav",
+      "family": "crash",
+      "display": "Crash Cym Lp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 845856
+      }
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "family": "crash",
+      "display": "Crash Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 890622
+      }
+    },
+    {
+      "file": "Cymbal Hit.wav",
+      "family": "crash",
+      "display": "Cymbal Hit",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 775212
+      }
+    },
+    {
+      "file": "Gong.wav",
+      "family": null,
+      "display": "Gong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1111854
+      }
+    },
+    {
+      "file": "Orch Hit Dim.wav",
+      "family": null,
+      "display": "Orch Hit Dim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 226092
+      }
+    },
+    {
+      "file": "Orch Hit Maj.wav",
+      "family": null,
+      "display": "Orch Hit Maj",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 185946
+      }
+    },
+    {
+      "file": "Orch Hit Min.wav",
+      "family": null,
+      "display": "Orch Hit Min",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 192072
+      }
+    },
+    {
+      "file": "Perc Hit 1.wav",
+      "family": "perc",
+      "display": "Perc Hit 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 194832
+      }
+    },
+    {
+      "file": "Perc Hit 2.wav",
+      "family": "perc",
+      "display": "Perc Hit 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 603822
+      }
+    },
+    {
+      "file": "Ratchet.wav",
+      "family": null,
+      "display": "Ratchet",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 64392
+      }
+    },
+    {
+      "file": "Slapstick.wav",
+      "family": null,
+      "display": "Slapstick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 43182
+      }
+    },
+    {
+      "file": "Sleigh Bell.wav",
+      "family": null,
+      "display": "Sleigh Bell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 148836
+      }
+    },
+    {
+      "file": "SNR Roll.wav",
+      "family": "snare",
+      "display": "Snr Roll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1219290
+      }
+    },
+    {
+      "file": "Tam Tam.wav",
+      "family": "tambourine",
+      "display": "Tam Tam",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1165794
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 45480
+      }
+    },
+    {
+      "file": "Timp Roll f.wav",
+      "family": null,
+      "display": "Timp Roll F",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1200474
+      }
+    },
+    {
+      "file": "Timp Roll p.wav",
+      "family": null,
+      "display": "Timp Roll P",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 584994
+      }
+    },
+    {
+      "file": "Timpani f.wav",
+      "family": null,
+      "display": "Timpani F",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 401526
+      }
+    },
+    {
+      "file": "Timpani p.wav",
+      "family": null,
+      "display": "Timpani P",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 641994
+      }
+    },
+    {
+      "file": "Triangle.wav",
+      "family": "triangle",
+      "display": "Triangle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1271802
+      }
+    },
+    {
+      "file": "TubularBells.wav",
+      "family": null,
+      "display": "Tubularbells",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1201476
+      }
+    },
+    {
+      "file": "Wind Chime 2.wav",
+      "family": null,
+      "display": "Wind Chime 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 1366134
+      }
+    }
+  ]
+}

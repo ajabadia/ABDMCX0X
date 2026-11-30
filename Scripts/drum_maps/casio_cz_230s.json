@@ -1,0 +1,113 @@
+{
+  "machine": "casio_cz_230s",
+  "folder": "Casio CZ-230S",
+  "bank": "Casio_CZ_230S_Drums.abdbank",
+  "id": "casio_cz_230s_drums",
+  "bankId": "casio_cz_230s_drums",
+  "bankName": "Casio CZ 230S",
+  "name": "Casio CZ 230S",
+  "author": "Casio / ABDSynths",
+  "description": "12 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomH.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomL.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Toml",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomM.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tomm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

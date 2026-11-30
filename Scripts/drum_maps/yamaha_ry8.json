@@ -1,0 +1,481 @@
+{
+  "machine": "yamaha_ry8",
+  "folder": "Yamaha RY-8",
+  "bank": "Yamaha_RY8_Drums.abdbank",
+  "id": "yamaha_ry8_drums",
+  "bankId": "yamaha_ry8_drums",
+  "bankName": "Yamaha RY-8 Rhythm Composer",
+  "name": "Yamaha RY-8 Rhythm Composer",
+  "author": "Yamaha / ABDSynths",
+  "description": "58 sonidos de la RY-8 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con sufijo de variante; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell02.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell03.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cowbell03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell04.wav",
+      "note": 26,
+      "family": "cowbell",
+      "name": "Cowbell04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick03.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick04.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick05.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick06.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick07.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Kick07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare03.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare04.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare05.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closedhat01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat02.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Closedhat02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Openhat01.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Openhat01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom05.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash01.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom06.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride01.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash03.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Crash03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell01.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash02.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride02.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga01.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga02.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga03.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dit02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Dit02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dit01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Dit01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle01.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle02.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Triangle02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare06.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare07.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare08.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare09.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snare09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare10.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snare10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom07.wav",
+      "note": 89,
+      "family": "tom",
+      "name": "Tom07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom08.wav",
+      "note": 90,
+      "family": "tom",
+      "name": "Tom08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom09.wav",
+      "note": 91,
+      "family": "tom",
+      "name": "Tom09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom10.wav",
+      "note": 92,
+      "family": "tom",
+      "name": "Tom10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom11.wav",
+      "note": 93,
+      "family": "tom",
+      "name": "Tom11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat03.wav",
+      "note": 94,
+      "family": "hh_closed",
+      "name": "Closedhat03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat04.wav",
+      "note": 95,
+      "family": "hh_closed",
+      "name": "Closedhat04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat05.wav",
+      "note": 96,
+      "family": "hh_closed",
+      "name": "Closedhat05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dit03.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Dit03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Openhat02.wav",
+      "note": 98,
+      "family": "hh_open",
+      "name": "Openhat02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch01.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Scratch01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch02.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Scratch02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

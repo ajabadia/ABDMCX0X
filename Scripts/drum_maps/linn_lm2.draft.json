@@ -1,0 +1,286 @@
+{
+  "machine": "linn_lm2",
+  "folder": "Linn LM-2",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Cabasa Hard.wav",
+      "family": "cabasa",
+      "display": "Cabasa Hard",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 11616
+      }
+    },
+    {
+      "file": "Cabasa Soft.wav",
+      "family": "cabasa",
+      "display": "Cabasa Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 7725
+      }
+    },
+    {
+      "file": "Cl Hat.wav",
+      "family": "hh_closed",
+      "display": "Cl Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 31254
+      }
+    },
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29805
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14367
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 209559
+      }
+    },
+    {
+      "file": "Hi Conga.wav",
+      "family": "conga",
+      "display": "Hi Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40914
+      }
+    },
+    {
+      "file": "High Tom.wav",
+      "family": "tom",
+      "display": "High Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 38178
+      }
+    },
+    {
+      "file": "Kick Hard.wav",
+      "family": "kick",
+      "display": "Kick Hard",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 16743
+      }
+    },
+    {
+      "file": "Kick Soft.wav",
+      "family": "kick",
+      "display": "Kick Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13533
+      }
+    },
+    {
+      "file": "Lo Tom.wav",
+      "family": "tom",
+      "display": "Lo Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 71835
+      }
+    },
+    {
+      "file": "Low Conga.wav",
+      "family": "conga",
+      "display": "Low Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 44217
+      }
+    },
+    {
+      "file": "Med Hat.wav",
+      "family": "hh_closed",
+      "display": "Med Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 22782
+      }
+    },
+    {
+      "file": "Mid Tom.wav",
+      "family": "tom",
+      "display": "Mid Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 43398
+      }
+    },
+    {
+      "file": "Open Hat.wav",
+      "family": "hh_open",
+      "display": "Open Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 110850
+      }
+    },
+    {
+      "file": "Ride Hard.wav",
+      "family": "ride",
+      "display": "Ride Hard",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 205341
+      }
+    },
+    {
+      "file": "Ride Soft.wav",
+      "family": "ride",
+      "display": "Ride Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 184281
+      }
+    },
+    {
+      "file": "Sidestick.wav",
+      "family": "rim",
+      "display": "Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17658
+      }
+    },
+    {
+      "file": "Snare Hard.wav",
+      "family": "snare",
+      "display": "Snare Hard",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20343
+      }
+    },
+    {
+      "file": "Snare Mid.wav",
+      "family": "snare",
+      "display": "Snare Mid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20565
+      }
+    },
+    {
+      "file": "Snare Soft.wav",
+      "family": "snare",
+      "display": "Snare Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17853
+      }
+    },
+    {
+      "file": "Tambourine Hard.wav",
+      "family": "tambourine",
+      "display": "Tambourine Hard",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 37845
+      }
+    },
+    {
+      "file": "Tambourine Soft.wav",
+      "family": "tambourine",
+      "display": "Tambourine Soft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 46395
+      }
+    }
+  ]
+}

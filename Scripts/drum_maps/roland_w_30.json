@@ -1,0 +1,305 @@
+{
+  "machine": "roland_w_30",
+  "folder": "Roland W-30",
+  "bank": "Roland_W_30_Drums.abdbank",
+  "id": "roland_w_30_drums",
+  "bankId": "roland_w_30_drums",
+  "bankName": "Roland W 30",
+  "name": "Roland W 30",
+  "author": "Roland / ABDSynths",
+  "description": "36 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Conga6.wav",
+      "note": 24,
+      "family": "conga",
+      "name": "Conga6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga7.wav",
+      "note": 25,
+      "family": "conga",
+      "name": "Conga7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cubadrm.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Cubadrm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bottle1.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Bottle1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bottle2.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Bottle2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cubcon1.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Cubcon1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cubcon2.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Cubcon2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cubcon3.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Cubcon3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum1.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Drum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Big Drum.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "P Big Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Woodblock.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "P Woodblock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn 1.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Sn 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cy Crash_1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cy Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cy Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Cy Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Tambourin.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "P Tambourin",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "P Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cy Crash_2.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cy Crash 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga1.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga2.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga3.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga4.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga5.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Timbale_H.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "P Timbale H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Timbale_L.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "P Timbale L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Agogo.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "P Agogo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "P Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "P Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blokk2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Blokk2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blokk1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Blokk1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Cuica_H.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "P Cuica H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Cuica_L.wav",
+      "note": 79,
+      "family": "cuica",
+      "name": "P Cuica L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Triangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "P Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P Shaker_3.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "P Shaker 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn 2.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn 3.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Sn 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

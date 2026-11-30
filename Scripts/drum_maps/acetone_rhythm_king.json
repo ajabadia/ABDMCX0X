@@ -1,0 +1,97 @@
+{
+  "machine": "acetone_rhythm_king",
+  "folder": "Acetone Rhythm-King",
+  "bank": "Acetone_Rhythm_King_Drums.abdbank",
+  "id": "acetone_rhythm_king_drums",
+  "bankId": "acetone_rhythm_king_drums",
+  "bankName": "Acetone Rhythm King",
+  "name": "Acetone Rhythm King",
+  "author": "Acetone / ABDSynths",
+  "description": "10 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bongo3.wav",
+      "note": 24,
+      "family": "bongo",
+      "name": "Bongo3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo2.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Wood",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

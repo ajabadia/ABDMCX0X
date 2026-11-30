@@ -1,0 +1,169 @@
+{
+  "machine": "linn_lm1",
+  "folder": "Linn LM-1",
+  "bank": "Linn_LM1_Drums.abdbank",
+  "id": "linn_lm1_drums",
+  "bankId": "linn_lm1_drums",
+  "bankName": "Linn LM-1 Drum Computer",
+  "name": "Linn LM-1 Drum Computer",
+  "author": "Linn / ABDSynths",
+  "description": "Los 19 sonidos originales de la Linn LM-1 (1980), erste caja de ritmos digital con samples.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM de percusión (sin tabla MIDI nativa verificada)."
+  ],
+  "assignments": [
+    {
+      "file": "Sst.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Sst",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lotom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Midtom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Midtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowb.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Congal.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Congal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Linn_Bp.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Linn Bp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

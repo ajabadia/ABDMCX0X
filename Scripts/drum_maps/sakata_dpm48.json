@@ -1,0 +1,193 @@
+{
+  "machine": "sakata_dpm48",
+  "folder": "Sakata DPM48",
+  "bank": "Sakata_DPM48_Drums.abdbank",
+  "id": "sakata_dpm48_drums",
+  "bankId": "sakata_dpm48_drums",
+  "bankName": "Sakata DPM48",
+  "name": "Sakata DPM48",
+  "author": "Sakata / ABDSynths",
+  "description": "22 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bass3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bass3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa2.wav",
+      "note": 25,
+      "family": "cabasa",
+      "name": "Cabasa2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bass2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closedhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Openhh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Openhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride1.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride2.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo1.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo2.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa1.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Accenthh.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Accenthh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

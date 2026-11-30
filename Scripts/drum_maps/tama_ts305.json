@@ -1,0 +1,153 @@
+{
+  "machine": "tama_ts305",
+  "folder": "Tama TS-305",
+  "bank": "Tama_TS305_Drums.abdbank",
+  "id": "tama_ts305_drums",
+  "bankId": "tama_ts305_drums",
+  "bankName": "Tama TS-305",
+  "name": "Tama TS-305",
+  "author": "Tama / ABDSynths",
+  "description": "17 sonidos de percussion del TS-305 a 44,1 kHz / 16 bit estereo; se excluyen 13 muestras ADPCM4 que el motor no puede cargar.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM. Muestras ADPCM4 excluidas."
+  ],
+  "assignments": [
+    {
+      "file": "BassDrum_9.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum_Org2.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum Org2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Oh.wav",
+      "note": 26,
+      "family": "hh_open",
+      "name": "Oh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tama2.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Tama2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum-Org.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum Org",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum_8.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-3.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat_2.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-4.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat_3.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hihat 3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-Org1.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Org1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Oh-2.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Oh 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-Org2.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom Org2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Click",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click-2.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Click 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

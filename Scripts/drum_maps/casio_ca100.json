@@ -1,0 +1,401 @@
+{
+  "machine": "casio_ca100",
+  "folder": "Casio CA-100",
+  "bank": "Casio_CA100_Drums.abdbank",
+  "id": "casio_ca100_drums",
+  "bankId": "casio_ca100_drums",
+  "bankName": "Casio CA-100",
+  "name": "Casio CA-100",
+  "author": "Casio / ABDSynths",
+  "description": "48 sonidos del CA-100 a 44,1 kHz / 24 bit mono, organizados en variantes limpias y sucias; banco de sonidos mas que de percusion.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "CasioCA100/notes/dirty/C-electric.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "C Electric",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-flutter.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "C Flutter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-helicopter.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "C Helicopter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-bloop.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "C Bloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-Chug.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "C Chug",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-high-flutter.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "C High Flutter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-inject.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "C Inject",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-internet.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "C Internet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-dirty.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "C Low Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-flutter.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "C Low Flutter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-low-flutter2.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "C Low Flutter2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-mid-dirty.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "C Mid Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/SnareNoise.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snarenoise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/crash-2-note.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash 2 Note",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-bloop-long.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "C Bloop Long",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/clean/C-phase.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "C Phase",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-mid-dirty2.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "C Mid Dirty2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-rumble.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "C Rumble",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-swoop-low.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "C Swoop Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-swoop.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "C Swoop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/C-window-scrub.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "C Window Scrub",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/D-tinfoilspaceman.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "D Tinfoilspaceman",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/notes/dirty/F-dirty.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "F Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/bleep-bloop.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Bleep Bloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/BubbleAndPop.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Bubbleandpop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/chaos.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Chaos",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/computer_speak.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Computer Speak",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/eletronic-squid.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Eletronic Squid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/high_Synth.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "High Synth",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/internet.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Internet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/LowPots&Pans.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Lowpots&Pans",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/magic.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Magic",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/Powersupply.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Powersupply",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/Raptor.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Raptor",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/rave.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Rave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/scary-beats.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Scary Beats",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/scratch_swoop.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Scratch Swoop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/space_springs.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Space Springs",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/space_swoop.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Space Swoop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/sweep_grind.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Sweep Grind",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/swoop.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Swoop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/TinfoilSpaceman.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Tinfoilspaceman",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/TrashyFuzz.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Trashyfuzz",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/whitenoise.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Whitenoise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/wind-flutter.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Wind Flutter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CasioCA100/sounds/YouLeftTheLightsOn.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Youleftthelightson",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

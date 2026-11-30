@@ -7,7 +7,7 @@
 import {
   MIDI_SOURCE_TYPES, attachMidiLearnUI, createMidiLearnDrawerContent, createMidiLearnStore,
 } from '@abdsynths/shared/components/midiLearn.js';
-import { bringToFront } from '@abdsynths/shared/diagnostic-probe/DiagnosticProbeI18n.js';
+import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
 import type { McxHostBridge, McxMidiDevicesDto, McxParamKey } from '../bridge/McxHostBridge';
 import { webMidiService } from '../midi/McxWebMidiService';
 import type { McxAppState } from './McxAppState';
@@ -17,8 +17,7 @@ interface LearnParamDef { index: number; key: string; name: string; group: strin
 
 const PERF_LEARN_PARAMS: LearnParamDef[] = [
   ...Array.from({ length: 10 }, (_, i) => ({ index: 910 + i, key: `perf.macro.${i + 1}`, name: `Perf Macro ${i + 1}`, group: 'Performance', min: 0, max: 1 })),
-  { index: 920, key: 'perf.xy.x', name: 'Perf XY Pad X', group: 'Performance', min: 0, max: 1 },
-  { index: 921, key: 'perf.xy.y', name: 'Perf XY Pad Y', group: 'Performance', min: 0, max: 1 },
+  { index: 920, key: 'perf.xy.x', name: 'Perf XY Pad X', group: 'Performance', min: 0, max: 1 }, { index: 921, key: 'perf.xy.y', name: 'Perf XY Pad Y', group: 'Performance', min: 0, max: 1 },
 ];
 
 const LEARNABLE_PARAMS: LearnParamDef[] = [
@@ -92,8 +91,8 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     const profiles = detector.getProfiles();
     const optsHtml = profiles.length > 0
       ? profiles.map((p) => `<option value="${p.device}"${p.device === detector.getLastAppliedDevice() ? ' selected' : ''}>${p.displayName} (${p.mappingCount})</option>`).join('')
-      : '<option value="">No disk profiles</option>';
-    bar.innerHTML = `<span class="mcx-ml-profile-lbl">PROFILE</span><select class="mcx-ml-profile-sel" aria-label="MIDI Learn Hardware Profile">${optsHtml}</select><button type="button" class="mcx-ml-profile-btn" data-act="ml-load">Load</button><label class="mcx-ml-auto-chk"><input type="checkbox" data-act="ml-auto"${detector.isAutoEnabled() ? ' checked' : ''} />Auto</label><button type="button" class="mcx-ml-profile-btn" data-act="ml-rescan">Rescan</button>`;
+      : '<option value="">Sin perfiles guardados</option>';
+    bar.innerHTML = `<span class="mcx-ml-profile-lbl">PERFIL</span><select class="mcx-ml-profile-sel" aria-label="Perfil de hardware MIDI">${optsHtml}</select><button type="button" class="mcx-ml-profile-btn" data-act="ml-load">Cargar</button><label class="mcx-ml-auto-chk"><input type="checkbox" data-act="ml-auto"${detector.isAutoEnabled() ? ' checked' : ''} />Auto</label><button type="button" class="mcx-ml-profile-btn" data-act="ml-rescan">Reescanear</button>`;
     const sel = bar.querySelector<HTMLSelectElement>('.mcx-ml-profile-sel');
     bar.querySelector('[data-act="ml-load"]')?.addEventListener('click', () => { if (sel?.value) detector.applyByDeviceId(sel.value); });
     bar.querySelector<HTMLInputElement>('[data-act="ml-auto"]')?.addEventListener('change', (e) => detector.setAutoEnabled((e.target as HTMLInputElement).checked));
@@ -101,35 +100,75 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     host.appendChild(bar);
   };
 
+  const closeDrawer = () => {
+    if (dialogEl) {
+      if (typeof dialogEl.close === 'function' && dialogEl.open) {
+        try { dialogEl.close(); } catch { dialogEl.removeAttribute('open'); }
+      }
+      dialogEl.removeAttribute('open');
+    }
+  };
+  const toggleDrawer = (focusParamIndex = -1) => {
+    if (dialogEl?.hasAttribute('open') || dialogEl?.open) closeDrawer(); else openDrawer(focusParamIndex);
+  };
+
   const openDrawer = (focusParamIndex = -1) => {
     if (!dialogEl) {
       dialogEl = document.createElement('dialog');
-      dialogEl.className = 'mcx-export-dialog mcx-midilearn-dialog';
+      dialogEl.className = 'mcx-midilearn-dialog';
       dialogEl.setAttribute('aria-label', 'MIDI Learn Matrix');
+      dialogEl.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { ev.preventDefault(); closeDrawer(); } });
+      dialogEl.addEventListener('cancel', (ev) => { ev.preventDefault(); closeDrawer(); });
+      dialogEl.addEventListener('click', (ev) => {
+        if ((ev.target as HTMLElement).closest('.mcx-modal-close-btn, [data-act="close"], #btn-ml-close')) {
+          ev.preventDefault(); ev.stopPropagation(); closeDrawer();
+        }
+      });
       document.body.appendChild(dialogEl);
     }
     dialogEl.innerHTML = '';
+    const head = document.createElement('div');
+    head.className = 'mcx-midilearn-head'; head.setAttribute('data-drag-handle', '');
+    head.innerHTML = '<div class="mcx-midilearn-title-wrap"><span class="mcx-midilearn-badge">MIDI LEARN</span><h2 class="mcx-midilearn-title">MATRIZ MIDI LEARN &amp; CC / NRPN</h2><span class="mcx-midilearn-sub">Mapeo N:M &amp; Auto-Detección</span></div>'
+      + '<div class="mcx-midilearn-actions">'
+      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-badges" title="Mostrar insignias en panel">Insignias</button>'
+      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-imp" title="Importar mapa JSON">Importar</button>'
+      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-exp" title="Exportar mapa JSON">Exportar</button>'
+      + '<button type="button" class="btn btn-xs btn-outline btn-danger" id="mcx-ml-btn-clr" title="Limpiar todas las asignaciones">Limpiar</button>'
+      + '<button type="button" class="mcx-modal-close-btn" data-act="close" aria-label="Cerrar (Esc)"><svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>'
+      + '</div>';
+    attachDialogDrag(dialogEl, head);
+    dialogEl.appendChild(head);
+
+    const body = document.createElement('div');
+    body.className = 'mcx-midilearn-body';
     if (detector.getProfiles().length === 0) void detector.refreshProfiles();
-    renderProfileBar(dialogEl);
+    renderProfileBar(body);
     const content = createMidiLearnDrawerContent({
-      store,
-      parameters: LEARNABLE_PARAMS,
-      focusParamIndex,
-      synthName: 'ABDMCX0X',
-      onClose: () => { if (dialogEl?.open) dialogEl.close?.(); dialogEl?.removeAttribute('open'); },
+      store, parameters: LEARNABLE_PARAMS, focusParamIndex, synthName: 'ABDMCX0X', onClose: closeDrawer, locale: 'es',
     });
-    dialogEl.appendChild(content);
+    content.querySelector('.drawer-header')?.remove();
+    body.appendChild(content);
+    dialogEl.appendChild(body);
+
+    const closeBtn = head.querySelector<HTMLButtonElement>('.mcx-modal-close-btn');
+    if (closeBtn) {
+      closeBtn.onclick = (e) => { e.preventDefault(); e.stopPropagation(); closeDrawer(); };
+    }
+    head.querySelector('#mcx-ml-btn-badges')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-overlay-toggle')?.click());
+    head.querySelector('#mcx-ml-btn-imp')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-import')?.click());
+    head.querySelector('#mcx-ml-btn-exp')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-export')?.click());
+    head.querySelector('#mcx-ml-btn-clr')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-clear-all')?.click());
+
     if (!dialogEl.open) { if (typeof dialogEl.show === 'function') dialogEl.show(); else dialogEl.setAttribute('open', ''); }
     bringToFront(dialogEl);
   };
 
   const ui = attachMidiLearnUI({
-    store,
-    root: document.body,
+    store, root: document.body,
     getParamMeta: (idx: number) => {
       const p = byIdx.get(Number(idx));
-      return p ? { name: p.name, group: p.group, key: p.key, min: p.min, max: p.max }
-        : { name: `Param #${idx}`, group: 'Part', key: `param_${idx}`, min: 0, max: 1 };
+      return p ? { name: p.name, group: p.group, key: p.key, min: p.min, max: p.max } : { name: `Param #${idx}`, group: 'Part', key: `param_${idx}`, min: 0, max: 1 };
     },
     onOpenDrawer: (focusIdx?: number) => openDrawer(focusIdx ?? -1),
   });
@@ -157,10 +196,9 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
   });
 
   if (!bridge.isNative) void detector.refreshProfiles();
+  state.refs.onOpenMidiLearn = () => toggleDrawer(-1);
   return {
-    store,
-    detector,
-    openDrawer,
+    store, detector, openDrawer, closeDrawer, toggleDrawer,
     onMidiDevices: (dto: McxMidiDevicesDto) => detector.handleMidiDevices(dto),
     refreshUi: () => ui.refresh(),
     destroy: () => { unsubMidi(); ui.destroy(); dialogEl?.remove(); },

@@ -19,7 +19,7 @@ export const uxEs = {
   mixChannelLbl: 'CANAL', mixFollowTrTitle: 'Seguir Transposición Global', mixPrevCh: 'Canal anterior', mixNextCh: 'Canal siguiente',
   mixPanShort: 'PAN', mixVolShort: 'VOLUMEN',
   midiCard1Head: '1. FUENTES & SECUENCIA', midiCard1Title: 'Fuentes de notas y edición de patrones para esta pista',
-  midiSeqSummaryDefault: '1 compás · 0 notas · Swing 50%', midiOpenSeq: 'Piano Roll (Pianola)', midiOpenPads: 'Pads MPC (4x4)', midiOpenGroove: 'Groove & Swing',
+  midiSeqSummaryDefault: '1 compás · 0 notas · Swing 50%', midiOpenSeq: 'Piano Roll (Pianola)', midiOpenPads: 'Pads MPC (4x4)', midiOpenChords: 'Acordes & Strum', midiOpenGroove: 'Groove & Swing',
   midiCard1Hint: 'Grabación a tiempo real (cuantizada) o edición por pasos en pianola.',
   midiCard2Head: '2. INSERCIÓN: ARPEGIADOR', midiCard2Title: 'Inserción MIDI: Arpegiador polifónico sincronizado al tempo',
   midiArpOff: 'ARPEGIADOR: APAGADO', midiArpOn: 'ARPEGIADOR: ACTIVO', midiConfigArp: 'Configurar Arpegiador',
@@ -46,6 +46,9 @@ export const uxEs = {
   synthChangeRoute: 'Cambiar Instrumento', synthChangeRouteTitle: 'Cambiar Instrumento o Enrutamiento',
   synthChangePortCh: 'Cambiar Puerto / Canal',
   synthExtHint: 'Esta pista envía notas del secuenciador hacia hardware o plugin externo (0 % CPU interna).',
+  undo: 'Deshacer', redo: 'Rehacer', compareAB: 'Comparar A/B',
+  perfDeck: 'Performance Deck', voicesActive: 'Voces activas / Límite', audioToggle: 'Alternar motor de audio',
+  scopeToggle: 'Sonda de Diagnóstico y Osciloscopio',
 } as const;
 
 export const uxEn = {
@@ -69,7 +72,7 @@ export const uxEn = {
   mixChannelLbl: 'CHANNEL', mixFollowTrTitle: 'Follow Global Transpose', mixPrevCh: 'Previous channel', mixNextCh: 'Next channel',
   mixPanShort: 'PAN', mixVolShort: 'VOLUME',
   midiCard1Head: '1. SOURCES & SEQ', midiCard1Title: 'Note sources and pattern editing for this part',
-  midiSeqSummaryDefault: '1 bar · 0 notes · Swing 50%', midiOpenSeq: 'Piano Roll', midiOpenPads: 'MPC Pads (4x4)', midiOpenGroove: 'Groove & Swing',
+  midiSeqSummaryDefault: '1 bar · 0 notes · Swing 50%', midiOpenSeq: 'Piano Roll', midiOpenPads: 'MPC Pads (4x4)', midiOpenChords: 'Chords & Strum', midiOpenGroove: 'Groove & Swing',
   midiCard1Hint: 'Quantized real-time recording or step editing in piano roll.',
   midiCard2Head: '2. INSERT: ARPEGGIATOR', midiCard2Title: 'MIDI Insert: Tempo-synced polyphonic arpeggiator',
   midiArpOff: 'ARPEGGIATOR: OFF', midiArpOn: 'ARPEGGIATOR: ON', midiConfigArp: 'Configure Arpeggiator',
@@ -96,4 +99,7 @@ export const uxEn = {
   synthChangeRoute: 'Change Instrument', synthChangeRouteTitle: 'Change Instrument or Routing',
   synthChangePortCh: 'Change Port / Channel',
   synthExtHint: 'This part routes sequencer notes to external hardware or DAW plugin (0% internal CPU).',
+  undo: 'Undo', redo: 'Redo', compareAB: 'Compare A/B',
+  perfDeck: 'Performance Deck', voicesActive: 'Active voices / Limit', audioToggle: 'Toggle audio engine',
+  scopeToggle: 'Diagnostic Probe & Oscilloscope',
 } as const;

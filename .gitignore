@@ -44,3 +44,7 @@ temp/
 Banks/UserImports/
 *.sf2
 *.iso
+
+# Local tool cache and Python bytecode
+.codebase-memory/
+__pycache__/

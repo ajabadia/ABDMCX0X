@@ -1,0 +1,82 @@
+{
+  "machine": "watford_electronics_rhythm_generator",
+  "folder": "Watford-Electronics Rhythm-Generator",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bd.wav",
+      "family": "kick",
+      "display": "Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6370
+      }
+    },
+    {
+      "file": "Clav.wav",
+      "family": null,
+      "display": "Clav",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1380
+      }
+    },
+    {
+      "file": "HH_2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23800
+      }
+    },
+    {
+      "file": "HH_3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56250
+      }
+    },
+    {
+      "file": "Sd.wav",
+      "family": "snare",
+      "display": "Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24808
+      }
+    },
+    {
+      "file": "Sd2.wav",
+      "family": "snare",
+      "display": "Sd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23232
+      }
+    }
+  ]
+}

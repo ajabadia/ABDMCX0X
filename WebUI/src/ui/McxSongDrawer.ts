@@ -25,6 +25,7 @@ export interface McxSongDrawerOptions {
   getState: () => McxSongScenesStateDto;
   getBankLayout?: () => McxBankLayoutData;
   getPartsState?: () => McxPartUiState[];
+  setLcdLine2?: (msg: string) => void;
   onStateMutated: () => void;
   onOpenExport?: () => void;
   onClose?: () => void;
@@ -140,6 +141,9 @@ export class McxSongDrawer {
   private bindEvents(): void {
     const b = this.opts.songBridge;
     this.el.querySelector('#mcx-song-close-btn')?.addEventListener('click', () => this.close());
+    window.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape' && this.opened) { this.close(); ev.stopPropagation(); }
+    });
     this.el.querySelector('#mcx-song-mode-live')?.addEventListener('click', () => { b.setSongMode(false); this.opts.getState().songMode = false; this.syncLiveStatus(); this.opts.onStateMutated(); });
     this.el.querySelector('#mcx-song-mode-song')?.addEventListener('click', () => { b.setSongMode(true); this.opts.getState().songMode = true; this.syncLiveStatus(); this.opts.onStateMutated(); });
     this.el.querySelector('#mcx-song-loop-btn')?.addEventListener('click', () => { const st = this.opts.getState(); st.songLoop = !st.songLoop; b.setSongLoop(st.songLoop); this.syncLiveStatus(); this.opts.onStateMutated(); });
@@ -191,11 +195,27 @@ export class McxSongDrawer {
       }
       const muteBtn = tgt.closest<HTMLElement>('[data-sc-part-mute]');
       if (muteBtn) { togglePartMutedInMask64(sc, Number(muteBtn.dataset.scPartMute)); this.commitSceneEdit(sc); return; }
-      if (tgt.id === 'mcx-sc-tr-dec') { sc.transpose = Math.max(-24, sc.transpose - 1); this.commitSceneEdit(sc); }
-      else if (tgt.id === 'mcx-sc-tr-inc') { sc.transpose = Math.min(24, sc.transpose + 1); this.commitSceneEdit(sc); }
-      else if (tgt.id === 'mcx-sc-capture') b.captureScene(this.selectedScene);
-      else if (tgt.id === 'mcx-sc-queue') b.triggerScene(this.selectedScene, false);
-      else if (tgt.id === 'mcx-sc-now') b.triggerScene(this.selectedScene, true);
+      if (tgt.closest('#mcx-sc-tr-dec')) { sc.transpose = Math.max(-24, sc.transpose - 1); this.commitSceneEdit(sc); }
+      else if (tgt.closest('#mcx-sc-tr-inc')) { sc.transpose = Math.min(24, sc.transpose + 1); this.commitSceneEdit(sc); }
+      else if (tgt.closest('#mcx-sc-capture')) {
+        b.captureScene(this.selectedScene);
+        const parts = this.opts.getPartsState?.() ?? [];
+        const m64: [number, number, number, number] = [0, 0, 0, 0];
+        parts.forEach((p, idx) => { if (idx < 64 && p.mute) m64[Math.floor(idx / 16)] |= (1 << (idx % 16)); });
+        sc.muteMask64 = m64; sc.muteMask = m64[0];
+        this.commitSceneEdit(sc);
+        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): MEZCLA CAPTURADA`);
+      }
+      else if (tgt.closest('#mcx-sc-queue')) {
+        b.triggerScene(this.selectedScene, false);
+        this.syncLiveStatus();
+        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): ENCOLADA AL COMPÁS`);
+      }
+      else if (tgt.closest('#mcx-sc-now')) {
+        b.triggerScene(this.selectedScene, true);
+        this.syncLiveStatus();
+        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): APLICADA AHORA`);
+      }
     });
     this.el.querySelector('#mcx-scene-inspector')?.addEventListener('change', (ev) => {
       if ((ev.target as HTMLElement).id !== 'mcx-sc-name-input') return;

@@ -1,0 +1,58 @@
+{
+  "machine": "4_in_the_floor_percussion_combo",
+  "folder": "4-In-The-Floor Percussion-Combo",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassdrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26148
+      }
+    },
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26502
+      }
+    },
+    {
+      "file": "Snare Drum.wav",
+      "family": "snare",
+      "display": "Snare Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24660
+      }
+    },
+    {
+      "file": "Tomtom.wav",
+      "family": "tom",
+      "display": "Tomtom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37928
+      }
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "machine": "yamaha_ptx8",
+  "folder": "Yamaha PTX8",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrumrum1.wav",
+      "family": "snare",
+      "display": "Bassdrumrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12228
+      }
+    },
+    {
+      "file": "BassDrumrum2.wav",
+      "family": "snare",
+      "display": "Bassdrumrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21054
+      }
+    },
+    {
+      "file": "Bongo1.wav",
+      "family": "bongo",
+      "display": "Bongo1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20670
+      }
+    },
+    {
+      "file": "Bongo2.wav",
+      "family": "bongo",
+      "display": "Bongo2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28112
+      }
+    },
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29126
+      }
+    },
+    {
+      "file": "Conga1.wav",
+      "family": "conga",
+      "display": "Conga1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37374
+      }
+    },
+    {
+      "file": "Conga2.wav",
+      "family": "conga",
+      "display": "Conga2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36526
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16174
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 171550
+      }
+    },
+    {
+      "file": "CymRide.wav",
+      "family": "ride",
+      "display": "Cymride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 103992
+      }
+    },
+    {
+      "file": "Funky1.wav",
+      "family": null,
+      "display": "Funky1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36752
+      }
+    },
+    {
+      "file": "Funky2.wav",
+      "family": null,
+      "display": "Funky2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39462
+      }
+    },
+    {
+      "file": "Funky3.wav",
+      "family": null,
+      "display": "Funky3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32394
+      }
+    },
+    {
+      "file": "HighTom1.wav",
+      "family": "tom",
+      "display": "Hightom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38556
+      }
+    },
+    {
+      "file": "HighTom2.wav",
+      "family": "tom",
+      "display": "Hightom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21276
+      }
+    },
+    {
+      "file": "HighTom3.wav",
+      "family": "tom",
+      "display": "Hightom3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69016
+      }
+    },
+    {
+      "file": "Hihat1.wav",
+      "family": "hh_closed",
+      "display": "Hihat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24316
+      }
+    },
+    {
+      "file": "Hihat2.wav",
+      "family": "hh_closed",
+      "display": "Hihat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21318
+      }
+    },
+    {
+      "file": "Hihat3.wav",
+      "family": "hh_closed",
+      "display": "Hihat3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27400
+      }
+    },
+    {
+      "file": "Jamblock1.wav",
+      "family": null,
+      "display": "Jamblock1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33172
+      }
+    },
+    {
+      "file": "Jamblock2.wav",
+      "family": null,
+      "display": "Jamblock2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22062
+      }
+    },
+    {
+      "file": "LowTom1.wav",
+      "family": "tom",
+      "display": "Lowtom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42130
+      }
+    },
+    {
+      "file": "LowTom2.wav",
+      "family": "tom",
+      "display": "Lowtom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43608
+      }
+    },
+    {
+      "file": "LowTom3.wav",
+      "family": "tom",
+      "display": "Lowtom3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 175428
+      }
+    },
+    {
+      "file": "MidTom1.wav",
+      "family": "tom",
+      "display": "Midtom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26108
+      }
+    },
+    {
+      "file": "MidTom2.wav",
+      "family": "tom",
+      "display": "Midtom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30736
+      }
+    },
+    {
+      "file": "MidTom3.wav",
+      "family": "tom",
+      "display": "Midtom3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82134
+      }
+    },
+    {
+      "file": "Noise.WAV",
+      "family": "perc",
+      "display": "Noise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25586
+      }
+    },
+    {
+      "file": "RimSlap.wav",
+      "family": "rim",
+      "display": "Rimslap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2896
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47382
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66374
+      }
+    },
+    {
+      "file": "Snare3.WAV",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51242
+      }
+    },
+    {
+      "file": "Snare4.WAV",
+      "family": "snare",
+      "display": "Snare4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33646
+      }
+    },
+    {
+      "file": "TimbaleHigh.wav",
+      "family": "timbale",
+      "display": "Timbalehigh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49056
+      }
+    },
+    {
+      "file": "TimbaleLow.wav",
+      "family": "timbale",
+      "display": "Timbalelow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75040
+      }
+    },
+    {
+      "file": "TimbaleMid.wav",
+      "family": "timbale",
+      "display": "Timbalemid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43112
+      }
+    }
+  ]
+}

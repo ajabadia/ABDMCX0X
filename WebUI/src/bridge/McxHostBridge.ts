@@ -147,7 +147,7 @@ export class McxHostBridge {
   public requestSessionState(): void { if (this.isNative) this.postNative({ type: 'getSessionState' }); }
   public requestLibraryCatalog(): void { if (this.isNative) this.postNative({ type: 'getLibraryCatalog' }); }
   public requestRackState(): void { if (!this.isNative) this.wasm?.post({ type: 'GET_RACK_STATE' }); }
-  public selectPartEngineType(part: number, typeIndex: number): void { this.isNative ? this.postNative({ type: 'setPartEngine', part, typeIndex }) : this.wasm?.selectPartEngineType(part, typeIndex); }
+  public selectPartEngineType(part: number, typeIndex: number, typeId?: string): void { this.isNative ? this.postNative({ type: 'setPartEngine', part, typeIndex, typeId }) : this.wasm?.selectPartEngineType(part, typeIndex); }
   public loadFactoryPreset(part: number, presetIndex: number): void { this.isNative ? this.postNative({ type: 'loadFactoryPreset', part, presetIndex }) : this.wasm?.loadFactoryPreset(part, presetIndex); }
   public setPartPresetName(part: number, name: string): void { this.sendCommand({ type: 'setPartPresetName', part, name }, { type: 'SET_PART_PRESET_NAME', part, name }); }
   public setEngineParam(part: number, key: string, value: number): void { this.isNative ? this.postNative({ type: 'setPartEngineParam', part, key, value }) : this.wasm?.setPartEngineParam(part, key, value); }

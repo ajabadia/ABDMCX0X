@@ -1,0 +1,250 @@
+{
+  "machine": "korg_prowave",
+  "folder": "Korg ProWave",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bongolow.wav",
+      "family": "bongo",
+      "display": "Bongolow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20952
+      }
+    },
+    {
+      "file": "Cabasa.wav",
+      "family": "cabasa",
+      "display": "Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31256
+      }
+    },
+    {
+      "file": "Clshihat.wav",
+      "family": "hh_closed",
+      "display": "Clshihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4542
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37878
+      }
+    },
+    {
+      "file": "Crshcym1.wav",
+      "family": null,
+      "display": "Crshcym1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 154444
+      }
+    },
+    {
+      "file": "Crshcym2.wav",
+      "family": null,
+      "display": "Crshcym2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 122366
+      }
+    },
+    {
+      "file": "Handclap.wav",
+      "family": "clap",
+      "display": "Handclap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31012
+      }
+    },
+    {
+      "file": "Kickdrm1.wav",
+      "family": "kick",
+      "display": "Kickdrm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24448
+      }
+    },
+    {
+      "file": "Opnhihat.wav",
+      "family": "hh_closed",
+      "display": "Opnhihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50146
+      }
+    },
+    {
+      "file": "Pdlhihat.wav",
+      "family": "hh_pedal",
+      "display": "Pdlhihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6296
+      }
+    },
+    {
+      "file": "Ridebell.wav",
+      "family": "ride",
+      "display": "Ridebell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46102
+      }
+    },
+    {
+      "file": "Ridecym1.wav",
+      "family": "ride",
+      "display": "Ridecym1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69396
+      }
+    },
+    {
+      "file": "Ridecym2.wav",
+      "family": "ride",
+      "display": "Ridecym2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73618
+      }
+    },
+    {
+      "file": "Sidestik.wav",
+      "family": null,
+      "display": "Sidestik",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31012
+      }
+    },
+    {
+      "file": "Snare1p.wav",
+      "family": "snare",
+      "display": "Snare1P",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69234
+      }
+    },
+    {
+      "file": "Snare2p.wav",
+      "family": "snare",
+      "display": "Snare2P",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56684
+      }
+    },
+    {
+      "file": "Splshcym.wav",
+      "family": null,
+      "display": "Splshcym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69396
+      }
+    },
+    {
+      "file": "Tamborin.wav",
+      "family": "tambourine",
+      "display": "Tamborin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20376
+      }
+    },
+    {
+      "file": "Tmbalelo.wav",
+      "family": null,
+      "display": "Tmbalelo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25390
+      }
+    },
+    {
+      "file": "Vibrslap.wav",
+      "family": null,
+      "display": "Vibrslap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73816
+      }
+    }
+  ]
+}

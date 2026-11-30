@@ -1,0 +1,209 @@
+{
+  "machine": "casio_rz1_2",
+  "folder": "Casio RZ1",
+  "bank": "Casio_RZ1_Drums_2.abdbank",
+  "id": "casio_rz1_2_drums",
+  "bankId": "casio_rz1_2_drums",
+  "bankName": "Casio RZ1",
+  "name": "Casio RZ1",
+  "author": "Casio / ABDSynths",
+  "description": "24 sonidos de percussion a 44,1 kHz / 16 bit y 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Hc.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Hc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ho.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Ho",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ki.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Ki",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cl.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Cl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cr.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Cr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Rimshot.wav",
+      "note": 29,
+      "family": "rim",
+      "name": "Rz1Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tm1.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Tm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tm2.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Tm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tm3.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Tm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Rz1Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rs.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rs",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Rz1Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Rz1Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1TomHi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Rz1Tomhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Hat_C.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Rz1Hat C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1TomLo.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Rz1Tomlo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1TomMid.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Rz1Tommid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Hat_O.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Rz1Hat O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Rz1Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Rz1Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RZ1Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Rz1Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cc.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cb.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

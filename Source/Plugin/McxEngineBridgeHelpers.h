@@ -18,9 +18,11 @@ inline juce::var buildEngineCatalogPayload(const McxEngine& engine)
     for (int i = 0; i < count; ++i)
     {
         const auto desc = engine.getRegisteredEngineDescriptor(i);
+        if (desc.typeId == nullptr || desc.typeId[0] == '\0')
+            continue;
         juce::DynamicObject::Ptr item = new juce::DynamicObject();
         item->setProperty("index", i);
-        item->setProperty("typeId", juce::String(desc.typeId ? desc.typeId : ""));
+        item->setProperty("typeId", juce::String(desc.typeId));
         item->setProperty("displayName", juce::String(desc.displayName ? desc.displayName : ""));
         item->setProperty("supportsDrumMode", desc.supportsDrumMode);
         item->setProperty("supportsBankArchives", desc.supportsBankArchives);
@@ -92,16 +94,47 @@ inline bool handleEngineAndBankJsEvent(McxAudioProcessor& proc,
     {
         const int part = static_cast<int>(obj.getProperty("part"));
         int typeIdx = obj.hasProperty("typeIndex") ? static_cast<int>(obj.getProperty("typeIndex")) : -1;
-        if (typeIdx < 0 && obj.hasProperty("typeId"))
-            typeIdx = proc.engine().engineRegistry().findEngineTypeIndex(obj.getProperty("typeId").toString().toRawUTF8());
-        if (typeIdx >= 0) proc.enqueuePartEngineType(part, typeIdx);
+        if (obj.hasProperty("typeId"))
+        {
+            const auto tid = obj.getProperty("typeId").toString();
+            if (tid.isNotEmpty())
+            {
+                const int resolved = proc.engine().engineRegistry().findEngineTypeIndex(tid.toRawUTF8());
+                if (resolved >= 0) typeIdx = resolved;
+            }
+        }
+        if (typeIdx >= 0)
+        {
+            {
+                const juce::ScopedLock sl(proc.engineLock());
+                proc.engine().selectPartEngineType(part, typeIdx);
+                (void)proc.engine().loadPartFactoryPreset(part, 0);
+                proc.markEngineStateDirty(part);
+                proc.markSessionStateDirty();
+            }
+            if (web != nullptr)
+            {
+                web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildPartPresetsPayload(proc.engine(), part));
+                web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildPartEngineStatePayload(proc.engine(), part));
+                web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildSessionStatePayload(proc.engine()));
+            }
+        }
         return true;
     }
     if (type == "loadFactoryPreset")
     {
         const int part = static_cast<int>(obj.getProperty("part"));
         const int presetIdx = static_cast<int>(obj.getProperty("presetIndex"));
-        proc.enqueueLoadFactoryPreset(part, presetIdx);
+        {
+            const juce::ScopedLock sl(proc.engineLock());
+            (void)proc.engine().loadPartFactoryPreset(part, presetIdx);
+            proc.markEngineStateDirty(part);
+        }
+        if (web != nullptr)
+        {
+            web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildPartPresetsPayload(proc.engine(), part));
+            web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildPartEngineStatePayload(proc.engine(), part));
+        }
         return true;
     }
     if (type == "setPartEngineParam")

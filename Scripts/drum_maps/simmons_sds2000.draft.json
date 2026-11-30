@@ -1,0 +1,490 @@
+{
+  "machine": "simmons_sds2000",
+  "folder": "Simmons SDS2000",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "SDS2000_Factory1/BD1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25468
+      }
+    },
+    {
+      "file": "SDS2000_Factory1/HT1.wav",
+      "family": null,
+      "display": "Ht1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50746
+      }
+    },
+    {
+      "file": "SDS2000_Factory1/LT1.wav",
+      "family": null,
+      "display": "Lt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43104
+      }
+    },
+    {
+      "file": "SDS2000_Factory1/MT1.wav",
+      "family": null,
+      "display": "Mt1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64686
+      }
+    },
+    {
+      "file": "SDS2000_Factory1/SN1.wav",
+      "family": null,
+      "display": "Sn1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55234
+      }
+    },
+    {
+      "file": "SDS2000_Factory2/BD2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29582
+      }
+    },
+    {
+      "file": "SDS2000_Factory2/HT2.wav",
+      "family": null,
+      "display": "Ht2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40890
+      }
+    },
+    {
+      "file": "SDS2000_Factory2/LT2.wav",
+      "family": null,
+      "display": "Lt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58768
+      }
+    },
+    {
+      "file": "SDS2000_Factory2/MT2.wav",
+      "family": null,
+      "display": "Mt2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51380
+      }
+    },
+    {
+      "file": "SDS2000_Factory2/SN2.wav",
+      "family": null,
+      "display": "Sn2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31554
+      }
+    },
+    {
+      "file": "SDS2000_Factory3/BD3.WAV",
+      "family": "kick",
+      "display": "Bd3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63594
+      }
+    },
+    {
+      "file": "SDS2000_Factory3/HT3.WAV",
+      "family": null,
+      "display": "Ht3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64792
+      }
+    },
+    {
+      "file": "SDS2000_Factory3/LT3.WAV",
+      "family": null,
+      "display": "Lt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57594
+      }
+    },
+    {
+      "file": "SDS2000_Factory3/MT3.WAV",
+      "family": null,
+      "display": "Mt3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65994
+      }
+    },
+    {
+      "file": "SDS2000_Factory3/SN3.WAV",
+      "family": null,
+      "display": "Sn3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49194
+      }
+    },
+    {
+      "file": "SDS2000_Factory4/BD4.WAV",
+      "family": "kick",
+      "display": "Bd4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70882
+      }
+    },
+    {
+      "file": "SDS2000_Factory4/HT4.WAV",
+      "family": null,
+      "display": "Ht4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64876
+      }
+    },
+    {
+      "file": "SDS2000_Factory4/LT4.WAV",
+      "family": null,
+      "display": "Lt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54062
+      }
+    },
+    {
+      "file": "SDS2000_Factory4/MT4.WAV",
+      "family": null,
+      "display": "Mt4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58866
+      }
+    },
+    {
+      "file": "SDS2000_Factory4/SN4.WAV",
+      "family": null,
+      "display": "Sn4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57666
+      }
+    },
+    {
+      "file": "SDS2000_Factory5/BD5.WAV",
+      "family": "kick",
+      "display": "Bd5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58720
+      }
+    },
+    {
+      "file": "SDS2000_Factory5/HT5.WAV",
+      "family": null,
+      "display": "Ht5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68508
+      }
+    },
+    {
+      "file": "SDS2000_Factory5/LT5.WAV",
+      "family": null,
+      "display": "Lt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63614
+      }
+    },
+    {
+      "file": "SDS2000_Factory5/MT5.WAV",
+      "family": null,
+      "display": "Mt5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57496
+      }
+    },
+    {
+      "file": "SDS2000_Factory5/SN5.WAV",
+      "family": null,
+      "display": "Sn5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58720
+      }
+    },
+    {
+      "file": "SDS2000_Factory6/BD6.WAV",
+      "family": "kick",
+      "display": "Bd6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59922
+      }
+    },
+    {
+      "file": "SDS2000_Factory6/HT6.WAV",
+      "family": null,
+      "display": "Ht6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62472
+      }
+    },
+    {
+      "file": "SDS2000_Factory6/LT6.WAV",
+      "family": null,
+      "display": "Lt6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56096
+      }
+    },
+    {
+      "file": "SDS2000_Factory6/MT6.WAV",
+      "family": null,
+      "display": "Mt6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50998
+      }
+    },
+    {
+      "file": "SDS2000_Factory6/SN6.WAV",
+      "family": null,
+      "display": "Sn6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59922
+      }
+    },
+    {
+      "file": "SDS2000_Factory7/BD7.WAV",
+      "family": "kick",
+      "display": "Bd7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59714
+      }
+    },
+    {
+      "file": "SDS2000_Factory7/HT7.WAV",
+      "family": null,
+      "display": "Ht7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59080
+      }
+    },
+    {
+      "file": "SDS2000_Factory7/LT7.WAV",
+      "family": null,
+      "display": "Lt7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65502
+      }
+    },
+    {
+      "file": "SDS2000_Factory7/MT7.WAV",
+      "family": null,
+      "display": "Mt7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69354
+      }
+    },
+    {
+      "file": "SDS2000_Factory7/SN7.WAV",
+      "family": null,
+      "display": "Sn7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59742
+      }
+    },
+    {
+      "file": "SDS2000_Factory8/BD8.WAV",
+      "family": "kick",
+      "display": "Bd8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65698
+      }
+    },
+    {
+      "file": "SDS2000_Factory8/HT8.WAV",
+      "family": null,
+      "display": "Ht8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61004
+      }
+    },
+    {
+      "file": "SDS2000_Factory8/LT8.WAV",
+      "family": null,
+      "display": "Lt8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70388
+      }
+    },
+    {
+      "file": "SDS2000_Factory8/MT8.WAV",
+      "family": null,
+      "display": "Mt8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69216
+      }
+    },
+    {
+      "file": "SDS2000_Factory8/SN8.WAV",
+      "family": null,
+      "display": "Sn8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57484
+      }
+    }
+  ]
+}

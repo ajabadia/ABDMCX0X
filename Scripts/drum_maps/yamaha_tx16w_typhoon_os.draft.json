@@ -1,0 +1,190 @@
+{
+  "machine": "yamaha_tx16w_typhoon_os",
+  "folder": "Yamaha TX16W Typhoon-OS",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "1.wav",
+      "family": null,
+      "display": "1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16470
+      }
+    },
+    {
+      "file": "2.wav",
+      "family": null,
+      "display": "2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14500
+      }
+    },
+    {
+      "file": "3.wav",
+      "family": null,
+      "display": "3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4596
+      }
+    },
+    {
+      "file": "4.wav",
+      "family": null,
+      "display": "4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6238
+      }
+    },
+    {
+      "file": "5.wav",
+      "family": null,
+      "display": "5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13826
+      }
+    },
+    {
+      "file": "6.wav",
+      "family": null,
+      "display": "6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21566
+      }
+    },
+    {
+      "file": "7.wav",
+      "family": null,
+      "display": "7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83452
+      }
+    },
+    {
+      "file": "8.wav",
+      "family": null,
+      "display": "8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80072
+      }
+    },
+    {
+      "file": "9.wav",
+      "family": null,
+      "display": "9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37710
+      }
+    },
+    {
+      "file": "A.wav",
+      "family": null,
+      "display": "A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22788
+      }
+    },
+    {
+      "file": "B.wav",
+      "family": null,
+      "display": "B",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11666
+      }
+    },
+    {
+      "file": "C.wav",
+      "family": null,
+      "display": "C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16678
+      }
+    },
+    {
+      "file": "D.wav",
+      "family": null,
+      "display": "D",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20898
+      }
+    },
+    {
+      "file": "E.wav",
+      "family": null,
+      "display": "E",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35036
+      }
+    },
+    {
+      "file": "F.wav",
+      "family": null,
+      "display": "F",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 145944
+      }
+    }
+  ]
+}

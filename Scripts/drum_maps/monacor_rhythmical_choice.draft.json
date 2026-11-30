@@ -1,0 +1,118 @@
+{
+  "machine": "monacor_rhythmical_choice",
+  "folder": "Monacor Rhythmical-Choice",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Monacor BD1.wav",
+      "family": "kick",
+      "display": "Monacor Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5654
+      }
+    },
+    {
+      "file": "Monacor BD2.wav",
+      "family": "kick",
+      "display": "Monacor Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45120
+      }
+    },
+    {
+      "file": "Monacor HH1.wav",
+      "family": null,
+      "display": "Monacor Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5948
+      }
+    },
+    {
+      "file": "Monacor HH2.wav",
+      "family": null,
+      "display": "Monacor Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6324
+      }
+    },
+    {
+      "file": "Monacor RM1.wav",
+      "family": null,
+      "display": "Monacor Rm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7056
+      }
+    },
+    {
+      "file": "Monacor RM2.wav",
+      "family": null,
+      "display": "Monacor Rm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17280
+      }
+    },
+    {
+      "file": "Monacor SD1.wav",
+      "family": "snare",
+      "display": "Monacor Sd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10484
+      }
+    },
+    {
+      "file": "Monacor SD2.wav",
+      "family": "snare",
+      "display": "Monacor Sd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37012
+      }
+    },
+    {
+      "file": "Monacor SD3.wav",
+      "family": "snare",
+      "display": "Monacor Sd3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38018
+      }
+    }
+  ]
+}

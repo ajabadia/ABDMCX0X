@@ -1,0 +1,137 @@
+{
+  "machine": "casio_ht700",
+  "folder": "Casio HT-700",
+  "bank": "Casio_HT700_Drums.abdbank",
+  "id": "casio_ht700_drums",
+  "bankId": "casio_ht700_drums",
+  "bankName": "Casio HT-700",
+  "name": "Casio HT-700",
+  "author": "Casio / ABDSynths",
+  "description": "15 sonidos float32 a 44,1 kHz convertidos a PCM24 de la Casio HT-700.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Low.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hat Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Hi.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Low.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Hi.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Low.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo Hi.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo Low.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogo Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

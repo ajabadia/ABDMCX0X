@@ -1,0 +1,334 @@
+{
+  "machine": "deepsky_drumbox",
+  "folder": "DeepSky Drumbox",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "8089091.WAV",
+      "family": null,
+      "display": "8089091",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59266
+      }
+    },
+    {
+      "file": "8089092.WAV",
+      "family": null,
+      "display": "8089092",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33494
+      }
+    },
+    {
+      "file": "8089093.WAV",
+      "family": null,
+      "display": "8089093",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68098
+      }
+    },
+    {
+      "file": "8089094.WAV",
+      "family": null,
+      "display": "8089094",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45314
+      }
+    },
+    {
+      "file": "8089095.WAV",
+      "family": null,
+      "display": "8089095",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67238
+      }
+    },
+    {
+      "file": "8089096.WAV",
+      "family": null,
+      "display": "8089096",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43800
+      }
+    },
+    {
+      "file": "8089097.WAV",
+      "family": null,
+      "display": "8089097",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56358
+      }
+    },
+    {
+      "file": "8089098.WAV",
+      "family": null,
+      "display": "8089098",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43880
+      }
+    },
+    {
+      "file": "909DIST.WAV",
+      "family": null,
+      "display": "909Dist",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36104
+      }
+    },
+    {
+      "file": "909DIST2.WAV",
+      "family": null,
+      "display": "909Dist2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36104
+      }
+    },
+    {
+      "file": "909DIST3.WAV",
+      "family": null,
+      "display": "909Dist3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32578
+      }
+    },
+    {
+      "file": "909KICK.WAV",
+      "family": "kick",
+      "display": "909Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36104
+      }
+    },
+    {
+      "file": "ENV9091.WAV",
+      "family": null,
+      "display": "Env9091",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32578
+      }
+    },
+    {
+      "file": "ENV9092.WAV",
+      "family": null,
+      "display": "Env9092",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28160
+      }
+    },
+    {
+      "file": "FLHQ.WAV",
+      "family": null,
+      "display": "Flhq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32688
+      }
+    },
+    {
+      "file": "FUCK.WAV",
+      "family": null,
+      "display": "Fuck",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 360450
+      }
+    },
+    {
+      "file": "GRUNGE.WAV",
+      "family": null,
+      "display": "Grunge",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32688
+      }
+    },
+    {
+      "file": "GRUNGE2.WAV",
+      "family": null,
+      "display": "Grunge2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32688
+      }
+    },
+    {
+      "file": "HQ9091.WAV",
+      "family": null,
+      "display": "Hq9091",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31426
+      }
+    },
+    {
+      "file": "HQ9092.WAV",
+      "family": null,
+      "display": "Hq9092",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32688
+      }
+    },
+    {
+      "file": "HQ9093.WAV",
+      "family": null,
+      "display": "Hq9093",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32326
+      }
+    },
+    {
+      "file": "HQ9094.WAV",
+      "family": null,
+      "display": "Hq9094",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34942
+      }
+    },
+    {
+      "file": "HQ9095.WAV",
+      "family": null,
+      "display": "Hq9095",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29060
+      }
+    },
+    {
+      "file": "HQ9096.WAV",
+      "family": null,
+      "display": "Hq9096",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31150
+      }
+    },
+    {
+      "file": "HQ9097.WAV",
+      "family": null,
+      "display": "Hq9097",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29060
+      }
+    },
+    {
+      "file": "HQ9098.WAV",
+      "family": null,
+      "display": "Hq9098",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39336
+      }
+    },
+    {
+      "file": "HQDIST.WAV",
+      "family": null,
+      "display": "Hqdist",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32688
+      }
+    }
+  ]
+}

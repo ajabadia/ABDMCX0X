@@ -1,0 +1,1042 @@
+{
+  "machine": "roland_s550",
+  "folder": "Roland S-550",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Congas+Bongos/Chbgo 1.wav",
+      "family": null,
+      "display": "Chbgo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24550
+      }
+    },
+    {
+      "file": "Congas+Bongos/Chbgo 2.wav",
+      "family": null,
+      "display": "Chbgo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24542
+      }
+    },
+    {
+      "file": "Congas+Bongos/Chbgo 3.wav",
+      "family": null,
+      "display": "Chbgo 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24556
+      }
+    },
+    {
+      "file": "Congas+Bongos/Clbgo 1.wav",
+      "family": null,
+      "display": "Clbgo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24554
+      }
+    },
+    {
+      "file": "Congas+Bongos/Dryhi Oc.wav",
+      "family": null,
+      "display": "Dryhi Oc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49118
+      }
+    },
+    {
+      "file": "Congas+Bongos/Lick Bgo.wav",
+      "family": null,
+      "display": "Lick Bgo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49128
+      }
+    },
+    {
+      "file": "Congas+Bongos/Ohbgo 1.wav",
+      "family": null,
+      "display": "Ohbgo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "Congas+Bongos/Ohbgo 2.wav",
+      "family": null,
+      "display": "Ohbgo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24540
+      }
+    },
+    {
+      "file": "Congas+Bongos/Olbgo 1.wav",
+      "family": null,
+      "display": "Olbgo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49120
+      }
+    },
+    {
+      "file": "Congas+Bongos/Olbgo 2.wav",
+      "family": null,
+      "display": "Olbgo 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49114
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 2.wav",
+      "family": null,
+      "display": "S 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49152
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 3.wav",
+      "family": null,
+      "display": "S 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24544
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 4.wav",
+      "family": null,
+      "display": "S 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24554
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 5.wav",
+      "family": null,
+      "display": "S 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49128
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 6.wav",
+      "family": null,
+      "display": "S 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49134
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 7.wav",
+      "family": null,
+      "display": "S 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24552
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 8.wav",
+      "family": null,
+      "display": "S 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24556
+      }
+    },
+    {
+      "file": "Congas+Bongos/S 9.wav",
+      "family": null,
+      "display": "S 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24558
+      }
+    },
+    {
+      "file": "Congas+Bongos/S.wav",
+      "family": null,
+      "display": "S",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49152
+      }
+    },
+    {
+      "file": "Congas+Bongos/S10.wav",
+      "family": null,
+      "display": "S10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49116
+      }
+    },
+    {
+      "file": "Congas+Bongos/S11.wav",
+      "family": null,
+      "display": "S11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "Congas+Bongos/S12.wav",
+      "family": null,
+      "display": "S12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49134
+      }
+    },
+    {
+      "file": "Congas+Bongos/S13.wav",
+      "family": null,
+      "display": "S13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24552
+      }
+    },
+    {
+      "file": "Congas+Bongos/Slbgo 1.wav",
+      "family": null,
+      "display": "Slbgo 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49128
+      }
+    },
+    {
+      "file": "Congas+Bongos/Stik 1.wav",
+      "family": null,
+      "display": "Stik 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24540
+      }
+    },
+    {
+      "file": "Crashes/Crsh 1 L.wav",
+      "family": "crash",
+      "display": "Crsh 1 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 388126
+      }
+    },
+    {
+      "file": "Crashes/Crsh 1 R.wav",
+      "family": "crash",
+      "display": "Crsh 1 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 388126
+      }
+    },
+    {
+      "file": "Crashes/Splsh1 L.wav",
+      "family": null,
+      "display": "Splsh1 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 114566
+      }
+    },
+    {
+      "file": "Crashes/Splsh1 R.wav",
+      "family": null,
+      "display": "Splsh1 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 114566
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Crsh Rb.wav",
+      "family": "crash",
+      "display": "Crsh Rb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 136606
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Dynsn 2.wav",
+      "family": null,
+      "display": "Dynsn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49122
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Grind K2.wav",
+      "family": null,
+      "display": "Grind K2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49122
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Impact !.wav",
+      "family": null,
+      "display": "Impact !",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49134
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Jz Ohh.wav",
+      "family": "hh_open",
+      "display": "Jz Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 107454
+      }
+    },
+    {
+      "file": "EQ Drum Kit/K 13a.wav",
+      "family": null,
+      "display": "K 13A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24548
+      }
+    },
+    {
+      "file": "EQ Drum Kit/K 15a.wav",
+      "family": null,
+      "display": "K 15A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "EQ Drum Kit/La Sn 2.wav",
+      "family": null,
+      "display": "La Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24300
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Lofi K 2.wav",
+      "family": null,
+      "display": "Lofi K 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Sd 16a.wav",
+      "family": "snare",
+      "display": "Sd 16A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49122
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Snap 2a.wav",
+      "family": null,
+      "display": "Snap 2A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49126
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Tek Sn 2.wav",
+      "family": null,
+      "display": "Tek Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49126
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Tom 1a.wav",
+      "family": "tom",
+      "display": "Tom 1A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 87410
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Tom 2a.wav",
+      "family": "tom",
+      "display": "Tom 2A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 87446
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Tom 3a.wav",
+      "family": "tom",
+      "display": "Tom 3A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 58246
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Ult K 2.wav",
+      "family": null,
+      "display": "Ult K 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49130
+      }
+    },
+    {
+      "file": "EQ Drum Kit/Whak 1a.wav",
+      "family": null,
+      "display": "Whak 1A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49132
+      }
+    },
+    {
+      "file": "GT Drums/3 Tri.wav",
+      "family": null,
+      "display": "3 Tri",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49152
+      }
+    },
+    {
+      "file": "GT Drums/8o8 Cbsa.wav",
+      "family": null,
+      "display": "8O8 Cbsa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 4512
+      }
+    },
+    {
+      "file": "GT Drums/Clapz.wav",
+      "family": "clap",
+      "display": "Clapz",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 14090
+      }
+    },
+    {
+      "file": "GT Drums/Closdhat.wav",
+      "family": "snare",
+      "display": "Closdhat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 15458
+      }
+    },
+    {
+      "file": "GT Drums/Congra.wav",
+      "family": null,
+      "display": "Congra",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24576
+      }
+    },
+    {
+      "file": "GT Drums/Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 16098
+      }
+    },
+    {
+      "file": "GT Drums/Crash 1.wav",
+      "family": "crash",
+      "display": "Crash 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 128990
+      }
+    },
+    {
+      "file": "GT Drums/Dry Kick.wav",
+      "family": "kick",
+      "display": "Dry Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 16824
+      }
+    },
+    {
+      "file": "GT Drums/Dry Tom2.wav",
+      "family": "tom",
+      "display": "Dry Tom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 51156
+      }
+    },
+    {
+      "file": "GT Drums/Noiz1.wav",
+      "family": "perc",
+      "display": "Noiz1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 34332
+      }
+    },
+    {
+      "file": "GT Drums/Openhat1.wav",
+      "family": "hh_open",
+      "display": "Openhat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 23580
+      }
+    },
+    {
+      "file": "GT Drums/Openhat2.wav",
+      "family": "hh_open",
+      "display": "Openhat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 23580
+      }
+    },
+    {
+      "file": "GT Drums/Pow Snr.wav",
+      "family": "snare",
+      "display": "Pow Snr",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24554
+      }
+    },
+    {
+      "file": "GT Drums/Ridebell.wav",
+      "family": "ride",
+      "display": "Ridebell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 178646
+      }
+    },
+    {
+      "file": "GT Drums/Sidstick.wav",
+      "family": null,
+      "display": "Sidstick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 15000,
+        "bits": 16,
+        "dataBytes": 23438
+      }
+    },
+    {
+      "file": "GT Drums/Tom 1.wav",
+      "family": "tom",
+      "display": "Tom 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 34104
+      }
+    },
+    {
+      "file": "Stereo Drums1/Crsh Rb.wav",
+      "family": "crash",
+      "display": "Crsh Rb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 136606
+      }
+    },
+    {
+      "file": "Stereo Drums1/Jz Ohh.wav",
+      "family": "hh_open",
+      "display": "Jz Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 107454
+      }
+    },
+    {
+      "file": "Stereo Drums1/K L  1.wav",
+      "family": null,
+      "display": "K L 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49118
+      }
+    },
+    {
+      "file": "Stereo Drums1/K R 1.wav",
+      "family": null,
+      "display": "K R 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49134
+      }
+    },
+    {
+      "file": "Stereo Drums1/Sn1 L.wav",
+      "family": null,
+      "display": "Sn1 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 122786
+      }
+    },
+    {
+      "file": "Stereo Drums1/Sn1 R.wav",
+      "family": null,
+      "display": "Sn1 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 122070
+      }
+    },
+    {
+      "file": "Stereo Drums1/T 1 L.wav",
+      "family": null,
+      "display": "T 1 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 90642
+      }
+    },
+    {
+      "file": "Stereo Drums1/T 1 R.wav",
+      "family": null,
+      "display": "T 1 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 88686
+      }
+    },
+    {
+      "file": "Stereo Drums1/T 2 L.wav",
+      "family": null,
+      "display": "T 2 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 102510
+      }
+    },
+    {
+      "file": "Stereo Drums1/T 2 R.wav",
+      "family": null,
+      "display": "T 2 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 106530
+      }
+    },
+    {
+      "file": "Stereo Drums2/Chh Tap1.wav",
+      "family": "hh_closed",
+      "display": "Chh Tap1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24496
+      }
+    },
+    {
+      "file": "Stereo Drums2/Clak   R.wav",
+      "family": null,
+      "display": "Clak R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49152
+      }
+    },
+    {
+      "file": "Stereo Drums2/Clak  L.wav",
+      "family": null,
+      "display": "Clak L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49132
+      }
+    },
+    {
+      "file": "Stereo Drums2/Crsh Rb.wav",
+      "family": "crash",
+      "display": "Crsh Rb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 136606
+      }
+    },
+    {
+      "file": "Stereo Drums2/Jz Ohh.wav",
+      "family": "hh_open",
+      "display": "Jz Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 107454
+      }
+    },
+    {
+      "file": "Stereo Drums2/K 7a.wav",
+      "family": null,
+      "display": "K 7A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24550
+      }
+    },
+    {
+      "file": "Stereo Drums2/Ko K  1a.wav",
+      "family": null,
+      "display": "Ko K 1A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 24546
+      }
+    },
+    {
+      "file": "Stereo Drums2/R&R Sn 2.wav",
+      "family": null,
+      "display": "R&R Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 49126
+      }
+    },
+    {
+      "file": "Stereo Drums2/Sn2 L.wav",
+      "family": null,
+      "display": "Sn2 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 71950
+      }
+    },
+    {
+      "file": "Stereo Drums2/Sn2 R.wav",
+      "family": null,
+      "display": "Sn2 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 72230
+      }
+    },
+    {
+      "file": "Stereo Drums2/T 1 L.wav",
+      "family": null,
+      "display": "T 1 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 90642
+      }
+    },
+    {
+      "file": "Stereo Drums2/T 1 R.wav",
+      "family": null,
+      "display": "T 1 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 88686
+      }
+    },
+    {
+      "file": "Stereo Drums2/T 2 L.wav",
+      "family": null,
+      "display": "T 2 L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 102510
+      }
+    },
+    {
+      "file": "Stereo Drums2/T 2 R.wav",
+      "family": null,
+      "display": "T 2 R",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 30000,
+        "bits": 16,
+        "dataBytes": 106530
+      }
+    }
+  ]
+}

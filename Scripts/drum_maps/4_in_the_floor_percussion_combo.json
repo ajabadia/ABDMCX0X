@@ -1,0 +1,49 @@
+{
+  "machine": "4_in_the_floor_percussion_combo",
+  "folder": "4-In-The-Floor Percussion-Combo",
+  "bank": "4_In_The_Floor_Percussion_Combo_Drums.abdbank",
+  "id": "4_in_the_floor_percussion_combo_drums",
+  "bankId": "4_in_the_floor_percussion_combo_drums",
+  "bankName": "4 In The Floor Percussion Combo",
+  "name": "4 In The Floor Percussion Combo",
+  "author": "Varios / ABDSynths",
+  "description": "4 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snare Drum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomtom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "machine": "panasonic_rd_9844",
+  "folder": "Panasonic RD-9844",
+  "bank": "Panasonic_RD_9844_Drums.abdbank",
+  "id": "panasonic_rd_9844_drums",
+  "bankId": "panasonic_rd_9844_drums",
+  "bankName": "Panasonic RD 9844",
+  "name": "Panasonic RD 9844",
+  "author": "Panasonic / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BDrum3.WAV",
+      "note": 24,
+      "family": "kick",
+      "name": "Bdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BDrum2.WAV",
+      "note": 35,
+      "family": "kick",
+      "name": "Bdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BDrum1.WAV",
+      "note": 36,
+      "family": "kick",
+      "name": "Bdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.WAV",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.WAV",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal.WAV",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "machine": "yamaha_ptx8",
+  "folder": "Yamaha PTX8",
+  "bank": "Yamaha_PTX8_Drums.abdbank",
+  "id": "yamaha_ptx8_drums",
+  "bankId": "yamaha_ptx8_drums",
+  "bankName": "Yamaha PTX8",
+  "name": "Yamaha PTX8",
+  "author": "Yamaha / ABDSynths",
+  "description": "36 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Hihat3.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "Hihat3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.WAV",
+      "note": 25,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare4.WAV",
+      "note": 26,
+      "family": "snare",
+      "name": "Snare4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbaleMid.wav",
+      "note": 27,
+      "family": "timbale",
+      "name": "Timbalemid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrumrum1.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Bassdrumrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrumrum2.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Bassdrumrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Funky3.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Funky3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jamblock1.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Jamblock1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jamblock2.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Jamblock2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidTom1.wav",
+      "note": 33,
+      "family": "tom",
+      "name": "Midtom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidTom2.wav",
+      "note": 34,
+      "family": "tom",
+      "name": "Midtom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidTom3.wav",
+      "note": 35,
+      "family": "tom",
+      "name": "Midtom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RimSlap.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimslap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HighTom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hightom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HighTom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Hightom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hihat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HighTom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Hightom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowTom1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Lowtom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowTom2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Lowtom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowTom3.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Lowtom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CymRide.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Cymride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo1.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo2.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga1.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga2.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbaleHigh.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbalehigh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbaleLow.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timbalelow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Funky2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Funky2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Funky1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Funky1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noise.WAV",
+      "note": 84,
+      "family": "perc",
+      "name": "Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

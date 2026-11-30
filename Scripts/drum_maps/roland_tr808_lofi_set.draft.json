@@ -1,0 +1,298 @@
+{
+  "machine": "roland_tr808_lofi_set",
+  "folder": "Roland TR808 lofi set",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "808cowbl.wav",
+      "family": "cowbell",
+      "display": "808Cowbl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39070
+      }
+    },
+    {
+      "file": "Bone_Rim.wav",
+      "family": "rim",
+      "display": "Bone Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1418
+      }
+    },
+    {
+      "file": "Clhh.wav",
+      "family": "hh_closed",
+      "display": "Clhh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7456
+      }
+    },
+    {
+      "file": "Dark_Bd.wav",
+      "family": "kick",
+      "display": "Dark Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6576
+      }
+    },
+    {
+      "file": "Dirtclap.wav",
+      "family": "clap",
+      "display": "Dirtclap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21376
+      }
+    },
+    {
+      "file": "Dist_Bd1.wav",
+      "family": "kick",
+      "display": "Dist Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43520
+      }
+    },
+    {
+      "file": "Dist_Sd.wav",
+      "family": "snare",
+      "display": "Dist Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14234
+      }
+    },
+    {
+      "file": "Flngcmb1.wav",
+      "family": null,
+      "display": "Flngcmb1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 270660
+      }
+    },
+    {
+      "file": "Flngcmb2.wav",
+      "family": null,
+      "display": "Flngcmb2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 270660
+      }
+    },
+    {
+      "file": "Fm_Clave.wav",
+      "family": "clave",
+      "display": "Fm Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2788
+      }
+    },
+    {
+      "file": "Hard_Bd.wav",
+      "family": "kick",
+      "display": "Hard Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6576
+      }
+    },
+    {
+      "file": "Hi_Conga.wav",
+      "family": "conga",
+      "display": "Hi Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15540
+      }
+    },
+    {
+      "file": "Hi_Tom.wav",
+      "family": "tom",
+      "display": "Hi Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19008
+      }
+    },
+    {
+      "file": "Hollowsd.wav",
+      "family": "snare",
+      "display": "Hollowsd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12212
+      }
+    },
+    {
+      "file": "Lo_Conga.wav",
+      "family": "conga",
+      "display": "Lo Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29014
+      }
+    },
+    {
+      "file": "Lo_Tom.wav",
+      "family": "tom",
+      "display": "Lo Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22650
+      }
+    },
+    {
+      "file": "Maracas.wav",
+      "family": "maracas",
+      "display": "Maracas",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2712
+      }
+    },
+    {
+      "file": "Md_Conga.wav",
+      "family": "conga",
+      "display": "Md Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16226
+      }
+    },
+    {
+      "file": "Ophh.wav",
+      "family": "hh_open",
+      "display": "Ophh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56464
+      }
+    },
+    {
+      "file": "Rvrs-Sd1.wav",
+      "family": "snare",
+      "display": "Rvrs Sd1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12212
+      }
+    },
+    {
+      "file": "Rvrs-Sd2.wav",
+      "family": "snare",
+      "display": "Rvrs Sd2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14494
+      }
+    },
+    {
+      "file": "Rvrscymb.wav",
+      "family": null,
+      "display": "Rvrscymb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 270660
+      }
+    },
+    {
+      "file": "Shot_Sd.wav",
+      "family": "snare",
+      "display": "Shot Sd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14494
+      }
+    },
+    {
+      "file": "Soft_Bd.wav",
+      "family": "kick",
+      "display": "Soft Bd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62180
+      }
+    }
+  ]
+}

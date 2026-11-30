@@ -1,0 +1,81 @@
+{
+  "machine": "boss_dr110",
+  "folder": "Boss DR-110",
+  "bank": "Boss_DR110_Drums.abdbank",
+  "id": "boss_dr110_drums",
+  "bankId": "boss_dr110_drums",
+  "bankName": "Boss DR-110 Dr. Rhythm",
+  "name": "Boss DR-110 Dr. Rhythm",
+  "author": "Boss / ABDSynths",
+  "description": "Los 8 sonidos analógicos de la Boss DR-110.",
+  "mode": "gm_standard",
+  "sources": [
+    "Abreviaturas de panel (Chh, Ohh, Clp, Snr...); mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Oht.wav",
+      "note": 24,
+      "family": "hh_open",
+      "name": "Oht",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kik.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kik",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clp.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cht.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Cht",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

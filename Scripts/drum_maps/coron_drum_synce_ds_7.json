@@ -1,0 +1,81 @@
+{
+  "machine": "coron_drum_synce_ds_7",
+  "folder": "Coron Drum-Synce DS-7",
+  "bank": "Coron_Drum_Synce_DS_7_Drums.abdbank",
+  "id": "coron_drum_synce_ds_7_drums",
+  "bankId": "coron_drum_synce_ds_7_drums",
+  "bankName": "Coron Drum Synce DS 7",
+  "name": "Coron Drum Synce DS 7",
+  "author": "Coron / ABDSynths",
+  "description": "8 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Tom7.wav",
+      "note": 24,
+      "family": "tom",
+      "name": "Tom7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom5.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom6.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

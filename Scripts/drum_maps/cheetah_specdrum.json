@@ -1,0 +1,273 @@
+{
+  "machine": "cheetah_specdrum",
+  "folder": "Cheetah SpecDrum",
+  "bank": "Cheetah_SpecDrum_Drums.abdbank",
+  "id": "cheetah_specdrum_drums",
+  "bankId": "cheetah_specdrum_drums",
+  "bankName": "Cheetah SpecDrum",
+  "name": "Cheetah SpecDrum",
+  "author": "Cheetah / ABDSynths",
+  "description": "32 sonidos de la SpecDrum (familias Afro y Electro) a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con prefijo de familia; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Electro_7_E_Cymb.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Electro 7 E Cymb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_6_Stick.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Latin 6 Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_7_Cabrash.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Latin 7 Cabrash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_6_Coconut.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Afro 6 Coconut",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_5_E_Peow.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Electro 5 E Peow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_1_Kick.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Orig 1 Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_2_Snare.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Orig 2 Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_5_Cowbell.wav",
+      "note": 31,
+      "family": "cowbell",
+      "name": "Orig 5 Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_8_Clap.wav",
+      "note": 32,
+      "family": "clap",
+      "name": "Orig 8 Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_1_Kick_D.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Latin 1 Kick D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_1_E_Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Electro 1 E Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_2_E_Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Electro 2 E Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_8_E_Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Electro 8 E Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_2_Snare_H.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Latin 2 Snare H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_3_E_Mitom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Electro 3 E Mitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_6_E_Hihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Electro 6 E Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electro_4_E_Lotom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Electro 4 E Lotom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_6_Hihat_C.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Orig 6 Hihat C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_3_Mid_Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Orig 3 Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_7_Hihat_O.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Orig 7 Hihat O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig_4_Low_Tom.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Orig 4 Low Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_8_Tambori.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Latin 8 Tambori",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_5_Handcow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Latin 5 Handcow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_3_Hiconga.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Afro 3 Hiconga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_4_Loconga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Afro 4 Loconga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_3_Hi_Timb.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Latin 3 Hi Timb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Latin_4_Lo_Timb.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Latin 4 Lo Timb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_8_Whistle.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Afro 8 Whistle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_7_Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Afro 7 Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_5_Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Afro 5 Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_2_Buash.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Afro 2 Buash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Afro_1_Trunk.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Afro 1 Trunk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "machine": "multimoog",
+  "folder": "MultiMoog",
+  "bank": "MultiMoog_Drums.abdbank",
+  "id": "multimoog_drums",
+  "bankId": "multimoog_drums",
+  "bankName": "MultiMoog",
+  "name": "MultiMoog",
+  "author": "Moog / ABDSynths",
+  "description": "55 sonidos de percussion del MultiMoog a 44,1 kHz / 16 bit; se excluye una muestra PCM8 que el motor no puede cargar.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM. Violent Snare.aiff excluida por ser PCM8."
+  ],
+  "assignments": [
+    {
+      "file": "Blurble.aiff",
+      "note": 24,
+      "family": "perc",
+      "name": "Blurble",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blurrkilrkurgurksnare.aiff",
+      "note": 25,
+      "family": "snare",
+      "name": "Blurrkilrkurgurksnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clicx.aiff",
+      "note": 26,
+      "family": "perc",
+      "name": "Clicx",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blouckuk.aiff",
+      "note": 27,
+      "family": "perc",
+      "name": "Blouckuk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bluoogrk.aiff",
+      "note": 28,
+      "family": "perc",
+      "name": "Bluoogrk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clouwrqu.aiff",
+      "note": 29,
+      "family": "perc",
+      "name": "Clouwrqu",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Completepunch Nothing Else.aiff",
+      "note": 30,
+      "family": "perc",
+      "name": "Completepunch Nothing Else",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cxrk.aiff",
+      "note": 31,
+      "family": "perc",
+      "name": "Cxrk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dhfjpop.aiff",
+      "note": 32,
+      "family": "perc",
+      "name": "Dhfjpop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dist909.aiff",
+      "note": 33,
+      "family": "perc",
+      "name": "Dist909",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Doonk.aiff",
+      "note": 34,
+      "family": "perc",
+      "name": "Doonk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Earpeircingcliclk.aiff",
+      "note": 35,
+      "family": "perc",
+      "name": "Earpeircingcliclk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass Drumish.aiff",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass Drumish",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sdflkj.aiff",
+      "note": 38,
+      "family": "snare",
+      "name": "Sdflkj",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jeeesuosclaps.aiff",
+      "note": 39,
+      "family": "clap",
+      "name": "Jeeesuosclaps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Apocalysps Snare.aiff",
+      "note": 40,
+      "family": "snare",
+      "name": "Apocalysps Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Blooouorglropurglorporp.aiff",
+      "note": 76,
+      "family": "perc",
+      "name": "Blooouorglropurglorporp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Abrassive Filtered Bloop.aiff",
+      "note": 77,
+      "family": "perc",
+      "name": "Abrassive Filtered Bloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Explosion Snare.aiff",
+      "note": 84,
+      "family": "snare",
+      "name": "Explosion Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Filtered Clink.aiff",
+      "note": 85,
+      "family": "perc",
+      "name": "Filtered Clink",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Filtered Dink.aiff",
+      "note": 86,
+      "family": "perc",
+      "name": "Filtered Dink",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Filtered Snare.aiff",
+      "note": 87,
+      "family": "snare",
+      "name": "Filtered Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Filtersnare.aiff",
+      "note": 88,
+      "family": "snare",
+      "name": "Filtersnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fm Crack.aiff",
+      "note": 89,
+      "family": "perc",
+      "name": "Fm Crack",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fmblam.aiff",
+      "note": 90,
+      "family": "perc",
+      "name": "Fmblam",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fmboom.aiff",
+      "note": 91,
+      "family": "perc",
+      "name": "Fmboom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fmsnare.aiff",
+      "note": 92,
+      "family": "snare",
+      "name": "Fmsnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Garble.aiff",
+      "note": 93,
+      "family": "perc",
+      "name": "Garble",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Garbled Snare.aiff",
+      "note": 94,
+      "family": "snare",
+      "name": "Garbled Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Generic Moogsnare.aiff",
+      "note": 95,
+      "family": "snare",
+      "name": "Generic Moogsnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Generic Moogsnare2.aiff",
+      "note": 96,
+      "family": "snare",
+      "name": "Generic Moogsnare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gloouorglkclurkurk.aiff",
+      "note": 97,
+      "family": "perc",
+      "name": "Gloouorglkclurkurk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glurggblouk.aiff",
+      "note": 98,
+      "family": "perc",
+      "name": "Glurggblouk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Goom.aiff",
+      "note": 99,
+      "family": "perc",
+      "name": "Goom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Helecopter Snare.aiff",
+      "note": 100,
+      "family": "snare",
+      "name": "Helecopter Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ijhdja[.aiff",
+      "note": 101,
+      "family": "perc",
+      "name": "Ijhdja[",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Klick.aiff",
+      "note": 102,
+      "family": "perc",
+      "name": "Klick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Klick2.aiff",
+      "note": 103,
+      "family": "perc",
+      "name": "Klick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Knock.aiff",
+      "note": 104,
+      "family": "perc",
+      "name": "Knock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Bass Drum.aiff",
+      "note": 105,
+      "family": "kick",
+      "name": "Low Bass Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "New Wave Clap.aiff",
+      "note": 106,
+      "family": "clap",
+      "name": "New Wave Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Oik_Fso.aiff",
+      "note": 107,
+      "family": "perc",
+      "name": "Oik Fso",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Punchy Bdrum.aiff",
+      "note": 108,
+      "family": "kick",
+      "name": "Punchy Bdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Punchy Watery Noise.aiff",
+      "note": 109,
+      "family": "perc",
+      "name": "Punchy Watery Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Punchyblurp.aiff",
+      "note": 110,
+      "family": "perc",
+      "name": "Punchyblurp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Punchykickdrum.aiff",
+      "note": 111,
+      "family": "kick",
+      "name": "Punchykickdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pwoow.aiff",
+      "note": 112,
+      "family": "perc",
+      "name": "Pwoow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quirkysnare.aiff",
+      "note": 113,
+      "family": "snare",
+      "name": "Quirkysnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reonant Peinssound.aiff",
+      "note": 114,
+      "family": "perc",
+      "name": "Reonant Peinssound",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Superpoop.aiff",
+      "note": 115,
+      "family": "perc",
+      "name": "Superpoop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thunkdud.aiff",
+      "note": 116,
+      "family": "perc",
+      "name": "Thunkdud",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tiny Punch Snare.aiff",
+      "note": 117,
+      "family": "snare",
+      "name": "Tiny Punch Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vilonter Snare.aiff",
+      "note": 118,
+      "family": "snare",
+      "name": "Vilonter Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Weaksnare.aiff",
+      "note": 119,
+      "family": "snare",
+      "name": "Weaksnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Youlk(#.aiff",
+      "note": 120,
+      "family": "perc",
+      "name": "Youlk(#",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

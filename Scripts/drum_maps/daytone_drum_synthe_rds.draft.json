@@ -1,0 +1,406 @@
+{
+  "machine": "daytone_drum_synthe_rds",
+  "folder": "Daytone Drum-Synthe-RDS",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Drum 1.wav",
+      "family": null,
+      "display": "Drum 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5288
+      }
+    },
+    {
+      "file": "Drum 10.wav",
+      "family": null,
+      "display": "Drum 10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36260
+      }
+    },
+    {
+      "file": "Drum 11.wav",
+      "family": null,
+      "display": "Drum 11",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35520
+      }
+    },
+    {
+      "file": "Drum 12.wav",
+      "family": null,
+      "display": "Drum 12",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4260
+      }
+    },
+    {
+      "file": "Drum 13.wav",
+      "family": null,
+      "display": "Drum 13",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 276168
+      }
+    },
+    {
+      "file": "Drum 14.wav",
+      "family": null,
+      "display": "Drum 14",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 289712
+      }
+    },
+    {
+      "file": "Drum 15.wav",
+      "family": null,
+      "display": "Drum 15",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53980
+      }
+    },
+    {
+      "file": "Drum 16.wav",
+      "family": null,
+      "display": "Drum 16",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55180
+      }
+    },
+    {
+      "file": "Drum 17.wav",
+      "family": null,
+      "display": "Drum 17",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23212
+      }
+    },
+    {
+      "file": "Drum 18.wav",
+      "family": null,
+      "display": "Drum 18",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55212
+      }
+    },
+    {
+      "file": "Drum 19.wav",
+      "family": null,
+      "display": "Drum 19",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29116
+      }
+    },
+    {
+      "file": "Drum 2.wav",
+      "family": null,
+      "display": "Drum 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7296
+      }
+    },
+    {
+      "file": "Drum 20.wav",
+      "family": null,
+      "display": "Drum 20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52076
+      }
+    },
+    {
+      "file": "Drum 21.wav",
+      "family": null,
+      "display": "Drum 21",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54788
+      }
+    },
+    {
+      "file": "Drum 22.wav",
+      "family": null,
+      "display": "Drum 22",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50112
+      }
+    },
+    {
+      "file": "Drum 23.wav",
+      "family": null,
+      "display": "Drum 23",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52224
+      }
+    },
+    {
+      "file": "Drum 24.wav",
+      "family": null,
+      "display": "Drum 24",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59204
+      }
+    },
+    {
+      "file": "Drum 25.wav",
+      "family": null,
+      "display": "Drum 25",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23884
+      }
+    },
+    {
+      "file": "Drum 26.wav",
+      "family": null,
+      "display": "Drum 26",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34668
+      }
+    },
+    {
+      "file": "Drum 27.wav",
+      "family": null,
+      "display": "Drum 27",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26980
+      }
+    },
+    {
+      "file": "Drum 28.wav",
+      "family": null,
+      "display": "Drum 28",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19924
+      }
+    },
+    {
+      "file": "Drum 29.wav",
+      "family": null,
+      "display": "Drum 29",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22020
+      }
+    },
+    {
+      "file": "Drum 3.wav",
+      "family": null,
+      "display": "Drum 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15240
+      }
+    },
+    {
+      "file": "Drum 30.wav",
+      "family": null,
+      "display": "Drum 30",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14152
+      }
+    },
+    {
+      "file": "Drum 31.wav",
+      "family": null,
+      "display": "Drum 31",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13188
+      }
+    },
+    {
+      "file": "Drum 32.wav",
+      "family": null,
+      "display": "Drum 32",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14064
+      }
+    },
+    {
+      "file": "Drum 33.wav",
+      "family": null,
+      "display": "Drum 33",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8444
+      }
+    },
+    {
+      "file": "Drum 4.wav",
+      "family": null,
+      "display": "Drum 4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20048
+      }
+    },
+    {
+      "file": "Drum 5.wav",
+      "family": null,
+      "display": "Drum 5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19036
+      }
+    },
+    {
+      "file": "Drum 6.wav",
+      "family": null,
+      "display": "Drum 6",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33932
+      }
+    },
+    {
+      "file": "Drum 7.wav",
+      "family": null,
+      "display": "Drum 7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42628
+      }
+    },
+    {
+      "file": "Drum 8.wav",
+      "family": null,
+      "display": "Drum 8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11332
+      }
+    },
+    {
+      "file": "Drum 9.wav",
+      "family": null,
+      "display": "Drum 9",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17796
+      }
+    }
+  ]
+}

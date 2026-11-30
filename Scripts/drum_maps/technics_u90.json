@@ -1,0 +1,201 @@
+{
+  "machine": "technics_u90",
+  "folder": "Technics U90",
+  "bank": "Technics_U90_Drums.abdbank",
+  "id": "technics_u90_drums",
+  "bankId": "technics_u90_drums",
+  "bankName": "Technics U90",
+  "name": "Technics U90",
+  "author": "Technics / ABDSynths",
+  "description": "23 sonidos de percussion a 44,1 kHz / 24 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bassdrum.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Rim.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Bongo Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Rim.wav",
+      "note": 26,
+      "family": "rim",
+      "name": "Conga Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum Roll.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Handclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Handclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snaredrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomtom High.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomtom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomtom Low.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tomtom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hihat Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomtom Mid.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tomtom Mid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hihat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Mute.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga High.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Low.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga Mute.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo High.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo Low.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogo Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

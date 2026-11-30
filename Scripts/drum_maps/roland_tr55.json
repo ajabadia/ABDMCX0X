@@ -1,0 +1,89 @@
+{
+  "machine": "roland_tr55",
+  "folder": "Roland TR55",
+  "bank": "Roland_TR55_Drums.abdbank",
+  "id": "roland_tr55_drums",
+  "bankId": "roland_tr55_drums",
+  "bankName": "Roland TR-55 Rhythm Composer",
+  "name": "Roland TR-55 Rhythm Composer",
+  "author": "Roland / ABDSynths",
+  "description": "9 sonidos de la TR-55 a 48 kHz, float32 convertido a PCM24 sin cambiar la frecuencia.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snap.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Snap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "machine": "eminent_solina_rhitmix",
+  "folder": "Eminent-Solina Rhitmix",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "001bossanova.wav",
+      "family": null,
+      "display": "001Bossanova",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 589824
+      }
+    },
+    {
+      "file": "002chacha.wav",
+      "family": null,
+      "display": "002Chacha",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 524288
+      }
+    },
+    {
+      "file": "003march.wav",
+      "family": null,
+      "display": "003March",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 917504
+      }
+    },
+    {
+      "file": "004rock.wav",
+      "family": null,
+      "display": "004Rock",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1048576
+      }
+    },
+    {
+      "file": "005samba.wav",
+      "family": null,
+      "display": "005Samba",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 589824
+      }
+    },
+    {
+      "file": "006slowrock.wav",
+      "family": null,
+      "display": "006Slowrock",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 655360
+      }
+    },
+    {
+      "file": "007swing.wav",
+      "family": null,
+      "display": "007Swing",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 589824
+      }
+    },
+    {
+      "file": "008waltz.wav",
+      "family": null,
+      "display": "008Waltz",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 851968
+      }
+    },
+    {
+      "file": "Bd1.wav",
+      "family": "kick",
+      "display": "Bd1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17228
+      }
+    },
+    {
+      "file": "Bd2.wav",
+      "family": "kick",
+      "display": "Bd2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4976
+      }
+    },
+    {
+      "file": "BdHH open.wav",
+      "family": "hh_open",
+      "display": "Bdhh Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39964
+      }
+    },
+    {
+      "file": "BdHH open2.wav",
+      "family": "hh_open",
+      "display": "Bdhh Open2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56732
+      }
+    },
+    {
+      "file": "Bdperc.wav",
+      "family": "kick",
+      "display": "Bdperc",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15848
+      }
+    },
+    {
+      "file": "BdrimHH.wav",
+      "family": "rim",
+      "display": "Bdrimhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24804
+      }
+    },
+    {
+      "file": "BdsnHH.wav",
+      "family": "kick",
+      "display": "Bdsnhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28940
+      }
+    },
+    {
+      "file": "Cabasa.wav",
+      "family": "cabasa",
+      "display": "Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9648
+      }
+    },
+    {
+      "file": "Donghi.wav",
+      "family": null,
+      "display": "Donghi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4900
+      }
+    },
+    {
+      "file": "HH close.wav",
+      "family": "hh_closed",
+      "display": "Hh Close",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13092
+      }
+    },
+    {
+      "file": "HH open.wav",
+      "family": "hh_open",
+      "display": "Hh Open",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34296
+      }
+    },
+    {
+      "file": "HH open2.wav",
+      "family": "hh_open",
+      "display": "Hh Open2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23736
+      }
+    },
+    {
+      "file": "Perc1.wav",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9800
+      }
+    },
+    {
+      "file": "Perc2.wav",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12404
+      }
+    },
+    {
+      "file": "Perc3.wav",
+      "family": "perc",
+      "display": "Perc3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14472
+      }
+    },
+    {
+      "file": "Perc4.wav",
+      "family": "perc",
+      "display": "Perc4",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19292
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15848
+      }
+    },
+    {
+      "file": "Sn.wav",
+      "family": null,
+      "display": "Sn",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33228
+      }
+    },
+    {
+      "file": "Sn2.wav",
+      "family": null,
+      "display": "Sn2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21360
+      }
+    }
+  ]
+}

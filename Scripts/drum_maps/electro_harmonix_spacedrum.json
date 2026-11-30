@@ -1,0 +1,185 @@
+{
+  "machine": "electro_harmonix_spacedrum",
+  "folder": "Electro-Harmonix Spacedrum",
+  "bank": "Electro_Harmonix_Spacedrum_Drums.abdbank",
+  "id": "electro_harmonix_spacedrum_drums",
+  "bankId": "electro_harmonix_spacedrum_drums",
+  "bankName": "Electro Harmonix Spacedrum",
+  "name": "Electro Harmonix Spacedrum",
+  "author": "Electro / ABDSynths",
+  "description": "21 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Drum05.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Drum05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum06.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Drum06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum07.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Drum07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum03.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Drum03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum04.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Drum04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum08.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Drum08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum09.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Drum09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum10.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Drum10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum11.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Drum11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum12.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Drum12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum13.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Drum13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum14.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Drum14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drum02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drum01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum15.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Drum15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum16.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Drum16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum17.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Drum17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum18.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Drum18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum19.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Drum19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum20.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Drum20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum21.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Drum21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+/* ABDMCX0X -- mcx-midilearn-modal.css (100% tokenized, < 95 lines) */
+dialog.mcx-midilearn-dialog {
+  position: fixed; inset: 0; margin: auto; z-index: var(--z-modal, 10000); padding: 0;
+  width: min(920px, 95vw); max-width: 95vw; height: min(84vh, 760px); max-height: min(84vh, 760px);
+  display: flex; flex-direction: column; background: var(--modal-bg, var(--color-panel-bg));
+  color: var(--color-text-main); border: var(--modal-border, 1px solid var(--color-panel-border-strong));
+  border-radius: var(--modal-radius, var(--radius-lg, 8px)); box-shadow: var(--modal-shadow, var(--shadow-elevation-3));
+  box-sizing: border-box; overflow: hidden;
+}
+dialog.mcx-midilearn-dialog::backdrop {
+  background: color-mix(in srgb, var(--color-bg-base) 60%, transparent); backdrop-filter: blur(2px);
+}
+.mcx-midilearn-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px;
+  background: var(--color-panel-surface); border-bottom: 1px solid var(--color-panel-border);
+  cursor: grab; user-select: none; flex-shrink: 0;
+}
+.mcx-midilearn-head:active { cursor: grabbing; }
+.mcx-midilearn-title-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.mcx-midilearn-badge {
+  font-family: var(--font-mono); font-size: 9px; font-weight: 900; padding: 2px 6px;
+  border-radius: var(--radius-xs, 2px); background: var(--color-accent-dim); color: var(--color-accent);
+  letter-spacing: 0.05em; flex-shrink: 0;
+}
+.mcx-midilearn-title {
+  margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; color: var(--color-text-main);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mcx-midilearn-sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--color-text-dim); white-space: nowrap; }
+.mcx-midilearn-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.mcx-midilearn-body {
+  display: flex; flex-direction: column; flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden;
+  padding: 10px 14px 14px; gap: 8px; box-sizing: border-box;
+}
+.mcx-midilearn-dialog .abd-midi-drawer {
+  height: auto !important; min-height: 0 !important; flex: 1 !important; display: flex !important;
+  flex-direction: column !important; gap: 8px !important;
+}
+.mcx-midilearn-dialog .drawer-header { display: none !important; }
+.mcx-ml-profile-bar {
+  display: flex; align-items: center; gap: 8px; padding: 6px 10px; flex-shrink: 0;
+  background: color-mix(in srgb, var(--color-panel-surface) 75%, var(--color-bg-base));
+  border: 1px solid var(--color-panel-border); border-radius: var(--radius-md, 6px);
+}
+.mcx-ml-profile-lbl {
+  font-family: var(--font-mono); font-size: 9px; font-weight: 800; color: var(--color-accent); letter-spacing: 0.05em;
+}
+.mcx-ml-profile-sel {
+  flex: 1; min-width: 140px; height: 26px; padding: 2px 8px; font-family: var(--font-sans); font-size: 11px;
+  background: var(--color-panel-bg); color: var(--color-text-main); border: 1px solid var(--color-panel-border);
+  border-radius: var(--radius-sm, 4px);
+}
+.mcx-ml-profile-btn {
+  height: 26px; padding: 0 10px; font-family: var(--font-sans); font-size: 11px; font-weight: 700;
+  background: var(--color-panel-surface); color: var(--color-text-main); border: 1px solid var(--color-panel-border);
+  border-radius: var(--radius-sm, 4px); cursor: pointer; transition: all var(--transition-fast, 0.15s ease);
+}
+.mcx-ml-profile-btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.mcx-ml-auto-chk {
+  display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-mono); font-size: 10px; color: var(--color-text-dim); cursor: pointer;
+}
+.mcx-midilearn-dialog .abd-midi-drawer__toolbar {
+  flex-shrink: 0; background: color-mix(in srgb, var(--color-panel-surface) 65%, var(--color-bg-base));
+  border: 1px solid var(--color-panel-border); border-radius: var(--radius-md, 6px);
+}
+.mcx-midilearn-dialog .abd-midi-drawer__quick-add {
+  display: flex !important; flex-wrap: wrap !important; gap: 6px !important; align-items: center !important;
+}
+.mcx-midilearn-dialog .abd-midi-drawer__quick-add select { flex: 1; min-width: 180px; }
+.mcx-midilearn-dialog .abd-midi-drawer__list {
+  flex: 1; min-height: 160px; overflow-y: auto !important; overflow-x: hidden !important; padding-right: 4px;
+}
+.mcx-midilearn-dialog .abd-midi-row {
+  border: 1px solid var(--color-panel-border); border-radius: var(--radius-md, 6px);
+  background: color-mix(in srgb, var(--color-panel-surface) 40%, var(--color-bg-base));
+}
+.mcx-midilearn-dialog .abd-midi-row:hover { border-color: var(--color-panel-border-strong); }
+.mcx-midilearn-dialog .abd-midi-row__source-group { flex-wrap: wrap; }

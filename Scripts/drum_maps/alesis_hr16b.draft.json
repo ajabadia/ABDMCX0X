@@ -1,0 +1,574 @@
+{
+  "machine": "alesis_hr16b",
+  "folder": "Alesis HR16B",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "90s Gated Snare.wav",
+      "family": "snare",
+      "display": "90S Gated Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 60609
+      }
+    },
+    {
+      "file": "Aggressive Snare.wav",
+      "family": "snare",
+      "display": "Aggressive Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 42645
+      }
+    },
+    {
+      "file": "Aggressive Tom.wav",
+      "family": "tom",
+      "display": "Aggressive Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 66876
+      }
+    },
+    {
+      "file": "Ambient Bongo.wav",
+      "family": "bongo",
+      "display": "Ambient Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29910
+      }
+    },
+    {
+      "file": "Ambient Puh.wav",
+      "family": null,
+      "display": "Ambient Puh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 29694
+      }
+    },
+    {
+      "file": "Big Foot.wav",
+      "family": null,
+      "display": "Big Foot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 51459
+      }
+    },
+    {
+      "file": "Bottles.wav",
+      "family": null,
+      "display": "Bottles",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 47865
+      }
+    },
+    {
+      "file": "Cabasa.wav",
+      "family": "cabasa",
+      "display": "Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23826
+      }
+    },
+    {
+      "file": "Closed Hihat.wav",
+      "family": "hh_closed",
+      "display": "Closed Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17556
+      }
+    },
+    {
+      "file": "Combination Snare.wav",
+      "family": "snare",
+      "display": "Combination Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 44529
+      }
+    },
+    {
+      "file": "Conga Slap.wav",
+      "family": "conga",
+      "display": "Conga Slap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 30117
+      }
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "family": "crash",
+      "display": "Crash Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 207408
+      }
+    },
+    {
+      "file": "Deep Wood Kick.wav",
+      "family": "kick",
+      "display": "Deep Wood Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41037
+      }
+    },
+    {
+      "file": "Fast Cabasa.wav",
+      "family": "cabasa",
+      "display": "Fast Cabasa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20064
+      }
+    },
+    {
+      "file": "Fat Snare.wav",
+      "family": "snare",
+      "display": "Fat Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40398
+      }
+    },
+    {
+      "file": "Gated Claps.wav",
+      "family": "clap",
+      "display": "Gated Claps",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40962
+      }
+    },
+    {
+      "file": "Gated Sidestick.wav",
+      "family": "rim",
+      "display": "Gated Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 51825
+      }
+    },
+    {
+      "file": "Glass Break.wav",
+      "family": "perc",
+      "display": "Glass Break",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 57891
+      }
+    },
+    {
+      "file": "Hi Agogo Bell.wav",
+      "family": "agogo",
+      "display": "Hi Agogo Bell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45351
+      }
+    },
+    {
+      "file": "Hi Picolo Rim.wav",
+      "family": "rim",
+      "display": "Hi Picolo Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 42426
+      }
+    },
+    {
+      "file": "HI Picolo Snare.wav",
+      "family": "snare",
+      "display": "Hi Picolo Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41589
+      }
+    },
+    {
+      "file": "Hi Power Tom.wav",
+      "family": "tom",
+      "display": "Hi Power Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 122337
+      }
+    },
+    {
+      "file": "Jam Block.wav",
+      "family": null,
+      "display": "Jam Block",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 11706
+      }
+    },
+    {
+      "file": "Lip Pop.wav",
+      "family": null,
+      "display": "Lip Pop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 27948
+      }
+    },
+    {
+      "file": "Mid Hihat.wav",
+      "family": "hh_closed",
+      "display": "Mid Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41193
+      }
+    },
+    {
+      "file": "Mid Power Tom.wav",
+      "family": "tom",
+      "display": "Mid Power Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 141096
+      }
+    },
+    {
+      "file": "Mid Punch Snare.wav",
+      "family": "snare",
+      "display": "Mid Punch Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 36258
+      }
+    },
+    {
+      "file": "Monster Kick.wav",
+      "family": "kick",
+      "display": "Monster Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 42633
+      }
+    },
+    {
+      "file": "Open Conga.wav",
+      "family": "conga",
+      "display": "Open Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45783
+      }
+    },
+    {
+      "file": "Open Hihat.wav",
+      "family": "hh_open",
+      "display": "Open Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 188130
+      }
+    },
+    {
+      "file": "Pipe.wav",
+      "family": null,
+      "display": "Pipe",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 37854
+      }
+    },
+    {
+      "file": "R&B Closed Hat.wav",
+      "family": "hh_closed",
+      "display": "R&B Closed Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20064
+      }
+    },
+    {
+      "file": "Rap Kick.wav",
+      "family": "kick",
+      "display": "Rap Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64308
+      }
+    },
+    {
+      "file": "Rap Snare.wav",
+      "family": "snare",
+      "display": "Rap Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 30309
+      }
+    },
+    {
+      "file": "Reverb Snare.wav",
+      "family": "snare",
+      "display": "Reverb Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 67797
+      }
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "family": "crash",
+      "display": "Ride Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 101205
+      }
+    },
+    {
+      "file": "Rock Hihat.wav",
+      "family": "hh_closed",
+      "display": "Rock Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72726
+      }
+    },
+    {
+      "file": "Scratch.wav",
+      "family": null,
+      "display": "Scratch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26544
+      }
+    },
+    {
+      "file": "Sidestick.wav",
+      "family": "rim",
+      "display": "Sidestick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 21735
+      }
+    },
+    {
+      "file": "Synth Block.wav",
+      "family": null,
+      "display": "Synth Block",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14421
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 47649
+      }
+    },
+    {
+      "file": "Techno Kick.wav",
+      "family": "kick",
+      "display": "Techno Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 47478
+      }
+    },
+    {
+      "file": "Techno Snare.wav",
+      "family": "snare",
+      "display": "Techno Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 73983
+      }
+    },
+    {
+      "file": "Tight Kick.wav",
+      "family": "kick",
+      "display": "Tight Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18222
+      }
+    },
+    {
+      "file": "Tiled Room Kick.wav",
+      "family": "kick",
+      "display": "Tiled Room Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 53919
+      }
+    },
+    {
+      "file": "Torque Wrench.wav",
+      "family": null,
+      "display": "Torque Wrench",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 102837
+      }
+    },
+    {
+      "file": "Trash Can.wav",
+      "family": null,
+      "display": "Trash Can",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 104916
+      }
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "machine": "roland_w_30",
+  "folder": "Roland W-30",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Blokk1.wav",
+      "family": null,
+      "display": "Blokk1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12600
+      }
+    },
+    {
+      "file": "Blokk2.wav",
+      "family": null,
+      "display": "Blokk2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9974
+      }
+    },
+    {
+      "file": "Bottle1.wav",
+      "family": null,
+      "display": "Bottle1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14558
+      }
+    },
+    {
+      "file": "Bottle2.wav",
+      "family": null,
+      "display": "Bottle2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15570
+      }
+    },
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15838
+      }
+    },
+    {
+      "file": "Conga1.wav",
+      "family": "conga",
+      "display": "Conga1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71536
+      }
+    },
+    {
+      "file": "Conga2.wav",
+      "family": "conga",
+      "display": "Conga2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28632
+      }
+    },
+    {
+      "file": "Conga3.wav",
+      "family": "conga",
+      "display": "Conga3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14958
+      }
+    },
+    {
+      "file": "Conga4.wav",
+      "family": "conga",
+      "display": "Conga4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70596
+      }
+    },
+    {
+      "file": "Conga5.wav",
+      "family": "conga",
+      "display": "Conga5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16430
+      }
+    },
+    {
+      "file": "Conga6.wav",
+      "family": "conga",
+      "display": "Conga6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36662
+      }
+    },
+    {
+      "file": "Conga7.wav",
+      "family": "conga",
+      "display": "Conga7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61786
+      }
+    },
+    {
+      "file": "Cubadrm.wav",
+      "family": null,
+      "display": "Cubadrm",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29538
+      }
+    },
+    {
+      "file": "Cubcon1.wav",
+      "family": null,
+      "display": "Cubcon1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8416
+      }
+    },
+    {
+      "file": "Cubcon2.wav",
+      "family": null,
+      "display": "Cubcon2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17078
+      }
+    },
+    {
+      "file": "Cubcon3.wav",
+      "family": null,
+      "display": "Cubcon3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25964
+      }
+    },
+    {
+      "file": "Cy Crash_1.wav",
+      "family": "crash",
+      "display": "Cy Crash 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 192510
+      }
+    },
+    {
+      "file": "Cy Crash_2.wav",
+      "family": "crash",
+      "display": "Cy Crash 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91906
+      }
+    },
+    {
+      "file": "Cy Ride.wav",
+      "family": "ride",
+      "display": "Cy Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 154822
+      }
+    },
+    {
+      "file": "Drum1.wav",
+      "family": null,
+      "display": "Drum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14674
+      }
+    },
+    {
+      "file": "P Agogo.wav",
+      "family": "agogo",
+      "display": "P Agogo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22066
+      }
+    },
+    {
+      "file": "P Big Drum.wav",
+      "family": null,
+      "display": "P Big Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76790
+      }
+    },
+    {
+      "file": "P Cow.wav",
+      "family": "cowbell",
+      "display": "P Cow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20166
+      }
+    },
+    {
+      "file": "P Cuica_H.wav",
+      "family": "cuica",
+      "display": "P Cuica H",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31342
+      }
+    },
+    {
+      "file": "P Cuica_L.wav",
+      "family": "cuica",
+      "display": "P Cuica L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19544
+      }
+    },
+    {
+      "file": "P Maracas.wav",
+      "family": "maracas",
+      "display": "P Maracas",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17520
+      }
+    },
+    {
+      "file": "P Shaker_3.wav",
+      "family": "shaker",
+      "display": "P Shaker 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14530
+      }
+    },
+    {
+      "file": "P Tambourin.wav",
+      "family": "tambourine",
+      "display": "P Tambourin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35696
+      }
+    },
+    {
+      "file": "P Timbale_H.wav",
+      "family": "timbale",
+      "display": "P Timbale H",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60726
+      }
+    },
+    {
+      "file": "P Timbale_L.wav",
+      "family": "timbale",
+      "display": "P Timbale L",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88980
+      }
+    },
+    {
+      "file": "P Triangle.wav",
+      "family": "triangle",
+      "display": "P Triangle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 89318
+      }
+    },
+    {
+      "file": "P Whistle.wav",
+      "family": "whistle",
+      "display": "P Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63104
+      }
+    },
+    {
+      "file": "P Woodblock.wav",
+      "family": null,
+      "display": "P Woodblock",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15498
+      }
+    },
+    {
+      "file": "Sn 1.wav",
+      "family": null,
+      "display": "Sn 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37758
+      }
+    },
+    {
+      "file": "Sn 2.wav",
+      "family": null,
+      "display": "Sn 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17654
+      }
+    },
+    {
+      "file": "Sn 3.wav",
+      "family": null,
+      "display": "Sn 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17344
+      }
+    }
+  ]
+}

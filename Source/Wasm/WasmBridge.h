@@ -59,6 +59,12 @@ extern "C"
     WASM_EXPORT int loadBankFromMemory(const uint8_t* data, int sizeBytes);
 
     /**
+     * Loads a raw S900/S950 disk image program into the focused part. Returns 1
+     * on success. Samples must already be in the wave pool: no 12-bit decoding.
+     */
+    WASM_EXPORT int loadAkaiS950DiskFromMemory(const uint8_t* data, int sizeBytes);
+
+    /**
      * Retrieves audio telemetry snapshot for UI VU meters and active voices count.
      */
     WASM_EXPORT void getAudioSnapshot(float* peakL, float* peakR, int* activeVoices);
@@ -190,4 +196,12 @@ extern "C"
     WASM_EXPORT int offlineBounceBegin(int bars, float tailSec, int isolatePart, int isolateBank, int useSongMode);
     WASM_EXPORT int offlineBounceRenderChunk(float* outL, float* outR, int numFrames);
     WASM_EXPORT void offlineBounceEnd();
+
+    /** Chord engine, strum timing and 16-slot chord memory for the WebUI. */
+    WASM_EXPORT void generateChordNotes(uint8_t rootMidiNote, int scaleType, int degree, int voicing, int inversion, uint8_t* outNotes, int* outCount);
+    WASM_EXPORT void strumChord(uint8_t rootMidiNote, int scaleType, int degree, int voicing, int inversion, int strumSpeedMs, int direction, float humanizeMs, uint8_t* outNotes, int32_t* outDelayTicks, int* outCount);
+    WASM_EXPORT void setChordMemorySlot(int slotIdx, uint8_t rootMidiNote, int chordType, int voicing, int inversion);
+    WASM_EXPORT void getChordMemorySlot(int slotIdx, uint8_t* outRoot, int* outType, int* outVoicing, int* outInversion);
+    WASM_EXPORT void setHostSync(int enabled) noexcept;
+    WASM_EXPORT void setMasterTempo(float bpm) noexcept;
 }

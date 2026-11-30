@@ -1,0 +1,82 @@
+{
+  "machine": "korg_poly_800",
+  "folder": "Korg Poly-800",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassdrum-01.wav",
+      "family": "snare",
+      "display": "Bassdrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16102
+      }
+    },
+    {
+      "file": "Bassdrum-02.wav",
+      "family": "snare",
+      "display": "Bassdrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48546
+      }
+    },
+    {
+      "file": "Bassdrum-03.wav",
+      "family": "snare",
+      "display": "Bassdrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 172738
+      }
+    },
+    {
+      "file": "Bassdrum-04.wav",
+      "family": "snare",
+      "display": "Bassdrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28690
+      }
+    },
+    {
+      "file": "Clap-01.WAV",
+      "family": "clap",
+      "display": "Clap 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59824
+      }
+    },
+    {
+      "file": "Snare-01.WAV",
+      "family": "snare",
+      "display": "Snare 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35894
+      }
+    }
+  ]
+}

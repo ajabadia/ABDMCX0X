@@ -1,0 +1,310 @@
+{
+  "machine": "solton_disco_64",
+  "folder": "Solton Disco-64",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD 1.wav",
+      "family": "kick",
+      "display": "Bd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32746
+      }
+    },
+    {
+      "file": "BD 2.wav",
+      "family": "kick",
+      "display": "Bd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40330
+      }
+    },
+    {
+      "file": "BD 3.wav",
+      "family": "kick",
+      "display": "Bd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36338
+      }
+    },
+    {
+      "file": "BD 4.wav",
+      "family": "kick",
+      "display": "Bd 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31754
+      }
+    },
+    {
+      "file": "Clav1.wav",
+      "family": null,
+      "display": "Clav1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16006
+      }
+    },
+    {
+      "file": "Clav2.wav",
+      "family": null,
+      "display": "Clav2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12894
+      }
+    },
+    {
+      "file": "Cym1.wav",
+      "family": null,
+      "display": "Cym1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 107334
+      }
+    },
+    {
+      "file": "Cym2.wav",
+      "family": null,
+      "display": "Cym2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 97938
+      }
+    },
+    {
+      "file": "Cym3.wav",
+      "family": null,
+      "display": "Cym3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 125306
+      }
+    },
+    {
+      "file": "Cym4.wav",
+      "family": null,
+      "display": "Cym4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 132350
+      }
+    },
+    {
+      "file": "HH 1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9310
+      }
+    },
+    {
+      "file": "HH 2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10178
+      }
+    },
+    {
+      "file": "HH 3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11090
+      }
+    },
+    {
+      "file": "HH 4.wav",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10926
+      }
+    },
+    {
+      "file": "Per 1.wav",
+      "family": "perc",
+      "display": "Per 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16606
+      }
+    },
+    {
+      "file": "Per 2.wav",
+      "family": "perc",
+      "display": "Per 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20506
+      }
+    },
+    {
+      "file": "Per 3.wav",
+      "family": "perc",
+      "display": "Per 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35422
+      }
+    },
+    {
+      "file": "Per 4.wav",
+      "family": "perc",
+      "display": "Per 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28350
+      }
+    },
+    {
+      "file": "Rim1.wav",
+      "family": "rim",
+      "display": "Rim1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 706
+      }
+    },
+    {
+      "file": "Rim2.wav",
+      "family": "rim",
+      "display": "Rim2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 618
+      }
+    },
+    {
+      "file": "Rim3.wav",
+      "family": "rim",
+      "display": "Rim3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 818
+      }
+    },
+    {
+      "file": "SD 1.wav",
+      "family": "snare",
+      "display": "Sd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11338
+      }
+    },
+    {
+      "file": "SD 2.wav",
+      "family": "snare",
+      "display": "Sd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13586
+      }
+    },
+    {
+      "file": "SD 3.wav",
+      "family": "snare",
+      "display": "Sd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16210
+      }
+    },
+    {
+      "file": "SD 4.wav",
+      "family": "snare",
+      "display": "Sd 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10690
+      }
+    }
+  ]
+}

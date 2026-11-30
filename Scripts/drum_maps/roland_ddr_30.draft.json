@@ -1,0 +1,298 @@
+{
+  "machine": "roland_ddr_30",
+  "folder": "Roland DDR-30",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum_1.wav",
+      "family": "snare",
+      "display": "Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26780
+      }
+    },
+    {
+      "file": "BassDrum_2.wav",
+      "family": "snare",
+      "display": "Bassdrum 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40584
+      }
+    },
+    {
+      "file": "BassDrum_3.wav",
+      "family": "snare",
+      "display": "Bassdrum 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42856
+      }
+    },
+    {
+      "file": "BassDrum_4.wav",
+      "family": "snare",
+      "display": "Bassdrum 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38360
+      }
+    },
+    {
+      "file": "BassDrum_5.wav",
+      "family": "snare",
+      "display": "Bassdrum 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39976
+      }
+    },
+    {
+      "file": "BassDrum_6.wav",
+      "family": "snare",
+      "display": "Bassdrum 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16932
+      }
+    },
+    {
+      "file": "BassDrum_7.wav",
+      "family": "snare",
+      "display": "Bassdrum 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13020
+      }
+    },
+    {
+      "file": "BassDrum_8.wav",
+      "family": "snare",
+      "display": "Bassdrum 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19424
+      }
+    },
+    {
+      "file": "Sdrum1.wav",
+      "family": "snare",
+      "display": "Sdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35496
+      }
+    },
+    {
+      "file": "Sdrum2.wav",
+      "family": "snare",
+      "display": "Sdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26280
+      }
+    },
+    {
+      "file": "Sdrum3.wav",
+      "family": "snare",
+      "display": "Sdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23488
+      }
+    },
+    {
+      "file": "Sdrum4.wav",
+      "family": "snare",
+      "display": "Sdrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55056
+      }
+    },
+    {
+      "file": "Sdrum5.wav",
+      "family": "snare",
+      "display": "Sdrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30088
+      }
+    },
+    {
+      "file": "Sdrum6.wav",
+      "family": "snare",
+      "display": "Sdrum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19760
+      }
+    },
+    {
+      "file": "Sdrum7.wav",
+      "family": "snare",
+      "display": "Sdrum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60508
+      }
+    },
+    {
+      "file": "Sdrum8.wav",
+      "family": "snare",
+      "display": "Sdrum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54140
+      }
+    },
+    {
+      "file": "Timpani1.wav",
+      "family": null,
+      "display": "Timpani1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 152760
+      }
+    },
+    {
+      "file": "Timpani2.wav",
+      "family": null,
+      "display": "Timpani2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83216
+      }
+    },
+    {
+      "file": "Tom1.wav",
+      "family": "tom",
+      "display": "Tom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 147292
+      }
+    },
+    {
+      "file": "Tom2.wav",
+      "family": "tom",
+      "display": "Tom2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 120504
+      }
+    },
+    {
+      "file": "Tom3.wav",
+      "family": "tom",
+      "display": "Tom3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 193844
+      }
+    },
+    {
+      "file": "Tom4.wav",
+      "family": "tom",
+      "display": "Tom4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62240
+      }
+    },
+    {
+      "file": "Tom5.wav",
+      "family": "tom",
+      "display": "Tom5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 161544
+      }
+    },
+    {
+      "file": "Tom6.wav",
+      "family": "tom",
+      "display": "Tom6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26044
+      }
+    }
+  ]
+}

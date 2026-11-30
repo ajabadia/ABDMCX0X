@@ -1,0 +1,1042 @@
+{
+  "machine": "roland_tr727",
+  "folder": "Roland TR727",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio de variante; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "different set/Agogh.wav",
+      "family": null,
+      "display": "Agogh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12186
+      }
+    },
+    {
+      "file": "different set/Agogl.wav",
+      "family": null,
+      "display": "Agogl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10096
+      }
+    },
+    {
+      "file": "different set/Bngoh.wav",
+      "family": null,
+      "display": "Bngoh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5280
+      }
+    },
+    {
+      "file": "different set/Bngol.wav",
+      "family": null,
+      "display": "Bngol",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10044
+      }
+    },
+    {
+      "file": "different set/Boing.wav",
+      "family": "perc",
+      "display": "Boing",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73056
+      }
+    },
+    {
+      "file": "different set/Boombass.wav",
+      "family": "kick",
+      "display": "Boombass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 75184
+      }
+    },
+    {
+      "file": "different set/Cngad.wav",
+      "family": null,
+      "display": "Cngad",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3860
+      }
+    },
+    {
+      "file": "different set/Cngah.wav",
+      "family": null,
+      "display": "Cngah",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12192
+      }
+    },
+    {
+      "file": "different set/Cngal.wav",
+      "family": null,
+      "display": "Cngal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28792
+      }
+    },
+    {
+      "file": "different set/Distort1.wav",
+      "family": null,
+      "display": "Distort1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28118
+      }
+    },
+    {
+      "file": "different set/Fmish.wav",
+      "family": null,
+      "display": "Fmish",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84908
+      }
+    },
+    {
+      "file": "different set/Highrhit.wav",
+      "family": null,
+      "display": "Highrhit",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18372
+      }
+    },
+    {
+      "file": "different set/Marca.wav",
+      "family": null,
+      "display": "Marca",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5460
+      }
+    },
+    {
+      "file": "different set/Perchit1.wav",
+      "family": "perc",
+      "display": "Perchit1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5904
+      }
+    },
+    {
+      "file": "different set/Qjada.wav",
+      "family": null,
+      "display": "Qjada",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91090
+      }
+    },
+    {
+      "file": "different set/Shakr.wav",
+      "family": null,
+      "display": "Shakr",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8122
+      }
+    },
+    {
+      "file": "different set/Synbass1.wav",
+      "family": "kick",
+      "display": "Synbass1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12108
+      }
+    },
+    {
+      "file": "different set/Synbass2.wav",
+      "family": "kick",
+      "display": "Synbass2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12492
+      }
+    },
+    {
+      "file": "different set/Synbass3.wav",
+      "family": "kick",
+      "display": "Synbass3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20220
+      }
+    },
+    {
+      "file": "different set/Tambh.wav",
+      "family": "tambourine",
+      "display": "Tambh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5820
+      }
+    },
+    {
+      "file": "different set/Tambl.wav",
+      "family": "tambourine",
+      "display": "Tambl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22774
+      }
+    },
+    {
+      "file": "different set/Tblon.wav",
+      "family": null,
+      "display": "Tblon",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 79800
+      }
+    },
+    {
+      "file": "different set/Tmblh.wav",
+      "family": null,
+      "display": "Tmblh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36554
+      }
+    },
+    {
+      "file": "different set/Tmbll.wav",
+      "family": null,
+      "display": "Tmbll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45700
+      }
+    },
+    {
+      "file": "different set/Weird1.wav",
+      "family": null,
+      "display": "Weird1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70322
+      }
+    },
+    {
+      "file": "different set/Whstl.wav",
+      "family": null,
+      "display": "Whstl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18888
+      }
+    },
+    {
+      "file": "Orig/Cabasa-Orig.wav",
+      "family": "cabasa",
+      "display": "Cabasa Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20787
+      }
+    },
+    {
+      "file": "Orig/Hi-Agogo-Orig.wav",
+      "family": "agogo",
+      "display": "Hi Agogo Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 19200
+      }
+    },
+    {
+      "file": "Orig/Hi-Bongo-Orig.wav",
+      "family": "bongo",
+      "display": "Hi Bongo Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 36375
+      }
+    },
+    {
+      "file": "Orig/Hi-Conga-Mute-Orig.wav",
+      "family": "conga",
+      "display": "Hi Conga Mute Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23397
+      }
+    },
+    {
+      "file": "Orig/Hi-Conga-Open-Orig.wav",
+      "family": "conga",
+      "display": "Hi Conga Open Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23235
+      }
+    },
+    {
+      "file": "Orig/Hi-Timbale-Orig.wav",
+      "family": "timbale",
+      "display": "Hi Timbale Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 88836
+      }
+    },
+    {
+      "file": "Orig/Long-Whistle-Orig.wav",
+      "family": "whistle",
+      "display": "Long Whistle Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 35760
+      }
+    },
+    {
+      "file": "Orig/Low-Agogo-Orig.wav",
+      "family": "agogo",
+      "display": "Low Agogo Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21840
+      }
+    },
+    {
+      "file": "Orig/Low-Bongo-Orig.wav",
+      "family": "bongo",
+      "display": "Low Bongo Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 27480
+      }
+    },
+    {
+      "file": "Orig/Low-Conga-Orig.wav",
+      "family": "conga",
+      "display": "Low Conga Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 62214
+      }
+    },
+    {
+      "file": "Orig/Low-Timbale-Orig.wav",
+      "family": "timbale",
+      "display": "Low Timbale Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 89535
+      }
+    },
+    {
+      "file": "Orig/Maracas-Orig.wav",
+      "family": "maracas",
+      "display": "Maracas Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 13896
+      }
+    },
+    {
+      "file": "Orig/Quijada-Orig.wav",
+      "family": null,
+      "display": "Quijada Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 188157
+      }
+    },
+    {
+      "file": "Orig/Short-Whistle-Orig.wav",
+      "family": "whistle",
+      "display": "Short Whistle Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 18321
+      }
+    },
+    {
+      "file": "Orig/Star-Chime-Orig.wav",
+      "family": null,
+      "display": "Star Chime Orig",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 189684
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Cabasa-TubeAmp-Clean.wav",
+      "family": "cabasa",
+      "display": "Cabasa Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 15336
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Agogo-TubeAmp-Clean.wav",
+      "family": "agogo",
+      "display": "Hi Agogo Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 42288
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Bongo-TubeAmp-Clean.wav",
+      "family": "bongo",
+      "display": "Hi Bongo Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 14409
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Conga-Mute-TubeAmp-Clean.wav",
+      "family": "conga",
+      "display": "Hi Conga Mute Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 13410
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Conga-Open-TubeAmp-Clean.wav",
+      "family": "conga",
+      "display": "Hi Conga Open Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 42093
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Timbale-TubeAmp-Clean.wav",
+      "family": "timbale",
+      "display": "Hi Timbale Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 93486
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Long-Whistle-TubeAmp-Clean.wav",
+      "family": "whistle",
+      "display": "Long Whistle Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 41856
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Agogo-TubeAmp-Clean.wav",
+      "family": "agogo",
+      "display": "Low Agogo Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 43884
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Bongo-TubeAmp-Clean.wav",
+      "family": "bongo",
+      "display": "Low Bongo Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 37521
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Conga-TubeAmp-Clean.wav",
+      "family": "conga",
+      "display": "Low Conga Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 71058
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Timbale-TubeAmp-Clean.wav",
+      "family": "timbale",
+      "display": "Low Timbale Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 98784
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Maracas-TubeAmp-Clean.wav",
+      "family": "maracas",
+      "display": "Maracas Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 16032
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Quijada-TubeAmp-Clean.wav",
+      "family": null,
+      "display": "Quijada Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 174240
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Short-Whistle-TubeAmp-Clean.wav",
+      "family": "whistle",
+      "display": "Short Whistle Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20412
+      }
+    },
+    {
+      "file": "TubeAmp-Clean/Star-Chime-TubeAmp-Clean.wav",
+      "family": null,
+      "display": "Star Chime Tubeamp Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 202236
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Cabasa-TubeAmp-Dirty.wav",
+      "family": "cabasa",
+      "display": "Cabasa Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 25164
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Agogo-TubeAmp-Dirty.wav",
+      "family": "agogo",
+      "display": "Hi Agogo Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21276
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Bongo-TubeAmp-Dirty.wav",
+      "family": "bongo",
+      "display": "Hi Bongo Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26871
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Conga-Mute-TubeAmp-Dirty.wav",
+      "family": "conga",
+      "display": "Hi Conga Mute Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22482
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Conga-Open-TubeAmp-Dirty.wav",
+      "family": "conga",
+      "display": "Hi Conga Open Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 27909
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Timbale-TubeAmp-Dirty.wav",
+      "family": "timbale",
+      "display": "Hi Timbale Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 89973
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Long-Whistle-TubeAmp-Dirty.wav",
+      "family": "whistle",
+      "display": "Long Whistle Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 43344
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Agogo-TubeAmp-Dirty.wav",
+      "family": "agogo",
+      "display": "Low Agogo Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23148
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Bongo-TubeAmp-Dirty.wav",
+      "family": "bongo",
+      "display": "Low Bongo Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 24009
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Timbale-TubeAmp-Durty.wav",
+      "family": "timbale",
+      "display": "Low Timbale Tubeamp Durty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 94272
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/LowConga-TubeAmp-Dirty.wav",
+      "family": "conga",
+      "display": "Lowconga Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 54924
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Maracas-TubeAmp-Dirty.wav",
+      "family": "maracas",
+      "display": "Maracas Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 35775
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Quijada-TubeAmp-Dirty.wav",
+      "family": null,
+      "display": "Quijada Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 178704
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Short-Whistle-TubeAmp-Dirty.wav",
+      "family": "whistle",
+      "display": "Short Whistle Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 19776
+      }
+    },
+    {
+      "file": "TubeAmp-Dirty/Star-Chime-TubeAmp-Dirty.wav",
+      "family": null,
+      "display": "Star Chime Tubeamp Dirty",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 175800
+      }
+    },
+    {
+      "file": "TubeEQ/Cabasa-TubeEQ.wav",
+      "family": "cabasa",
+      "display": "Cabasa Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 15552
+      }
+    },
+    {
+      "file": "TubeEQ/Hi-Agogo-TubeEQ.wav",
+      "family": "agogo",
+      "display": "Hi Agogo Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20289
+      }
+    },
+    {
+      "file": "TubeEQ/Hi-Bongo-TubeEQ.wav",
+      "family": "bongo",
+      "display": "Hi Bongo Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21309
+      }
+    },
+    {
+      "file": "TubeEQ/Hi-Conga-Mute-TubeEQ.wav",
+      "family": "conga",
+      "display": "Hi Conga Mute Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 14274
+      }
+    },
+    {
+      "file": "TubeEQ/Hi-Conga-Open-TubeEQ.wav",
+      "family": "conga",
+      "display": "Hi Conga Open Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 25848
+      }
+    },
+    {
+      "file": "TubeEQ/Hi-Timbale-TubeEQ.wav",
+      "family": "timbale",
+      "display": "Hi Timbale Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 99504
+      }
+    },
+    {
+      "file": "TubeEQ/Long-Whistle-TubeEQ.wav",
+      "family": "whistle",
+      "display": "Long Whistle Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 37017
+      }
+    },
+    {
+      "file": "TubeEQ/Low-Agogo-TubeEQ.wav",
+      "family": "agogo",
+      "display": "Low Agogo Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 38646
+      }
+    },
+    {
+      "file": "TubeEQ/Low-Bongo-TubeEQ.wav",
+      "family": "bongo",
+      "display": "Low Bongo Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 24705
+      }
+    },
+    {
+      "file": "TubeEQ/Low-Conga-TubeEQ.wav",
+      "family": "conga",
+      "display": "Low Conga Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 57300
+      }
+    },
+    {
+      "file": "TubeEQ/Low-Timbale-TubeEQ.wav",
+      "family": "timbale",
+      "display": "Low Timbale Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 97620
+      }
+    },
+    {
+      "file": "TubeEQ/Maracas-TubeEQ.wav",
+      "family": "maracas",
+      "display": "Maracas Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 4398
+      }
+    },
+    {
+      "file": "TubeEQ/Quijada-TubeEQ.wav",
+      "family": null,
+      "display": "Quijada Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 179376
+      }
+    },
+    {
+      "file": "TubeEQ/Short-Whistle-TubeEQ.wav",
+      "family": "whistle",
+      "display": "Short Whistle Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22422
+      }
+    },
+    {
+      "file": "TubeEQ/Star-Chime-TubeEQ.wav",
+      "family": null,
+      "display": "Star Chime Tubeeq",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 242496
+      }
+    }
+  ]
+}

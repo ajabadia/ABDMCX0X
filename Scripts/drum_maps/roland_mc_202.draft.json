@@ -1,0 +1,118 @@
+{
+  "machine": "roland_mc_202",
+  "folder": "Roland MC-202",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BM1.WAV",
+      "family": null,
+      "display": "Bm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 19482
+      }
+    },
+    {
+      "file": "BM2.WAV",
+      "family": null,
+      "display": "Bm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 20606
+      }
+    },
+    {
+      "file": "BM3.WAV",
+      "family": null,
+      "display": "Bm3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 18814
+      }
+    },
+    {
+      "file": "BM4.WAV",
+      "family": null,
+      "display": "Bm4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 22506
+      }
+    },
+    {
+      "file": "BM5.WAV",
+      "family": null,
+      "display": "Bm5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 20694
+      }
+    },
+    {
+      "file": "SHT1.WAV",
+      "family": null,
+      "display": "Sht1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 9020
+      }
+    },
+    {
+      "file": "SHT2.WAV",
+      "family": null,
+      "display": "Sht2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 1138
+      }
+    },
+    {
+      "file": "SHT3.WAV",
+      "family": null,
+      "display": "Sht3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 1734
+      }
+    },
+    {
+      "file": "SHT4.WAV",
+      "family": null,
+      "display": "Sht4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 11910
+      }
+    }
+  ]
+}

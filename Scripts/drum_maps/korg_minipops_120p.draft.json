@@ -1,0 +1,394 @@
+{
+  "machine": "korg_minipops_120p",
+  "folder": "Korg Minipops 120P",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con sufijo de variante; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassdrum-01.wav",
+      "family": "snare",
+      "display": "Bassdrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33508
+      }
+    },
+    {
+      "file": "Bassdrum-02.wav",
+      "family": "snare",
+      "display": "Bassdrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21082
+      }
+    },
+    {
+      "file": "Bassdrum-03.wav",
+      "family": "snare",
+      "display": "Bassdrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27522
+      }
+    },
+    {
+      "file": "Bassdrum-04.wav",
+      "family": "snare",
+      "display": "Bassdrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29246
+      }
+    },
+    {
+      "file": "Bassdrum-05.wav",
+      "family": "snare",
+      "display": "Bassdrum 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19228
+      }
+    },
+    {
+      "file": "Bassdrum-06.wav",
+      "family": "snare",
+      "display": "Bassdrum 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11322
+      }
+    },
+    {
+      "file": "Bassdrum-07.wav",
+      "family": "snare",
+      "display": "Bassdrum 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60674
+      }
+    },
+    {
+      "file": "Hat Closed-01.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11082
+      }
+    },
+    {
+      "file": "Hat Closed-02.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5334
+      }
+    },
+    {
+      "file": "Hat Closed-03.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5414
+      }
+    },
+    {
+      "file": "Hat Closed-04.wav",
+      "family": "hh_closed",
+      "display": "Hat Closed 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13204
+      }
+    },
+    {
+      "file": "Hat Open-01.wav",
+      "family": "hh_open",
+      "display": "Hat Open 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23438
+      }
+    },
+    {
+      "file": "Hat Open-02.wav",
+      "family": "hh_open",
+      "display": "Hat Open 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23248
+      }
+    },
+    {
+      "file": "Hat Open-03.wav",
+      "family": "hh_open",
+      "display": "Hat Open 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40498
+      }
+    },
+    {
+      "file": "Hat Open-04.wav",
+      "family": "hh_open",
+      "display": "Hat Open 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43706
+      }
+    },
+    {
+      "file": "Snaredrum-01.wav",
+      "family": "snare",
+      "display": "Snaredrum 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8562
+      }
+    },
+    {
+      "file": "Snaredrum-02.wav",
+      "family": "snare",
+      "display": "Snaredrum 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15278
+      }
+    },
+    {
+      "file": "Snaredrum-03.wav",
+      "family": "snare",
+      "display": "Snaredrum 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11442
+      }
+    },
+    {
+      "file": "Snaredrum-04.wav",
+      "family": "snare",
+      "display": "Snaredrum 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9396
+      }
+    },
+    {
+      "file": "Snaredrum-05.wav",
+      "family": "snare",
+      "display": "Snaredrum 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9080
+      }
+    },
+    {
+      "file": "Snaredrum-06.wav",
+      "family": "snare",
+      "display": "Snaredrum 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16208
+      }
+    },
+    {
+      "file": "Snaredrum-07.wav",
+      "family": "snare",
+      "display": "Snaredrum 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16396
+      }
+    },
+    {
+      "file": "Snaredrum-08.wav",
+      "family": "snare",
+      "display": "Snaredrum 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13362
+      }
+    },
+    {
+      "file": "Snaredrum-09.wav",
+      "family": "snare",
+      "display": "Snaredrum 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12158
+      }
+    },
+    {
+      "file": "Snaredrum-10.wav",
+      "family": "snare",
+      "display": "Snaredrum 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15918
+      }
+    },
+    {
+      "file": "Snaredrum-11.wav",
+      "family": "snare",
+      "display": "Snaredrum 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20696
+      }
+    },
+    {
+      "file": "Snaredrum-12.wav",
+      "family": "snare",
+      "display": "Snaredrum 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4692
+      }
+    },
+    {
+      "file": "Snaredrum-13.wav",
+      "family": "snare",
+      "display": "Snaredrum 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4474
+      }
+    },
+    {
+      "file": "Tom-01.wav",
+      "family": "tom",
+      "display": "Tom 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1890
+      }
+    },
+    {
+      "file": "Tom-02.wav",
+      "family": "tom",
+      "display": "Tom 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2378
+      }
+    },
+    {
+      "file": "Woodblock-01.wav",
+      "family": null,
+      "display": "Woodblock 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3654
+      }
+    },
+    {
+      "file": "Woodblock-02.wav",
+      "family": null,
+      "display": "Woodblock 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4576
+      }
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "machine": "simmons_mtx9",
+  "folder": "Simmons MTX9",
+  "bank": "Simmons_MTX9_Drums.abdbank",
+  "id": "simmons_mtx9_drums",
+  "bankId": "simmons_mtx9_drums",
+  "bankName": "Simmons MTX9",
+  "name": "Simmons MTX9",
+  "author": "Simmons / ABDSynths",
+  "description": "45 sonidos de percussion por subdirectorio a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "MTX9_FactoryA/HT5.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Ht5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/LT1.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Lt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/LT2.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Lt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/HT3.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Ht3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/HT4.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Ht4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/LT3.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Lt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/LT4.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Lt4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/LT5.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Lt5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/MT1.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Mt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/MT2.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Mt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/MT3.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Mt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/MT4.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Mt4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/HT2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Ht2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/HT1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Ht1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryA/MT5.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Mt5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CB1.WAV",
+      "note": 85,
+      "family": "perc",
+      "name": "Cb1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CB2.WAV",
+      "note": 86,
+      "family": "perc",
+      "name": "Cb2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CB3.WAV",
+      "note": 87,
+      "family": "perc",
+      "name": "Cb3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CL1.WAV",
+      "note": 88,
+      "family": "perc",
+      "name": "Cl1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CL2.WAV",
+      "note": 89,
+      "family": "perc",
+      "name": "Cl2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CL3.WAV",
+      "note": 90,
+      "family": "perc",
+      "name": "Cl3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CP1.WAV",
+      "note": 91,
+      "family": "perc",
+      "name": "Cp1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CP2.WAV",
+      "note": 92,
+      "family": "perc",
+      "name": "Cp2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/CP3.WAV",
+      "note": 93,
+      "family": "perc",
+      "name": "Cp3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/HH1.WAV",
+      "note": 94,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/HH2.WAV",
+      "note": 95,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/HH3.WAV",
+      "note": 96,
+      "family": "perc",
+      "name": "Hh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/TM1.WAV",
+      "note": 97,
+      "family": "perc",
+      "name": "Tm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/TM2.WAV",
+      "note": 98,
+      "family": "perc",
+      "name": "Tm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryB/TM3.WAV",
+      "note": 99,
+      "family": "perc",
+      "name": "Tm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/CB1.WAV",
+      "note": 100,
+      "family": "perc",
+      "name": "Cb1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/CB2.WAV",
+      "note": 101,
+      "family": "perc",
+      "name": "Cb2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/CB3.WAV",
+      "note": 102,
+      "family": "perc",
+      "name": "Cb3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/HH1.WAV",
+      "note": 103,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/HH2.WAV",
+      "note": 104,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/HH3.WAV",
+      "note": 105,
+      "family": "perc",
+      "name": "Hh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/HT1.WAV",
+      "note": 106,
+      "family": "perc",
+      "name": "Ht1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/HT2.WAV",
+      "note": 107,
+      "family": "perc",
+      "name": "Ht2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/LT1.WAV",
+      "note": 108,
+      "family": "perc",
+      "name": "Lt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/LT2.WAV",
+      "note": 109,
+      "family": "perc",
+      "name": "Lt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/LT3.WAV",
+      "note": 110,
+      "family": "perc",
+      "name": "Lt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/MT1.WAV",
+      "note": 111,
+      "family": "perc",
+      "name": "Mt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/TM1.WAV",
+      "note": 112,
+      "family": "perc",
+      "name": "Tm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/TM2.WAV",
+      "note": 113,
+      "family": "perc",
+      "name": "Tm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MTX9_FactoryC/TM3.WAV",
+      "note": 114,
+      "family": "perc",
+      "name": "Tm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

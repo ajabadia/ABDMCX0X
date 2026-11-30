@@ -1,10 +1,10 @@
 /**
  * ABDMCX0X -- McxSoundBankModal.ts
  * Clean dialog for choosing or dropping a Sound Bank (.abdbank) for the active track.
- * Strictly < 200 lines.
+ * Canonical WebFrame createModalDialog implementation (< 140 lines).
  */
 
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxAppState } from '../app/McxAppState';
 import { loadBankIntoPart, soundBankRegistry, type McxSoundBankEntry } from '../app/McxSoundBankManager';
@@ -18,22 +18,22 @@ export interface McxSoundBankModalOptions {
 }
 
 export class McxSoundBankModal {
-  private readonly dialog: HTMLDialogElement;
+  private readonly shell: ModalDialogInstance;
   private currentPart = 0;
   private readonly opts: McxSoundBankModalOptions;
-  private readonly onEscKey = (ev: KeyboardEvent) => { if (ev.key === 'Escape' && this.dialog.open) this.close(); };
 
   constructor(opts: McxSoundBankModalOptions) {
     this.opts = opts;
-    this.dialog = document.createElement('dialog');
-    this.dialog.className = 'mcx-soundbank-dialog';
-    this.dialog.setAttribute('aria-labelledby', 'mcx-soundbank-title');
-    document.body.appendChild(this.dialog);
-
-    this.dialog.addEventListener('close', () => {
-      window.removeEventListener('keydown', this.onEscKey);
+    this.shell = createModalDialog({
+      id: 'mcx-soundbank-dialog',
+      badge: 'P01',
+      title: 'SELECCIONAR BANCO DE SONIDO PCM (.abdbank)',
+      subtitle: 'Librerias instaladas',
+      className: 'mcx-soundbank-dialog',
+      closeLabel: t('mcx.close'),
     });
-    this.dialog.addEventListener('click', (ev) => {
+
+    this.shell.dialog.addEventListener('click', (ev) => {
       const target = ev.target as HTMLElement | null;
       if (target?.closest('[data-act="close"]')) this.close();
       const card = target?.closest<HTMLElement>('[data-bank-id]');
@@ -52,20 +52,11 @@ export class McxSoundBankModal {
     this.currentPart = partIdx;
     this.syncTheme();
     this.render();
-    if (!this.dialog.open) {
-      if (typeof this.dialog.showModal === 'function') this.dialog.showModal();
-      else this.dialog.setAttribute('open', '');
-    }
-    window.addEventListener('keydown', this.onEscKey);
-    bringToFront(this.dialog);
+    this.shell.open();
   }
 
-  public close(): void {
-    window.removeEventListener('keydown', this.onEscKey);
-    if (!this.dialog.open) return;
-    if (typeof this.dialog.close === 'function') this.dialog.close();
-    else this.dialog.removeAttribute('open');
-  }
+  public close(): void { this.shell.close(); }
+  public isOpen(): boolean { return this.shell.isOpen(); }
 
   private async selectBank(bankId: string, cardEl: HTMLElement): Promise<void> {
     const bank = soundBankRegistry.getBankById(bankId);
@@ -84,7 +75,7 @@ export class McxSoundBankModal {
 
   public syncTheme(): void {
     const theme = document.documentElement.getAttribute('data-theme');
-    if (theme) this.dialog.setAttribute('data-theme', theme);
+    if (theme) this.shell.dialog.setAttribute('data-theme', theme);
   }
 
   private render(): void {
@@ -92,6 +83,11 @@ export class McxSoundBankModal {
     const ps = this.opts.state.partsState[p];
     const banks = soundBankRegistry.getBanks();
     const activeBankId = ps?.soundBankId;
+
+    this.shell.badgeEl.textContent = `P${String(p + 1).padStart(2, '0')}`;
+    this.shell.titleEl.textContent = 'SELECCIONAR BANCO DE SONIDO PCM (.abdbank)';
+    this.shell.subEl.textContent = `Librerias instaladas para la Pista ${p + 1} (${ps?.name || 'Init'})`;
+    this.shell.subEl.hidden = false;
 
     const cardsHtml = banks.length > 0 ? banks.map((b) => {
       const count = b.items.filter((it) => it.itemType === 1).length;
@@ -113,42 +109,25 @@ export class McxSoundBankModal {
         </div>
       `;
     }).join('') : `
-      <div style="grid-column: 1 / -1; padding: 24px; text-align: center; color: var(--text-muted, #888); font-family: monospace;">
+      <div style="grid-column: 1 / -1; padding: 24px; text-align: center; color: var(--color-text-dim); font-family: var(--font-mono);">
         Cargando catalogo de librerias...
       </div>
     `;
 
-    this.dialog.innerHTML = `
-      <div class="mcx-soundbank-shell">
-        <header class="mcx-soundbank-head" data-drag-handle>
-          <div class="mcx-soundbank-head-left">
-            <span class="mcx-synth-part-badge">P${String(p + 1).padStart(2, '0')}</span>
-            <div>
-              <h2 class="mcx-soundbank-title" id="mcx-soundbank-title">SELECCIONAR BANCO DE SONIDO PCM (.abdbank)</h2>
-              <span class="mcx-soundbank-sub">Librerias instaladas para la Pista ${p + 1} (${ps?.name || 'Init'})</span>
-            </div>
-          </div>
-          <button type="button" class="mcx-synth-close-btn" data-act="close" aria-label="${t('mcx.close')}">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-        </header>
-        <div class="mcx-soundbank-body">
-          <div class="mcx-soundbank-grid">
-            ${cardsHtml}
-          </div>
-        </div>
-        <footer class="mcx-soundbank-foot">
-          <button type="button" class="mcx-btn mcx-btn--secondary" data-act="load-file">
-            Cargar archivo .abdbank externo...
-          </button>
-          <button type="button" class="mcx-btn mcx-btn--primary" data-act="close">
-            Listo
-          </button>
-        </footer>
+    this.shell.body.innerHTML = `
+      <div class="mcx-soundbank-grid">
+        ${cardsHtml}
       </div>
+      <footer class="mcx-soundbank-foot">
+        <button type="button" class="mcx-btn mcx-btn--secondary" data-act="load-file">
+          Cargar archivo .abdbank externo...
+        </button>
+        <button type="button" class="mcx-btn mcx-btn--primary" data-act="close">
+          Listo
+        </button>
+      </footer>
     `;
-
-    const head = this.dialog.querySelector<HTMLElement>('.mcx-soundbank-head');
-    if (head) attachDialogDrag(this.dialog, head);
   }
+
+  public destroy(): void { this.shell.destroy(); }
 }

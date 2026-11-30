@@ -1,0 +1,385 @@
+{
+  "machine": "oberheim_dx",
+  "folder": "Oberheim DX",
+  "bank": "Oberheim_DX_Drums.abdbank",
+  "id": "oberheim_dx_drums",
+  "bankId": "oberheim_dx_drums",
+  "bankName": "Oberheim DX Drum Computer",
+  "name": "Oberheim DX Drum Computer",
+  "author": "Oberheim / ABDSynths",
+  "description": "46 sonidos de la DX; 16 bit y float32 convertidos a PCM24 sin cambiar la frecuencia.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap1.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O.wav",
+      "note": 25,
+      "family": "hh_open",
+      "name": "Hat O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "05.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "03.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "04.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "06.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "07.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "08.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "09.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "10.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "11.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hard.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hard.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom High.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Low.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Medium.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Medium",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom_E.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom E",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomhi.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tomhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomlo.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tomlo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash1.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Hard.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "12.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "13.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "14.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "15.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "16.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "17.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "18.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "19.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "20.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "21.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "22.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Medium.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hat Medium",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_P.wav",
+      "note": 96,
+      "family": "hh_pedal",
+      "name": "Hat P",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

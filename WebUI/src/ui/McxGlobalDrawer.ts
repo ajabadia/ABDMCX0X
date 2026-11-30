@@ -1,9 +1,11 @@
 /**
  * ABDMCX0X -- McxGlobalDrawer.ts
- * Right-side sliding drawer for Global Master Bus, D/A Character, Master Volume,
- * Global Transpose, and Extended Part Parameters. Higher z-index than bottom drawers.
+ * Floating modeless dialog for Global Master Bus, D/A Character, Master Volume,
+ * Global Transpose, and Extended Part Parameters. Uses canonical WebFrame createModalDialog.
+ * Strict line limit: < 195 lines.
  */
 
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxHostBridge, McxParamKey } from '../bridge/McxHostBridge';
 import { t } from '../i18n/mcxI18n';
 
@@ -12,7 +14,7 @@ export const CHORUS_MACROS = ['Chorus 1', 'Chorus 2', 'Chorus 3', 'Chorus 4', 'F
 export const DAC_MODES = ['HD Studio', '90s 16-bit', 'Vintage 12-bit'];
 
 export interface McxGlobalDrawerOptions {
-  hostEl: HTMLElement; bridge: McxHostBridge;
+  hostEl?: HTMLElement; bridge: McxHostBridge;
   setLcdLine2: (text: string) => void; onClose?: () => void;
   onOpenFxRack?: () => void;
   onMasterVolumeChange?: (v: number) => void;
@@ -20,37 +22,29 @@ export interface McxGlobalDrawerOptions {
 }
 
 export class McxGlobalDrawer {
-  private el: HTMLElement; private opened = false; private bridge: McxHostBridge;
+  private shell: ModalDialogInstance; private bridge: McxHostBridge;
   private setLcdLine2: (text: string) => void; private opts: McxGlobalDrawerOptions;
   private globalTranspose = 0; private masterVol = 0.85;
   private dacIdx = 0; private revIdx = 0; private revTime = 0.5; private choIdx = 0; private choRate = 0.5;
-  private onEscKey = (ev: KeyboardEvent): void => { if (ev.key === 'Escape' && this.opened) this.close(); };
 
   constructor(opts: McxGlobalDrawerOptions) {
     this.opts = opts; this.bridge = opts.bridge; this.setLcdLine2 = opts.setLcdLine2;
-    this.el = document.createElement('div');
-    this.el.className = 'mcx-right-drawer mcx-global-drawer';
-    this.el.id = 'mcx-global-drawer';
-    this.el.setAttribute('role', 'region');
-    this.el.setAttribute('aria-label', 'Global & Master Drawer');
-    this.el.addEventListener('click', (ev) => {
-      if ((ev.target as HTMLElement).closest('[data-act="close"]')) { ev.stopPropagation(); this.close(); }
+    this.shell = createModalDialog({
+      id: 'mcx-global-dialog',
+      badge: 'GLOBAL',
+      title: t('mcx.globalDrawerTitle') || 'SESIÓN & SALIDA MASTER',
+      subtitle: 'Master Bus & D/A Character',
+      className: 'mcx-global-dialog',
+      closeLabel: 'Cerrar (Esc)',
+      onClose: () => this.opts.onClose?.(),
     });
-    this.el.innerHTML = this.buildHtml();
-    opts.hostEl.appendChild(this.el);
+    this.shell.body.innerHTML = this.buildBodyHtml();
     this.bindDomChildren();
   }
 
-  private buildHtml(): string {
+  private buildBodyHtml(): string {
     return `
-      <div class="mcx-drawer-head">
-        <div class="mcx-drawer-title-row">
-          <span class="mcx-drawer-title-accent">GLOBAL</span>
-          <h3 class="mcx-drawer-title" data-i18n="mcx.globalDrawerTitle">${t('mcx.globalDrawerTitle') || 'SESIÓN & SALIDA MASTER'}</h3>
-        </div>
-        <button type="button" class="mcx-drawer-close-btn" data-act="close" title="${t('mcx.closeDrawer') || 'Cerrar'}" aria-label="${t('mcx.closeDrawer') || 'Cerrar'}"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1.5L8.5 8.5M8.5 1.5L1.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-      </div>
-      <div class="mcx-drawer-body mcx-global-body">
+      <div class="mcx-global-body">
         <section class="mcx-module-card mcx-card-global-out">
           <div class="mcx-module-head"><span class="mcx-module-title">${t('mcx.masterOutputSection') || 'SALIDA MAESTRA & TRANSPOSICIÓN'}</span><span class="mcx-module-badge">BUS</span></div>
           <div class="mcx-global-card-body">
@@ -91,32 +85,37 @@ export class McxGlobalDrawer {
   }
 
   public refreshLocale(): void {
-    this.el.innerHTML = this.buildHtml();
+    this.shell.body.innerHTML = this.buildBodyHtml();
     this.bindDomChildren();
     this.setMasterVolume(this.masterVol);
     this.setGlobalTranspose(this.globalTranspose);
     this.syncFromSession({ dacCharacter: this.dacIdx, reverbMacro: this.revIdx, chorusMacro: this.choIdx });
-    const revInput = this.el.querySelector<HTMLInputElement>('#g-reverb-time'), revVal = this.el.querySelector<HTMLElement>('#g-reverb-time-val');
+    const revInput = this.shell.body.querySelector<HTMLInputElement>('#g-reverb-time'), revVal = this.shell.body.querySelector<HTMLElement>('#g-reverb-time-val');
     if (revInput) revInput.value = String(this.revTime);
     if (revVal) revVal.textContent = `${Math.round(this.revTime * 100)}%`;
   }
 
-  public open(): void { this.opened = true; this.el.classList.add('is-open'); window.addEventListener('keydown', this.onEscKey); this.setLcdLine2('GLOBAL SESSION DRAWER OPEN'); }
-  public close(): void { if (!this.opened) return; this.opened = false; this.el.classList.remove('is-open'); window.removeEventListener('keydown', this.onEscKey); this.opts.onClose?.(); }
-  public destroy(): void { window.removeEventListener('keydown', this.onEscKey); this.el.remove(); }
-  public toggle(): void { if (this.opened) this.close(); else this.open(); }
-  public isOpen(): boolean { return this.opened; }
+  public open(): void {
+    const t = document.documentElement.getAttribute('data-theme');
+    if (t) this.shell.dialog.setAttribute('data-theme', t);
+    this.shell.open();
+    this.setLcdLine2('GLOBAL SESSION MODAL OPEN');
+  }
+  public close(): void { this.shell.close(); }
+  public destroy(): void { this.shell.destroy(); }
+  public toggle(): void { this.shell.isOpen() ? this.close() : this.open(); }
+  public isOpen(): boolean { return this.shell.isOpen(); }
 
   public setMasterVolume(v: number): void {
     this.masterVol = v;
-    const input = this.el.querySelector<HTMLInputElement>('#g-master-vol'), val = this.el.querySelector<HTMLElement>('#g-master-vol-val');
+    const input = this.shell.body.querySelector<HTMLInputElement>('#g-master-vol'), val = this.shell.body.querySelector<HTMLElement>('#g-master-vol-val');
     if (input) input.value = String(v);
     if (val) val.textContent = `${Math.round(v * 100)}%`;
   }
 
   public setGlobalTranspose(val: number): void {
     this.globalTranspose = Math.max(-24, Math.min(24, Math.round(val)));
-    const el = this.el.querySelector<HTMLElement>('#g-trans-val');
+    const el = this.shell.body.querySelector<HTMLElement>('#g-trans-val');
     if (el) el.textContent = `${this.globalTranspose > 0 ? '+' : ''}${this.globalTranspose}`;
   }
 
@@ -126,17 +125,17 @@ export class McxGlobalDrawer {
     if (typeof dto.dacCharacter === 'number') this.dacIdx = dto.dacCharacter;
     if (typeof dto.reverbMacro === 'number') this.revIdx = dto.reverbMacro;
     if (typeof dto.chorusMacro === 'number') this.choIdx = dto.chorusMacro;
-    const setSel = (id: string, val?: number) => { const s = this.el.querySelector<HTMLSelectElement>(id); if (s && typeof val === 'number') s.value = String(val); };
+    const setSel = (id: string, val?: number) => { const s = this.shell.body.querySelector<HTMLSelectElement>(id); if (s && typeof val === 'number') s.value = String(val); };
     setSel('#g-dac-character', dto.dacCharacter);
     setSel('#g-reverb-macro', dto.reverbMacro);
     setSel('#g-chorus-macro', dto.chorusMacro);
   }
 
   private bindDomChildren(): void {
-    this.el.querySelector('#g-open-full-rack')?.addEventListener('click', () => { this.close(); this.opts.onOpenFxRack?.(); });
+    this.shell.body.querySelector('#g-open-full-rack')?.addEventListener('click', () => { this.close(); this.opts.onOpenFxRack?.(); });
 
-    const volSlider = this.el.querySelector<HTMLInputElement>('#g-master-vol');
-    const volVal = this.el.querySelector<HTMLElement>('#g-master-vol-val');
+    const volSlider = this.shell.body.querySelector<HTMLInputElement>('#g-master-vol');
+    const volVal = this.shell.body.querySelector<HTMLElement>('#g-master-vol-val');
     volSlider?.addEventListener('input', () => {
       const v = parseFloat(volSlider.value);
       this.masterVol = v; if (volVal) volVal.textContent = `${Math.round(v * 100)}%`;
@@ -150,12 +149,12 @@ export class McxGlobalDrawer {
       this.opts.onGlobalTransposeChange?.(this.globalTranspose);
       this.setLcdLine2(`GLOBAL TRANSPOSE: ${this.globalTranspose > 0 ? '+' : ''}${this.globalTranspose} st`);
     };
-    this.el.querySelector('#g-trans-down')?.addEventListener('click', () => updateTrans(this.globalTranspose - 1));
-    this.el.querySelector('#g-trans-up')?.addEventListener('click', () => updateTrans(this.globalTranspose + 1));
-    this.el.querySelector('#g-trans-val')?.addEventListener('click', () => updateTrans(0));
+    this.shell.body.querySelector('#g-trans-down')?.addEventListener('click', () => updateTrans(this.globalTranspose - 1));
+    this.shell.body.querySelector('#g-trans-up')?.addEventListener('click', () => updateTrans(this.globalTranspose + 1));
+    this.shell.body.querySelector('#g-trans-val')?.addEventListener('click', () => updateTrans(0));
 
     const bindSel = (id: string, param: McxParamKey, labels: string[], onIdx: (n: number) => void) => {
-      this.el.querySelector<HTMLSelectElement>(id)?.addEventListener('change', (e) => {
+      this.shell.body.querySelector<HTMLSelectElement>(id)?.addEventListener('change', (e) => {
         const idx = parseInt((e.target as HTMLSelectElement).value, 10);
         onIdx(idx); this.bridge.setParam(0, param, idx);
         this.setLcdLine2(`${param}: ${labels[idx] || idx}`);
@@ -166,8 +165,8 @@ export class McxGlobalDrawer {
     bindSel('#g-chorus-macro', 'chorusMacro', CHORUS_MACROS, (n) => { this.choIdx = n; });
 
     const bindSlider = (id: string, valId: string, param: McxParamKey, onVal: (v: number) => void) => {
-      const input = this.el.querySelector<HTMLInputElement>(id);
-      const valEl = this.el.querySelector<HTMLElement>(valId);
+      const input = this.shell.body.querySelector<HTMLInputElement>(id);
+      const valEl = this.shell.body.querySelector<HTMLElement>(valId);
       input?.addEventListener('input', () => {
         const v = parseFloat(input.value);
         onVal(v); if (valEl) valEl.textContent = `${Math.round(v * 100)}%`;

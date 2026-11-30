@@ -1,0 +1,718 @@
+{
+  "machine": "yamaha_sy22",
+  "folder": "Yamaha SY22",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Agosy64.wav",
+      "family": null,
+      "display": "Agosy64",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50944
+      }
+    },
+    {
+      "file": "Agosy65.wav",
+      "family": null,
+      "display": "Agosy65",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50432
+      }
+    },
+    {
+      "file": "Brokesy66.wav",
+      "family": null,
+      "display": "Brokesy66",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59904
+      }
+    },
+    {
+      "file": "Cabcsy67.wav",
+      "family": null,
+      "display": "Cabcsy67",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67200
+      }
+    },
+    {
+      "file": "Cbcsy68.wav",
+      "family": null,
+      "display": "Cbcsy68",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64000
+      }
+    },
+    {
+      "file": "Cg1sy58.wav",
+      "family": null,
+      "display": "Cg1Sy58",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71640
+      }
+    },
+    {
+      "file": "Cg2sy59.wav",
+      "family": null,
+      "display": "Cg2Sy59",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62112
+      }
+    },
+    {
+      "file": "Cg3sy60.wav",
+      "family": null,
+      "display": "Cg3Sy60",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57032
+      }
+    },
+    {
+      "file": "Clapsy61.wav",
+      "family": "clap",
+      "display": "Clapsy61",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74752
+      }
+    },
+    {
+      "file": "Cleptsy62.wav",
+      "family": null,
+      "display": "Cleptsy62",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47104
+      }
+    },
+    {
+      "file": "Cowsy63.wav",
+      "family": "cowbell",
+      "display": "Cowsy63",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69760
+      }
+    },
+    {
+      "file": "Crsh2sy56.wav",
+      "family": null,
+      "display": "Crsh2Sy56",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 147456
+      }
+    },
+    {
+      "file": "Crshsy57.wav",
+      "family": null,
+      "display": "Crshsy57",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 130816
+      }
+    },
+    {
+      "file": "Cuica2sy69.wav",
+      "family": "cuica",
+      "display": "Cuica2Sy69",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73600
+      }
+    },
+    {
+      "file": "Cuicasy70.wav",
+      "family": "cuica",
+      "display": "Cuicasy70",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81920
+      }
+    },
+    {
+      "file": "Hhclsy52.wav",
+      "family": "hh_closed",
+      "display": "Hhclsy52",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33600
+      }
+    },
+    {
+      "file": "Hhopsy53.wav",
+      "family": "hh_open",
+      "display": "Hhopsy53",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 95232
+      }
+    },
+    {
+      "file": "Ind2sy71.wav",
+      "family": null,
+      "display": "Ind2Sy71",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67200
+      }
+    },
+    {
+      "file": "Indsy72.wav",
+      "family": null,
+      "display": "Indsy72",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72576
+      }
+    },
+    {
+      "file": "Indy3sy73.wav",
+      "family": null,
+      "display": "Indy3Sy73",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 89600
+      }
+    },
+    {
+      "file": "Kik1sy36.wav",
+      "family": "kick",
+      "display": "Kik1Sy36",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66560
+      }
+    },
+    {
+      "file": "Kik2sy37.wav",
+      "family": "kick",
+      "display": "Kik2Sy37",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64128
+      }
+    },
+    {
+      "file": "Kik3sy38.wav",
+      "family": "kick",
+      "display": "Kik3Sy38",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67328
+      }
+    },
+    {
+      "file": "Maracsy74.wav",
+      "family": null,
+      "display": "Maracsy74",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42368
+      }
+    },
+    {
+      "file": "Pauzimsy75.wav",
+      "family": null,
+      "display": "Pauzimsy75",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55552
+      }
+    },
+    {
+      "file": "Revsymbsy76.wav",
+      "family": null,
+      "display": "Revsymbsy76",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 103168
+      }
+    },
+    {
+      "file": "Ride2sy54.wav",
+      "family": "ride",
+      "display": "Ride2Sy54",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84224
+      }
+    },
+    {
+      "file": "Ridesy55.wav",
+      "family": "ride",
+      "display": "Ridesy55",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93136
+      }
+    },
+    {
+      "file": "Scrsh1sy77.wav",
+      "family": null,
+      "display": "Scrsh1Sy77",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66304
+      }
+    },
+    {
+      "file": "Scrsh2sy78.wav",
+      "family": null,
+      "display": "Scrsh2Sy78",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67200
+      }
+    },
+    {
+      "file": "Side2sy79.wav",
+      "family": null,
+      "display": "Side2Sy79",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47360
+      }
+    },
+    {
+      "file": "Sidesy80.wav",
+      "family": null,
+      "display": "Sidesy80",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48640
+      }
+    },
+    {
+      "file": "Snr1sy39.wav",
+      "family": "snare",
+      "display": "Snr1Sy39",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81792
+      }
+    },
+    {
+      "file": "Snr2sy40.wav",
+      "family": "snare",
+      "display": "Snr2Sy40",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88320
+      }
+    },
+    {
+      "file": "Snr3sy41.wav",
+      "family": "snare",
+      "display": "Snr3Sy41",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81408
+      }
+    },
+    {
+      "file": "Snr4sy42.wav",
+      "family": "snare",
+      "display": "Snr4Sy42",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76416
+      }
+    },
+    {
+      "file": "Snr5sy43.wav",
+      "family": "snare",
+      "display": "Snr5Sy43",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81536
+      }
+    },
+    {
+      "file": "Splshsy81.wav",
+      "family": null,
+      "display": "Splshsy81",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91648
+      }
+    },
+    {
+      "file": "Squishsy82.wav",
+      "family": null,
+      "display": "Squishsy82",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96000
+      }
+    },
+    {
+      "file": "Surdo2sy83.wav",
+      "family": null,
+      "display": "Surdo2Sy83",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 82344
+      }
+    },
+    {
+      "file": "Surdosy84.wav",
+      "family": null,
+      "display": "Surdosy84",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85896
+      }
+    },
+    {
+      "file": "Sy87.wav",
+      "family": null,
+      "display": "Sy87",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67112
+      }
+    },
+    {
+      "file": "Tecsy85.wav",
+      "family": null,
+      "display": "Tecsy85",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71936
+      }
+    },
+    {
+      "file": "Timbl2sy86.wav",
+      "family": "timbale",
+      "display": "Timbl2Sy86",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 76288
+      }
+    },
+    {
+      "file": "Timblsy87.wav",
+      "family": "timbale",
+      "display": "Timblsy87",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69556
+      }
+    },
+    {
+      "file": "Timp1sy88.wav",
+      "family": null,
+      "display": "Timp1Sy88",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 198528
+      }
+    },
+    {
+      "file": "Timp2sy89.wav",
+      "family": null,
+      "display": "Timp2Sy89",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 200704
+      }
+    },
+    {
+      "file": "Tmborimsy90.wav",
+      "family": "rim",
+      "display": "Tmborimsy90",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61056
+      }
+    },
+    {
+      "file": "Tmbrsy91.wav",
+      "family": null,
+      "display": "Tmbrsy91",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43264
+      }
+    },
+    {
+      "file": "Tom1elsy44.wav",
+      "family": "tom",
+      "display": "Tom1Elsy44",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105920
+      }
+    },
+    {
+      "file": "Tom1sy48.wav",
+      "family": "tom",
+      "display": "Tom1Sy48",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 109056
+      }
+    },
+    {
+      "file": "Tom2elsy45.wav",
+      "family": "tom",
+      "display": "Tom2Elsy45",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 93856
+      }
+    },
+    {
+      "file": "Tom2sy49.wav",
+      "family": "tom",
+      "display": "Tom2Sy49",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 100096
+      }
+    },
+    {
+      "file": "Tom3elsy46.wav",
+      "family": "tom",
+      "display": "Tom3Elsy46",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91904
+      }
+    },
+    {
+      "file": "Tom3sy50.wav",
+      "family": "tom",
+      "display": "Tom3Sy50",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66560
+      }
+    },
+    {
+      "file": "Tom4elsy47.wav",
+      "family": "tom",
+      "display": "Tom4Elsy47",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83712
+      }
+    },
+    {
+      "file": "Tom4sy51.wav",
+      "family": "tom",
+      "display": "Tom4Sy51",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78336
+      }
+    },
+    {
+      "file": "Triclosesy92.wav",
+      "family": null,
+      "display": "Triclosesy92",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28288
+      }
+    },
+    {
+      "file": "Triopsy93.wav",
+      "family": null,
+      "display": "Triopsy93",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62976
+      }
+    }
+  ]
+}

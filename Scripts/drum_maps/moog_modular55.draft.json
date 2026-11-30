@@ -1,0 +1,430 @@
+{
+  "machine": "moog_modular55",
+  "folder": "Moog Modular55",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47416
+      }
+    },
+    {
+      "file": "BassDrum10.wav",
+      "family": "snare",
+      "display": "Bassdrum10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43898
+      }
+    },
+    {
+      "file": "BassDrum11.wav",
+      "family": "snare",
+      "display": "Bassdrum11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40802
+      }
+    },
+    {
+      "file": "BassDrum12.wav",
+      "family": "snare",
+      "display": "Bassdrum12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33548
+      }
+    },
+    {
+      "file": "BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48816
+      }
+    },
+    {
+      "file": "BassDrum3.wav",
+      "family": "snare",
+      "display": "Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55616
+      }
+    },
+    {
+      "file": "BassDrum4.wav",
+      "family": "snare",
+      "display": "Bassdrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41586
+      }
+    },
+    {
+      "file": "BassDrum5.wav",
+      "family": "snare",
+      "display": "Bassdrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58522
+      }
+    },
+    {
+      "file": "BassDrum6.wav",
+      "family": "snare",
+      "display": "Bassdrum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 69728
+      }
+    },
+    {
+      "file": "BassDrum7.wav",
+      "family": "snare",
+      "display": "Bassdrum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62268
+      }
+    },
+    {
+      "file": "BassDrum8.wav",
+      "family": "snare",
+      "display": "Bassdrum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48406
+      }
+    },
+    {
+      "file": "BassDrum9.wav",
+      "family": "snare",
+      "display": "Bassdrum9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50590
+      }
+    },
+    {
+      "file": "BL1.WAV",
+      "family": null,
+      "display": "Bl1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37088
+      }
+    },
+    {
+      "file": "BL2.WAV",
+      "family": null,
+      "display": "Bl2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49252
+      }
+    },
+    {
+      "file": "HH1.wav",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38276
+      }
+    },
+    {
+      "file": "HH2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48532
+      }
+    },
+    {
+      "file": "HH3.wav",
+      "family": null,
+      "display": "Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39314
+      }
+    },
+    {
+      "file": "HH4.wav",
+      "family": null,
+      "display": "Hh4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15738
+      }
+    },
+    {
+      "file": "PC1.wav",
+      "family": null,
+      "display": "Pc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70826
+      }
+    },
+    {
+      "file": "PC2.wav",
+      "family": null,
+      "display": "Pc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73868
+      }
+    },
+    {
+      "file": "RM1.wav",
+      "family": null,
+      "display": "Rm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19544
+      }
+    },
+    {
+      "file": "RM2.wav",
+      "family": null,
+      "display": "Rm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22702
+      }
+    },
+    {
+      "file": "RM3.WAV",
+      "family": null,
+      "display": "Rm3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21732
+      }
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "family": "snare",
+      "display": "Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26424
+      }
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "family": "snare",
+      "display": "Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34080
+      }
+    },
+    {
+      "file": "SnareDrum3.wav",
+      "family": "snare",
+      "display": "Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52846
+      }
+    },
+    {
+      "file": "SnareDrum4.wav",
+      "family": "snare",
+      "display": "Snaredrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60662
+      }
+    },
+    {
+      "file": "SnareDrum5.wav",
+      "family": "snare",
+      "display": "Snaredrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64300
+      }
+    },
+    {
+      "file": "SnareDrum6.wav",
+      "family": "snare",
+      "display": "Snaredrum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33246
+      }
+    },
+    {
+      "file": "SnareDrum7.wav",
+      "family": "snare",
+      "display": "Snaredrum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 73160
+      }
+    },
+    {
+      "file": "SnareDrum8.wav",
+      "family": "snare",
+      "display": "Snaredrum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28814
+      }
+    },
+    {
+      "file": "ST1.WAV",
+      "family": null,
+      "display": "St1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13228
+      }
+    },
+    {
+      "file": "ST2.WAV",
+      "family": null,
+      "display": "St2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18086
+      }
+    },
+    {
+      "file": "ST3.WAV",
+      "family": null,
+      "display": "St3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20304
+      }
+    },
+    {
+      "file": "ST4.WAV",
+      "family": null,
+      "display": "St4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16990
+      }
+    }
+  ]
+}

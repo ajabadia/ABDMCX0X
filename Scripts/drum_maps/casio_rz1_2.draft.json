@@ -1,0 +1,298 @@
+{
+  "machine": "casio_rz1_2",
+  "folder": "Casio RZ1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Cb.wav",
+      "family": null,
+      "display": "Cb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16128
+      }
+    },
+    {
+      "file": "Cc.wav",
+      "family": null,
+      "display": "Cc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66816
+      }
+    },
+    {
+      "file": "Cl.wav",
+      "family": null,
+      "display": "Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20736
+      }
+    },
+    {
+      "file": "Cr.wav",
+      "family": null,
+      "display": "Cr",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 66816
+      }
+    },
+    {
+      "file": "Hc.wav",
+      "family": null,
+      "display": "Hc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11520
+      }
+    },
+    {
+      "file": "Ho.wav",
+      "family": null,
+      "display": "Ho",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62208
+      }
+    },
+    {
+      "file": "Ki.wav",
+      "family": null,
+      "display": "Ki",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18432
+      }
+    },
+    {
+      "file": "Rs.wav",
+      "family": "rim",
+      "display": "Rs",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16128
+      }
+    },
+    {
+      "file": "RZ1Clap.wav",
+      "family": "clap",
+      "display": "Rz1Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 16155
+      }
+    },
+    {
+      "file": "RZ1Cowbell.wav",
+      "family": "cowbell",
+      "display": "Rz1Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 12657
+      }
+    },
+    {
+      "file": "RZ1Crash.wav",
+      "family": "crash",
+      "display": "Rz1Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 90687
+      }
+    },
+    {
+      "file": "RZ1Hat_C.wav",
+      "family": "hh_closed",
+      "display": "Rz1Hat C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8238
+      }
+    },
+    {
+      "file": "RZ1Hat_O.wav",
+      "family": "hh_open",
+      "display": "Rz1Hat O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 79404
+      }
+    },
+    {
+      "file": "RZ1Kick.wav",
+      "family": "kick",
+      "display": "Rz1Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 17325
+      }
+    },
+    {
+      "file": "RZ1Ride.wav",
+      "family": "ride",
+      "display": "Rz1Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 87735
+      }
+    },
+    {
+      "file": "RZ1Rimshot.wav",
+      "family": "rim",
+      "display": "Rz1Rimshot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8928
+      }
+    },
+    {
+      "file": "RZ1Snare.wav",
+      "family": "snare",
+      "display": "Rz1Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21510
+      }
+    },
+    {
+      "file": "RZ1TomHi.wav",
+      "family": "tom",
+      "display": "Rz1Tomhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 25515
+      }
+    },
+    {
+      "file": "RZ1TomLo.wav",
+      "family": "tom",
+      "display": "Rz1Tomlo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 27219
+      }
+    },
+    {
+      "file": "RZ1TomMid.wav",
+      "family": "tom",
+      "display": "Rz1Tommid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 25947
+      }
+    },
+    {
+      "file": "Sn.wav",
+      "family": null,
+      "display": "Sn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "Tm1.wav",
+      "family": null,
+      "display": "Tm1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Tm2.wav",
+      "family": null,
+      "display": "Tm2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Tm3.wav",
+      "family": null,
+      "display": "Tm3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    }
+  ]
+}

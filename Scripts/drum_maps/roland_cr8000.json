@@ -1,0 +1,249 @@
+{
+  "machine": "roland_cr8000",
+  "folder": "Roland CR8000",
+  "bank": "Roland_CR8000_Drums.abdbank",
+  "id": "roland_cr8000_drums",
+  "bankId": "roland_cr8000_drums",
+  "bankName": "Roland CR-8000 CompuRhythm",
+  "name": "Roland CR-8000 CompuRhythm",
+  "author": "Roland / ABDSynths",
+  "description": "29 muestras numeradas 01-29 de la CR-8000 en notas 36-64.",
+  "mode": "hardware_native",
+  "sources": [
+    "Códigos 01..29; asignación secuencial pendiente de contraste con el manual."
+  ],
+  "assignments": [
+    {
+      "file": "01.wav",
+      "note": 36,
+      "family": "perc",
+      "name": "01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "02.wav",
+      "note": 37,
+      "family": "perc",
+      "name": "02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "03.wav",
+      "note": 38,
+      "family": "perc",
+      "name": "03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "04.wav",
+      "note": 39,
+      "family": "perc",
+      "name": "04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "05.wav",
+      "note": 40,
+      "family": "perc",
+      "name": "05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "06.wav",
+      "note": 41,
+      "family": "perc",
+      "name": "06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "07.wav",
+      "note": 42,
+      "family": "perc",
+      "name": "07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "08.wav",
+      "note": 43,
+      "family": "perc",
+      "name": "08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "09.wav",
+      "note": 44,
+      "family": "perc",
+      "name": "09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "10.wav",
+      "note": 45,
+      "family": "perc",
+      "name": "10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "11.wav",
+      "note": 46,
+      "family": "perc",
+      "name": "11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "12.wav",
+      "note": 47,
+      "family": "perc",
+      "name": "12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "13.wav",
+      "note": 48,
+      "family": "perc",
+      "name": "13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "14.wav",
+      "note": 49,
+      "family": "perc",
+      "name": "14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "15.wav",
+      "note": 50,
+      "family": "perc",
+      "name": "15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "16.wav",
+      "note": 51,
+      "family": "perc",
+      "name": "16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "17.wav",
+      "note": 52,
+      "family": "perc",
+      "name": "17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "18.wav",
+      "note": 53,
+      "family": "perc",
+      "name": "18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "19.wav",
+      "note": 54,
+      "family": "perc",
+      "name": "19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "20.wav",
+      "note": 55,
+      "family": "perc",
+      "name": "20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "21.wav",
+      "note": 56,
+      "family": "perc",
+      "name": "21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "22.wav",
+      "note": 57,
+      "family": "perc",
+      "name": "22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "23.wav",
+      "note": 58,
+      "family": "perc",
+      "name": "23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "24.wav",
+      "note": 59,
+      "family": "perc",
+      "name": "24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "25.wav",
+      "note": 60,
+      "family": "perc",
+      "name": "25",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "26.wav",
+      "note": 61,
+      "family": "perc",
+      "name": "26",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "27.wav",
+      "note": 62,
+      "family": "perc",
+      "name": "27",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "28.wav",
+      "note": 63,
+      "family": "perc",
+      "name": "28",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "29.wav",
+      "note": 64,
+      "family": "perc",
+      "name": "29",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "machine": "korg_s3",
+  "folder": "Korg S3",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Korg S3 (Set1)/BassDrum 1.wav",
+      "family": "snare",
+      "display": "Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35560
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 2.wav",
+      "family": "snare",
+      "display": "Bassdrum 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40484
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 3.wav",
+      "family": "snare",
+      "display": "Bassdrum 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7068
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 4.wav",
+      "family": "snare",
+      "display": "Bassdrum 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24588
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 5.wav",
+      "family": "snare",
+      "display": "Bassdrum 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33588
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 6.wav",
+      "family": "snare",
+      "display": "Bassdrum 6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38912
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 7.wav",
+      "family": "snare",
+      "display": "Bassdrum 7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36612
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 8.wav",
+      "family": "snare",
+      "display": "Bassdrum 8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52412
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/BassDrum 9.wav",
+      "family": "snare",
+      "display": "Bassdrum 9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42520
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/CRASH.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 182036
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/HH 1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22892
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/HH 2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22168
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/HH 3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23232
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/HHO1.wav",
+      "family": null,
+      "display": "Hho1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80396
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/HHO2.wav",
+      "family": null,
+      "display": "Hho2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 109160
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC01.wav",
+      "family": "perc",
+      "display": "Perc01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26780
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC02.wav",
+      "family": "perc",
+      "display": "Perc02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37232
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC03.wav",
+      "family": "perc",
+      "display": "Perc03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23640
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC04.wav",
+      "family": "perc",
+      "display": "Perc04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39208
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC05.wav",
+      "family": "perc",
+      "display": "Perc05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41280
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC06.wav",
+      "family": "perc",
+      "display": "Perc06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 87320
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC07.wav",
+      "family": "perc",
+      "display": "Perc07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37020
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC08.wav",
+      "family": "perc",
+      "display": "Perc08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32520
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC09.wav",
+      "family": "perc",
+      "display": "Perc09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24156
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC10.wav",
+      "family": "perc",
+      "display": "Perc10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26536
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC11.wav",
+      "family": "perc",
+      "display": "Perc11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35592
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC12.wav",
+      "family": "perc",
+      "display": "Perc12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30592
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC13.wav",
+      "family": "perc",
+      "display": "Perc13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19096
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC14.wav",
+      "family": "perc",
+      "display": "Perc14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28544
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC15.wav",
+      "family": "perc",
+      "display": "Perc15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35268
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC16.wav",
+      "family": "perc",
+      "display": "Perc16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34380
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC17.wav",
+      "family": "perc",
+      "display": "Perc17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30388
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC18.wav",
+      "family": "perc",
+      "display": "Perc18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27600
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC19.wav",
+      "family": "perc",
+      "display": "Perc19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40520
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC20.wav",
+      "family": "perc",
+      "display": "Perc20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20048
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC21.wav",
+      "family": "perc",
+      "display": "Perc21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20332
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC22.wav",
+      "family": "perc",
+      "display": "Perc22",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8464
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC23.wav",
+      "family": "perc",
+      "display": "Perc23",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23676
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC24.wav",
+      "family": "perc",
+      "display": "Perc24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26180
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC25.wav",
+      "family": "perc",
+      "display": "Perc25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30772
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC26.wav",
+      "family": "perc",
+      "display": "Perc26",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8048
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/PERC27.wav",
+      "family": "perc",
+      "display": "Perc27",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21544
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/RIDE1.wav",
+      "family": "ride",
+      "display": "Ride1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 112748
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/RIDE2.wav",
+      "family": "ride",
+      "display": "Ride2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72172
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/RIDE3.wav",
+      "family": "ride",
+      "display": "Ride3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32252
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 01.wav",
+      "family": "snare",
+      "display": "Sd 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39804
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 02.wav",
+      "family": "snare",
+      "display": "Sd 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28112
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 03.wav",
+      "family": "snare",
+      "display": "Sd 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29076
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 04.wav",
+      "family": "snare",
+      "display": "Sd 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32468
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 05.wav",
+      "family": "snare",
+      "display": "Sd 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5280
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 06.wav",
+      "family": "snare",
+      "display": "Sd 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28092
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 07.wav",
+      "family": "snare",
+      "display": "Sd 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34524
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 08.wav",
+      "family": "snare",
+      "display": "Sd 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31952
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 09.wav",
+      "family": "snare",
+      "display": "Sd 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33188
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 10.wav",
+      "family": "snare",
+      "display": "Sd 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23096
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 11.wav",
+      "family": "snare",
+      "display": "Sd 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31908
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 12.wav",
+      "family": "snare",
+      "display": "Sd 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24324
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 13.wav",
+      "family": "snare",
+      "display": "Sd 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6764
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SD 14.wav",
+      "family": "snare",
+      "display": "Sd 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32776
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA01.wav",
+      "family": null,
+      "display": "Sha01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26604
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA02.wav",
+      "family": null,
+      "display": "Sha02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4584
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA03.wav",
+      "family": null,
+      "display": "Sha03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8784
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA04.wav",
+      "family": null,
+      "display": "Sha04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8568
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA05.wav",
+      "family": null,
+      "display": "Sha05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7488
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA06.wav",
+      "family": null,
+      "display": "Sha06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7428
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA07.wav",
+      "family": null,
+      "display": "Sha07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8760
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA08.wav",
+      "family": null,
+      "display": "Sha08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8784
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA09.wav",
+      "family": null,
+      "display": "Sha09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6784
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA10.wav",
+      "family": null,
+      "display": "Sha10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28080
+      }
+    },
+    {
+      "file": "Korg S3 (Set1)/SHA11.wav",
+      "family": null,
+      "display": "Sha11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34232
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Clap10.wav",
+      "family": "clap",
+      "display": "Clap10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60440
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Clhh10.wav",
+      "family": "hh_closed",
+      "display": "Clhh10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47500
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Deepfx0.wav",
+      "family": null,
+      "display": "Deepfx0",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 268104
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx110.wav",
+      "family": null,
+      "display": "Fx110",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 123956
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx30.wav",
+      "family": null,
+      "display": "Fx30",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 726744
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx40.wav",
+      "family": null,
+      "display": "Fx40",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 999400
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx50.wav",
+      "family": null,
+      "display": "Fx50",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 737256
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx60.wav",
+      "family": null,
+      "display": "Fx60",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 122368
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx70.wav",
+      "family": null,
+      "display": "Fx70",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 149248
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx80.wav",
+      "family": null,
+      "display": "Fx80",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 138408
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Fx90.wav",
+      "family": null,
+      "display": "Fx90",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53116
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Hh20.wav",
+      "family": null,
+      "display": "Hh20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40128
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Kick10.wav",
+      "family": "kick",
+      "display": "Kick10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 86140
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Lokick0.wav",
+      "family": "kick",
+      "display": "Lokick0",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 309088
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Org0.wav",
+      "family": null,
+      "display": "Org0",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 163916
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Revcymb10.wav",
+      "family": null,
+      "display": "Revcymb10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 515064
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Sn10.wav",
+      "family": null,
+      "display": "Sn10",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38784
+      }
+    },
+    {
+      "file": "Korg S3 (Set2)/Sn20.wav",
+      "family": null,
+      "display": "Sn20",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56424
+      }
+    }
+  ]
+}

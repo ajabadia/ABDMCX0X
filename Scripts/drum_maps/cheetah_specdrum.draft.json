@@ -1,0 +1,394 @@
+{
+  "machine": "cheetah_specdrum",
+  "folder": "Cheetah SpecDrum",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con prefijo de familia; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Afro_1_Trunk.wav",
+      "family": null,
+      "display": "Afro 1 Trunk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17376
+      }
+    },
+    {
+      "file": "Afro_2_Buash.wav",
+      "family": null,
+      "display": "Afro 2 Buash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17834
+      }
+    },
+    {
+      "file": "Afro_3_Hiconga.wav",
+      "family": "conga",
+      "display": "Afro 3 Hiconga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14362
+      }
+    },
+    {
+      "file": "Afro_4_Loconga.wav",
+      "family": "conga",
+      "display": "Afro 4 Loconga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17216
+      }
+    },
+    {
+      "file": "Afro_5_Clave.wav",
+      "family": "clave",
+      "display": "Afro 5 Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4632
+      }
+    },
+    {
+      "file": "Afro_6_Coconut.wav",
+      "family": null,
+      "display": "Afro 6 Coconut",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2612
+      }
+    },
+    {
+      "file": "Afro_7_Guiro.wav",
+      "family": "guiro",
+      "display": "Afro 7 Guiro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11856
+      }
+    },
+    {
+      "file": "Afro_8_Whistle.wav",
+      "family": "whistle",
+      "display": "Afro 8 Whistle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17912
+      }
+    },
+    {
+      "file": "Electro_1_E_Kick.wav",
+      "family": "kick",
+      "display": "Electro 1 E Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13984
+      }
+    },
+    {
+      "file": "Electro_2_E_Snare.wav",
+      "family": "snare",
+      "display": "Electro 2 E Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18816
+      }
+    },
+    {
+      "file": "Electro_3_E_Mitom.wav",
+      "family": "tom",
+      "display": "Electro 3 E Mitom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17890
+      }
+    },
+    {
+      "file": "Electro_4_E_Lotom.wav",
+      "family": "tom",
+      "display": "Electro 4 E Lotom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22330
+      }
+    },
+    {
+      "file": "Electro_5_E_Peow.wav",
+      "family": null,
+      "display": "Electro 5 E Peow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15244
+      }
+    },
+    {
+      "file": "Electro_6_E_Hihat.wav",
+      "family": "hh_closed",
+      "display": "Electro 6 E Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9040
+      }
+    },
+    {
+      "file": "Electro_7_E_Cymb.wav",
+      "family": null,
+      "display": "Electro 7 E Cymb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14048
+      }
+    },
+    {
+      "file": "Electro_8_E_Clap.wav",
+      "family": "clap",
+      "display": "Electro 8 E Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14832
+      }
+    },
+    {
+      "file": "Latin_1_Kick_D.wav",
+      "family": "kick",
+      "display": "Latin 1 Kick D",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16144
+      }
+    },
+    {
+      "file": "Latin_2_Snare_H.wav",
+      "family": "snare",
+      "display": "Latin 2 Snare H",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18644
+      }
+    },
+    {
+      "file": "Latin_3_Hi_Timb.wav",
+      "family": "timbale",
+      "display": "Latin 3 Hi Timb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15952
+      }
+    },
+    {
+      "file": "Latin_4_Lo_Timb.wav",
+      "family": "timbale",
+      "display": "Latin 4 Lo Timb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18752
+      }
+    },
+    {
+      "file": "Latin_5_Handcow.wav",
+      "family": "cowbell",
+      "display": "Latin 5 Handcow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9280
+      }
+    },
+    {
+      "file": "Latin_6_Stick.wav",
+      "family": null,
+      "display": "Latin 6 Stick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6892
+      }
+    },
+    {
+      "file": "Latin_7_Cabrash.wav",
+      "family": null,
+      "display": "Latin 7 Cabrash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6384
+      }
+    },
+    {
+      "file": "Latin_8_Tambori.wav",
+      "family": "tambourine",
+      "display": "Latin 8 Tambori",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13728
+      }
+    },
+    {
+      "file": "Orig_1_Kick.wav",
+      "family": "kick",
+      "display": "Orig 1 Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14288
+      }
+    },
+    {
+      "file": "Orig_2_Snare.wav",
+      "family": "snare",
+      "display": "Orig 2 Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12334
+      }
+    },
+    {
+      "file": "Orig_3_Mid_Tom.wav",
+      "family": "tom",
+      "display": "Orig 3 Mid Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17888
+      }
+    },
+    {
+      "file": "Orig_4_Low_Tom.wav",
+      "family": "tom",
+      "display": "Orig 4 Low Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21348
+      }
+    },
+    {
+      "file": "Orig_5_Cowbell.wav",
+      "family": "cowbell",
+      "display": "Orig 5 Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11504
+      }
+    },
+    {
+      "file": "Orig_6_Hihat_C.wav",
+      "family": "hh_closed",
+      "display": "Orig 6 Hihat C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9632
+      }
+    },
+    {
+      "file": "Orig_7_Hihat_O.wav",
+      "family": "hh_open",
+      "display": "Orig 7 Hihat O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15884
+      }
+    },
+    {
+      "file": "Orig_8_Clap.wav",
+      "family": "clap",
+      "display": "Orig 8 Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16512
+      }
+    }
+  ]
+}

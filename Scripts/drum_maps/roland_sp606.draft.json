@@ -1,0 +1,562 @@
+{
+  "machine": "roland_sp606",
+  "folder": "Roland SP-606",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de banco y muestra; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "bank1/i01_01.wav",
+      "family": null,
+      "display": "I01 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28256
+      }
+    },
+    {
+      "file": "bank1/i01_02.wav",
+      "family": null,
+      "display": "I01 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19968
+      }
+    },
+    {
+      "file": "bank1/i01_03.wav",
+      "family": null,
+      "display": "I01 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51840
+      }
+    },
+    {
+      "file": "bank1/i01_04.wav",
+      "family": null,
+      "display": "I01 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9152
+      }
+    },
+    {
+      "file": "bank1/i01_05.wav",
+      "family": null,
+      "display": "I01 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29248
+      }
+    },
+    {
+      "file": "bank1/i01_06.wav",
+      "family": null,
+      "display": "I01 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15200
+      }
+    },
+    {
+      "file": "bank1/i01_07.wav",
+      "family": null,
+      "display": "I01 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129664
+      }
+    },
+    {
+      "file": "bank1/i01_08.wav",
+      "family": null,
+      "display": "I01 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37920
+      }
+    },
+    {
+      "file": "bank1/i01_09.wav",
+      "family": null,
+      "display": "I01 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58464
+      }
+    },
+    {
+      "file": "bank1/i01_10.wav",
+      "family": null,
+      "display": "I01 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36448
+      }
+    },
+    {
+      "file": "bank1/i01_11.wav",
+      "family": null,
+      "display": "I01 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18592
+      }
+    },
+    {
+      "file": "bank1/i01_12.wav",
+      "family": null,
+      "display": "I01 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22368
+      }
+    },
+    {
+      "file": "bank1/i01_13.wav",
+      "family": null,
+      "display": "I01 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 68416
+      }
+    },
+    {
+      "file": "bank1/i01_14.wav",
+      "family": null,
+      "display": "I01 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 96736
+      }
+    },
+    {
+      "file": "bank2/i02_01.wav",
+      "family": null,
+      "display": "I02 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62304
+      }
+    },
+    {
+      "file": "bank2/i02_02.wav",
+      "family": null,
+      "display": "I02 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16448
+      }
+    },
+    {
+      "file": "bank2/i02_03.wav",
+      "family": null,
+      "display": "I02 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8544
+      }
+    },
+    {
+      "file": "bank2/i02_04.wav",
+      "family": null,
+      "display": "I02 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8960
+      }
+    },
+    {
+      "file": "bank2/i02_05.wav",
+      "family": null,
+      "display": "I02 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 77856
+      }
+    },
+    {
+      "file": "bank2/i02_06.wav",
+      "family": null,
+      "display": "I02 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15296
+      }
+    },
+    {
+      "file": "bank2/i02_07.wav",
+      "family": null,
+      "display": "I02 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 129664
+      }
+    },
+    {
+      "file": "bank2/i02_08.wav",
+      "family": null,
+      "display": "I02 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 78688
+      }
+    },
+    {
+      "file": "bank2/i02_09.wav",
+      "family": null,
+      "display": "I02 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22592
+      }
+    },
+    {
+      "file": "bank2/i02_10.wav",
+      "family": null,
+      "display": "I02 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14912
+      }
+    },
+    {
+      "file": "bank2/i02_11.wav",
+      "family": null,
+      "display": "I02 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13184
+      }
+    },
+    {
+      "file": "bank2/i02_12.wav",
+      "family": null,
+      "display": "I02 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81472
+      }
+    },
+    {
+      "file": "bank2/i02_13.wav",
+      "family": null,
+      "display": "I02 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49152
+      }
+    },
+    {
+      "file": "bank2/i02_14.wav",
+      "family": null,
+      "display": "I02 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14336
+      }
+    },
+    {
+      "file": "bank2/i02_15.wav",
+      "family": null,
+      "display": "I02 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25696
+      }
+    },
+    {
+      "file": "bank2/i02_16.wav",
+      "family": null,
+      "display": "I02 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49920
+      }
+    },
+    {
+      "file": "bank3/i03_01.wav",
+      "family": null,
+      "display": "I03 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126752
+      }
+    },
+    {
+      "file": "bank3/i03_02.wav",
+      "family": null,
+      "display": "I03 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39584
+      }
+    },
+    {
+      "file": "bank3/i03_03.wav",
+      "family": null,
+      "display": "I03 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16448
+      }
+    },
+    {
+      "file": "bank3/i03_04.wav",
+      "family": null,
+      "display": "I03 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7840
+      }
+    },
+    {
+      "file": "bank3/i03_05.wav",
+      "family": null,
+      "display": "I03 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49888
+      }
+    },
+    {
+      "file": "bank3/i03_06.wav",
+      "family": null,
+      "display": "I03 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28736
+      }
+    },
+    {
+      "file": "bank3/i03_07.wav",
+      "family": null,
+      "display": "I03 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55808
+      }
+    },
+    {
+      "file": "bank3/i03_08.wav",
+      "family": null,
+      "display": "I03 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60416
+      }
+    },
+    {
+      "file": "bank3/i03_09.wav",
+      "family": null,
+      "display": "I03 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2048
+      }
+    },
+    {
+      "file": "bank3/i03_10.wav",
+      "family": null,
+      "display": "I03 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39616
+      }
+    },
+    {
+      "file": "bank3/i03_11.wav",
+      "family": null,
+      "display": "I03 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83776
+      }
+    },
+    {
+      "file": "bank3/i03_12.wav",
+      "family": null,
+      "display": "I03 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6240
+      }
+    },
+    {
+      "file": "bank3/i03_13.wav",
+      "family": null,
+      "display": "I03 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 65344
+      }
+    },
+    {
+      "file": "bank3/i03_14.wav",
+      "family": null,
+      "display": "I03 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84896
+      }
+    },
+    {
+      "file": "bank3/i03_15.wav",
+      "family": null,
+      "display": "I03 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3296
+      }
+    },
+    {
+      "file": "bank3/i03_16.wav",
+      "family": null,
+      "display": "I03 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50208
+      }
+    }
+  ]
+}

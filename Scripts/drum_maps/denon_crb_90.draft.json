@@ -1,0 +1,130 @@
+{
+  "machine": "denon_crb_90",
+  "folder": "Denon CRB-90",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD 1.wav",
+      "family": "kick",
+      "display": "Bd 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80664
+      }
+    },
+    {
+      "file": "HH 1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36260
+      }
+    },
+    {
+      "file": "HH 2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39492
+      }
+    },
+    {
+      "file": "HH 3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 214672
+      }
+    },
+    {
+      "file": "PER 1.wav",
+      "family": "perc",
+      "display": "Per 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49144
+      }
+    },
+    {
+      "file": "PER 2.wav",
+      "family": "perc",
+      "display": "Per 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70848
+      }
+    },
+    {
+      "file": "PER1.wav",
+      "family": "perc",
+      "display": "Per1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49652
+      }
+    },
+    {
+      "file": "RIM1.wav",
+      "family": "rim",
+      "display": "Rim1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27840
+      }
+    },
+    {
+      "file": "SD 1.wav",
+      "family": "snare",
+      "display": "Sd 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40316
+      }
+    },
+    {
+      "file": "SD 2.wav",
+      "family": "snare",
+      "display": "Sd 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38548
+      }
+    }
+  ]
+}

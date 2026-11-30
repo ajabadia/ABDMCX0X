@@ -1,0 +1,153 @@
+{
+  "machine": "korg_sr120",
+  "folder": "Korg SR-120",
+  "bank": "Korg_SR120_Drums.abdbank",
+  "id": "korg_sr120_drums",
+  "bankId": "korg_sr120_drums",
+  "bankName": "Korg SR-120 Sequencer Rhythm",
+  "name": "Korg SR-120 Sequencer Rhythm",
+  "author": "Korg / ABDSynths",
+  "description": "17 muestras numeradas 01-17 del SR-120, float32 a 48 kHz convertidas a PCM24.",
+  "mode": "hardware_native",
+  "sources": [
+    "Códigos 01..17; asignación secuencial pendiente de contraste con el manual."
+  ],
+  "assignments": [
+    {
+      "file": "1.wav",
+      "note": 36,
+      "family": "perc",
+      "name": "1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "2.wav",
+      "note": 37,
+      "family": "perc",
+      "name": "2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "3.wav",
+      "note": 38,
+      "family": "perc",
+      "name": "3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "4.wav",
+      "note": 39,
+      "family": "perc",
+      "name": "4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "5.wav",
+      "note": 40,
+      "family": "perc",
+      "name": "5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "6.wav",
+      "note": 41,
+      "family": "perc",
+      "name": "6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "7.wav",
+      "note": 42,
+      "family": "perc",
+      "name": "7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8.wav",
+      "note": 43,
+      "family": "perc",
+      "name": "8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "9.wav",
+      "note": 44,
+      "family": "perc",
+      "name": "9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "10.wav",
+      "note": 45,
+      "family": "perc",
+      "name": "10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "11.wav",
+      "note": 46,
+      "family": "perc",
+      "name": "11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "12.wav",
+      "note": 47,
+      "family": "perc",
+      "name": "12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "13.wav",
+      "note": 48,
+      "family": "perc",
+      "name": "13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "14.wav",
+      "note": 49,
+      "family": "perc",
+      "name": "14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "15.wav",
+      "note": 50,
+      "family": "perc",
+      "name": "15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "16.wav",
+      "note": 51,
+      "family": "perc",
+      "name": "16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "17.wav",
+      "note": 52,
+      "family": "perc",
+      "name": "17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

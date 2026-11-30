@@ -94,7 +94,9 @@ export function updateDrawerSendLabels(el: HTMLElement, labels?: { sendA: string
   const names = [labels.sendA, labels.sendB, labels.sendC, labels.sendD];
   el.querySelectorAll<HTMLElement>('[data-send-target]').forEach((n) => {
     const b = parseInt(n.dataset.sendTarget ?? '-1', 10);
-    if (b >= 0 && b < names.length && names[b]) n.textContent = names[b].toUpperCase();
+    if (b >= 0 && b < names.length && names[b]) {
+      const nEl = n.querySelector<HTMLElement>('[data-send-name]') || n; nEl.textContent = names[b].toUpperCase();
+    }
   });
 }
 
@@ -113,7 +115,7 @@ export function syncToneDrawerDom(
   const isDrum = ps.kind === 'drum_map', routeMode = ps.routeMode ?? 0;
   const engIdx = ps.engineTypeIndex ?? (routeMode === 1 ? 1 : 0);
   const badge = getShortEngineBadge(ps, catalog);
-  const partName = ps.name || (isDrum ? 'TR-909 Kit' : `Sound P${partIdx + 1}`);
+  const partName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (ps.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (isDrum ? 'Drum Kit' : `Sound P${partIdx + 1}`)))))));
 
   const setText = (sel: string, txt: string) => { const n = el.querySelector(sel); if (n) n.textContent = txt; };
   setText('#mcx-drawer-part-badge', `P${String(partIdx + 1).padStart(2, '0')}`);
@@ -148,11 +150,16 @@ export function syncToneDrawerDom(
   el.querySelector('#mcx-engine-panel-slot')?.classList.toggle('is-hidden', isExternal);
   el.querySelector('#mcx-motor-external')?.classList.toggle('is-hidden', !isExternal);
   setText('#mcx-ext-midi-summary', `Puerto ${(ps.midiPortIndex ?? 0) + 1} · Canal ${String(ps.midiChannel || 1).padStart(2, '0')}`);
-
   const insertSel = el.querySelector<HTMLSelectElement>('#mcx-track-insert-select');
   if (insertSel) { insertSel.disabled = isExternal; insertSel.value = String(isExternal ? -1 : (ps.insertSlot ?? -1)); }
-
   setText('#drawer-ch-val', `CH ${String(ps.midiChannel || 1).padStart(2, '0')}`);
+  const stemBtn = el.querySelector<HTMLButtonElement>('#drawer-stem-val');
+  if (stemBtn) {
+    const isMain = partIdx === 0 || ps.stemOutBus === 0;
+    stemBtn.textContent = isMain ? 'MAIN L/R' : `STEM ${String(partIdx + 1).padStart(2, '0')}`;
+    stemBtn.title = isMain ? 'Ruta DAW: Bus Master MAIN L/R' : `Ruta DAW: VST3 Out ${partIdx + 1} (Stem ${partIdx + 1})`;
+    stemBtn.disabled = partIdx === 0;
+  }
   const trActive = ps.followTranspose !== false && !isDrum;
   el.querySelectorAll<HTMLButtonElement>('[data-act="drawer-tr"]').forEach((btn) => {
     btn.classList.toggle('is-active', trActive); btn.disabled = isDrum;
@@ -163,8 +170,7 @@ export function syncToneDrawerDom(
 
   const arpBtn = el.querySelector<HTMLButtonElement>('#mcx-drawer-arp-btn');
   if (arpBtn) {
-    const arpOn = Boolean(ps.arpEnabled); arpBtn.classList.toggle('is-active', arpOn);
-    arpBtn.textContent = arpOn ? t('mcx.midiArpOn') : t('mcx.midiArpOff');
+    const arpOn = Boolean(ps.arpEnabled); arpBtn.classList.toggle('is-active', arpOn); arpBtn.textContent = arpOn ? t('mcx.midiArpOn') : t('mcx.midiArpOff');
   }
   const seq = ps.sequence, sw = Math.round((ps.patternSwing ?? 0.5) * 100);
   setText('#mcx-midifx-seq-summary', `${seq?.bars ?? 1} bar · ${seq?.notes?.length ?? 0} notes · Swing ${sw}%`);
@@ -177,10 +183,7 @@ export function syncToneDrawerDom(
     const btn = el.querySelector<HTMLButtonElement>(`[data-send-pre="${pk}"]`);
     if (btn) { const p = Boolean(ps[pk]); btn.textContent = p ? 'PRE' : 'POST'; btn.classList.toggle('is-pre', p); }
   }
-  el.querySelectorAll<HTMLButtonElement>('[data-ch-mute]').forEach((btn) => {
-    const b = parseInt(btn.dataset.chMute ?? '-1', 10);
-    btn.classList.toggle('is-muted', Boolean((ps as any)[`send${String.fromCharCode(65 + b)}Mute`]));
-  });
+  el.querySelectorAll<HTMLButtonElement>('[data-ch-mute]').forEach((btn) => btn.classList.toggle('is-muted', Boolean((ps as any)[`send${String.fromCharCode(65 + parseInt(btn.dataset.chMute ?? '-1', 10))}Mute`])));
 }
 
 export function syncInsertSelectOptions(el: HTMLElement, rackSlots?: Array<{ slot: number; engine: number; name?: string; algoId?: string }>, curSlot = -1): void {

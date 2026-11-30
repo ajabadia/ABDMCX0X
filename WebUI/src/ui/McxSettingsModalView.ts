@@ -47,15 +47,7 @@ export function buildSettingsModalHtml(
 ): string {
   const trSign = globalTranspose > 0 ? '+' : '';
   return `
-    <div class="abd-probe-shell">
-      <div class="abd-probe-header">
-        <div>
-          <h2 class="abd-probe-title" id="mcx-settings-title">${esc(t('mcx.settingsTitle'))}</h2>
-          <p class="abd-probe-subtitle">${esc(t('mcx.settingsSubtitle'))}</p>
-        </div>
-        <button type="button" class="abd-probe-close" data-role="close" aria-label="${esc(t('mcx.close'))}">${ICON_CLOSE}</button>
-      </div>
-
+    <div class="abd-probe-shell" style="padding: 10px 14px 14px;">
       <div class="mcx-settings-grid">
         <div class="mcx-settings-field mcx-settings-field--full">
           <label class="abd-probe-section-label">${t('mcx.settingsWorkDir')}</label>

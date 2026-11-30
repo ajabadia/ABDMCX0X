@@ -1,0 +1,106 @@
+{
+  "machine": "yamaha_shs200",
+  "folder": "Yamaha SHS200",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum.wav",
+      "family": "snare",
+      "display": "Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29208
+      }
+    },
+    {
+      "file": "BassDrumcym.wav",
+      "family": "snare",
+      "display": "Bassdrumcym",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59584
+      }
+    },
+    {
+      "file": "BassDrumHH.wav",
+      "family": "snare",
+      "display": "Bassdrumhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9276
+      }
+    },
+    {
+      "file": "BassDrumsd.wav",
+      "family": "snare",
+      "display": "Bassdrumsd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20864
+      }
+    },
+    {
+      "file": "HH 1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29208
+      }
+    },
+    {
+      "file": "Roll.wav",
+      "family": null,
+      "display": "Roll",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20860
+      }
+    },
+    {
+      "file": "SnareDrum.wav",
+      "family": "snare",
+      "display": "Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41724
+      }
+    },
+    {
+      "file": "TomHH.wav",
+      "family": "tom",
+      "display": "Tomhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37552
+      }
+    }
+  ]
+}

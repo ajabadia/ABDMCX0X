@@ -11,7 +11,7 @@ import {
   BANK_COLOR_VARS, countOccupiedInBank, createDefaultBankLayout, formatBankDisplayName, formatSlotLabel,
   getFirstFreeSlot, hasAnyBankSoloed, hasPinnedInBank, isBankMuted, isBankSoloed, type McxBankLayoutData, SLOTS_PER_BANK,
 } from './McxBankLayout';
-import { hasActivePartDrag, readPartDragPayload, setActivePartDrag } from './McxBankRail';
+import { hasActivePartDrag, readPartDragPayload, setActivePartDrag } from './McxBankDrag';
 import { getShortEngineBadge } from './McxEngineCatalogDefaults';
 import { ICON_MOVE, ICON_PENCIL, ICON_PIN, ICON_PIN_FILLED, ICON_PLUS, ICON_TRASH } from './mcxIcons';
 import { openMovePartPopover } from './McxMixerPopovers';
@@ -122,7 +122,7 @@ export function renderMixerConsole(container: HTMLElement, cb: McxMixerCallbacks
       wireDropTarget(emptyEl, activeBank, slotIdx, cb); container.appendChild(emptyEl); continue;
     }
     const ps = parts[partId], isDrum = ps.kind === 'drum_map', catId = ps.categoryId ?? (isDrum ? 9 : 3);
-    const soundName = ps.name || (isDrum ? 'TR-909 Kit' : 'Init Tone'), level = ps.partLevel ?? 0.85;
+    const soundName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (isDrum ? 'Drum Kit' : 'Init Tone')))))), level = ps.partLevel ?? 0.85;
     const isPinned = layout.pinnedParts.has(partId), badge = getShortEngineBadge(ps, catalog), midiInfo = formatMidiPortSummary(ps, devices);
     const silencedByGroup = !ps.mute && ((!anySoloGlobal && bankMuted) || (anySoloGlobal && !ps.solo && !bankSoloed));
     const resolved = resolveTrackCoverAndEngine(ps, catalog), { coverUrl, bankLabel, engMeta } = resolved;

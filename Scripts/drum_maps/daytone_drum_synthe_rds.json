@@ -1,0 +1,281 @@
+{
+  "machine": "daytone_drum_synthe_rds",
+  "folder": "Daytone Drum-Synthe-RDS",
+  "bank": "Daytone_Drum_Synthe_RDS_Drums.abdbank",
+  "id": "daytone_drum_synthe_rds_drums",
+  "bankId": "daytone_drum_synthe_rds_drums",
+  "bankName": "Daytone Drum Synthe RDS",
+  "name": "Daytone Drum Synthe RDS",
+  "author": "Daytone / ABDSynths",
+  "description": "33 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Drum 13.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "Drum 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 14.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Drum 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 15.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Drum 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 11.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Drum 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 12.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Drum 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 16.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Drum 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 17.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Drum 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 18.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Drum 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 19.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Drum 19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 2.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Drum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 20.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Drum 20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 21.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Drum 21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 10.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drum 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 22.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Drum 22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 23.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Drum 23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 24.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Drum 24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 25.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Drum 25",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 26.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Drum 26",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 27.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Drum 27",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 28.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Drum 28",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 29.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Drum 29",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 3.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Drum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 30.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Drum 30",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 31.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Drum 31",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 32.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Drum 32",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 33.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Drum 33",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 4.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Drum 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 5.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Drum 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 6.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Drum 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 7.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Drum 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 8.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Drum 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drum 9.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Drum 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

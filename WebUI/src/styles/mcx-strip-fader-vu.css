@@ -1,4 +1,6 @@
-/* ABDMCX0X -- Channel Strip Mute/Solo, Vertical Fader & Dual Audio/MIDI VU Tower */
+/* ABDMCX0X -- Channel Strip Mute/Solo, Vertical Fader & Dual Audio/MIDI VU Tower
+   Line limit: < 200 (exception 2026-11-28 — one channel strip: mute/solo, fader, VU;
+   see DOCS/AUDITORIA_LIMITES_LINEAS.md). */
 
 .mcx-strip-ms-row {
   display: flex;

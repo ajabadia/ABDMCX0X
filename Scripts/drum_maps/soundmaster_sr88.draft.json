@@ -1,0 +1,94 @@
+{
+  "machine": "soundmaster_sr88",
+  "folder": "SoundMaster SR88",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71088
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17070
+      }
+    },
+    {
+      "file": "Longhi.wav",
+      "family": null,
+      "display": "Longhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 110934
+      }
+    },
+    {
+      "file": "Longsn.wav",
+      "family": null,
+      "display": "Longsn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 124830
+      }
+    },
+    {
+      "file": "Loop.wav",
+      "family": null,
+      "display": "Loop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 198900
+      }
+    },
+    {
+      "file": "Shorthi.wav",
+      "family": null,
+      "display": "Shorthi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6686
+      }
+    },
+    {
+      "file": "Shortsn.wav",
+      "family": null,
+      "display": "Shortsn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13142
+      }
+    }
+  ]
+}

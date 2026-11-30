@@ -1,0 +1,130 @@
+{
+  "machine": "yamaha_cs_5",
+  "folder": "Yamaha CS-5",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bounce.wav",
+      "family": null,
+      "display": "Bounce",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 77760
+      }
+    },
+    {
+      "file": "Dullthud.wav",
+      "family": null,
+      "display": "Dullthud",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 38853
+      }
+    },
+    {
+      "file": "Fx.wav",
+      "family": null,
+      "display": "Fx",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 356406
+      }
+    },
+    {
+      "file": "G_Sweep.wav",
+      "family": null,
+      "display": "G Sweep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 432006
+      }
+    },
+    {
+      "file": "Pwm_Bass.wav",
+      "family": "kick",
+      "display": "Pwm Bass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64800
+      }
+    },
+    {
+      "file": "Random.wav",
+      "family": null,
+      "display": "Random",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 1131930
+      }
+    },
+    {
+      "file": "S_H_1.wav",
+      "family": null,
+      "display": "S H 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 1131930
+      }
+    },
+    {
+      "file": "S_H_2.wav",
+      "family": null,
+      "display": "S H 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 518409
+      }
+    },
+    {
+      "file": "Wah.wav",
+      "family": null,
+      "display": "Wah",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 86400
+      }
+    },
+    {
+      "file": "Wet_Bass.wav",
+      "family": "kick",
+      "display": "Wet Bass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 64800
+      }
+    }
+  ]
+}

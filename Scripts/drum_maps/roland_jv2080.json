@@ -1,0 +1,937 @@
+{
+  "machine": "roland_jv2080",
+  "folder": "Roland JV-2080",
+  "bank": "Roland_JV2080_Drums.abdbank",
+  "id": "roland_jv2080_drums",
+  "bankId": "roland_jv2080_drums",
+  "bankName": "Roland JV-2080",
+  "name": "Roland JV-2080",
+  "author": "Roland / ABDSynths",
+  "description": "115 sonidos de percusión del JV-2080 a 44,1 kHz / 24 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "REV Pedal HH.wav",
+      "note": 1,
+      "family": "hh_pedal",
+      "name": "Rev Pedal Hh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV PhillHit.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Rev Phillhit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV PiccloSN.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Rev Picclosn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV RealCLP.wav",
+      "note": 4,
+      "family": "clap",
+      "name": "Rev Realclp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Ride.wav",
+      "note": 5,
+      "family": "ride",
+      "name": "Rev Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Side Stk.wav",
+      "note": 6,
+      "family": "perc",
+      "name": "Rev Side Stk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV SN Roll.wav",
+      "note": 7,
+      "family": "perc",
+      "name": "Rev Sn Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Steel DR.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Rev Steel Dr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Tamb.wav",
+      "note": 9,
+      "family": "tambourine",
+      "name": "Rev Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV TeknoHit.wav",
+      "note": 10,
+      "family": "perc",
+      "name": "Rev Teknohit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Timpani.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "Rev Timpani",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Tin Wave.wav",
+      "note": 12,
+      "family": "perc",
+      "name": "Rev Tin Wave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV WoodBlck.wav",
+      "note": 13,
+      "family": "perc",
+      "name": "Rev Woodblck",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Round Kick.wav",
+      "note": 14,
+      "family": "kick",
+      "name": "Round Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 1.wav",
+      "note": 15,
+      "family": "perc",
+      "name": "Scratch 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 2.wav",
+      "note": 16,
+      "family": "perc",
+      "name": "Scratch 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scratch 3.wav",
+      "note": 17,
+      "family": "perc",
+      "name": "Scratch 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side Stick.wav",
+      "note": 18,
+      "family": "perc",
+      "name": "Side Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SN Roll.wav",
+      "note": 19,
+      "family": "perc",
+      "name": "Sn Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tekno Hit.wav",
+      "note": 20,
+      "family": "perc",
+      "name": "Tekno Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani.wav",
+      "note": 21,
+      "family": "perc",
+      "name": "Timpani",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Verb Kick.wav",
+      "note": 22,
+      "family": "kick",
+      "name": "Verb Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Verb Tom Hi.wav",
+      "note": 23,
+      "family": "tom",
+      "name": "Verb Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Down.wav",
+      "note": 24,
+      "family": "cabasa",
+      "name": "Cabasa Down",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Up.wav",
+      "note": 25,
+      "family": "cabasa",
+      "name": "Cabasa Up",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cga Slap.wav",
+      "note": 26,
+      "family": "conga",
+      "name": "Cga Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Bell 1.wav",
+      "note": 27,
+      "family": "ride",
+      "name": "Ride Bell 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Back Hit.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Back Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ballad SN.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Ballad Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brush Roll.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Brush Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brush Slap.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Brush Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brush Swish.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Brush Swish",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cga Open Hi.wav",
+      "note": 33,
+      "family": "hh_open",
+      "name": "Cga Open Hi",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cl HiHat 1.wav",
+      "note": 34,
+      "family": "hh_closed",
+      "name": "Cl Hihat 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cl HiHat 2.wav",
+      "note": 35,
+      "family": "hh_closed",
+      "name": "Cl Hihat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808 Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "808 Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Verb Tom Lo.wav",
+      "note": 37,
+      "family": "tom",
+      "name": "Verb Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood Block.wav",
+      "note": 38,
+      "family": "perc",
+      "name": "Wood Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808 Claps.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "808 Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom Hi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Dry Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "606 HiHat Cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "606 Hihat Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Tom Lo.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Dry Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pedal HiHat.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pedal Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Dry Tom H.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Rev Dry Tom H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "606 HiHat Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "606 Hihat Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Dry Tom M.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Rev Dry Tom M",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV VerbTomH.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Rev Verbtomh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "China Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "China Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV VerbTomL.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Rev Verbtoml",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride 1.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV China.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Rev China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell 1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibraslap.wav",
+      "note": 58,
+      "family": "vibra",
+      "name": "Vibraslap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride 2.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Hi.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo Lo.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cga Mute Hi.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Cga Mute Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cga Mute Lo.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Cga Mute Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cga Open Lo.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Cga Open Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbale.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Cut.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa Cut",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Long Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Long Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Guiro.wav",
+      "note": 74,
+      "family": "guiro",
+      "name": "Rev Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Applause.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Applause",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808 SN.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "808 Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuica.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "Cuica",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Cuica.wav",
+      "note": 79,
+      "family": "cuica",
+      "name": "Rev Cuica",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dry Stick.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Dry Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Finger Snaps.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Finger Snaps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hand Claps.wav",
+      "note": 86,
+      "family": "clap",
+      "name": "Hand Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hybrid Kick1.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Hybrid Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hybrid Kick2.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Hybrid Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lite Kick.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "Lite Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MC500 Beep 1.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Mc500 Beep 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MC500 Beep 2.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Mc500 Beep 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metronome 1.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Metronome 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metronome 2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Metronome 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Natural SN1.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Natural Sn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Natural SN2.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Natural Sn2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Old Kick.wav",
+      "note": 96,
+      "family": "kick",
+      "name": "Old Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Op HiHat.wav",
+      "note": 97,
+      "family": "hh_closed",
+      "name": "Op Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Triangl.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Open Triangl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orch. Hit.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Orch. Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Philly Hit.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Philly Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Piccolo SN.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Piccolo Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV 606HH Cl.wav",
+      "note": 102,
+      "family": "hh_closed",
+      "name": "Rev 606Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV 606HH Op.wav",
+      "note": 103,
+      "family": "hh_open",
+      "name": "Rev 606Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Back Hit.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Rev Back Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV BalladSN.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Rev Balladsn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Brush 1.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Rev Brush 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Brush 2.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Rev Brush 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Brush 3.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Rev Brush 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV ClHiHat1.wav",
+      "note": 109,
+      "family": "hh_closed",
+      "name": "Rev Clhihat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV ClHiHat2.wav",
+      "note": 110,
+      "family": "hh_closed",
+      "name": "Rev Clhihat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Clve.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Rev Clve",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Conga.wav",
+      "note": 112,
+      "family": "conga",
+      "name": "Rev Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Cowbell.wav",
+      "note": 113,
+      "family": "cowbell",
+      "name": "Rev Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Crash 1.wav",
+      "note": 114,
+      "family": "crash",
+      "name": "Rev Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Cup.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Rev Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV DrySick.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Rev Drysick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV FingSnap.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Rev Fingsnap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV HybridK1.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Rev Hybridk1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV HybridK2.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Rev Hybridk2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV LiteKick.wav",
+      "note": 120,
+      "family": "kick",
+      "name": "Rev Litekick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Maracas.wav",
+      "note": 121,
+      "family": "maracas",
+      "name": "Rev Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Metro.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Rev Metro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV NatrlSN1.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Rev Natrlsn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV NatrlSN2.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Rev Natrlsn2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Old Kick.wav",
+      "note": 125,
+      "family": "kick",
+      "name": "Rev Old Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Op HiHat.wav",
+      "note": 126,
+      "family": "hh_closed",
+      "name": "Rev Op Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "REV Orch.Hit.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Rev Orch.Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

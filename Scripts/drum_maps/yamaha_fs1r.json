@@ -1,0 +1,281 @@
+{
+  "machine": "yamaha_fs1r",
+  "folder": "Yamaha FS1R",
+  "bank": "Yamaha_FS1R_Drums.abdbank",
+  "id": "yamaha_fs1r_drums",
+  "bankId": "yamaha_fs1r_drums",
+  "bankName": "Yamaha FS1R",
+  "name": "Yamaha FS1R",
+  "author": "Yamaha / ABDSynths",
+  "description": "33 sonidos de percussion a 48 kHz / 24 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Open Hat 2.wav",
+      "note": 24,
+      "family": "hh_open",
+      "name": "Open Hat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "09 OpenHat.wav",
+      "note": 25,
+      "family": "hh_open",
+      "name": "09 Openhat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beat SnareDrum.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Beat Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Choos.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Choos",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ClosedHat1.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Closedhat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "closedHat2.wav",
+      "note": 29,
+      "family": "hh_closed",
+      "name": "Closedhat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FS-Kick2.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Fs Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FS-Kick3.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Fs Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hatty.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Hatty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Kick 1.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Nu Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Kick 2.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Nu Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FS-Kick1.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Fs Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DanceKick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Dancekick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tech Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Tech Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beat BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Beat Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "09ClHatBel.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "09Clhatbel",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hat 1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hat 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beat Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Beat Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Boom.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Boom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Beat Zap.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Beat Zap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Kick 3.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Nu Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Snare 1.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Nu Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Snare 2.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Nu Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nu Snare 3.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Nu Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "PowerKick.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Powerkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tchak.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Tchak",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tech BassDrum.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Tech Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tech HH.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Tech Hh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tech SnareDrum.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "Tech Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TR Kick.wav",
+      "note": 93,
+      "family": "kick",
+      "name": "Tr Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TR Snare.wav",
+      "note": 94,
+      "family": "snare",
+      "name": "Tr Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

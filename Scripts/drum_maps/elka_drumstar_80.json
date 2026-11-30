@@ -1,0 +1,265 @@
+{
+  "machine": "elka_drumstar_80",
+  "folder": "Elka Drumstar-80",
+  "bank": "Elka_Drumstar_80_Drums.abdbank",
+  "id": "elka_drumstar_80_drums",
+  "bankId": "elka_drumstar_80_drums",
+  "bankName": "Elka Drumstar 80",
+  "name": "Elka Drumstar 80",
+  "author": "Elka / ABDSynths",
+  "description": "31 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snare3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowBongo.wav",
+      "note": 25,
+      "family": "bongo",
+      "name": "Lowbongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowBongo2.wav",
+      "note": 26,
+      "family": "bongo",
+      "name": "Lowbongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidAgogoThing.wav",
+      "note": 27,
+      "family": "agogo",
+      "name": "Midagogothing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidBongo.wav",
+      "note": 28,
+      "family": "bongo",
+      "name": "Midbongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidBongo2.wav",
+      "note": 29,
+      "family": "bongo",
+      "name": "Midbongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OpenHat2.wav",
+      "note": 30,
+      "family": "hh_open",
+      "name": "Openhat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OnceUGoRimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Onceugorimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ShitClap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Shitclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BigTom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Bigtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ClosedHat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closedhat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiTom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Hitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowTom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Lowtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OpenHat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Openhat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MidTom.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Midtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GatorTambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Gatortambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiBongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Hibongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiBongo2.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Hibongo2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiAgogoThing.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Hiagogothing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LowAgogoThing.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Lowagogothing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LongTriangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Longtriangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ShortTriangle.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Shorttriangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker2.wav",
+      "note": 83,
+      "family": "shaker",
+      "name": "Shaker2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "machine": "yamaha_tg_55",
+  "folder": "Yamaha TG-55",
+  "bank": "Yamaha_TG_55_Drums.abdbank",
+  "id": "yamaha_tg_55_drums",
+  "bankId": "yamaha_tg_55_drums",
+  "bankName": "Yamaha TG 55",
+  "name": "Yamaha TG 55",
+  "author": "Yamaha / ABDSynths",
+  "description": "15 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hitom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chhat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chhat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotom1.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lotom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chhat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Chhat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Midtom1.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Midtom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohhat1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohhat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride1.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride2.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stick1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Stick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

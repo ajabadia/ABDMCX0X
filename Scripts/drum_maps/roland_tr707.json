@@ -1,0 +1,137 @@
+{
+  "machine": "roland_tr707",
+  "folder": "Roland TR707",
+  "bank": "Roland_TR707_Drums.abdbank",
+  "id": "roland_tr707_drums",
+  "bankId": "roland_tr707_drums",
+  "bankName": "Roland TR-707 Rhythm Composer",
+  "name": "Roland TR-707 Rhythm Composer",
+  "author": "Roland / ABDSynths",
+  "description": "15 sonidos de la TR-707 con sus abreviaturas de panel (Bd, Sd, HH_c, etc.).",
+  "mode": "hardware_native",
+  "sources": [
+    "Abreviaturas de panel TR-707 mapeadas al esquema Roland/GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bd1.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd0.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd0",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd0.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd0",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hcp.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Hcp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ht.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Ht",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_c.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lt.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mt.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crs.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crs",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rid.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Rid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tam.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tam",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

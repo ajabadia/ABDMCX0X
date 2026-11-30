@@ -1,0 +1,57 @@
+{
+  "machine": "yamaha_vss_100",
+  "folder": "Yamaha VSS-100",
+  "bank": "Yamaha_VSS_100_Drums.abdbank",
+  "id": "yamaha_vss_100_drums",
+  "bankId": "yamaha_vss_100_drums",
+  "bankName": "Yamaha VSS 100",
+  "name": "Yamaha VSS 100",
+  "author": "Yamaha / ABDSynths",
+  "description": "5 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed Hihat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hihat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hihat1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hihat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -78,6 +78,7 @@ export function mountSongAndScenesUi(bridge: McxHostBridge, state: McxAppState):
       getState: () => songState,
       getBankLayout: () => state.bankLayout,
       getPartsState: () => state.partsState,
+      setLcdLine2: state.setLcdLine2,
       onStateMutated: () => {
         state.refs.sceneBar?.setScenes(songState.scenes);
         state.refs.sceneBar?.updateLiveState(songState.activeScene, songState.queuedScene, songState.songMode, songState.songBlockIdx, songState.songBarInBlock, songState.blocks.length);

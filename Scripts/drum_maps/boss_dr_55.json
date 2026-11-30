@@ -1,0 +1,73 @@
+{
+  "machine": "boss_dr_55",
+  "folder": "Boss DR-55",
+  "bank": "Boss_DR_55_Drums.abdbank",
+  "id": "boss_dr_55_drums",
+  "bankId": "boss_dr_55_drums",
+  "bankName": "Boss DR 55",
+  "name": "Boss DR 55",
+  "author": "Boss / ABDSynths",
+  "description": "7 sonidos de percussion a 22,05 kHz y 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rim1.wav",
+      "note": 24,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kik.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kik",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snar.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Snar",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { getBankCategoryLabel } from '@abdsynths/shared/components/bank/bankCate
 import { getCategoryIconSvg } from '@abdsynths/shared/components/bank/bankIcons.js';
 import { getEngineMetadata } from '@abdsynths/shared/components/synth-engines';
 import { soundBankRegistry, type McxSoundBankEntry } from '../app/McxSoundBankManager';
+import { resolveTrDigitalCover } from '../bridge/McxRomplerStateFlatten';
 import type { McxEngineDescriptorDto } from '../bridge/McxHostBridge';
 import { DEFAULT_ENGINE_CATALOG } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxPartState';
@@ -59,7 +60,8 @@ export function resolveTrackCoverAndEngine(ps: McxPartUiState, catalog?: McxEngi
   const isRompler = engineTypeId === 'structured_rompler';
   const bankEntry = !isExt && isRompler && ps.soundBankId ? soundBankRegistry.getBankById(ps.soundBankId) : undefined;
   const bankCover = !isExt ? (isRompler ? (ps.coverUrl || bankEntry?.coverUrl) : ps.coverUrl) : undefined;
-  const coverUrl = bankCover || engMeta.defaultImage || undefined;
+  const defImage = engineTypeId === 'tr_digital_synth' ? resolveTrDigitalCover(ps.name, ps.factoryPresetIndex) : engMeta.defaultImage;
+  const coverUrl = bankCover || defImage || undefined;
   const bankLabel = isExt
     ? 'MIDI Hardware'
     : ((isRompler ? (ps.soundBankName || bankEntry?.name) : undefined) || engMeta.shortBadge || 'Factory');

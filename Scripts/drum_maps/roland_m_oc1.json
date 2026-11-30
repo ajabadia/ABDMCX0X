@@ -1,0 +1,273 @@
+{
+  "machine": "roland_m_oc1",
+  "folder": "Roland M-OC1",
+  "bank": "Roland_M_OC1_Drums.abdbank",
+  "id": "roland_m_oc1_drums",
+  "bankId": "roland_m_oc1_drums",
+  "bankName": "Roland M OC1",
+  "name": "Roland M OC1",
+  "author": "Roland / ABDSynths",
+  "description": "32 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Castanets 2.wav",
+      "note": 24,
+      "family": "clave",
+      "name": "Castanets 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 25,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert BassDrum 1.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Concert Bassdrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert BassDrum 2.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Concert Bassdrum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert BassDrum 3.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Concert Bassdrum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert SNR1.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Concert Snr1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert SNR2.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Concert Snr2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Concert SNR3.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Concert Snr3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orch Hit Dim.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Orch Hit Dim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orch Hit Maj.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Orch Hit Maj",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orch Hit Min.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Orch Hit Min",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hit 1.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Perc Hit 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SNR Roll.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snr Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum Roll.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cym Lp.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Cym Lp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal Hit.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal Hit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tam Tam.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tam Tam",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Castanets 1.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Castanets 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gong.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Gong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Church Bells.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Church Bells",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc Hit 2.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Perc Hit 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ratchet.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Ratchet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slapstick.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Slapstick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sleigh Bell.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Sleigh Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timp Roll f.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Timp Roll F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timp Roll p.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Timp Roll P",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani f.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Timpani F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani p.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Timpani P",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubularBells.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Tubularbells",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wind Chime 2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Wind Chime 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -4,9 +4,110 @@
   color-scheme: light dark;
   --abd-bg-image: url('/assets/backgrounds/bg_neutral.webp');
   --abd-bg-blend: soft-light;
+  --modal-border: 1px solid var(--color-panel-border-strong);
+  --modal-radius: var(--radius-lg, 8px);
+  --modal-bg: var(--color-bg-base);
+  --modal-shadow: 0 12px 32px color-mix(in srgb, var(--color-panel-border-strong) 35%, transparent);
+  --shadow-elevation-3: 0 12px 32px color-mix(in srgb, var(--color-panel-border-strong) 35%, transparent);
+  --shadow-elevation-2: 0 6px 18px color-mix(in srgb, var(--color-panel-border-strong) 25%, transparent);
+  --shadow-elevation-1: 0 2px 6px color-mix(in srgb, var(--color-panel-border-strong) 18%, transparent);
 
   &:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
   &:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+}
+
+#mcx-navbar-host { position: relative; z-index: 100000; }
+#mcx-navbar-host .navbar,
+#mcx-navbar-host .abd-synth-navbar { position: relative; z-index: 100000 !important; }
+#mcx-navbar-host .nav-left { position: relative; z-index: 100001 !important; }
+.menu-dropdown, .nav-dropdown { position: absolute; z-index: 100002 !important; }
+.menu-dropdown .nav-cascade, .nav-dropdown .nav-cascade { z-index: 100003 !important; }
+
+dialog.mcx-tone-dialog, dialog.mcx-synth-dialog, dialog.mcx-route-dialog, dialog.mcx-chord-dialog,
+dialog.mcx-soundbank-dialog, dialog.mcx-export-dialog, dialog.mcx-megamix-dialog, dialog.mcx-rename-bank-dialog,
+dialog.mcx-song-dialog, dialog.abd-arp-dialog, dialog.abd-groove-dialog, dialog.abd-probe-dialog,
+dialog.abd-pad-dialog, dialog.abd-fx-modal-backdrop, dialog.abd-modal-dialog, dialog.mcx-midilearn-dialog,
+dialog.mcx-sysex-inspector-dialog, dialog.mcx-settings-dialog {
+  border: var(--modal-border); border-radius: var(--modal-radius); background: var(--modal-bg);
+  box-shadow: var(--modal-shadow); color: var(--color-text-main); box-sizing: border-box;
+}
+
+.mcx-modal-head, .mcx-synth-head, .mcx-route-head, .mcx-chord-head,
+.mcx-megamix-head, .mcx-midilearn-head, .mcx-export-head, .abd-modal-head,
+.abd-pad-head, .abd-groove-head, .fx-rack-header, .glfo-modal-head {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--space-2, 6px);
+  min-height: 38px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.mcx-modal-title-row, .mcx-synth-title-wrap, .mcx-chord-title-wrap,
+.mcx-megamix-title-wrap, .mcx-midilearn-title-wrap, .mcx-export-title-wrap,
+.abd-modal-title-row, .abd-pad-title-wrap, .fx-rack-title-row, .glfo-modal-title-row {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: var(--space-2, 6px);
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.mcx-modal-badge, .mcx-synth-badge, .mcx-route-badge, .mcx-chord-badge,
+.mcx-megamix-badge, .mcx-midilearn-badge, .mcx-export-badge, .abd-modal-badge,
+.abd-pad-badge, .abd-groove-badge, .fx-rack-badge, .glfo-modal-badge {
+  font-family: var(--font-mono); font-size: 9px; font-weight: 900; padding: 2px 6px;
+  border-radius: var(--radius-xs, 2px); background: var(--color-accent-dim); color: var(--color-accent);
+  letter-spacing: 0.05em; flex-shrink: 0; text-transform: uppercase; line-height: 1.2;
+}
+.mcx-modal-title, .mcx-synth-title, .mcx-route-title, .mcx-chord-title,
+.mcx-megamix-title, .mcx-sysex-inspector-title, .mcx-export-title,
+.mcx-midilearn-title, .mcx-soundbank-title, .mcx-settings-title,
+.mcx-rename-modal-title, .abd-modal-title, .abd-fx-modal-title, .abd-arp-title,
+.abd-groove-title, .abd-pad-title, .fx-rack-title, .glfo-modal-title, .pianoroll-title {
+  margin: 0 !important; font-family: var(--font-sans); font-size: 12px; font-weight: 800; letter-spacing: 0.05em;
+  text-transform: uppercase; color: var(--color-text-main); white-space: nowrap !important; overflow: hidden;
+  text-overflow: ellipsis; line-height: 1.2;
+}
+
+.mcx-modal-sub, .mcx-chord-sub, .mcx-megamix-sub, .mcx-midilearn-sub,
+.mcx-sysex-sub, .abd-modal-sub, .abd-pad-sub, .pianoroll-sub, .fx-rack-sub, .glfo-modal-sub {
+  font-family: var(--font-mono); font-size: 9.5px; font-weight: 600; color: var(--color-text-dim);
+  white-space: nowrap !important; overflow: hidden; text-overflow: ellipsis; text-transform: none; line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.mcx-modal-actions, .mcx-synth-actions, .mcx-chord-actions, .mcx-megamix-actions,
+.mcx-midilearn-actions, .mcx-export-actions, .abd-modal-actions, .abd-pad-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: var(--space-2, 6px);
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.mcx-modal-close-btn, .mcx-drawer-close-btn, .mcx-dialog-close, .mcx-synth-close-btn,
+.mcx-route-close, .abd-probe-close, .abd-groove-close-btn, .abd-modal-close-btn,
+.fx-rack-close-btn, .glfo-modal-close {
+  appearance: none; width: 26px; height: 26px; min-width: 26px; min-height: 26px; padding: 0;
+  border-radius: var(--radius-xs, 3px); border: 1px solid var(--color-panel-border);
+  background: var(--color-panel-surface-elevated, var(--color-panel-surface)); color: var(--color-text-dim);
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  transition: all var(--transition-fast, 0.15s ease); box-sizing: border-box;
+}
+.mcx-modal-close-btn:hover, .mcx-drawer-close-btn:hover, .mcx-dialog-close:hover,
+.mcx-synth-close-btn:hover, .mcx-route-close:hover, .abd-probe-close:hover,
+.abd-groove-close-btn:hover, .abd-modal-close-btn:hover,
+.fx-rack-close-btn:hover, .glfo-modal-close:hover {
+  border-color: var(--color-accent); color: var(--color-accent); background: var(--color-accent-dim);
 }
 
 * { box-sizing: border-box; }
@@ -73,7 +174,7 @@ body.mcx-app {
   flex-shrink: 0;
 }
 
-.mcx-nav-group { display: flex; align-items: center; gap: var(--space-4); flex-wrap: nowrap; }
+.mcx-nav-group { display: flex; align-items: center; gap: var(--space-1, 4px); flex-wrap: nowrap; }
 
 .mcx-nav-select {
   padding: var(--space-2) var(--space-4);
@@ -132,7 +233,8 @@ body.mcx-app {
   background: var(--color-lcd-bg);
   box-shadow: var(--color-stick-pad-shadow);
 }
-.mcx-scope-canvas { display: block; width: 100%; height: 100%; }
+.mcx-scope-canvas { display: block; width: 100%; height: 100%; cursor: pointer; transition: filter var(--transition-fast); }
+.mcx-scope-canvas:hover { filter: brightness(1.25); }
 
 .mcx-lcd {
   display: flex;

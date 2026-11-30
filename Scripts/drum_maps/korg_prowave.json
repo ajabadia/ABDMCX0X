@@ -1,0 +1,177 @@
+{
+  "machine": "korg_prowave",
+  "folder": "Korg ProWave",
+  "bank": "Korg_ProWave_Drums.abdbank",
+  "id": "korg_prowave_drums",
+  "bankId": "korg_prowave_drums",
+  "bankName": "Korg ProWave",
+  "name": "Korg ProWave",
+  "author": "Korg / ABDSynths",
+  "description": "20 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Ridecym2.wav",
+      "note": 24,
+      "family": "ride",
+      "name": "Ridecym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Opnhihat.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Opnhihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tmbalelo.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Tmbalelo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidestik.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Sidestik",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splshcym.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Splshcym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vibrslap.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Vibrslap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kickdrm1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kickdrm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1p.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1P",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Handclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Handclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2p.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2P",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clshihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clshihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pdlhihat.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Pdlhihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ridebell.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ridebell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamborin.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamborin",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ridecym1.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ridecym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongolow.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongolow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crshcym2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Crshcym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crshcym1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Crshcym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "machine": "lei_dr_8",
+  "folder": "Lei Dr-8",
+  "bank": "Lei_Dr_8_Drums.abdbank",
+  "id": "lei_dr_8_drums",
+  "bankId": "lei_dr_8_drums",
+  "bankName": "Lei Dr 8",
+  "name": "Lei Dr 8",
+  "author": "Varios / ABDSynths",
+  "description": "12 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rim2.wav",
+      "note": 24,
+      "family": "rim",
+      "name": "Rim2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Bassdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum4.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Bassdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Phh.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Phh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

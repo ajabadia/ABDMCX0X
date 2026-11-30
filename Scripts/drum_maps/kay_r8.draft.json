@@ -1,0 +1,226 @@
+{
+  "machine": "kay_r8",
+  "folder": "Kay R8",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "bd/BassDrum1.wav",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19158
+      }
+    },
+    {
+      "file": "bd/BassDrum2.wav",
+      "family": "snare",
+      "display": "Bassdrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18360
+      }
+    },
+    {
+      "file": "bd/BassDrum3.wav",
+      "family": "snare",
+      "display": "Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19923
+      }
+    },
+    {
+      "file": "bd/BassDrum4.wav",
+      "family": "snare",
+      "display": "Bassdrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 16887
+      }
+    },
+    {
+      "file": "bd/BassDrum5.wav",
+      "family": "snare",
+      "display": "Bassdrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13284
+      }
+    },
+    {
+      "file": "bd/BassDrum6.wav",
+      "family": "snare",
+      "display": "Bassdrum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18831
+      }
+    },
+    {
+      "file": "bd/BassDrum7.wav",
+      "family": "snare",
+      "display": "Bassdrum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 16587
+      }
+    },
+    {
+      "file": "bd/BassDrum8.wav",
+      "family": "snare",
+      "display": "Bassdrum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17808
+      }
+    },
+    {
+      "file": "cl.wav",
+      "family": null,
+      "display": "Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13272
+      }
+    },
+    {
+      "file": "hh/Hh1.wav",
+      "family": null,
+      "display": "Hh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13350
+      }
+    },
+    {
+      "file": "hh/Hh2.wav",
+      "family": null,
+      "display": "Hh2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13191
+      }
+    },
+    {
+      "file": "hh/Hh3.wav",
+      "family": null,
+      "display": "Hh3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 13503
+      }
+    },
+    {
+      "file": "hh/Hh4.wav",
+      "family": null,
+      "display": "Hh4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 12861
+      }
+    },
+    {
+      "file": "sn/SnareDrum1.wav",
+      "family": "snare",
+      "display": "Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 24996
+      }
+    },
+    {
+      "file": "sn/SnareDrum2.wav",
+      "family": "snare",
+      "display": "Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23112
+      }
+    },
+    {
+      "file": "sn/SnareDrum3.wav",
+      "family": "snare",
+      "display": "Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 22701
+      }
+    },
+    {
+      "file": "sn/SnareDrum4.wav",
+      "family": "snare",
+      "display": "Snaredrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 22932
+      }
+    },
+    {
+      "file": "sn/SnareDrum5.wav",
+      "family": "snare",
+      "display": "Snaredrum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23568
+      }
+    }
+  ]
+}

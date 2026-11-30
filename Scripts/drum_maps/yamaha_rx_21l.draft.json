@@ -1,0 +1,202 @@
+{
+  "machine": "yamaha_rx_21l",
+  "folder": "Yamaha RX-21L",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "AgogoHi.wav",
+      "family": "agogo",
+      "display": "Agogohi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45636
+      }
+    },
+    {
+      "file": "AgogoLo.wav",
+      "family": "agogo",
+      "display": "Agogolo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 44535
+      }
+    },
+    {
+      "file": "BongoHi.wav",
+      "family": "bongo",
+      "display": "Bongohi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15507
+      }
+    },
+    {
+      "file": "BongoLo.wav",
+      "family": "bongo",
+      "display": "Bongolo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 20094
+      }
+    },
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14739
+      }
+    },
+    {
+      "file": "CongaHi.wav",
+      "family": "conga",
+      "display": "Congahi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 41634
+      }
+    },
+    {
+      "file": "CongaLo.wav",
+      "family": "conga",
+      "display": "Congalo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19788
+      }
+    },
+    {
+      "file": "CongaM.wav",
+      "family": "conga",
+      "display": "Congam",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19389
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18174
+      }
+    },
+    {
+      "file": "CuicaHi.wav",
+      "family": "cuica",
+      "display": "Cuicahi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 24276
+      }
+    },
+    {
+      "file": "CuicaLo.wav",
+      "family": "cuica",
+      "display": "Cuicalo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23097
+      }
+    },
+    {
+      "file": "Tambourine.wav",
+      "family": "tambourine",
+      "display": "Tambourine",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 24441
+      }
+    },
+    {
+      "file": "TimbaleHi.wav",
+      "family": "timbale",
+      "display": "Timbalehi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65802
+      }
+    },
+    {
+      "file": "TimbaleLo.wav",
+      "family": "timbale",
+      "display": "Timbalelo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72921
+      }
+    },
+    {
+      "file": "WhistleL.wav",
+      "family": "whistle",
+      "display": "Whistlel",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 49488
+      }
+    },
+    {
+      "file": "WhistleS.wav",
+      "family": "whistle",
+      "display": "Whistles",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14256
+      }
+    }
+  ]
+}

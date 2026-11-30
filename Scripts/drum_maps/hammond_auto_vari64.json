@@ -1,0 +1,305 @@
+{
+  "machine": "hammond_auto_vari64",
+  "folder": "Hammond Auto-Vari64",
+  "bank": "Hammond_Auto_Vari64_Drums.abdbank",
+  "id": "hammond_auto_vari64_drums",
+  "bankId": "hammond_auto_vari64_drums",
+  "bankName": "Hammond Auto Vari64",
+  "name": "Hammond Auto Vari64",
+  "author": "Hammond / ABDSynths",
+  "description": "36 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SD1.4.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Sd1.4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD2.1.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Sd2.1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD2.2.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Sd2.2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD3.1.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Sd3.1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD3.2.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Sd3.2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD4.1.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Sd4.1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD4.2.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Sd4.2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD5.1.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Sd5.1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD5.2.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Sd5.2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 1.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Bassdrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 2.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 3.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Bassdrum 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD1.1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd1.1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD1.3.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd1.3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM A1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom A1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM A2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom A2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM B1.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom B1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TOM B2.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom B2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CLAV2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Clav2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CLAV1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Clav1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 4.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Bassdrum 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CYM1.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Cym1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CYM2.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Cym2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 3.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 4.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hh 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 5.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hh 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH 6.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHO1.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hho1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHO2.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Hho2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HHO4.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hho4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SHA1.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Sha1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SHA2.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Sha2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SHA3.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Sha3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SHA4.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Sha4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

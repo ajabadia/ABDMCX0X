@@ -1,0 +1,313 @@
+{
+  "machine": "dave_smith_instruments",
+  "folder": "Dave Smith Instruments",
+  "bank": "Dave_Smith_Instruments_Drums.abdbank",
+  "id": "dave_smith_instruments_drums",
+  "bankId": "dave_smith_instruments_drums",
+  "bankName": "Dave Smith Instruments",
+  "name": "Dave Smith Instruments",
+  "author": "Dave / ABDSynths",
+  "description": "37 sonidos de percussion por subdirectorio a 44,1 kHz / 16 bit y 24 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 01.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "808 Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 02.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "808 Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Kick 03.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "808 Kick 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 01.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "808 Style Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 02.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "808 Style Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 03.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "808 Style Kick 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 04.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "808 Style Kick 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 05.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "808 Style Kick 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 06.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "808 Style Kick 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 07.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "808 Style Kick 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 08.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "808 Style Kick 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Kick 02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Kick 01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Analog Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 10.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Analog Snare 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 09.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "808 Style Kick 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 10.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "808 Style Kick 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 11.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "808 Style Kick 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 12.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "808 Style Kick 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 13.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "808 Style Kick 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 14.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "808 Style Kick 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 15.wav",
+      "note": 90,
+      "family": "kick",
+      "name": "808 Style Kick 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/808 Style Kick 16.wav",
+      "note": 91,
+      "family": "kick",
+      "name": "808 Style Kick 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 11.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "Analog Snare 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 12.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Analog Snare 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 13.wav",
+      "note": 94,
+      "family": "snare",
+      "name": "Analog Snare 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 14.wav",
+      "note": 95,
+      "family": "snare",
+      "name": "Analog Snare 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 15.wav",
+      "note": 96,
+      "family": "snare",
+      "name": "Analog Snare 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 16.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Analog Snare 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 2.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Analog Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 3.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Analog Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 4.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Analog Snare 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 5.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Analog Snare 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 6.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Analog Snare 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 7.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Analog Snare 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 8.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Analog Snare 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dave Smith Instruments -Tempest/Analog Snare 9.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Analog Snare 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "machine": "hohner_rhythm_80k",
+  "folder": "Hohner Rhythm-80K",
+  "bank": "Hohner_Rhythm_80K_Drums.abdbank",
+  "id": "hohner_rhythm_80k_drums",
+  "bankId": "hohner_rhythm_80k_drums",
+  "bankName": "Hohner Rhythm 80K",
+  "name": "Hohner Rhythm 80K",
+  "author": "Hohner / ABDSynths",
+  "description": "14 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clave2.wav",
+      "note": 24,
+      "family": "clave",
+      "name": "Clave2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave3.wav",
+      "note": 25,
+      "family": "clave",
+      "name": "Clave3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat3.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hihat3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hihat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga1.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga2.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave1.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DFill.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Dfill",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

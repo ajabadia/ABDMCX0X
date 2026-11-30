@@ -1,0 +1,514 @@
+{
+  "machine": "akai_mpc2000",
+  "folder": "Akai MPC2000",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos de los pads; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "808_HH_Cl.wav",
+      "family": "hh_closed",
+      "display": "808 Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7408
+      }
+    },
+    {
+      "file": "808_HH_Op.wav",
+      "family": "hh_open",
+      "display": "808 Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29472
+      }
+    },
+    {
+      "file": "808_Kick.wav",
+      "family": "kick",
+      "display": "808 Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16984
+      }
+    },
+    {
+      "file": "808_Lng_Kick.wav",
+      "family": "kick",
+      "display": "808 Lng Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44160
+      }
+    },
+    {
+      "file": "808_Snare.wav",
+      "family": "snare",
+      "display": "808 Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12080
+      }
+    },
+    {
+      "file": "Crash_1.wav",
+      "family": "crash",
+      "display": "Crash 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 114980
+      }
+    },
+    {
+      "file": "Crash_Cym.wav",
+      "family": "crash",
+      "display": "Crash Cym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56874
+      }
+    },
+    {
+      "file": "Efex_Cy02_Sa.wav",
+      "family": null,
+      "display": "Efex Cy02 Sa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 124618
+      }
+    },
+    {
+      "file": "F_Clap_1.wav",
+      "family": "clap",
+      "display": "F Clap 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39308
+      }
+    },
+    {
+      "file": "F_Clap_2.wav",
+      "family": "clap",
+      "display": "F Clap 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41308
+      }
+    },
+    {
+      "file": "HH_Thin.wav",
+      "family": null,
+      "display": "Hh Thin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10684
+      }
+    },
+    {
+      "file": "HH_Thin_Op.wav",
+      "family": null,
+      "display": "Hh Thin Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64194
+      }
+    },
+    {
+      "file": "Hip_HH_1.wav",
+      "family": null,
+      "display": "Hip Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13272
+      }
+    },
+    {
+      "file": "Hip_Kick.wav",
+      "family": "kick",
+      "display": "Hip Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30874
+      }
+    },
+    {
+      "file": "Hip_LHH.wav",
+      "family": null,
+      "display": "Hip Lhh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57410
+      }
+    },
+    {
+      "file": "Hip_S_Sn.wav",
+      "family": null,
+      "display": "Hip S Sn",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61760
+      }
+    },
+    {
+      "file": "Hip_Sn_7.wav",
+      "family": null,
+      "display": "Hip Sn 7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54764
+      }
+    },
+    {
+      "file": "Houc_Tom_Sa.wav",
+      "family": "tom",
+      "display": "Houc Tom Sa",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14678
+      }
+    },
+    {
+      "file": "Kick_F.wav",
+      "family": "kick",
+      "display": "Kick F",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25380
+      }
+    },
+    {
+      "file": "Kick_Of_1b.wav",
+      "family": "kick",
+      "display": "Kick Of 1B",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38010
+      }
+    },
+    {
+      "file": "M16_Ride.wav",
+      "family": "ride",
+      "display": "M16 Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106778
+      }
+    },
+    {
+      "file": "Mhbb_Sn.wav",
+      "family": null,
+      "display": "Mhbb Sn",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 85472
+      }
+    },
+    {
+      "file": "New_Fx1tom.wav",
+      "family": "tom",
+      "display": "New Fx1Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25402
+      }
+    },
+    {
+      "file": "Nori_Sn_0.wav",
+      "family": null,
+      "display": "Nori Sn 0",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 108384
+      }
+    },
+    {
+      "file": "Nr_Crs_A.wav",
+      "family": null,
+      "display": "Nr Crs A",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 203412
+      }
+    },
+    {
+      "file": "Nr_HH_C_A1.wav",
+      "family": null,
+      "display": "Nr Hh C A1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 60600
+      }
+    },
+    {
+      "file": "Nr_HH_L_A5.wav",
+      "family": null,
+      "display": "Nr Hh L A5",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 245688
+      }
+    },
+    {
+      "file": "Nr_Splash.wav",
+      "family": "crash",
+      "display": "Nr Splash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 150900
+      }
+    },
+    {
+      "file": "Nr_Tom_F.wav",
+      "family": "tom",
+      "display": "Nr Tom F",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 136164
+      }
+    },
+    {
+      "file": "Nr_Tom_H.wav",
+      "family": "tom",
+      "display": "Nr Tom H",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126196
+      }
+    },
+    {
+      "file": "Nr_Tom_L.wav",
+      "family": "tom",
+      "display": "Nr Tom L",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 125108
+      }
+    },
+    {
+      "file": "Nr_Tom_M.wav",
+      "family": "tom",
+      "display": "Nr Tom M",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 124512
+      }
+    },
+    {
+      "file": "P_Sn_Rim.wav",
+      "family": "rim",
+      "display": "P Sn Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33536
+      }
+    },
+    {
+      "file": "Pw_Mix_Sd02s.wav",
+      "family": "snare",
+      "display": "Pw Mix Sd02S",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 63240
+      }
+    },
+    {
+      "file": "Reso_Cyn_1.wav",
+      "family": null,
+      "display": "Reso Cyn 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 170412
+      }
+    },
+    {
+      "file": "Rev_Slap.wav",
+      "family": null,
+      "display": "Rev Slap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28350
+      }
+    },
+    {
+      "file": "St_Ambsn7.wav",
+      "family": null,
+      "display": "St Ambsn7",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 99272
+      }
+    },
+    {
+      "file": "Sy_Tom_1.wav",
+      "family": "tom",
+      "display": "Sy Tom 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 126648
+      }
+    },
+    {
+      "file": "Thin_Crash1.wav",
+      "family": "crash",
+      "display": "Thin Crash1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64042
+      }
+    },
+    {
+      "file": "Thin_HH_Ft.wav",
+      "family": null,
+      "display": "Thin Hh Ft",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34228
+      }
+    },
+    {
+      "file": "Thin_Ride.wav",
+      "family": "ride",
+      "display": "Thin Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54314
+      }
+    },
+    {
+      "file": "Tt_HH12_F8.wav",
+      "family": null,
+      "display": "Tt Hh12 F8",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51208
+      }
+    }
+  ]
+}

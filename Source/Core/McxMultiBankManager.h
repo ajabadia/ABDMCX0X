@@ -46,8 +46,28 @@ public:
     [[nodiscard]] int getBankCount() const noexcept { return static_cast<int>(slots_.size()); }
     [[nodiscard]] const abd::rompler::RomplerBankIndex* getBank(int slot) const noexcept;
 
+    struct MountedBankReference { std::string id; std::string path; };
+    [[nodiscard]] std::vector<MountedBankReference> getMountedBankReferences() const
+    {
+        std::vector<MountedBankReference> out;
+        out.reserve(slots_.size());
+        for (const auto& slot : slots_)
+            if (slot.index != nullptr && slot.index->isValid()) out.push_back({ slot.bankId, slot.filePath });
+        return out;
+    }
+
     bool loadToneToPart(int bankSlot, int toneIndex, McxEngine& engine, int partIdx) const;
     bool loadDrumKitToPart(int bankSlot, int kitIndex, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `akaiS56` del banco a una parte sin crear tipos de rack nuevos. */
+    bool loadAkaiProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `akaiS950` del banco a una parte sin crear tipos de rack nuevos. */
+    bool loadAkaiS950ProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `akaiS3K` del banco a una parte sin crear tipos de rack nuevos. */
+    bool loadAkaiS3KProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `akaiZ48` del banco a una parte sin crear tipos de rack nuevos. */
+    bool loadAkaiZ48ProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `eos` (E5P1 decodificado) del banco a una parte. */
+    bool loadEosProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
     bool assignWaveToPart(int bankSlot, int waveIndex, bool isDrumSlot, int targetIndex, McxEngine& engine, int partIdx) const;
 
     void clear() noexcept;

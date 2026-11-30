@@ -1,0 +1,406 @@
+{
+  "machine": "yamaha_fs1r",
+  "folder": "Yamaha FS1R",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "09 OpenHat.wav",
+      "family": "hh_open",
+      "display": "09 Openhat",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 127434
+      }
+    },
+    {
+      "file": "09ClHatBel.wav",
+      "family": "hh_closed",
+      "display": "09Clhatbel",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45756
+      }
+    },
+    {
+      "file": "Beat BassDrum.wav",
+      "family": "snare",
+      "display": "Beat Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 73578
+      }
+    },
+    {
+      "file": "Beat Cym.wav",
+      "family": "crash",
+      "display": "Beat Cym",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 144540
+      }
+    },
+    {
+      "file": "Beat SnareDrum.wav",
+      "family": "snare",
+      "display": "Beat Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 66522
+      }
+    },
+    {
+      "file": "Beat Zap.wav",
+      "family": null,
+      "display": "Beat Zap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 23076
+      }
+    },
+    {
+      "file": "Boom.wav",
+      "family": null,
+      "display": "Boom",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 200772
+      }
+    },
+    {
+      "file": "Choos.wav",
+      "family": null,
+      "display": "Choos",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 108000
+      }
+    },
+    {
+      "file": "ClosedHat1.wav",
+      "family": "hh_closed",
+      "display": "Closedhat1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 215808
+      }
+    },
+    {
+      "file": "closedHat2.wav",
+      "family": "hh_closed",
+      "display": "Closedhat2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 146400
+      }
+    },
+    {
+      "file": "DanceKick.wav",
+      "family": "kick",
+      "display": "Dancekick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 45528
+      }
+    },
+    {
+      "file": "FS-Kick1.wav",
+      "family": "kick",
+      "display": "Fs Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 76296
+      }
+    },
+    {
+      "file": "FS-Kick2.wav",
+      "family": "kick",
+      "display": "Fs Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70908
+      }
+    },
+    {
+      "file": "FS-Kick3.wav",
+      "family": "kick",
+      "display": "Fs Kick3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 69012
+      }
+    },
+    {
+      "file": "Hatty.wav",
+      "family": null,
+      "display": "Hatty",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 167880
+      }
+    },
+    {
+      "file": "HiHat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 71964
+      }
+    },
+    {
+      "file": "Nu Kick 1.wav",
+      "family": "kick",
+      "display": "Nu Kick 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40248
+      }
+    },
+    {
+      "file": "Nu Kick 2.wav",
+      "family": "kick",
+      "display": "Nu Kick 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 166824
+      }
+    },
+    {
+      "file": "Nu Kick 3.wav",
+      "family": "kick",
+      "display": "Nu Kick 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 213186
+      }
+    },
+    {
+      "file": "Nu Snare 1.wav",
+      "family": "snare",
+      "display": "Nu Snare 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 62688
+      }
+    },
+    {
+      "file": "Nu Snare 2.wav",
+      "family": "snare",
+      "display": "Nu Snare 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 59478
+      }
+    },
+    {
+      "file": "Nu Snare 3.wav",
+      "family": "snare",
+      "display": "Nu Snare 3",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 34380
+      }
+    },
+    {
+      "file": "Open Hat 1.wav",
+      "family": "hh_open",
+      "display": "Open Hat 1",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 143700
+      }
+    },
+    {
+      "file": "Open Hat 2.wav",
+      "family": "hh_open",
+      "display": "Open Hat 2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 143718
+      }
+    },
+    {
+      "file": "PowerKick.wav",
+      "family": "kick",
+      "display": "Powerkick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 79038
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 54690
+      }
+    },
+    {
+      "file": "Tchak.wav",
+      "family": null,
+      "display": "Tchak",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 47586
+      }
+    },
+    {
+      "file": "Tech BassDrum.wav",
+      "family": "snare",
+      "display": "Tech Bassdrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 224664
+      }
+    },
+    {
+      "file": "Tech HH.wav",
+      "family": null,
+      "display": "Tech Hh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 1152300
+      }
+    },
+    {
+      "file": "Tech Rim.wav",
+      "family": "rim",
+      "display": "Tech Rim",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 16986
+      }
+    },
+    {
+      "file": "Tech SnareDrum.wav",
+      "family": "snare",
+      "display": "Tech Snaredrum",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 53124
+      }
+    },
+    {
+      "file": "TR Kick.wav",
+      "family": "kick",
+      "display": "Tr Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 144804
+      }
+    },
+    {
+      "file": "TR Snare.wav",
+      "family": "snare",
+      "display": "Tr Snare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 32898
+      }
+    }
+  ]
+}

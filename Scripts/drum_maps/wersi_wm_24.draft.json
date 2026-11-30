@@ -1,0 +1,550 @@
+{
+  "machine": "wersi_wm_24",
+  "folder": "Wersi WM 24",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1.aif",
+      "family": "snare",
+      "display": "Bassdrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 25632
+      }
+    },
+    {
+      "file": "BassDrum3.aif",
+      "family": "snare",
+      "display": "Bassdrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29136
+      }
+    },
+    {
+      "file": "BassDrum4.aif",
+      "family": "snare",
+      "display": "Bassdrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "BassDrum6.aif",
+      "family": "snare",
+      "display": "Bassdrum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22848
+      }
+    },
+    {
+      "file": "BassDrumHH_1.aif",
+      "family": "snare",
+      "display": "Bassdrumhh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 73530
+      }
+    },
+    {
+      "file": "BassDrumHH_2.aif",
+      "family": "snare",
+      "display": "Bassdrumhh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 82908
+      }
+    },
+    {
+      "file": "Clav1.aif",
+      "family": null,
+      "display": "Clav1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 2970
+      }
+    },
+    {
+      "file": "Cow1.aif",
+      "family": "cowbell",
+      "display": "Cow1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 16536
+      }
+    },
+    {
+      "file": "Cow2.aif",
+      "family": "cowbell",
+      "display": "Cow2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 15432
+      }
+    },
+    {
+      "file": "HH_2.aif",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 36864
+      }
+    },
+    {
+      "file": "HH_3.aif",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 48768
+      }
+    },
+    {
+      "file": "HH_4.aif",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 44022
+      }
+    },
+    {
+      "file": "HH_5.aif",
+      "family": null,
+      "display": "Hh 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 64128
+      }
+    },
+    {
+      "file": "HH_o3.aif",
+      "family": null,
+      "display": "Hh O3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 78408
+      }
+    },
+    {
+      "file": "HH_o4.aif",
+      "family": null,
+      "display": "Hh O4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 87936
+      }
+    },
+    {
+      "file": "Per3.aif",
+      "family": "perc",
+      "display": "Per3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 4752
+      }
+    },
+    {
+      "file": "Per4.aif",
+      "family": "perc",
+      "display": "Per4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 4836
+      }
+    },
+    {
+      "file": "Perc1.aif",
+      "family": "perc",
+      "display": "Perc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 41856
+      }
+    },
+    {
+      "file": "Perc2.aif",
+      "family": "perc",
+      "display": "Perc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26400
+      }
+    },
+    {
+      "file": "Perc5.aif",
+      "family": "perc",
+      "display": "Perc5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8472
+      }
+    },
+    {
+      "file": "Perc6.aif",
+      "family": "perc",
+      "display": "Perc6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 3126
+      }
+    },
+    {
+      "file": "Ra1.aif",
+      "family": null,
+      "display": "Ra1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 27522
+      }
+    },
+    {
+      "file": "Ra2.aif",
+      "family": null,
+      "display": "Ra2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 46218
+      }
+    },
+    {
+      "file": "Ra3.aif",
+      "family": null,
+      "display": "Ra3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 46026
+      }
+    },
+    {
+      "file": "Ra4.aif",
+      "family": null,
+      "display": "Ra4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 24594
+      }
+    },
+    {
+      "file": "Shak1.aif",
+      "family": null,
+      "display": "Shak1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20214
+      }
+    },
+    {
+      "file": "Shak2.aif",
+      "family": null,
+      "display": "Shak2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 16764
+      }
+    },
+    {
+      "file": "Shak3.aif",
+      "family": null,
+      "display": "Shak3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 22368
+      }
+    },
+    {
+      "file": "Shak4.aif",
+      "family": null,
+      "display": "Shak4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21360
+      }
+    },
+    {
+      "file": "Shak6.aif",
+      "family": null,
+      "display": "Shak6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 20520
+      }
+    },
+    {
+      "file": "Shak8.aif",
+      "family": null,
+      "display": "Shak8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 45978
+      }
+    },
+    {
+      "file": "SnareDrum1.aif",
+      "family": "snare",
+      "display": "Snaredrum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26400
+      }
+    },
+    {
+      "file": "SnareDrum2.aif",
+      "family": "snare",
+      "display": "Snaredrum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26496
+      }
+    },
+    {
+      "file": "SnareDrum3.aif",
+      "family": "snare",
+      "display": "Snaredrum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26436
+      }
+    },
+    {
+      "file": "SnareDrum4.aif",
+      "family": "snare",
+      "display": "Snaredrum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 26316
+      }
+    },
+    {
+      "file": "Tom01.aif",
+      "family": "tom",
+      "display": "Tom01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 5184
+      }
+    },
+    {
+      "file": "Tom02.aif",
+      "family": "tom",
+      "display": "Tom02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 4944
+      }
+    },
+    {
+      "file": "Tom03.aif",
+      "family": "tom",
+      "display": "Tom03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 11562
+      }
+    },
+    {
+      "file": "Tom04.aif",
+      "family": "tom",
+      "display": "Tom04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 9900
+      }
+    },
+    {
+      "file": "Tom05.aif",
+      "family": "tom",
+      "display": "Tom05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 10488
+      }
+    },
+    {
+      "file": "Tom06.aif",
+      "family": "tom",
+      "display": "Tom06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 10854
+      }
+    },
+    {
+      "file": "Tom07.aif",
+      "family": "tom",
+      "display": "Tom07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8880
+      }
+    },
+    {
+      "file": "Tom8.aif",
+      "family": "tom",
+      "display": "Tom8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 4488
+      }
+    },
+    {
+      "file": "Tom9.aif",
+      "family": "tom",
+      "display": "Tom9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 14400
+      }
+    },
+    {
+      "file": "Tox.aif",
+      "family": null,
+      "display": "Tox",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 13632
+      }
+    }
+  ]
+}

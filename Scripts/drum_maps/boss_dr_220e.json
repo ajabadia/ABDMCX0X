@@ -1,0 +1,105 @@
+{
+  "machine": "boss_dr_220e",
+  "folder": "Boss DR-220E",
+  "bank": "Boss_DR_220E_Drums.abdbank",
+  "id": "boss_dr_220e_drums",
+  "bankId": "boss_dr_220e_drums",
+  "bankName": "Boss DR 220E",
+  "name": "Boss DR 220E",
+  "author": "Boss / ABDSynths",
+  "description": "11 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHi.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_C.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLo.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tomlo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomMid.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tommid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat_O.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat O",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slap.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

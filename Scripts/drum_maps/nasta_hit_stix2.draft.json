@@ -1,0 +1,202 @@
+{
+  "machine": "nasta_hit_stix2",
+  "folder": "Nasta Hit-Stix2",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bass.wav",
+      "family": "kick",
+      "display": "Bass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17920
+      }
+    },
+    {
+      "file": "Cymbol.wav",
+      "family": null,
+      "display": "Cymbol",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17408
+      }
+    },
+    {
+      "file": "Foot Drum.wav",
+      "family": null,
+      "display": "Foot Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23552
+      }
+    },
+    {
+      "file": "Fuzz Tom.wav",
+      "family": "tom",
+      "display": "Fuzz Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25088
+      }
+    },
+    {
+      "file": "Hi Hat.wav",
+      "family": null,
+      "display": "Hi Hat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6144
+      }
+    },
+    {
+      "file": "Lazer Drum.wav",
+      "family": null,
+      "display": "Lazer Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25088
+      }
+    },
+    {
+      "file": "Lectra.wav",
+      "family": null,
+      "display": "Lectra",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9728
+      }
+    },
+    {
+      "file": "Phaser.wav",
+      "family": null,
+      "display": "Phaser",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13824
+      }
+    },
+    {
+      "file": "Rock-It.wav",
+      "family": null,
+      "display": "Rock It",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19968
+      }
+    },
+    {
+      "file": "Short S.wav",
+      "family": null,
+      "display": "Short S",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7680
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23040
+      }
+    },
+    {
+      "file": "Syndrum.wav",
+      "family": null,
+      "display": "Syndrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "Thunder K.wav",
+      "family": null,
+      "display": "Thunder K",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25600
+      }
+    },
+    {
+      "file": "Tom Tom.wav",
+      "family": "tom",
+      "display": "Tom Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40960
+      }
+    },
+    {
+      "file": "Vibro.wav",
+      "family": null,
+      "display": "Vibro",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29888
+      }
+    },
+    {
+      "file": "Zip S.wav",
+      "family": null,
+      "display": "Zip S",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27136
+      }
+    }
+  ]
+}

@@ -125,6 +125,9 @@ void McxAudioProcessorEditor::handleJsEvent(const juce::var& msg) {
         webComponent_->emitEventIfBrowserIsVisible("onNativeTelemetry", buildMidiLearnProfilesPayload(processor_.midiLearnLibrary()));
         return;
     }
+    if (handleChordJsEvent(processor_, type, *obj)) {
+        return;
+    }
     if (handleSequencerJsEvent(processor_, type, *obj)) {
         return;
     }
@@ -190,6 +193,10 @@ void McxAudioProcessorEditor::handleJsEvent(const juce::var& msg) {
     }
     if (type == "setTempo") {
         processor_.setTempoBpm(static_cast<double>(obj->getProperty("bpm")));
+        return;
+    }
+    if (type == "setDawBankBundleMode") {
+        processor_.setDawBankBundleMode(static_cast<bool>(obj->getProperty("portable")));
         return;
     }
     if (type == "resetToFactory") {

@@ -1,0 +1,313 @@
+{
+  "machine": "zoom_rt_234",
+  "folder": "Zoom RT-234",
+  "bank": "Zoom_RT_234_Drums.abdbank",
+  "id": "zoom_rt_234_drums",
+  "bankId": "zoom_rt_234_drums",
+  "bankName": "Zoom RT 234",
+  "name": "Zoom RT 234",
+  "author": "Zoom / ABDSynths",
+  "description": "37 sonidos de percussion por subdirectorio a 48 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kit B/Ohh.wav",
+      "note": 24,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Rimshot.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/China 2.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "China 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Crash 2.wav",
+      "note": 27,
+      "family": "crash",
+      "name": "Crash 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Ride.wav",
+      "note": 28,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Splash 1.wav",
+      "note": 29,
+      "family": "crash",
+      "name": "Splash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Splash 2.wav",
+      "note": 30,
+      "family": "crash",
+      "name": "Splash 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Splash 3.wav",
+      "note": 31,
+      "family": "crash",
+      "name": "Splash 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Splash 4.wav",
+      "note": 32,
+      "family": "crash",
+      "name": "Splash 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Tamburine 1.wav",
+      "note": 33,
+      "family": "tambourine",
+      "name": "Tamburine 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Tamburine 2.wav",
+      "note": 34,
+      "family": "tambourine",
+      "name": "Tamburine 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Kick.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Rimshot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Handclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Handclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Snare.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Hi tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hi Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Low Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Low Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Chh.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Mid Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Hi Tom.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Hi Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Low Tom.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Low Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Mid Tom.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/China 1.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "China 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Tamburine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamburine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Splash.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Splash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Ride.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit B/Cup.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit A/Cup.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit C/Syn Crash.wav",
+      "note": 84,
+      "family": "crash",
+      "name": "Syn Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

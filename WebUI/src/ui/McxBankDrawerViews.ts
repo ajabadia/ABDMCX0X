@@ -43,7 +43,10 @@ export function renderCatalogGrid(
   return bindBankCards(container, {
     onCardClick: (_slot, id) => {
       const item = items.find((x) => x.id === id);
-      if (item) dispatchItemSelect(cb, item);
+      if (item) {
+        if (state.autoAudition) cb.onAudition(cb.getTargetPart(), item);
+        else dispatchItemSelect(cb, item);
+      }
     },
     onCardDblClick: (_slot, id) => {
       const item = items.find((x) => x.id === id);
@@ -55,7 +58,7 @@ export function renderCatalogGrid(
     },
     onAudition: ({ id }) => {
       const item = items.find((x) => x.id === id);
-      if (item) dispatchItemSelect(cb, item);
+      if (item) cb.onAudition(cb.getTargetPart(), item);
     },
     onFavorite: ({ id }) => {
       state.toggleFavorite(id);
@@ -68,6 +71,7 @@ export function renderCatalogTable(
   container: HTMLElement,
   items: McxCatalogItem[],
   cb: McxBankDrawerCallbacks,
+  state?: BankCatalogState,
 ): void {
   const rowsHtml = items.map((it) => `
     <tr data-id="${it.id}">
@@ -76,7 +80,10 @@ export function renderCatalogTable(
       <td><span class="ndb-card-cat cat-${it.categoryId ?? 0}">${it.categoryName || getBankCategoryLabel(it.categoryId ?? 0)}</span></td>
       <td>${it.engineKind || 'ROM'}</td>
       <td>${it.sublibrary || 'Default'}</td>
-      <td><button type="button" class="btn btn-xs btn-audition" data-act="load" data-id="${it.id}" title="Cargar">${BANK_ICONS.audition}</button></td>
+      <td>
+        <button type="button" class="btn btn-xs btn-audition" data-act="audition" data-id="${it.id}" title="${t('mcx.preview') || 'Preview'}">${BANK_ICONS.audition}</button>
+        <button type="button" class="btn btn-xs btn-outline" data-act="load" data-id="${it.id}" title="${t('common.load') || 'Load'}">↵</button>
+      </td>
     </tr>
   `).join('');
 
@@ -92,14 +99,20 @@ export function renderCatalogTable(
     if (btn) {
       const id = btn.getAttribute('data-id');
       const item = items.find((x) => x.id === id);
-      if (item) dispatchItemSelect(cb, item);
+      if (item) {
+        if (btn.getAttribute('data-act') === 'audition') cb.onAudition(cb.getTargetPart(), item);
+        else dispatchItemSelect(cb, item);
+      }
       return;
     }
     const row = (e.target as HTMLElement).closest('tr');
     if (row) {
       const id = row.getAttribute('data-id');
       const item = items.find((x) => x.id === id);
-      if (item) dispatchItemSelect(cb, item);
+      if (item) {
+        if (state?.autoAudition) cb.onAudition(cb.getTargetPart(), item);
+        else dispatchItemSelect(cb, item);
+      }
     }
   }, { once: true });
 }

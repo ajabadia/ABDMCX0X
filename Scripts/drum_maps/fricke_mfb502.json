@@ -1,0 +1,649 @@
+{
+  "machine": "fricke_mfb502",
+  "folder": "Fricke MFB 502",
+  "bank": "Fricke_MFB502_Drums.abdbank",
+  "id": "fricke_mfb502_drums",
+  "bankId": "fricke_mfb502_drums",
+  "bankName": "Fricke MFB 502",
+  "name": "Fricke MFB 502",
+  "author": "Fricke / ABDSynths",
+  "description": "79 sonidos de la MFB 502 a 44,1 kHz / 16 bit, mono y estéreo, organizados por kit.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kit 009/Finemacher.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Finemacher",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Gentle.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Gentle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Himacher.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Himacher",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Larondine.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "Larondine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Maxnoise.wav",
+      "note": 5,
+      "family": "perc",
+      "name": "Maxnoise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Otscho.wav",
+      "note": 6,
+      "family": "perc",
+      "name": "Otscho",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Redisch.wav",
+      "note": 7,
+      "family": "perc",
+      "name": "Redisch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Smorphed.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Smorphed",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Splacc.wav",
+      "note": 9,
+      "family": "perc",
+      "name": "Splacc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Suptile.wav",
+      "note": 10,
+      "family": "perc",
+      "name": "Suptile",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Take A Look.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "Take A Look",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Thedynam.wav",
+      "note": 12,
+      "family": "perc",
+      "name": "Thedynam",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Thouts.wav",
+      "note": 13,
+      "family": "perc",
+      "name": "Thouts",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Togheterness.wav",
+      "note": 14,
+      "family": "perc",
+      "name": "Togheterness",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Bd.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Kick.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Snarez.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snarez",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Clhh.wav",
+      "note": 27,
+      "family": "hh_closed",
+      "name": "Clhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 008/Bdki.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Bdki",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 008/Snrsch.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snrsch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Sdrodd.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Sdrodd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Sdrohi.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Sdrohi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Nkick.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Nkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Wirbel.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Wirbel",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Wirbel2.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Wirbel2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 008/Elclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Elclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Snralo.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snralo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Hihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Hihated.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hihated",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Inass.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Inass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 001/Damage.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Damage",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Doublek.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Doublek",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Hisnare.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Hisnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Noyse.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Noyse",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Violet.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Violet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Violet2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Violet2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 002/Wood.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Wood",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Diff.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Diff",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Exch.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Exch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Hh.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Lohi.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Lohi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Noiase.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Noiase",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Opha.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Opha",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Plast.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Plast",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Plwood.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Plwood",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 003/Shork.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Shork",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Add.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Add",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Craesch.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Craesch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Fxkick.wav",
+      "note": 101,
+      "family": "kick",
+      "name": "Fxkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Noikick.wav",
+      "note": 102,
+      "family": "kick",
+      "name": "Noikick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Noizeki.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Noizeki",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Nozttre.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Nozttre",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 004/Stra.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Stra",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Deep.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Deep",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Loop.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Noizze.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Noizze",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Oldscool.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Oldscool",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Oldscuul.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Oldscuul",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Oldskool.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Oldskool",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Savehat.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Savehat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 005/Thenarr.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Thenarr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Atstro.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Atstro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Kla.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Kla",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Nicewood.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Nicewood",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Psi.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Psi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Snhh.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Snhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 006/Strwood.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Strwood",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 007/Clean.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 007/Lofi.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Lofi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 007/Niosnare.wav",
+      "note": 122,
+      "family": "snare",
+      "name": "Niosnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 007/Noisshak.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Noisshak",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 007/Shape.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Shape",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 008/Noisy.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Noisy",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 008/Smarhi.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Smarhi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kit 009/Bigfun.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Bigfun",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

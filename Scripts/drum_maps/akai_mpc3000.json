@@ -1,0 +1,793 @@
+{
+  "machine": "akai_mpc3000",
+  "folder": "Akai MPC3000",
+  "bank": "Akai_MPC3000_Drums.abdbank",
+  "id": "akai_mpc3000_drums",
+  "bankId": "akai_mpc3000_drums",
+  "bankName": "Akai MPC3000",
+  "name": "Akai MPC3000",
+  "author": "Akai / ABDSynths",
+  "description": "97 muestras de la biblioteca de la Akai MPC3000.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Agogo_Fx_Hi.wav",
+      "note": 24,
+      "family": "agogo",
+      "name": "Agogo Fx Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agogo_Fx_Low.wav",
+      "note": 25,
+      "family": "agogo",
+      "name": "Agogo Fx Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo_Lo_Op.wav",
+      "note": 26,
+      "family": "bongo",
+      "name": "Bongo Lo Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo_Lo_Slap.wav",
+      "note": 27,
+      "family": "bongo",
+      "name": "Bongo Lo Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 28,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga_Op.wav",
+      "note": 29,
+      "family": "conga",
+      "name": "Conga Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride_3003.wav",
+      "note": 30,
+      "family": "ride",
+      "name": "Ride 3003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splash_3001.wav",
+      "note": 31,
+      "family": "crash",
+      "name": "Splash 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine_3001.wav",
+      "note": 32,
+      "family": "tambourine",
+      "name": "Tambourine 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "51e_Shaker.wav",
+      "note": 33,
+      "family": "shaker",
+      "name": "51E Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "_Splash.wav",
+      "note": 34,
+      "family": "crash",
+      "name": "Splash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Cabasa.wav",
+      "note": 35,
+      "family": "cabasa",
+      "name": "Fx Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dance_Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Dance Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_3002.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 3002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Gtd Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Mix_Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Fx Mix Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cl_Hat_3001.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Cl Hat 3001",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Huge_Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Huge Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cm_Hat_Cl.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Cm Hat Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rl_N_Tomf.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Rl N Tomf",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cm_Hat_Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Cm Hat Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rl_N_Tomh.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Rl N Tomh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rl_N_Toml.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Rl N Toml",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_3001.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rl_N_Tomm.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Rl N Tomm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride_3001.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_3003.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal 3003",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb_3001.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell_3001.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_3002.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal 3002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride_3002.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride 3002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo_Hi_Op.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo Hi Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo_Hi_Slap.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo Hi Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga_Cl_Mt.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga Cl Mt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga_Hi_Op.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga Hi Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga_L_Toe.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga L Toe",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_Timb_Hi.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Gtd Timb Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_Timb_Lo.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Gtd Timb Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ago_Go_35ed.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Ago Go 35Ed",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ago_Go_36ed.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Ago Go 36Ed",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas_3001.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whistle_High.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle High",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guiro",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Guiro_Shot.wav",
+      "note": 74,
+      "family": "guiro",
+      "name": "Guiro Shot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Castanet.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Castanet",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Finger_Snaps.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Finger Snaps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bobby_Sn.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bobby Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuica_Hi.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "Cuica Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuica_Lo.wav",
+      "note": 79,
+      "family": "cuica",
+      "name": "Cuica Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triangle_Op.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chekere_Shot.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Chekere Shot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chekereshake.wav",
+      "note": 83,
+      "family": "shaker",
+      "name": "Chekereshake",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Cymbal.wav",
+      "note": 84,
+      "family": "crash",
+      "name": "Fx Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Hat_Op.wav",
+      "note": 85,
+      "family": "hh_open",
+      "name": "Fx Hat Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Hh_Cl.wav",
+      "note": 86,
+      "family": "hh_closed",
+      "name": "Fx Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Ride.wav",
+      "note": 87,
+      "family": "ride",
+      "name": "Fx Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Sn_2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Fx Sn 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fx_Syn_Sn.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Fx Syn Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gatesn_3002.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Gatesn 3002",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_Cabasa.wav",
+      "note": 91,
+      "family": "cabasa",
+      "name": "Gtd Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_Cowbell.wav",
+      "note": 92,
+      "family": "cowbell",
+      "name": "Gtd Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_H_Con_Rl.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Gtd H Con Rl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_L_Con_Rl.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Gtd L Con Rl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_M_Con_Rl.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Gtd M Con Rl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gtd_W_Block.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Gtd W Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Heavy_Kick.wav",
+      "note": 97,
+      "family": "kick",
+      "name": "Heavy Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jv_Cymb_L.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Jv Cymb L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Log_Drum_Hi.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Log Drum Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Log_Drum_Low.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Log Drum Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Marktree_L_H.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Marktree L H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Md_Hat_3001.wav",
+      "note": 102,
+      "family": "hh_closed",
+      "name": "Md Hat 3001",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal_Flange.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Metal Flange",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mg_Kick_10.wav",
+      "note": 104,
+      "family": "kick",
+      "name": "Mg Kick 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mh_Amb_Sn1.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Mh Amb Sn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mh_Heavy_Kik.wav",
+      "note": 106,
+      "family": "kick",
+      "name": "Mh Heavy Kik",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mix_Hat_Pedl.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Mix Hat Pedl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mix_Sn28gtd.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Mix Sn28Gtd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Op_Hat_3001.wav",
+      "note": 109,
+      "family": "hh_closed",
+      "name": "Op Hat 3001",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Picolo_Sn_3001.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Picolo Sn 3001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Res_Noise.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Res Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "S2_Tamb1_Eq.wav",
+      "note": 112,
+      "family": "tambourine",
+      "name": "S2 Tamb1 Eq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side_Stick.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Side Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slay_Bell.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Slay Bell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splf_Kick_Mh.wav",
+      "note": 115,
+      "family": "kick",
+      "name": "Splf Kick Mh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Std_Timb_H.wav",
+      "note": 116,
+      "family": "timbale",
+      "name": "Std Timb H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Std_Timb_L.wav",
+      "note": 117,
+      "family": "timbale",
+      "name": "Std Timb L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn_Hh_Cl.wav",
+      "note": 118,
+      "family": "hh_closed",
+      "name": "Syn Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn_Hh_Op.wav",
+      "note": 119,
+      "family": "hh_open",
+      "name": "Syn Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn_Kick.wav",
+      "note": 120,
+      "family": "kick",
+      "name": "Syn Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn_Mix_Tom.wav",
+      "note": 121,
+      "family": "tom",
+      "name": "Syn Mix Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Talking_Down.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Talking Down",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Talking_Hi.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Talking Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Talking_Low.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Talking Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Talking_Up.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Talking Up",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thumb_Noiz.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Thumb Noiz",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Wood_Block.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Wood Block",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "machine": "ensoniq_mirage",
+  "folder": "Ensoniq Mirage",
+  "bank": "Ensoniq_Mirage_Drums.abdbank",
+  "id": "ensoniq_mirage_drums",
+  "bankId": "ensoniq_mirage_drums",
+  "bankName": "Ensoniq Mirage Sampler",
+  "name": "Ensoniq Mirage Sampler",
+  "author": "Ensoniq / ABDSynths",
+  "description": "31 sonidos del Ensoniq Mirage con sus variantes de ataque.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cabasa.wav",
+      "note": 24,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1d.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "Crash 1D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1e.wav",
+      "note": 27,
+      "family": "crash",
+      "name": "Crash 1E",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 1c.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Hat 1C",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open 1b.wav",
+      "note": 29,
+      "family": "hh_open",
+      "name": "Hat Open 1B",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Filter 1c.wav",
+      "note": 30,
+      "family": "ride",
+      "name": "Ride Filter 1C",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Filter 1d.wav",
+      "note": 31,
+      "family": "ride",
+      "name": "Ride Filter 1D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb Lo.wav",
+      "note": 32,
+      "family": "tambourine",
+      "name": "Tamb Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1b.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1a.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1a.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap Filter.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap Filter",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1b.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi Mid.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Hi Mid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 1a.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat 1A",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Hi.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 1b.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat 1B",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo Mid.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Lo Mid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open 1a.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open 1A",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Lo.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Mid.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom Mid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1a.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Filter 1a.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Filter 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1c.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Crash 1C",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tamb Hi.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tamb Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash 1b.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Filter 1b.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride Filter 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Louder.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa Louder",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

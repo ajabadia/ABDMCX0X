@@ -1,0 +1,346 @@
+{
+  "machine": "roland_tr505",
+  "folder": "Roland TR505",
+  "mode": "hardware_native",
+  "sources": [
+    "Mapa Roland/GM; nombres descriptivos del fabricante."
+  ],
+  "items": [
+    {
+      "file": "Clap.wav",
+      "family": "clap",
+      "display": "Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 18006
+      }
+    },
+    {
+      "file": "Closed Hihat.wav",
+      "family": "hh_closed",
+      "display": "Closed Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 81810
+      }
+    },
+    {
+      "file": "Conga Hi.wav",
+      "family": "conga",
+      "display": "Conga Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 8424
+      }
+    },
+    {
+      "file": "Conga Lo.wav",
+      "family": "conga",
+      "display": "Conga Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 21102
+      }
+    },
+    {
+      "file": "Cow Hi.wav",
+      "family": "cowbell",
+      "display": "Cow Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 17694
+      }
+    },
+    {
+      "file": "Cow Lo.wav",
+      "family": "cowbell",
+      "display": "Cow Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 19494
+      }
+    },
+    {
+      "file": "Crash Cymbal.wav",
+      "family": "crash",
+      "display": "Crash Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 407115
+      }
+    },
+    {
+      "file": "Crash.wav",
+      "family": "crash",
+      "display": "Crash",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 162651
+      }
+    },
+    {
+      "file": "Hand Clap.wav",
+      "family": "clap",
+      "display": "Hand Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 90252
+      }
+    },
+    {
+      "file": "Hat C.wav",
+      "family": "hh_closed",
+      "display": "Hat C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 11004
+      }
+    },
+    {
+      "file": "High Conga.wav",
+      "family": "conga",
+      "display": "High Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 80121
+      }
+    },
+    {
+      "file": "High Cowbell.wav",
+      "family": "cowbell",
+      "display": "High Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 91209
+      }
+    },
+    {
+      "file": "High Tom-Tom.wav",
+      "family": "tom",
+      "display": "High Tom Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 139350
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 68091
+      }
+    },
+    {
+      "file": "Low Conga.wav",
+      "family": "conga",
+      "display": "Low Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 92184
+      }
+    },
+    {
+      "file": "Low Cowbell.wav",
+      "family": "cowbell",
+      "display": "Low Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 91863
+      }
+    },
+    {
+      "file": "Low Tom-Tom.wav",
+      "family": "tom",
+      "display": "Low Tom Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 138198
+      }
+    },
+    {
+      "file": "Mid Tom-Tom.wav",
+      "family": "tom",
+      "display": "Mid Tom Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 139122
+      }
+    },
+    {
+      "file": "Open Hihat.wav",
+      "family": "hh_open",
+      "display": "Open Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 138678
+      }
+    },
+    {
+      "file": "Ride Cymbal.wav",
+      "family": "crash",
+      "display": "Ride Cymbal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 232227
+      }
+    },
+    {
+      "file": "Ride.wav",
+      "family": "ride",
+      "display": "Ride",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 81765
+      }
+    },
+    {
+      "file": "Rim Shot.wav",
+      "family": "rim",
+      "display": "Rim Shot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 67569
+      }
+    },
+    {
+      "file": "Rim.wav",
+      "family": "rim",
+      "display": "Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 6663
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 91893
+      }
+    },
+    {
+      "file": "Timbale.wav",
+      "family": "timbale",
+      "display": "Timbale",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 96000,
+        "bits": 24,
+        "dataBytes": 138522
+      }
+    },
+    {
+      "file": "Tom Hi.wav",
+      "family": "tom",
+      "display": "Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 42576
+      }
+    },
+    {
+      "file": "Tom Lo.wav",
+      "family": "tom",
+      "display": "Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 42438
+      }
+    },
+    {
+      "file": "Tom Mid.wav",
+      "family": "tom",
+      "display": "Tom Mid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 42843
+      }
+    }
+  ]
+}

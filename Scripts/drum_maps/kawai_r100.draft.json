@@ -1,0 +1,298 @@
+{
+  "machine": "kawai_r100",
+  "folder": "Kawai R-100",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con sufijo de canal; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum1--Ch3.wav",
+      "family": "snare",
+      "display": "Bassdrum1 Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 17460
+      }
+    },
+    {
+      "file": "BassDrum2--Ch3.wav",
+      "family": "snare",
+      "display": "Bassdrum2 Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18669
+      }
+    },
+    {
+      "file": "Brushch3.wav",
+      "family": null,
+      "display": "Brushch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72036
+      }
+    },
+    {
+      "file": "Chimech3.wav",
+      "family": null,
+      "display": "Chimech3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72360
+      }
+    },
+    {
+      "file": "Conghch3.wav",
+      "family": null,
+      "display": "Conghch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 18423
+      }
+    },
+    {
+      "file": "Conglch3.wav",
+      "family": null,
+      "display": "Conglch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 27843
+      }
+    },
+    {
+      "file": "Cowb-Ch3.wav",
+      "family": "cowbell",
+      "display": "Cowb Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19314
+      }
+    },
+    {
+      "file": "Crashch3.wav",
+      "family": "crash",
+      "display": "Crashch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 163782
+      }
+    },
+    {
+      "file": "HH_cl-Ch3.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14343
+      }
+    },
+    {
+      "file": "HH_cl2ch3.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl2Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 15609
+      }
+    },
+    {
+      "file": "HH_op-Ch3.wav",
+      "family": "hh_open",
+      "display": "Hh Op Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 85887
+      }
+    },
+    {
+      "file": "Perc-Ch3.wav",
+      "family": "perc",
+      "display": "Perc Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 8544
+      }
+    },
+    {
+      "file": "Quijach3.wav",
+      "family": null,
+      "display": "Quijach3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 26802
+      }
+    },
+    {
+      "file": "Ride1ch3.wav",
+      "family": "ride",
+      "display": "Ride1Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 97917
+      }
+    },
+    {
+      "file": "Ride2ch3.wav",
+      "family": "ride",
+      "display": "Ride2Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65985
+      }
+    },
+    {
+      "file": "Rimshch3.wav",
+      "family": "rim",
+      "display": "Rimshch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 11040
+      }
+    },
+    {
+      "file": "Shakech3.wav",
+      "family": "shaker",
+      "display": "Shakech3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 21591
+      }
+    },
+    {
+      "file": "SnareDrum_1--Ch3.wav",
+      "family": "snare",
+      "display": "Snaredrum 1 Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 40095
+      }
+    },
+    {
+      "file": "SnareDrum_2--Ch3.wav",
+      "family": "snare",
+      "display": "Snaredrum 2 Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 25344
+      }
+    },
+    {
+      "file": "Tomh-Ch3.wav",
+      "family": "tom",
+      "display": "Tomh Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 33138
+      }
+    },
+    {
+      "file": "Toml-Ch3.wav",
+      "family": "tom",
+      "display": "Toml Ch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 46707
+      }
+    },
+    {
+      "file": "Trialch3.wav",
+      "family": null,
+      "display": "Trialch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70731
+      }
+    },
+    {
+      "file": "Triamch3.wav",
+      "family": null,
+      "display": "Triamch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 14952
+      }
+    },
+    {
+      "file": "Woodbch3.wav",
+      "family": null,
+      "display": "Woodbch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 19332
+      }
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "machine": "mutable_instruments_anushry",
+  "folder": "Mutable-Instruments Anushry",
+  "bank": "Mutable_Instruments_Anushry_Drums.abdbank",
+  "id": "mutable_instruments_anushry_drums",
+  "bankId": "mutable_instruments_anushry_drums",
+  "bankName": "Mutable Instruments Anushry",
+  "name": "Mutable Instruments Anushry",
+  "author": "Mutable / ABDSynths",
+  "description": "47 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BD-11.aif",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-12.aif",
+      "note": 25,
+      "family": "kick",
+      "name": "Bd 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-13.aif",
+      "note": 26,
+      "family": "kick",
+      "name": "Bd 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-14.aif",
+      "note": 27,
+      "family": "kick",
+      "name": "Bd 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-15.aif",
+      "note": 28,
+      "family": "kick",
+      "name": "Bd 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-16.aif",
+      "note": 29,
+      "family": "kick",
+      "name": "Bd 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-17.aif",
+      "note": 30,
+      "family": "kick",
+      "name": "Bd 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-18.aif",
+      "note": 31,
+      "family": "kick",
+      "name": "Bd 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-19.aif",
+      "note": 32,
+      "family": "kick",
+      "name": "Bd 19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-2.aif",
+      "note": 33,
+      "family": "kick",
+      "name": "Bd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-20.aif",
+      "note": 34,
+      "family": "kick",
+      "name": "Bd 20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-10.aif",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-1.aif",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-1.aif",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-10.aif",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-10.aif",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-1.aif",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-3.aif",
+      "note": 84,
+      "family": "kick",
+      "name": "Bd 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-4.aif",
+      "note": 85,
+      "family": "kick",
+      "name": "Bd 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-5.aif",
+      "note": 86,
+      "family": "kick",
+      "name": "Bd 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-6.aif",
+      "note": 87,
+      "family": "kick",
+      "name": "Bd 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-7.aif",
+      "note": 88,
+      "family": "kick",
+      "name": "Bd 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-8.aif",
+      "note": 89,
+      "family": "kick",
+      "name": "Bd 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD-9.aif",
+      "note": 90,
+      "family": "kick",
+      "name": "Bd 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-11.aif",
+      "note": 91,
+      "family": "snare",
+      "name": "Sd 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-12.aif",
+      "note": 92,
+      "family": "snare",
+      "name": "Sd 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-13.aif",
+      "note": 93,
+      "family": "snare",
+      "name": "Sd 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-14.aif",
+      "note": 94,
+      "family": "snare",
+      "name": "Sd 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-15.aif",
+      "note": 95,
+      "family": "snare",
+      "name": "Sd 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-16.aif",
+      "note": 96,
+      "family": "snare",
+      "name": "Sd 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-2.aif",
+      "note": 97,
+      "family": "snare",
+      "name": "Sd 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-3.aif",
+      "note": 98,
+      "family": "snare",
+      "name": "Sd 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-4.aif",
+      "note": 99,
+      "family": "snare",
+      "name": "Sd 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-5.aif",
+      "note": 100,
+      "family": "snare",
+      "name": "Sd 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-6.aif",
+      "note": 101,
+      "family": "snare",
+      "name": "Sd 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-7.aif",
+      "note": 102,
+      "family": "snare",
+      "name": "Sd 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-8.aif",
+      "note": 103,
+      "family": "snare",
+      "name": "Sd 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SD-9.aif",
+      "note": 104,
+      "family": "snare",
+      "name": "Sd 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-11.aif",
+      "note": 105,
+      "family": "perc",
+      "name": "Hh 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-2.aif",
+      "note": 106,
+      "family": "perc",
+      "name": "Hh 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-3.aif",
+      "note": 107,
+      "family": "perc",
+      "name": "Hh 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-4.aif",
+      "note": 108,
+      "family": "perc",
+      "name": "Hh 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-5.aif",
+      "note": 109,
+      "family": "perc",
+      "name": "Hh 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-6.aif",
+      "note": 110,
+      "family": "perc",
+      "name": "Hh 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-7.aif",
+      "note": 111,
+      "family": "perc",
+      "name": "Hh 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-8.aif",
+      "note": 112,
+      "family": "perc",
+      "name": "Hh 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH-9.aif",
+      "note": 113,
+      "family": "perc",
+      "name": "Hh 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

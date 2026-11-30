@@ -1,0 +1,385 @@
+{
+  "machine": "new_england_digital_synclavier",
+  "folder": "New-England Digital-Synclavier",
+  "bank": "New_England_Digital_Synclavier_Drums.abdbank",
+  "id": "new_england_digital_synclavier_drums",
+  "bankId": "new_england_digital_synclavier_drums",
+  "bankName": "New England Digital Synclavier",
+  "name": "New England Digital Synclavier",
+  "author": "New / ABDSynths",
+  "description": "46 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bd11.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Bd11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd12.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Bd12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd2.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Bd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd3.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Bd3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd4.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Bd4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd5.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Bd5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd6.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Bd6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd7.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Bd7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd8.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Bd8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd9.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Bd9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snroll3.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snroll3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd10.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bd1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snroll1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snroll1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snroll2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snroll2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drm2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drm2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drm1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drm1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snroll4.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snroll4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snroll5.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snroll5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Drm3.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Drm3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh10.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Hh10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh2.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh3.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh4.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hh4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh5.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh6.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hh6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh7.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Hh7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh8.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hh8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hh9.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Hh9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn1.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Sn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn10.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Sn10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn11.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Sn11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn12.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Sn12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn14.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Sn14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn2.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Sn2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn3.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Sn3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn4.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Sn4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn5.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Sn5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn6.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Sn6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn7.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Sn7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn8.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Sn8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sn9.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Sn9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn1.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Syn1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synclav Sn10.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Synclav Sn10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Synsn8.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Synsn8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

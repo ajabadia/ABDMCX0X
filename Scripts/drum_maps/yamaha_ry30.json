@@ -1,0 +1,673 @@
+{
+  "machine": "yamaha_ry30",
+  "folder": "Yamaha RY-30",
+  "bank": "Yamaha_RY30_Drums.abdbank",
+  "id": "yamaha_ry30_drums",
+  "bankId": "yamaha_ry30_drums",
+  "bankName": "Yamaha RY-30 Rhythm Composer",
+  "name": "Yamaha RY-30 Rhythm Composer",
+  "author": "Yamaha / ABDSynths",
+  "description": "82 sonidos de la RY-30 a 44,1 kHz / 16 bit estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Studio Stick.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Studio Stick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Super Bass-D.wav",
+      "note": 2,
+      "family": "kick",
+      "name": "Super Bass D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Swissin-SnareDrum.wav",
+      "note": 3,
+      "family": "snare",
+      "name": "Swissin Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Talk Scratch.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "Talk Scratch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Titt.wav",
+      "note": 5,
+      "family": "perc",
+      "name": "Titt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Titt2.wav",
+      "note": 6,
+      "family": "perc",
+      "name": "Titt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Titt3.wav",
+      "note": 7,
+      "family": "perc",
+      "name": "Titt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Titt4.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Titt4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomikick.wav",
+      "note": 9,
+      "family": "kick",
+      "name": "Tomikick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomp SnareDrum.wav",
+      "note": 10,
+      "family": "snare",
+      "name": "Tomp Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Vacation SnareDrum.wav",
+      "note": 11,
+      "family": "snare",
+      "name": "Vacation Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Your Kick.wav",
+      "note": 12,
+      "family": "kick",
+      "name": "Your Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Zap SnareDrum.wav",
+      "note": 13,
+      "family": "snare",
+      "name": "Zap Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ana.SnareDrum#1.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Ana.Snaredrum#1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ana.SnareDrum#2.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Ana.Snaredrum#2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Attackick.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Attackick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bash SnareDrum.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Bash Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bazooca Kick.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Bazooca Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Coke Up.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Coke Up",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dancefloor S.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Dancefloor S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dong Kick.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Dong Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dumm Kick.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Dumm Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Echool.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Echool",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.BassDrum#1.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Eff.Bassdrum#1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Act Kick.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Act Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kickdon.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kickdon",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimiare.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimiare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr Punktual.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snr Punktual",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "1994-SnareDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "1994 Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hard Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hard Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Loudhat1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Loudhat1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Tom Q.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Low Tom Q",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Loudhat2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Loudhat2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "House Tamb.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "House Tamb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal Castan.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Metal Castan",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Close Shk.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Close Shk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clay.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Clay",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Titt Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Titt Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.BassDrum#2.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Eff.Bassdrum#2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.SnareDrum#1.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Eff.Snaredrum#1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.SnareDrum#3.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Eff.Snaredrum#3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.SnareDrum#4.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Eff.Snaredrum#4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.SnareDrum#5.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Eff.Snaredrum#5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eff.SnareDrum#6.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Eff.Snaredrum#6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Elec-Dance S.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Elec Dance S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "England Snr.wav",
+      "note": 91,
+      "family": "snare",
+      "name": "England Snr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Eq Kick.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Eq Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Fu Kick Gt.wav",
+      "note": 93,
+      "family": "kick",
+      "name": "Fu Kick Gt",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Full-Open SnareDrum.wav",
+      "note": 94,
+      "family": "snare",
+      "name": "Full Open Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Furifuri.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Furifuri",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gash SnareDrum.wav",
+      "note": 96,
+      "family": "snare",
+      "name": "Gash Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "German Snr 1.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "German Snr 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gun-Shot Snr.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Gun Shot Snr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hot 909-SnareDrum.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Hot 909 Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Knockkick.wav",
+      "note": 100,
+      "family": "kick",
+      "name": "Knockkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Koo SnareDrum.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Koo Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lfo Noise.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Lfo Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Long Kick.wav",
+      "note": 103,
+      "family": "kick",
+      "name": "Long Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Manuhat.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Manuhat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal Smashr.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Metal Smashr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mic SnareDrum.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Mic Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Neo Hihat Cl.wav",
+      "note": 107,
+      "family": "hh_closed",
+      "name": "Neo Hihat Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nice Guy SnareDrum.wav",
+      "note": 108,
+      "family": "snare",
+      "name": "Nice Guy Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Oldy Pcm BassDrum1.wav",
+      "note": 109,
+      "family": "snare",
+      "name": "Oldy Pcm Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pash SnareDrum.wav",
+      "note": 110,
+      "family": "snare",
+      "name": "Pash Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Passive.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Passive",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pong Pang.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Pong Pang",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pongkick.wav",
+      "note": 113,
+      "family": "kick",
+      "name": "Pongkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pongo SnareDrum.wav",
+      "note": 114,
+      "family": "snare",
+      "name": "Pongo Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Power Snare.wav",
+      "note": 115,
+      "family": "snare",
+      "name": "Power Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Powwrrr Perc.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Powwrrr Perc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pretty SnareDrum.wav",
+      "note": 117,
+      "family": "snare",
+      "name": "Pretty Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pyang SnareDrum.wav",
+      "note": 118,
+      "family": "snare",
+      "name": "Pyang Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Regae SnareDrum.wav",
+      "note": 119,
+      "family": "snare",
+      "name": "Regae Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Riki Kick.wav",
+      "note": 120,
+      "family": "kick",
+      "name": "Riki Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Route SnareDrum.wav",
+      "note": 121,
+      "family": "snare",
+      "name": "Route Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ry30 Kick.wav",
+      "note": 122,
+      "family": "kick",
+      "name": "Ry30 Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scot SnareDrum.wav",
+      "note": 123,
+      "family": "snare",
+      "name": "Scot Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Smash Kick.wav",
+      "note": 124,
+      "family": "kick",
+      "name": "Smash Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Softhat.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Softhat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Stakick.wav",
+      "note": 126,
+      "family": "kick",
+      "name": "Stakick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Strict.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Strict",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

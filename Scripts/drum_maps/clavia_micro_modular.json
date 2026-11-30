@@ -1,0 +1,257 @@
+{
+  "machine": "clavia_micro_modular",
+  "folder": "Clavia Micro-Modular",
+  "bank": "Clavia_Micro_Modular_Drums.abdbank",
+  "id": "clavia_micro_modular_drums",
+  "bankId": "clavia_micro_modular_drums",
+  "bankName": "Clavia Micro Modular",
+  "name": "Clavia Micro Modular",
+  "author": "Clavia / ABDSynths",
+  "description": "30 sonidos de percussion a 48 kHz / 24 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cymb 4.wav",
+      "note": 24,
+      "family": "crash",
+      "name": "Cymb 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb 5.wav",
+      "note": 25,
+      "family": "crash",
+      "name": "Cymb 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 3.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 4.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 5.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 3.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 4.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 5.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3 1.wav",
+      "note": 32,
+      "family": "tom",
+      "name": "Tom3 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3 2.wav",
+      "note": 33,
+      "family": "tom",
+      "name": "Tom3 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3 3.wav",
+      "note": 34,
+      "family": "tom",
+      "name": "Tom3 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom1 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1 3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom1 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom2 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2 2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom2 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb 1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymb 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2 3.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom2 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb 3.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymb 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb 2.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymb 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Perc 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Perc 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 3.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Perc 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 4.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Perc 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 5.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Perc 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 6.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Perc 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

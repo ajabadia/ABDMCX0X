@@ -18,6 +18,8 @@ import '@abdsynths/shared/styles/components/compact-transport-bar.css';
 import '@abdsynths/shared/styles/components/compact-stereo-vu.css';
 import '@abdsynths/shared/styles/components/piano-roll.css';
 import '@abdsynths/shared/styles/components/groove-shuffle.css';
+import '@abdsynths/shared/styles/components/midi-learn.css';
+import '@abdsynths/shared/styles/components/modal-dialog.css';
 import './styles/mcx0x.css';
 
 import { McxHostBridge } from './bridge/McxHostBridge';
@@ -30,13 +32,13 @@ import { defaultChannelForSlot, findPartLocation, SLOTS_PER_BANK } from './ui/Mc
 import { deserializeBankLayoutJson } from './ui/McxBankLayoutJson';
 import { McxToneDrawer } from './ui/McxToneDrawer'; import { McxGlobalDrawer } from './ui/McxGlobalDrawer';
 import { McxAppState } from './app/McxAppState'; import { bindGlobalShortcuts, bindTelemetry, mountKeyboardDock } from './app/McxInputAndTelemetry';
-import { buildProbeDestinations, createBankDrawer, createProbeModal, createStudioModals, openSavePresetModal } from './app/McxModalsFactory';
+import { buildProbeDestinations, createProbeModal, createStudioModals, openSavePresetModal } from './app/McxModalsFactory';
 import { createMidiModals } from './app/McxMidiModalsFactory';
 import { hydrateSessionState, parseLibraryCatalogJson } from './app/McxSessionHydrator';
 import { bootstrapSoundBanks } from './app/McxSoundBankBootstrap';
 import { mountMultiEngineUi } from './app/McxMultiEngineWiring'; import { mountSongAndScenesUi } from './app/McxSongWiring';
 import { mountRackAndMasterUi } from './app/McxRackAndMasterWiring';
-import { McxExportModal } from './ui/McxExportModal';
+import { McxExportModal } from './ui/McxExportModal'; import { McxQLinksBar } from './ui/McxQLinksBar';
 import { mountMidiLearnWiring } from './app/McxMidiLearnWiring';
 import { mountHistoryWiring } from './app/McxHistoryWiring';
 import { applyStarterTemplate, openProjectFromFilePicker, resetToEmptyProject, saveProjectToFile } from './app/McxProjectManager';
@@ -51,7 +53,7 @@ function initApp(): void {
     bridge, onSettingsApplied: (s) => { state.globalSettings = s; state.updateLcdLine1(0); },
     onGlobalTransposeChange: (st) => state.refs.liveTranspose?.setGlobalTranspose(st), onScaleChange: (r, ty) => state.refs.liveTranspose?.setScale(r, ty),
   });
-  const bankDrawer = createBankDrawer(bridge, state), modals = createStudioModals(bridge, state), midiModals = createMidiModals(bridge, state);
+  const modals = createStudioModals(bridge, state), midiModals = createMidiModals(bridge, state);
   const globalDrawer = new McxGlobalDrawer({
     hostEl: document.body, bridge, setLcdLine2: state.setLcdLine2,
     onClose: () => byId('mcx-global-btn')?.classList.remove('is-active'), onOpenFxRack: () => modals.fxRackModal.toggle(),
@@ -63,12 +65,12 @@ function initApp(): void {
   const exportModal = new McxExportModal({ bridge, state, getSongState: () => state.refs.getSongState?.() ?? null });
   const midiLearn = mountMidiLearnWiring(bridge, state);
   const onOpenExport = () => exportModal.open();
-  const onOpenMidiLearn = () => midiLearn.openDrawer(-1);
+  const onOpenMidiLearn = () => midiLearn.toggleDrawer(-1);
   let history: ReturnType<typeof mountHistoryWiring> | null = null;
   const onUndo = () => { history?.undo(); }, onRedo = () => { history?.redo(); };
   const onToggleCompare = () => { history?.toggleCompare(); }, onCaptureCompare = () => { history?.captureBaseline(); };
   state.refs = {
-    ...state.refs, bankDrawer, settingsModal, globalDrawer, ...modals, ...midiModals,
+    ...state.refs, settingsModal, globalDrawer, ...modals, ...midiModals,
     onPanic, onToggleProbe, onOpenExport, onOpenMidiLearn, onUndo, onRedo, onToggleCompare, onCaptureCompare,
     onNewProject: () => resetToEmptyProject(state, bridge), onSaveProject: () => saveProjectToFile(state, 'MCX0X_Project'),
     onOpenProject: () => openProjectFromFilePicker(state, bridge), onSavePreset: (multi) => openSavePresetModal(bridge, state, multi ? 'multi' : 'part'),
@@ -88,7 +90,7 @@ function initApp(): void {
     },
     onOpenProject: () => openProjectFromFilePicker(state, bridge),
     onConfigureFolder: () => (bridge.isNative ? bridge.chooseWorkingDir() : settingsModal.open()),
-    onOpenSettings: () => settingsModal.toggle(), onOpenBankManager: () => bankDrawer.toggle(state.focusedPart),
+    onOpenSettings: () => settingsModal.toggle(),
     onSavePartPreset: () => openSavePresetModal(bridge, state, 'part'), onSaveMultiPreset: () => openSavePresetModal(bridge, state, 'multi'),
     onLoadBank: () => fileInput?.click(),
     onFactoryReset: () => { state.resetToFactoryLayout(); bridge.resetToFactory(); bridge.requestPartEngineState(state.focusedPart); bridge.requestPartPresets(state.focusedPart); state.setLcdLine2(t('mcx.factoryReset')); },
@@ -97,11 +99,25 @@ function initApp(): void {
     onOpenPianoRoll: () => { state.syncPianoRollForPart(state.focusedPart); modals.pianoRollModal.toggle(); },
     onOpenGroove: () => modals.grooveModal.open(-1), onOpenSong: () => state.refs.toggleSongDrawer?.(),
     onOpenPerformance: () => state.refs.performanceModal?.toggle(),
+    onOpenMegamix: () => state.refs.megamixModal?.toggle(),
+    onOpenArp: () => midiModals.arpModal.toggle(state.focusedPart),
+    onOpenPads: () => midiModals.padModal.toggle(state.focusedPart),
+    onOpenChords: () => midiModals.chordModal.toggle(state.focusedPart),
+    onOpenGlobalSession: () => globalDrawer.toggle(),
+    onOpenRoute: () => state.refs.routeModal?.open(state.focusedPart),
+    onOpenSynth: () => state.refs.synthModal?.open(state.focusedPart),
+    onOpenSysExInspector: () => state.refs.sysexInspector?.open(state.focusedPart),
+    onOpenToneDrawer: () => state.refs.toneDrawer?.toggle(state.focusedPart),
   }) : null;
+  state.refs.navbar = navbar;
   const dropZone = byId('mcx-workspace') || document.body;
-  if (fileInput) wireBankDropZone(dropZone, fileInput, bridge, state.setLcdLine2, (items) => bankDrawer.setLibraryItems(items));
+  if (fileInput) wireBankDropZone(dropZone, fileInput, bridge, state.setLcdLine2, () => state.refs.synthModal?.refreshBrowser?.());
   const scopeCanvas = byId('mcx-scope-canvas') as HTMLCanvasElement | null;
   const scopeView = scopeCanvas ? new McxScopeCanvas(scopeCanvas) : null;
+  if (scopeCanvas) {
+    scopeCanvas.title = 'Osciloscopio / Sonda de Diagnóstico (Clic o Ctrl+P)';
+    scopeCanvas.addEventListener('click', () => onToggleProbe());
+  }
 
   const panelCbs = state.getPanelCallbacks();
   const mainCol = document.querySelector<HTMLElement>('.mcx-main-col');
@@ -109,12 +125,17 @@ function initApp(): void {
     state.refs.toneDrawer = new McxToneDrawer({
       hostEl: mainCol, bridge, getPartState: (idx) => state.partsState[idx], setLcdLine2: state.setLcdLine2,
       getRackSlots: () => state.refs.rackColumn?.getSlots() ?? [],
-      onClose: () => state.refreshPartList(), onChangePartChannel: (idx, ch) => panelCbs.onChangePartChannel(idx, ch),
+      getSendTargets: () => state.refs.rackColumn?.getSendTargets() ?? [0, 1, 2, 3],
+      onMountSlotEffect: (bay, chosen) => state.refs.rackColumn?.mountSlotEffect(bay, chosen),
+      onSetSendTarget: (bus, bay) => state.refs.rackColumn?.setSendTarget(bus, bay),
+      onOpen: () => state.refs.qlinksBar?.syncAutoContextFromUi(),
+      onClose: () => { state.refreshPartList(); state.refs.qlinksBar?.syncAutoContextFromUi(); }, onChangePartChannel: (idx, ch) => panelCbs.onChangePartChannel(idx, ch),
       onToggleFollowTranspose: (idx) => panelCbs.onToggleFollowTranspose(idx), onToggleMute: (idx) => panelCbs.onToggleMute(idx),
       onToggleSolo: (idx) => panelCbs.onToggleSolo(idx), onRouteModeChange: () => state.refreshPartList(),
       onOpenRouteModal: (idx) => state.refs.routeModal?.open(idx), onOpenPianoRoll: (idx) => panelCbs.onOpenPianoRollForPart?.(idx),
       onOpenGroove: (idx) => modals.grooveModal.open(idx), onOpenSynth: (idx) => state.refs.synthModal?.open(idx),
       onOpenArp: (idx) => midiModals.arpModal.toggle(idx), onOpenPads: (idx) => midiModals.padModal.toggle(idx),
+      onOpenChords: (idx) => midiModals.chordModal.toggle(idx),
       onPartChanged: () => state.notifyPartMetadataChanged(state.focusedPart),
     });
   }
@@ -122,6 +143,8 @@ function initApp(): void {
   mountRackAndMasterUi(bridge, state, modals, globalDrawer);
   mountMultiEngineUi(bridge, state, themeMgr);
   mountSongAndScenesUi(bridge, state);
+  const qlinksHost = byId('mcx-qlinks-host'), qlinksBtn = byId('mcx-qlinks-btn');
+  if (qlinksHost) state.refs.qlinksBar = new McxQLinksBar({ hostEl: qlinksHost, bridge, state, toggleBtn: qlinksBtn });
   if (!bridge.isNative) {
     const savedLayout = bridge.loadLocalBankLayoutFallback();
     if (savedLayout) {
@@ -172,7 +195,7 @@ function initApp(): void {
   });
   bridge.onPartPatternState((part, json) => state.loadRecordedPatternFromHost(part, json));
   bridge.onSessionState((dto) => hydrateSessionState(state, dto));
-  bridge.onLibraryCatalog((json) => bankDrawer.setLibraryItems(parseLibraryCatalogJson(json)));
+  bridge.onLibraryCatalog((json) => { parseLibraryCatalogJson(json); state.refs.synthModal?.refreshBrowser?.(); });
   bridge.onSystemSettings((s) => {
     state.globalSettings = s;
     if (s.themeFamily) themeMgr.setFamily(s.themeFamily as ThemeFamilyKey);
@@ -211,7 +234,7 @@ function initApp(): void {
   history = mountHistoryWiring({ state, bridge, onStatusChange: (st) => navbar?.setHistoryStatus(st) });
   bridge.refreshMidiDevices();
 
-  void bootstrapSoundBanks(bridge, state, bankDrawer);
+  void bootstrapSoundBanks(bridge, state);
 
   bridge.notifyReady(); document.body.classList.add('is-ready');
 }

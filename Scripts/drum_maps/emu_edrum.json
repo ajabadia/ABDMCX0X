@@ -1,0 +1,137 @@
+{
+  "machine": "emu_edrum",
+  "folder": "EMU E-Drum",
+  "bank": "Emu_EDrum_Drums.abdbank",
+  "id": "emu_edrum_drums",
+  "bankId": "emu_edrum_drums",
+  "bankName": "E-mu E-Drum Module",
+  "name": "E-mu E-Drum Module",
+  "author": "E-mu / ABDSynths",
+  "description": "15 sonidos float32 de la E-mu E-Drum convertidos a PCM24 sin cambiar la frecuencia.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timpani.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Timpani",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Elec Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Elec Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Metal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gong.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Gong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

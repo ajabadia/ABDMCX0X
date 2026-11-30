@@ -61,13 +61,13 @@ find . -type f \( -name "*.ts" -o -name "*.tsx" -o -name "*.js" -o -name "*.jsx"
 
 ## 3. Resultado
 
-**25 ficheros**: 10 C++ y 15 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
+**23 ficheros**: 10 C++ y 13 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
 debajo del umbral (medido, §3.4) y por tanto no lleva banner.
 
 | Estado | Nº |
 |---|---:|
 | Excepción aceptada (§3.1) | 3 |
-| Deuda con corte definido (§3.2) | 6 |
+| Deuda con corte definido (§3.2) | 4 |
 | Bloqueado por cambios en curso (§3.3) | 16 |
 
 Criterio aplicado: **excepción** sólo si el desborde es ≤ 4 líneas **y** el fichero es una única
@@ -86,11 +86,9 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 
 | Fichero | Líneas | Corte propuesto | Requisito |
 |---|---:|---|---|
-| `WebUI/src/ui/McxBankInteractions.test.ts` | 416 | `createBridgeMock()` (~80 l.) → `McxBankInteractionsFixtures.ts` **y** partir el único `describe` en 2 suites: raíl/pins/mute (`it` 1–6) y tira de pads, solo jerárquico y modal (`it` 7–9) | vitest descubre solo |
 | `Source/Plugin/McxNativeMidiRouter.h` | 381 | Clase única no plantillada, ~24 métodos inline (incl. `run()`): mover definiciones a `McxNativeMidiRouter.cpp` | alta del `.cpp` en `CMakeLists.txt` |
 | `Source/Sequencer/McxEngineSequencer.cpp` | 375 | Transporte/reloj (`setSequencerPlaying`, `syncHostTransport`, `processSequencerAndClock`, getters, `seek/return`) → `McxEngineTransport.cpp`; quedan callbacks, init, escenas/song y mute cuantizado | +1 línea en `DspSources.cmake` |
 | `Source/DSP/Core/McxEngineControl.cpp` | 330 | Routing de notas (`emitExternalNoteOn/Off`, `dispatchNoteOn/OffToOutputs`, `trigger*`, `release*`) → `McxEngineNotes.cpp`; quedan configuración global y slots de rack. No contiene CC/PB/AT | +1 línea en `DspSources.cmake` |
-| `WebUI/src/styles/mcx-soundbank-modal.css` | 246 | 2 secciones ya marcadas en el fichero: `.mcx-rompler-*` (barra selectora) y `.mcx-soundbank-*` (modal) | ninguno |
 | `WebUI/src/ui/McxStepStrip.ts` | 216 | Handlers `handleModeChange`, `handlePadClick`, `handlePadLabelClick` → `McxStepStripHandlers.ts` | ninguno |
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
@@ -101,24 +99,24 @@ acompaña (navbar, modal de acordes, inspector SysEx, MIDI learn de `ABDShared`,
 se puede anotar todavía: el banner obligaría a editar el fichero que su autor está tocando y cualquier
 línea de más revienta el tope exacto. Las cifras son el tamaño del **árbol de trabajo**, no el de HEAD.
 
-| Fichero | Líneas | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
-|---|---:|---|---|---|
-| `WebUI/src/app/McxAppState.ts` | 552 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
-| `Source/Core/McxMultiBankManager.cpp` | 432 | +177/−0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
-| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | +98/−3 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
-| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | +115/−4 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
-| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | +82/−0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
-| `Source/Plugin/PluginProcessor.cpp` | 327 | +135/−134 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
-| `Tests/McxPhase10RackChassisTests.cpp` | 307 | +10/−0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
-| `Source/Wasm/WasmBridge.cpp` | 300 | +81/−69 | 28-11 00:46 | puente WASM de esos cargadores |
-| `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
-| `WebUI/src/styles/mcx-base.css` | 256 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
-| `WebUI/src/main.ts` | 243 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
-| `WebUI/src/ui/McxSongDrawer.ts` | 238 | +25/−5 | 26-11 00:46 | cierre con Esc y `setLcdLine2` |
-| `WebUI/src/styles/mcx-bottom-drawers.css` | 229 | +156/−46 | 27-11 09:26 | rediseño de `dialog.mcx-tone-dialog` |
-| `WebUI/src/app/McxMidiLearnWiring.ts` | 206 | +58/−20 | 27-11 10:47 | drag de diálogos de `ABDShared` y params de Perf XY |
-| `WebUI/src/app/McxSessionHydrator.ts` | 204 | +12/−5 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
-| `WebUI/src/app/McxSoundBankManager.ts` | 201 | +10/−5 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
+| Fichero | Líneas | Líneas en HEAD | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
+|---|---:|---:|---|---|---|
+| `WebUI/src/app/McxAppState.ts` | 552 | 554 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
+| `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | +177/−0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
+| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | +98/−3 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
+| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | +115/−4 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
+| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | +82/−0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
+| `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | +135/−134 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
+| `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | +10/−0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
+| `Source/Wasm/WasmBridge.cpp` | 300 | 300 | +81/−69 | 28-11 00:46 | puente WASM de esos cargadores |
+| `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
+| `WebUI/src/styles/mcx-base.css` | 256 | 154 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
+| `WebUI/src/main.ts` | 243 | 219 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
+| `WebUI/src/ui/McxSongDrawer.ts` | 238 | 218 | +25/−5 | 26-11 00:46 | cierre con Esc y `setLcdLine2` |
+| `WebUI/src/styles/mcx-bottom-drawers.css` | 229 | 119 | +156/−46 | 27-11 09:26 | rediseño de `dialog.mcx-tone-dialog` |
+| `WebUI/src/app/McxMidiLearnWiring.ts` | 206 | 168 | +58/−20 | 27-11 10:47 | drag de diálogos de `ABDShared` y params de Perf XY |
+| `WebUI/src/app/McxSessionHydrator.ts` | 204 | 197 | +12/−5 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
+| `WebUI/src/app/McxSoundBankManager.ts` | 201 | 196 | +10/−5 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
 
 Ocho se tocaron el 28-11 y ocho llevan quietas desde el 26–27, pero «quieta» no es «cerrada»: mientras el
 diff siga sin commitear, anotarlas sería meter mano en trabajo ajeno. La más cerca es
@@ -143,7 +141,8 @@ bloques que no eran del raíl viven ahora en `mcx-workspace.css` y `mcx-route-mo
 Las dos suites ya cortadas (§9): `Tests/McxPhase6CoreInfraTests.cpp` 156 +
 `McxPhase6CoreInfraTestsSections.inc` 180 · `Tests/McxPhase12SixtyFourPartsTests.cpp` 126 +
 `McxPhase12SixtyFourPartsTestsSections.h` 211. La suite de layout ya cortada (§17):
-`WebUI/src/ui/McxBankLayout.test.ts` 151 + `McxBankLayoutPortsJson.test.ts` 85. Y el raíl de bancos (§18):
+`WebUI/src/ui/McxBankLayout.test.ts` 152 + `McxBankLayoutJson.test.ts` 50 +
+`McxInstrumentRouteModalView.test.ts` 44. Y el raíl de bancos (§18):
 `WebUI/src/ui/McxBankRail.ts` 172 + `McxBankRailRender.ts` 162 + `McxBankDrag.ts` 65.
 
 ## 4. Mecánica de build (verificada, condiciona los cortes)
@@ -175,11 +174,12 @@ Las dos suites ya cortadas (§9): `Tests/McxPhase6CoreInfraTests.cpp` 156 +
 Hecho: `mcx-bank-rail.css` (725, sin requisitos) → §8. Hecho: `Phase6` y `Phase12` → §9.
 Hecho: `McxBankLayout.ts` (450 → 181 + códec + mutaciones) → §11. Hecho: `McxBankLayout.h`
 (303 → 181 + códec, sin CMake) → §14. Hecho: `McxHardwareDetectBridgeHelpers.h` (320 → 206 + tap
-SysEx, sin CMake) → §15. Hecho: `McxBankLayout.test.ts` (225 → 151 + suite de puertos/JSON, sin
-requisitos) → §17. Hecho: `McxBankRail.ts` (349 → 172 + render y drag, sin requisitos) → §18.
+SysEx, sin CMake) → §15. Hecho: `McxBankLayout.test.ts` (227 → 152 + suites de JSON y puertos, sin
+requisitos) → §17. Hecho: `McxBankRail.ts` (349 → 172 + render y drag, sin requisitos) → §18. Hecho:
+`McxBankInteractions.test.ts` (417 → 164 + 174 + arnés compartido, sin requisitos) → §19. Hecho:
+`mcx-soundbank-modal.css` (246 → 93 + 161, sin requisitos) → §20.
 
-1. `McxBankInteractions.test.ts` (416).
-2. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
+1. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
    tenga `DspSources.cmake` / `CMakeLists.txt`.
 
 ## 6. Mantenimiento
@@ -576,14 +576,22 @@ la costura va por comportamiento: motor/pines por un lado, render de puertos y J
 
 | Fichero | Líneas | Contenido |
 |---|---:|---|
-| `WebUI/src/ui/McxBankLayout.test.ts` | 151 | motor 8x8 y pines: defaults de A/B, pares del top strip, alta de bancos con canales alternos, borrado con pines y compactación, cascada de `movePart` y aborto atómico por `overflow_blocked` |
-| `WebUI/src/ui/McxBankLayoutPortsJson.test.ts` | 85 | render del modal de routing con puertos reales (INT/EXT/A+B, sin puertos inventados) y JSON de metadatos: nombres de banco, mute/solo, compactación y respaldo de JSON legado |
+| `WebUI/src/ui/McxBankLayout.test.ts` | 152 | motor 8x8 y pines: defaults de A/B, pares del top strip, alta de bancos con canales alternos, borrado con pines y compactación, cascada de `movePart` y aborto atómico por `overflow_blocked` |
+| `WebUI/src/ui/McxBankLayoutJson.test.ts` | 50 | JSON de metadatos: nombres de banco, mute/solo, compactación al borrar un banco y respaldo de JSON legado |
+| `WebUI/src/ui/McxInstrumentRouteModalView.test.ts` | 44 | render del modal de routing con puertos reales (INT/EXT/A+B, sin puertos inventados) |
 
 Los ocho `it` se movieron literalmente: ni una aserción cambió de valor, y la suma sigue siendo 8 casos.
 El fichero que baja del límite pierde su banner —el comentario de deuda pasa a ser descriptivo—, su fila
 sale de §3.2 y el gate pasa de `27 | 3 | 8 | 16` a `26 | 3 | 7 | 16`. No hay imports nuevos en los
 consumidores: las dos suites importan de los mismos módulos ya existentes (`McxBankLayout`, `Json`,
 `Ops`, `Moves`), y `addBank` sigue viniendo de `Ops`.
+
+Revisión del 2026-11-30: el segundo fichero se llamaba `McxBankLayoutPortsJson.test.ts` (85) y su nombre
+no era el más claro porque mezclaba dos temas —el primer `it` no toca `McxBankLayout`, renderiza puertos
+del modal de routing—, así que se partió en los dos ficheros con nombre de módulo de la tabla. Los 8 `it`
+y las 79 aserciones son idénticos al fichero de 227 líneas previo al corte (cuerpos y títulos comparados
+línea a línea), y la línea de verificación de abajo conserva el nombre antiguo porque es la foto de esa
+ejecución.
 
 Verificado: `npx vitest run` sobre las cinco suites afectadas → **5 ficheros / 22 tests passed**, exit 0
 (`McxBankLayout` 6, `McxBankLayoutPortsJson` 2, `McxBankInteractions` 9, `McxSongScenes64` 3,
@@ -622,3 +630,58 @@ Verificado: `npx vitest run` completo → **29 ficheros / 141 tests passed**, ex
 `por encima: 25 | excepciones: 3 | deuda anotada: 6 | allowlist: 16 | errores: 0`, exit 0. Sin tocar los
 16 bloqueados, sin CMake y sin commit.
 
+## 19. Corte ejecutado: `McxBankInteractions.test.ts` (2026-11-30)
+
+Octavo pago de §3.2 y el mayor que quedaba sin requisitos de build. La suite metía nueve casos de
+integración del mezclador en un fichero con el arnés repetido en cada uno: `createBridgeMock()` para el
+puente y `mountMixerHarness()` para montar `McxAppState`, el raíl, la tira de pads y los nodos del DOM. El
+corte separa el arnés —que vitest no colecciona, porque solo descubre `*.test.ts`— y parte los casos por
+sujeto.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/ui/McxBankInteractionsFixtures.ts` | 99 | `createBridgeMock()`, `resetMixerState()` (DOM, `localStorage` y locale, antes repetido en el `beforeEach`) y `mountMixerHarness()` con el estado, el raíl, la tira y los nodos del mezclador |
+| `WebUI/src/ui/McxBankInteractions.test.ts` | 164 | raíl, pines y mute en vivo: A→B→A→B, alta de Banco C, mute de grupo y su 2.º clic de limpieza, Fijar/Desfijar y estabilidad de `applyRemoteState` (5 casos) |
+| `WebUI/src/ui/McxStepStripSoloAndRename.test.ts` | 174 | tira de pads y solo jerárquico: PART SOLO, matriz de 6 modos, jerarquía DAW de 2 niveles y modal de renombrado (4 casos) |
+
+Los nueve `it` se movieron literalmente: títulos y **134 aserciones** idénticos al fichero de 417 líneas
+(conjuntos de aserciones comparados, y los cuerpos con `diff` vacío). El único cambio de orden es el caso
+de PART SOLO, que pasa a abrir la segunda suite por sujeto (antes iba quinto). `beforeEach(resetMixerState)`
+sustituye las tres líneas que cada suite repetía (`innerHTML`, `localStorage.clear()` y `setLocale('es')`),
+con el mismo efecto.
+
+Al bajar de 200, el fichero pierde el banner `DEUDA` y su fila sale de §3.2; el gate pasa de
+`25 | 3 | 6 | 16` a `24 | 3 | 5 | 16`, porque los dos ficheros nuevos y el arnés nacen por debajo del
+límite y no entran en el recuento. Se ajusta también el total de §3 (25 → 24 ficheros, 15 → 14 web).
+
+Verificado: `npx vitest run` sobre las dos suites → **2 ficheros / 9 tests passed**, exit 0;
+`npx tsc --noEmit` exit 0; `npm run lint:lines` → `por encima: 24 | excepciones: 3 | deuda anotada: 5 |
+allowlist: 16 | errores: 0`, exit 0. Sin tocar los 16 bloqueados, sin CMake y sin commit.
+
+## 20. Corte ejecutado: `mcx-soundbank-modal.css` (2026-11-30)
+
+Noveno pago de §3.2 y el único de los dos que quedaban sin requisitos de build cuya costura ya estaba
+marcada en el propio fichero: la mitad superior era la barra selectora de rompler (`.mcx-rompler-*`) y la
+inferior la modal nativa de SoundBank (`dialog.mcx-soundbank-*`). Ninguna usa tokens, clases ni reglas de
+la otra, así que el corte no necesitó reordenar nada dentro de cada sección.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/styles/mcx-rompler-bar.css` | 93 | barra selectora: `.mcx-rompler-picker-bar` con sus grupos, etiqueta, botón de banco con texto truncado y `select` de instrumento con hover/focus |
+| `WebUI/src/styles/mcx-soundbank-modal.css` | 161 | modal: `dialog.mcx-soundbank-dialog` y su `::backdrop`, shell, cabecera, cuerpo, rejilla de tarjetas con `is-active`/`is-loading`, etiqueta de banco activo y pie |
+
+El movimiento es literal: el cuerpo de las dos secciones, comparado como multiconjunto de líneas no vacías
+contra el fichero de 246 líneas, es idéntico; sólo cambian las dos cabeceras. En `mcx0x.css` se añade
+`@import './mcx-rompler-bar.css';` **inmediatamente antes** de la importación del modal —que se conserva—
+para que la cascada emitida mantenga el orden que tenía el fichero único. La cascada tampoco gana
+duplicados: al no repetirse ninguna línea, ningún selector aparece en los dos ficheros.
+
+Verificado: `npm run build` (`vite build`, exit 0 en 14,27 s, 463 módulos) emite
+`WebUI/dist/assets/index.css` (518,47 kB, 76,79 kB gzip) con las **25 clases** `.mcx-rompler-*` y
+`.mcx-soundbank-*` de las dos fuentes presentes y el mismo número de apariciones por regla
+(`mcx-rompler-picker-bar` 1, `mcx-rompler-inst-select` 3, `mcx-soundbank-dialog` 4, `mcx-soundbank-card`
+9), lo que prueba que la cadena de `@import` resuelve y que el CSS parsea. Al bajar de 200, el modal pierde
+su banner `DEUDA` y su fila sale de §3.2; el gate pasa de `24 | 3 | 5 | 16` a `23 | 3 | 4 | 16` porque
+`mcx-rompler-bar.css` nace por debajo del límite y no entra en el recuento. Se ajusta el total de §3
+(24 → 23 ficheros, 14 → 13 web). `npm run lint:lines` → `por encima: 23 | excepciones: 3 | deuda anotada: 4 |
+allowlist: 16 | errores: 0`, exit 0. Sin tocar los 16 bloqueados y sin commit.

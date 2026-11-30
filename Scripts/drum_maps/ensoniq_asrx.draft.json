@@ -1,0 +1,1042 @@
+{
+  "machine": "ensoniq_asrx",
+  "folder": "Ensoniq ASR-X",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Crash 1.wav",
+      "family": "crash",
+      "display": "Crash 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 71474
+      }
+    },
+    {
+      "file": "Hat 01.wav",
+      "family": "hh_closed",
+      "display": "Hat 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5668
+      }
+    },
+    {
+      "file": "Hat 02.wav",
+      "family": "hh_closed",
+      "display": "Hat 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12392
+      }
+    },
+    {
+      "file": "Hat 03.wav",
+      "family": "hh_closed",
+      "display": "Hat 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17092
+      }
+    },
+    {
+      "file": "Hat 04.wav",
+      "family": "hh_closed",
+      "display": "Hat 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8972
+      }
+    },
+    {
+      "file": "Hat 05.wav",
+      "family": "hh_closed",
+      "display": "Hat 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11932
+      }
+    },
+    {
+      "file": "Hat 06.wav",
+      "family": "hh_closed",
+      "display": "Hat 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64814
+      }
+    },
+    {
+      "file": "Hat 07.wav",
+      "family": "hh_closed",
+      "display": "Hat 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70162
+      }
+    },
+    {
+      "file": "Hat 08.wav",
+      "family": "hh_closed",
+      "display": "Hat 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13438
+      }
+    },
+    {
+      "file": "Hat 09.wav",
+      "family": "hh_closed",
+      "display": "Hat 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70434
+      }
+    },
+    {
+      "file": "Hat 10.wav",
+      "family": "hh_closed",
+      "display": "Hat 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9616
+      }
+    },
+    {
+      "file": "Hat 11.wav",
+      "family": "hh_closed",
+      "display": "Hat 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11262
+      }
+    },
+    {
+      "file": "Hat 12.wav",
+      "family": "hh_closed",
+      "display": "Hat 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8794
+      }
+    },
+    {
+      "file": "Hat 13.wav",
+      "family": "hh_closed",
+      "display": "Hat 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10732
+      }
+    },
+    {
+      "file": "Hat 14.wav",
+      "family": "hh_closed",
+      "display": "Hat 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19322
+      }
+    },
+    {
+      "file": "Hat 15.wav",
+      "family": "hh_closed",
+      "display": "Hat 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70856
+      }
+    },
+    {
+      "file": "Hat 16.wav",
+      "family": "hh_closed",
+      "display": "Hat 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43030
+      }
+    },
+    {
+      "file": "Kick 01.wav",
+      "family": "kick",
+      "display": "Kick 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12100
+      }
+    },
+    {
+      "file": "Kick 02.wav",
+      "family": "kick",
+      "display": "Kick 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15778
+      }
+    },
+    {
+      "file": "Kick 03.wav",
+      "family": "kick",
+      "display": "Kick 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19710
+      }
+    },
+    {
+      "file": "Kick 04.wav",
+      "family": "kick",
+      "display": "Kick 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7958
+      }
+    },
+    {
+      "file": "Kick 05.wav",
+      "family": "kick",
+      "display": "Kick 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11768
+      }
+    },
+    {
+      "file": "Kick 06.wav",
+      "family": "kick",
+      "display": "Kick 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12220
+      }
+    },
+    {
+      "file": "Kick 07.wav",
+      "family": "kick",
+      "display": "Kick 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9236
+      }
+    },
+    {
+      "file": "Kick 08.wav",
+      "family": "kick",
+      "display": "Kick 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20976
+      }
+    },
+    {
+      "file": "Kick 09.wav",
+      "family": "kick",
+      "display": "Kick 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21886
+      }
+    },
+    {
+      "file": "Kick 10.wav",
+      "family": "kick",
+      "display": "Kick 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21384
+      }
+    },
+    {
+      "file": "Kick 11.wav",
+      "family": "kick",
+      "display": "Kick 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27948
+      }
+    },
+    {
+      "file": "Kick 12.wav",
+      "family": "kick",
+      "display": "Kick 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22090
+      }
+    },
+    {
+      "file": "Kick 13.wav",
+      "family": "kick",
+      "display": "Kick 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21250
+      }
+    },
+    {
+      "file": "Kick 14.wav",
+      "family": "kick",
+      "display": "Kick 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30734
+      }
+    },
+    {
+      "file": "Kick 15.wav",
+      "family": "kick",
+      "display": "Kick 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18106
+      }
+    },
+    {
+      "file": "Kick 16.wav",
+      "family": "kick",
+      "display": "Kick 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25708
+      }
+    },
+    {
+      "file": "Kick 17.wav",
+      "family": "kick",
+      "display": "Kick 17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27528
+      }
+    },
+    {
+      "file": "Kick 18.wav",
+      "family": "kick",
+      "display": "Kick 18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45234
+      }
+    },
+    {
+      "file": "Kick 19.wav",
+      "family": "kick",
+      "display": "Kick 19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 79820
+      }
+    },
+    {
+      "file": "Kick 20.wav",
+      "family": "kick",
+      "display": "Kick 20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16580
+      }
+    },
+    {
+      "file": "Kick 21.wav",
+      "family": "kick",
+      "display": "Kick 21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19220
+      }
+    },
+    {
+      "file": "Kick 22.wav",
+      "family": "kick",
+      "display": "Kick 22",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21352
+      }
+    },
+    {
+      "file": "Kick 23.wav",
+      "family": "kick",
+      "display": "Kick 23",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22506
+      }
+    },
+    {
+      "file": "Kick 24.wav",
+      "family": "kick",
+      "display": "Kick 24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23750
+      }
+    },
+    {
+      "file": "Kick 25.wav",
+      "family": "kick",
+      "display": "Kick 25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14728
+      }
+    },
+    {
+      "file": "Ride 01.wav",
+      "family": "ride",
+      "display": "Ride 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 211260
+      }
+    },
+    {
+      "file": "Ride 02.wav",
+      "family": "ride",
+      "display": "Ride 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 150302
+      }
+    },
+    {
+      "file": "Ride 03.wav",
+      "family": "ride",
+      "display": "Ride 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54610
+      }
+    },
+    {
+      "file": "Ride 04.wav",
+      "family": "ride",
+      "display": "Ride 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 77988
+      }
+    },
+    {
+      "file": "Snare 01.wav",
+      "family": "snare",
+      "display": "Snare 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38530
+      }
+    },
+    {
+      "file": "Snare 02.wav",
+      "family": "snare",
+      "display": "Snare 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46120
+      }
+    },
+    {
+      "file": "Snare 03.wav",
+      "family": "snare",
+      "display": "Snare 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23540
+      }
+    },
+    {
+      "file": "Snare 04.wav",
+      "family": "snare",
+      "display": "Snare 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25868
+      }
+    },
+    {
+      "file": "Snare 05.wav",
+      "family": "snare",
+      "display": "Snare 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44910
+      }
+    },
+    {
+      "file": "Snare 06.wav",
+      "family": "snare",
+      "display": "Snare 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42932
+      }
+    },
+    {
+      "file": "Snare 07.wav",
+      "family": "snare",
+      "display": "Snare 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20882
+      }
+    },
+    {
+      "file": "Snare 08.wav",
+      "family": "snare",
+      "display": "Snare 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21228
+      }
+    },
+    {
+      "file": "Snare 09.wav",
+      "family": "snare",
+      "display": "Snare 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30996
+      }
+    },
+    {
+      "file": "Snare 10.wav",
+      "family": "snare",
+      "display": "Snare 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24274
+      }
+    },
+    {
+      "file": "Snare 11.wav",
+      "family": "snare",
+      "display": "Snare 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20082
+      }
+    },
+    {
+      "file": "Snare 12.wav",
+      "family": "snare",
+      "display": "Snare 12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23754
+      }
+    },
+    {
+      "file": "Snare 13.wav",
+      "family": "snare",
+      "display": "Snare 13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26198
+      }
+    },
+    {
+      "file": "Snare 14.wav",
+      "family": "snare",
+      "display": "Snare 14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30270
+      }
+    },
+    {
+      "file": "Snare 15.wav",
+      "family": "snare",
+      "display": "Snare 15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31530
+      }
+    },
+    {
+      "file": "Snare 16.wav",
+      "family": "snare",
+      "display": "Snare 16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27288
+      }
+    },
+    {
+      "file": "Snare 17.wav",
+      "family": "snare",
+      "display": "Snare 17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48296
+      }
+    },
+    {
+      "file": "Snare 18.wav",
+      "family": "snare",
+      "display": "Snare 18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17706
+      }
+    },
+    {
+      "file": "Snare 19.wav",
+      "family": "snare",
+      "display": "Snare 19",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22732
+      }
+    },
+    {
+      "file": "Snare 20.wav",
+      "family": "snare",
+      "display": "Snare 20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14700
+      }
+    },
+    {
+      "file": "Snare 21.wav",
+      "family": "snare",
+      "display": "Snare 21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16790
+      }
+    },
+    {
+      "file": "Snare 22.wav",
+      "family": "snare",
+      "display": "Snare 22",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19644
+      }
+    },
+    {
+      "file": "Snare 23.wav",
+      "family": "snare",
+      "display": "Snare 23",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21006
+      }
+    },
+    {
+      "file": "Snare 24.wav",
+      "family": "snare",
+      "display": "Snare 24",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30284
+      }
+    },
+    {
+      "file": "Snare 25.wav",
+      "family": "snare",
+      "display": "Snare 25",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19760
+      }
+    },
+    {
+      "file": "Snare 26.wav",
+      "family": "snare",
+      "display": "Snare 26",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14934
+      }
+    },
+    {
+      "file": "Snare 27.wav",
+      "family": "snare",
+      "display": "Snare 27",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7394
+      }
+    },
+    {
+      "file": "Snare 28.wav",
+      "family": "snare",
+      "display": "Snare 28",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19630
+      }
+    },
+    {
+      "file": "Snare 29.wav",
+      "family": "snare",
+      "display": "Snare 29",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28002
+      }
+    },
+    {
+      "file": "Snare 30.wav",
+      "family": "snare",
+      "display": "Snare 30",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8744
+      }
+    },
+    {
+      "file": "Snare 31.wav",
+      "family": "snare",
+      "display": "Snare 31",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20124
+      }
+    },
+    {
+      "file": "Snare 32.wav",
+      "family": "snare",
+      "display": "Snare 32",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9312
+      }
+    },
+    {
+      "file": "Snare 33.wav",
+      "family": "snare",
+      "display": "Snare 33",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13928
+      }
+    },
+    {
+      "file": "Snare 34.wav",
+      "family": "snare",
+      "display": "Snare 34",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13992
+      }
+    },
+    {
+      "file": "Snare 35.wav",
+      "family": "snare",
+      "display": "Snare 35",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16484
+      }
+    },
+    {
+      "file": "Snare 36.wav",
+      "family": "snare",
+      "display": "Snare 36",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19768
+      }
+    },
+    {
+      "file": "Snare 37.wav",
+      "family": "snare",
+      "display": "Snare 37",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25472
+      }
+    },
+    {
+      "file": "Snare 38.wav",
+      "family": "snare",
+      "display": "Snare 38",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17892
+      }
+    },
+    {
+      "file": "Snare 39.wav",
+      "family": "snare",
+      "display": "Snare 39",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15532
+      }
+    },
+    {
+      "file": "Snare 40.wav",
+      "family": "snare",
+      "display": "Snare 40",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15498
+      }
+    }
+  ]
+}

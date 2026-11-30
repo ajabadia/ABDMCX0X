@@ -1,0 +1,670 @@
+{
+  "machine": "multimoog",
+  "folder": "MultiMoog",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM. Violent Snare.aiff excluida por ser PCM8."
+  ],
+  "items": [
+    {
+      "file": "Abrassive Filtered Bloop.aiff",
+      "family": null,
+      "display": "Abrassive Filtered Bloop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28192
+      }
+    },
+    {
+      "file": "Apocalysps Snare.aiff",
+      "family": "snare",
+      "display": "Apocalysps Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35142
+      }
+    },
+    {
+      "file": "Bass Drumish.aiff",
+      "family": "kick",
+      "display": "Bass Drumish",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19476
+      }
+    },
+    {
+      "file": "Blooouorglropurglorporp.aiff",
+      "family": null,
+      "display": "Blooouorglropurglorporp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21068
+      }
+    },
+    {
+      "file": "Blouckuk.aiff",
+      "family": null,
+      "display": "Blouckuk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4508
+      }
+    },
+    {
+      "file": "Bluoogrk.aiff",
+      "family": null,
+      "display": "Bluoogrk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9574
+      }
+    },
+    {
+      "file": "Blurble.aiff",
+      "family": null,
+      "display": "Blurble",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11920
+      }
+    },
+    {
+      "file": "Blurrkilrkurgurksnare.aiff",
+      "family": "snare",
+      "display": "Blurrkilrkurgurksnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36830
+      }
+    },
+    {
+      "file": "Clicx.aiff",
+      "family": null,
+      "display": "Clicx",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4280
+      }
+    },
+    {
+      "file": "Clouwrqu.aiff",
+      "family": null,
+      "display": "Clouwrqu",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12942
+      }
+    },
+    {
+      "file": "Completepunch Nothing Else.aiff",
+      "family": null,
+      "display": "Completepunch Nothing Else",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5120
+      }
+    },
+    {
+      "file": "Cxrk.aiff",
+      "family": null,
+      "display": "Cxrk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5986
+      }
+    },
+    {
+      "file": "Dhfjpop.aiff",
+      "family": null,
+      "display": "Dhfjpop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7618
+      }
+    },
+    {
+      "file": "Dist909.aiff",
+      "family": null,
+      "display": "Dist909",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17984
+      }
+    },
+    {
+      "file": "Doonk.aiff",
+      "family": null,
+      "display": "Doonk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12988
+      }
+    },
+    {
+      "file": "Earpeircingcliclk.aiff",
+      "family": null,
+      "display": "Earpeircingcliclk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7770
+      }
+    },
+    {
+      "file": "Explosion Snare.aiff",
+      "family": "snare",
+      "display": "Explosion Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51952
+      }
+    },
+    {
+      "file": "Filtered Clink.aiff",
+      "family": null,
+      "display": "Filtered Clink",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21272
+      }
+    },
+    {
+      "file": "Filtered Dink.aiff",
+      "family": null,
+      "display": "Filtered Dink",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12428
+      }
+    },
+    {
+      "file": "Filtered Snare.aiff",
+      "family": "snare",
+      "display": "Filtered Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32774
+      }
+    },
+    {
+      "file": "Filtersnare.aiff",
+      "family": "snare",
+      "display": "Filtersnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13810
+      }
+    },
+    {
+      "file": "Fm Crack.aiff",
+      "family": null,
+      "display": "Fm Crack",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32404
+      }
+    },
+    {
+      "file": "Fmblam.aiff",
+      "family": null,
+      "display": "Fmblam",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44062
+      }
+    },
+    {
+      "file": "Fmboom.aiff",
+      "family": null,
+      "display": "Fmboom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43926
+      }
+    },
+    {
+      "file": "Fmsnare.aiff",
+      "family": "snare",
+      "display": "Fmsnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24630
+      }
+    },
+    {
+      "file": "Garble.aiff",
+      "family": null,
+      "display": "Garble",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30126
+      }
+    },
+    {
+      "file": "Garbled Snare.aiff",
+      "family": "snare",
+      "display": "Garbled Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32136
+      }
+    },
+    {
+      "file": "Generic Moogsnare.aiff",
+      "family": "snare",
+      "display": "Generic Moogsnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37308
+      }
+    },
+    {
+      "file": "Generic Moogsnare2.aiff",
+      "family": "snare",
+      "display": "Generic Moogsnare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30692
+      }
+    },
+    {
+      "file": "Gloouorglkclurkurk.aiff",
+      "family": null,
+      "display": "Gloouorglkclurkurk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23758
+      }
+    },
+    {
+      "file": "Glurggblouk.aiff",
+      "family": null,
+      "display": "Glurggblouk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33562
+      }
+    },
+    {
+      "file": "Goom.aiff",
+      "family": null,
+      "display": "Goom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19114
+      }
+    },
+    {
+      "file": "Helecopter Snare.aiff",
+      "family": "snare",
+      "display": "Helecopter Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37576
+      }
+    },
+    {
+      "file": "Ijhdja[.aiff",
+      "family": null,
+      "display": "Ijhdja[",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23176
+      }
+    },
+    {
+      "file": "Jeeesuosclaps.aiff",
+      "family": "clap",
+      "display": "Jeeesuosclaps",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23224
+      }
+    },
+    {
+      "file": "Klick.aiff",
+      "family": null,
+      "display": "Klick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 998
+      }
+    },
+    {
+      "file": "Klick2.aiff",
+      "family": null,
+      "display": "Klick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1582
+      }
+    },
+    {
+      "file": "Knock.aiff",
+      "family": "perc",
+      "display": "Knock",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6086
+      }
+    },
+    {
+      "file": "Low Bass Drum.aiff",
+      "family": "kick",
+      "display": "Low Bass Drum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33524
+      }
+    },
+    {
+      "file": "New Wave Clap.aiff",
+      "family": "clap",
+      "display": "New Wave Clap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21258
+      }
+    },
+    {
+      "file": "Oik_Fso.aiff",
+      "family": null,
+      "display": "Oik Fso",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2322
+      }
+    },
+    {
+      "file": "Punchy Bdrum.aiff",
+      "family": "kick",
+      "display": "Punchy Bdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23806
+      }
+    },
+    {
+      "file": "Punchy Watery Noise.aiff",
+      "family": "perc",
+      "display": "Punchy Watery Noise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9122
+      }
+    },
+    {
+      "file": "Punchyblurp.aiff",
+      "family": null,
+      "display": "Punchyblurp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20542
+      }
+    },
+    {
+      "file": "Punchykickdrum.aiff",
+      "family": "kick",
+      "display": "Punchykickdrum",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24722
+      }
+    },
+    {
+      "file": "Pwoow.aiff",
+      "family": null,
+      "display": "Pwoow",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30278
+      }
+    },
+    {
+      "file": "Quirkysnare.aiff",
+      "family": "snare",
+      "display": "Quirkysnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62850
+      }
+    },
+    {
+      "file": "Reonant Peinssound.aiff",
+      "family": null,
+      "display": "Reonant Peinssound",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13700
+      }
+    },
+    {
+      "file": "Sdflkj.aiff",
+      "family": "snare",
+      "display": "Sdflkj",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9754
+      }
+    },
+    {
+      "file": "Superpoop.aiff",
+      "family": "perc",
+      "display": "Superpoop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27548
+      }
+    },
+    {
+      "file": "Thunkdud.aiff",
+      "family": null,
+      "display": "Thunkdud",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41332
+      }
+    },
+    {
+      "file": "Tiny Punch Snare.aiff",
+      "family": "snare",
+      "display": "Tiny Punch Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8018
+      }
+    },
+    {
+      "file": "Vilonter Snare.aiff",
+      "family": "snare",
+      "display": "Vilonter Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43872
+      }
+    },
+    {
+      "file": "Weaksnare.aiff",
+      "family": "snare",
+      "display": "Weaksnare",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24884
+      }
+    },
+    {
+      "file": "Youlk(#.aiff",
+      "family": null,
+      "display": "Youlk(#",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38996
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "machine": "roland_tr41_proto",
+  "folder": "Roland TR-41 Prototype",
+  "bank": "Roland_TR41_Prototype_Drums.abdbank",
+  "id": "roland_tr41_proto_drums",
+  "bankId": "roland_tr41_proto_drums",
+  "bankName": "Roland TR-41 Prototype",
+  "name": "Roland TR-41 Prototype",
+  "author": "Roland / ABDSynths",
+  "description": "17 sonidos del prototipo TR-41 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Hat 3.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "Hat 3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 4.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Hat 4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 5.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hat 5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 6.wav",
+      "note": 27,
+      "family": "hh_closed",
+      "name": "Hat 6",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 7.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Hat 7",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 8.wav",
+      "note": 29,
+      "family": "hh_closed",
+      "name": "Hat 8",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 9.wav",
+      "note": 30,
+      "family": "hh_closed",
+      "name": "Hat 9",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 3.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 3.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat 2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga 1.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Conga 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conga 2.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Conga 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

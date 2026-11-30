@@ -7,6 +7,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <string_view>
+#include <vector>
 #include "../DSP/Core/McxEngine.h"
 #include "../Hardware/McxHardwareBridge.h"
 #include "../Core/McxBankManagerBridge.h"
@@ -15,6 +16,7 @@
 #include "../Core/McxMidiLearnDiskLibrary.h"
 #include "../Core/McxMultiBankManager.h"
 #include "../Core/McxSystemSettings.h"
+#include "../Sequencer/McxChordEngine.h"
 #include "../State/ParameterRegistry.gen.h"
 #include "../State/ParameterLayout.h"
 #include "McxNativeMidiRouter.h"
@@ -97,14 +99,20 @@ public:
     void resetToFactory();
     void enqueueResetToFactory(int partIdx = 0);
     bool loadBankFromMemory(const std::uint8_t* data, std::size_t sizeBytes);
+    /** Carga un programa de una imagen S900/S950 ya en memoria, sin convertir samples 12-bit. */
+    bool loadAkaiS950DiskFromMemory(const std::uint8_t* data, std::size_t sizeBytes);
     McxTelemetrySnapshot readTelemetrySnapshot() const noexcept;
     const McxSystemSettings& systemSettings() const noexcept { return settings_; }
     void updateSystemSettings(const McxSystemSettings& next);
+    void setDawBankBundleMode(bool enabled) noexcept { portableBankBundle_.store(enabled, std::memory_order_release); }
+    [[nodiscard]] bool isDawBankBundleMode() const noexcept { return portableBankBundle_.load(std::memory_order_acquire); }
 
     [[nodiscard]] McxEngine& engine() noexcept { return engine_; }
     [[nodiscard]] const McxEngine& engine() const noexcept { return engine_; }
     [[nodiscard]] McxHardwareBridge& hardwareBridge() noexcept { return hardwareBridge_; }
     [[nodiscard]] McxMultiBankManager& bankManager() noexcept { return multiBankManager_; }
+    [[nodiscard]] McxChordMemory& chordMemory() noexcept { return chordMemory_; }
+    [[nodiscard]] const McxChordMemory& chordMemory() const noexcept { return chordMemory_; }
     [[nodiscard]] juce::AudioProcessorValueTreeState& apvts() noexcept { return apvts_; }
 
 private:
@@ -113,6 +121,7 @@ private:
     McxHardwareBridge hardwareBridge_;
     McxNativeMidiRouter nativeMidiRouter_;
     McxMultiBankManager multiBankManager_;
+    McxChordMemory chordMemory_{};
     McxLibraryService libraryService_{};
     McxMidiLearnDiskLibrary midiLearnLibrary_{};
     McxSystemSettings settings_{};
@@ -120,7 +129,10 @@ private:
     std::atomic<std::uint64_t> pendingEngineStateMask_{0ull};
     std::atomic<bool> pendingSongStateDirty_{false};
     std::atomic<bool> pendingSessionStateDirty_{false};
+    std::atomic<bool> portableBankBundle_{false};
     mutable juce::CriticalSection engineMutex_{};
+    std::vector<float> auxStemL_{};
+    std::vector<float> auxStemR_{};
 
     std::atomic<uint32_t> focusedPartIndex_{0};
     std::atomic<double> currentSampleRate_{48000.0};
@@ -133,6 +145,7 @@ private:
     std::array<std::array<float, 128>, 2> scopeBuffers_{};
     std::atomic<int> scopeReadBufferIndex_{0};
 
+    static BusesProperties createBusesProperties();
     void applyApvtsIndexToEngine(std::uint32_t paramIdx, float value) noexcept;
     void syncHostLatencyReport();
     void hydrateSharedContracts();

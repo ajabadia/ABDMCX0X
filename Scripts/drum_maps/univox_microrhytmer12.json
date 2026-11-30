@@ -1,0 +1,153 @@
+{
+  "machine": "univox_microrhytmer12",
+  "folder": "Univox MicroRhytmer12",
+  "bank": "Univox_MicroRhytmer12_Drums.abdbank",
+  "id": "univox_microrhytmer12_drums",
+  "bankId": "univox_microrhytmer12_drums",
+  "bankName": "Univox MicroRhytmer12",
+  "name": "Univox MicroRhytmer12",
+  "author": "Univox / ABDSynths",
+  "description": "17 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "2.WAV",
+      "note": 24,
+      "family": "perc",
+      "name": "2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "3.WAV",
+      "note": 25,
+      "family": "perc",
+      "name": "3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "4.WAV",
+      "note": 26,
+      "family": "perc",
+      "name": "4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "11.WAV",
+      "note": 27,
+      "family": "perc",
+      "name": "11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "12.WAV",
+      "note": 28,
+      "family": "perc",
+      "name": "12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "5.WAV",
+      "note": 29,
+      "family": "perc",
+      "name": "5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "6.WAV",
+      "note": 30,
+      "family": "perc",
+      "name": "6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "7.WAV",
+      "note": 31,
+      "family": "perc",
+      "name": "7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "8.WAV",
+      "note": 32,
+      "family": "perc",
+      "name": "8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "9.WAV",
+      "note": 33,
+      "family": "perc",
+      "name": "9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "B1.WAV",
+      "note": 34,
+      "family": "perc",
+      "name": "B1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CH.WAV",
+      "note": 35,
+      "family": "perc",
+      "name": "Ch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum.WAV",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.WAV",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OH.WAV",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Oh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "10.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "1.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "machine": "fricke_mfb502",
+  "folder": "Fricke MFB 502",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Kit 001/Damage.wav",
+      "family": null,
+      "display": "Damage",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13992
+      }
+    },
+    {
+      "file": "Kit 001/Hihat.wav",
+      "family": "hh_closed",
+      "display": "Hihat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21048
+      }
+    },
+    {
+      "file": "Kit 001/Inass.wav",
+      "family": null,
+      "display": "Inass",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25592
+      }
+    },
+    {
+      "file": "Kit 001/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26896
+      }
+    },
+    {
+      "file": "Kit 001/Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19250
+      }
+    },
+    {
+      "file": "Kit 001/Nkick.wav",
+      "family": "kick",
+      "display": "Nkick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13624
+      }
+    },
+    {
+      "file": "Kit 001/Wirbel.wav",
+      "family": null,
+      "display": "Wirbel",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20444
+      }
+    },
+    {
+      "file": "Kit 001/Wirbel2.wav",
+      "family": null,
+      "display": "Wirbel2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19376
+      }
+    },
+    {
+      "file": "Kit 002/Doublek.wav",
+      "family": null,
+      "display": "Doublek",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25674
+      }
+    },
+    {
+      "file": "Kit 002/Hisnare.wav",
+      "family": "snare",
+      "display": "Hisnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7584
+      }
+    },
+    {
+      "file": "Kit 002/Noyse.wav",
+      "family": null,
+      "display": "Noyse",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6078
+      }
+    },
+    {
+      "file": "Kit 002/Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19404
+      }
+    },
+    {
+      "file": "Kit 002/Snralo.wav",
+      "family": "snare",
+      "display": "Snralo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10646
+      }
+    },
+    {
+      "file": "Kit 002/Violet.wav",
+      "family": null,
+      "display": "Violet",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20744
+      }
+    },
+    {
+      "file": "Kit 002/Violet2.wav",
+      "family": null,
+      "display": "Violet2",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20968
+      }
+    },
+    {
+      "file": "Kit 002/Wood.wav",
+      "family": null,
+      "display": "Wood",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10848
+      }
+    },
+    {
+      "file": "Kit 003/Bd.wav",
+      "family": "kick",
+      "display": "Bd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34508
+      }
+    },
+    {
+      "file": "Kit 003/Diff.wav",
+      "family": null,
+      "display": "Diff",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16992
+      }
+    },
+    {
+      "file": "Kit 003/Exch.wav",
+      "family": null,
+      "display": "Exch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 170754
+      }
+    },
+    {
+      "file": "Kit 003/Hh.wav",
+      "family": null,
+      "display": "Hh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12066
+      }
+    },
+    {
+      "file": "Kit 003/Lohi.wav",
+      "family": null,
+      "display": "Lohi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6308
+      }
+    },
+    {
+      "file": "Kit 003/Noiase.wav",
+      "family": null,
+      "display": "Noiase",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24236
+      }
+    },
+    {
+      "file": "Kit 003/Opha.wav",
+      "family": null,
+      "display": "Opha",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12154
+      }
+    },
+    {
+      "file": "Kit 003/Plast.wav",
+      "family": null,
+      "display": "Plast",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6502
+      }
+    },
+    {
+      "file": "Kit 003/Plwood.wav",
+      "family": null,
+      "display": "Plwood",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6700
+      }
+    },
+    {
+      "file": "Kit 003/Shork.wav",
+      "family": null,
+      "display": "Shork",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5640
+      }
+    },
+    {
+      "file": "Kit 004/Add.wav",
+      "family": null,
+      "display": "Add",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21740
+      }
+    },
+    {
+      "file": "Kit 004/Craesch.wav",
+      "family": null,
+      "display": "Craesch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11214
+      }
+    },
+    {
+      "file": "Kit 004/Fxkick.wav",
+      "family": "kick",
+      "display": "Fxkick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6986
+      }
+    },
+    {
+      "file": "Kit 004/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21896
+      }
+    },
+    {
+      "file": "Kit 004/Noikick.wav",
+      "family": "kick",
+      "display": "Noikick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5226
+      }
+    },
+    {
+      "file": "Kit 004/Noizeki.wav",
+      "family": "perc",
+      "display": "Noizeki",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16124
+      }
+    },
+    {
+      "file": "Kit 004/Nozttre.wav",
+      "family": null,
+      "display": "Nozttre",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10624
+      }
+    },
+    {
+      "file": "Kit 004/Stra.wav",
+      "family": null,
+      "display": "Stra",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31892
+      }
+    },
+    {
+      "file": "Kit 005/Deep.wav",
+      "family": null,
+      "display": "Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16916
+      }
+    },
+    {
+      "file": "Kit 005/Hihated.wav",
+      "family": "hh_closed",
+      "display": "Hihated",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16498
+      }
+    },
+    {
+      "file": "Kit 005/Loop.wav",
+      "family": null,
+      "display": "Loop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34728
+      }
+    },
+    {
+      "file": "Kit 005/Noizze.wav",
+      "family": "perc",
+      "display": "Noizze",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33908
+      }
+    },
+    {
+      "file": "Kit 005/Oldscool.wav",
+      "family": null,
+      "display": "Oldscool",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34116
+      }
+    },
+    {
+      "file": "Kit 005/Oldscuul.wav",
+      "family": null,
+      "display": "Oldscuul",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8878
+      }
+    },
+    {
+      "file": "Kit 005/Oldskool.wav",
+      "family": null,
+      "display": "Oldskool",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36392
+      }
+    },
+    {
+      "file": "Kit 005/Savehat.wav",
+      "family": null,
+      "display": "Savehat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15132
+      }
+    },
+    {
+      "file": "Kit 005/Shaker.wav",
+      "family": "shaker",
+      "display": "Shaker",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7410
+      }
+    },
+    {
+      "file": "Kit 005/Snarez.wav",
+      "family": "snare",
+      "display": "Snarez",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11728
+      }
+    },
+    {
+      "file": "Kit 005/Thenarr.wav",
+      "family": null,
+      "display": "Thenarr",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67432
+      }
+    },
+    {
+      "file": "Kit 006/Atstro.wav",
+      "family": null,
+      "display": "Atstro",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33464
+      }
+    },
+    {
+      "file": "Kit 006/Clhh.wav",
+      "family": "hh_closed",
+      "display": "Clhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41868
+      }
+    },
+    {
+      "file": "Kit 006/Kla.wav",
+      "family": null,
+      "display": "Kla",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10056
+      }
+    },
+    {
+      "file": "Kit 006/Nicewood.wav",
+      "family": null,
+      "display": "Nicewood",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9966
+      }
+    },
+    {
+      "file": "Kit 006/Psi.wav",
+      "family": null,
+      "display": "Psi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15976
+      }
+    },
+    {
+      "file": "Kit 006/Snhh.wav",
+      "family": null,
+      "display": "Snhh",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20576
+      }
+    },
+    {
+      "file": "Kit 006/Strwood.wav",
+      "family": null,
+      "display": "Strwood",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9704
+      }
+    },
+    {
+      "file": "Kit 007/Clean.wav",
+      "family": null,
+      "display": "Clean",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16190
+      }
+    },
+    {
+      "file": "Kit 007/Lofi.wav",
+      "family": null,
+      "display": "Lofi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7950
+      }
+    },
+    {
+      "file": "Kit 007/Niosnare.wav",
+      "family": "snare",
+      "display": "Niosnare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21298
+      }
+    },
+    {
+      "file": "Kit 007/Noisshak.wav",
+      "family": null,
+      "display": "Noisshak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23206
+      }
+    },
+    {
+      "file": "Kit 007/Shape.wav",
+      "family": null,
+      "display": "Shape",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22524
+      }
+    },
+    {
+      "file": "Kit 008/Bdki.wav",
+      "family": "kick",
+      "display": "Bdki",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13780
+      }
+    },
+    {
+      "file": "Kit 008/Elclap.wav",
+      "family": "clap",
+      "display": "Elclap",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42000
+      }
+    },
+    {
+      "file": "Kit 008/Noisy.wav",
+      "family": null,
+      "display": "Noisy",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36956
+      }
+    },
+    {
+      "file": "Kit 008/Smarhi.wav",
+      "family": null,
+      "display": "Smarhi",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21876
+      }
+    },
+    {
+      "file": "Kit 008/Snrsch.wav",
+      "family": "snare",
+      "display": "Snrsch",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6412
+      }
+    },
+    {
+      "file": "Kit 009/Bigfun.wav",
+      "family": null,
+      "display": "Bigfun",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41084
+      }
+    },
+    {
+      "file": "Kit 009/Finemacher.wav",
+      "family": null,
+      "display": "Finemacher",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7038
+      }
+    },
+    {
+      "file": "Kit 009/Gentle.wav",
+      "family": null,
+      "display": "Gentle",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8078
+      }
+    },
+    {
+      "file": "Kit 009/Himacher.wav",
+      "family": null,
+      "display": "Himacher",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41744
+      }
+    },
+    {
+      "file": "Kit 009/Larondine.wav",
+      "family": null,
+      "display": "Larondine",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24148
+      }
+    },
+    {
+      "file": "Kit 009/Maxnoise.wav",
+      "family": "perc",
+      "display": "Maxnoise",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16322
+      }
+    },
+    {
+      "file": "Kit 009/Otscho.wav",
+      "family": null,
+      "display": "Otscho",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33568
+      }
+    },
+    {
+      "file": "Kit 009/Redisch.wav",
+      "family": null,
+      "display": "Redisch",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40732
+      }
+    },
+    {
+      "file": "Kit 009/Sdrodd.wav",
+      "family": "snare",
+      "display": "Sdrodd",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42532
+      }
+    },
+    {
+      "file": "Kit 009/Sdrohi.wav",
+      "family": "snare",
+      "display": "Sdrohi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7508
+      }
+    },
+    {
+      "file": "Kit 009/Smorphed.wav",
+      "family": null,
+      "display": "Smorphed",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30828
+      }
+    },
+    {
+      "file": "Kit 009/Splacc.wav",
+      "family": null,
+      "display": "Splacc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17652
+      }
+    },
+    {
+      "file": "Kit 009/Suptile.wav",
+      "family": null,
+      "display": "Suptile",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37888
+      }
+    },
+    {
+      "file": "Kit 009/Take A Look.wav",
+      "family": null,
+      "display": "Take A Look",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18474
+      }
+    },
+    {
+      "file": "Kit 009/Thedynam.wav",
+      "family": null,
+      "display": "Thedynam",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19420
+      }
+    },
+    {
+      "file": "Kit 009/Thouts.wav",
+      "family": null,
+      "display": "Thouts",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28300
+      }
+    },
+    {
+      "file": "Kit 009/Togheterness.wav",
+      "family": null,
+      "display": "Togheterness",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39856
+      }
+    }
+  ]
+}

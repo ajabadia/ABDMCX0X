@@ -1,0 +1,257 @@
+{
+  "machine": "roland_sh3a",
+  "folder": "Roland SH3A",
+  "bank": "Roland_SH3A_Drums.abdbank",
+  "id": "roland_sh3a_drums",
+  "bankId": "roland_sh3a_drums",
+  "bankName": "Roland SH3A",
+  "name": "Roland SH3A",
+  "author": "Roland / ABDSynths",
+  "description": "30 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Deep BassDrum.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Deep Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dull Snare.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Dull Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Knatt 1.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Knatt 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi 1.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Hi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi 2.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Hi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Knatt 2.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Knatt 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal 1.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Metal 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal 2.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Metal 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal 3.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Metal 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noice 1.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Noice 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noice 2.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Noice 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noice 3.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Noice 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum 1.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "120bmp 2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "120Bmp 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "120bmp 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "120Bmp 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noice 4.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Noice 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "R-Tjupp.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "R Tjupp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 1.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Tjupp 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 2.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Tjupp 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 3.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Tjupp 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 4.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Tjupp 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 5.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Tjupp 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp 6.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Tjupp 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tjupp.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Tjupp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

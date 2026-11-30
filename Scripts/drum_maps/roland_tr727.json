@@ -1,0 +1,705 @@
+{
+  "machine": "roland_tr727",
+  "folder": "Roland TR727",
+  "bank": "Roland_TR727_Drums.abdbank",
+  "id": "roland_tr727_drums",
+  "bankId": "roland_tr727_drums",
+  "bankName": "Roland TR-727 Rhythm Composer",
+  "name": "Roland TR-727 Rhythm Composer",
+  "author": "Roland / ABDSynths",
+  "description": "86 sonidos de la TR-727 (Orig, TubeAmp y otro set) a 44,1 kHz, 16 y 24 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio de variante; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "TubeEQ/Hi-Agogo-TubeEQ.wav",
+      "note": 1,
+      "family": "agogo",
+      "name": "Hi Agogo Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Hi-Bongo-TubeEQ.wav",
+      "note": 2,
+      "family": "bongo",
+      "name": "Hi Bongo Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Hi-Conga-Mute-TubeEQ.wav",
+      "note": 3,
+      "family": "conga",
+      "name": "Hi Conga Mute Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Hi-Conga-Open-TubeEQ.wav",
+      "note": 4,
+      "family": "conga",
+      "name": "Hi Conga Open Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Hi-Timbale-TubeEQ.wav",
+      "note": 5,
+      "family": "timbale",
+      "name": "Hi Timbale Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Long-Whistle-TubeEQ.wav",
+      "note": 6,
+      "family": "whistle",
+      "name": "Long Whistle Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Low-Agogo-TubeEQ.wav",
+      "note": 7,
+      "family": "agogo",
+      "name": "Low Agogo Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Low-Bongo-TubeEQ.wav",
+      "note": 8,
+      "family": "bongo",
+      "name": "Low Bongo Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Low-Conga-TubeEQ.wav",
+      "note": 9,
+      "family": "conga",
+      "name": "Low Conga Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Low-Timbale-TubeEQ.wav",
+      "note": 10,
+      "family": "timbale",
+      "name": "Low Timbale Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Quijada-TubeEQ.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "Quijada Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Short-Whistle-TubeEQ.wav",
+      "note": 12,
+      "family": "whistle",
+      "name": "Short Whistle Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Star-Chime-TubeEQ.wav",
+      "note": 13,
+      "family": "perc",
+      "name": "Star Chime Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Tambl.wav",
+      "note": 24,
+      "family": "tambourine",
+      "name": "Tambl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Cabasa-TubeAmp-Clean.wav",
+      "note": 25,
+      "family": "cabasa",
+      "name": "Cabasa Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Maracas-TubeAmp-Clean.wav",
+      "note": 26,
+      "family": "maracas",
+      "name": "Maracas Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Cabasa-TubeAmp-Dirty.wav",
+      "note": 27,
+      "family": "cabasa",
+      "name": "Cabasa Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Maracas-TubeAmp-Dirty.wav",
+      "note": 28,
+      "family": "maracas",
+      "name": "Maracas Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Cabasa-TubeEQ.wav",
+      "note": 29,
+      "family": "cabasa",
+      "name": "Cabasa Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeEQ/Maracas-TubeEQ.wav",
+      "note": 30,
+      "family": "maracas",
+      "name": "Maracas Tubeeq",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Bngoh.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Bngoh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Bngol.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Bngol",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Boing.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Boing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Cngad.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Cngad",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Cngah.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Cngah",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Boombass.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Boombass",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Tambh.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Hi-Bongo-Orig.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Hi Bongo Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Hi-Conga-Mute-Orig.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Hi Conga Mute Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Hi-Conga-Open-Orig.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Hi Conga Open Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Low-Conga-Orig.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Low Conga Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Conga-Mute-TubeAmp-Clean.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Hi Conga Mute Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Hi-Timbale-Orig.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Hi Timbale Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Low-Timbale-Orig.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Low Timbale Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Hi-Agogo-Orig.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Hi Agogo Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Low-Agogo-Orig.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Low Agogo Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Cabasa-Orig.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Maracas-Orig.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Long-Whistle-Orig.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Long Whistle Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Short-Whistle-Orig.wav",
+      "note": 72,
+      "family": "whistle",
+      "name": "Short Whistle Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Agogl.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Agogl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Agogh.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Agogh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Cngal.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Cngal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Distort1.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Distort1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Fmish.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Fmish",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Highrhit.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Highrhit",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Marca.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Marca",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Perchit1.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Perchit1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Qjada.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Qjada",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Shakr.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Shakr",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Synbass1.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Synbass1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Synbass2.wav",
+      "note": 93,
+      "family": "kick",
+      "name": "Synbass2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Synbass3.wav",
+      "note": 94,
+      "family": "kick",
+      "name": "Synbass3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Tblon.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Tblon",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Tmblh.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Tmblh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Tmbll.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Tmbll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Weird1.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Weird1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "different set/Whstl.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Whstl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Low-Bongo-Orig.wav",
+      "note": 100,
+      "family": "bongo",
+      "name": "Low Bongo Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Quijada-Orig.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Quijada Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orig/Star-Chime-Orig.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Star Chime Orig",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Agogo-TubeAmp-Clean.wav",
+      "note": 103,
+      "family": "agogo",
+      "name": "Hi Agogo Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Bongo-TubeAmp-Clean.wav",
+      "note": 104,
+      "family": "bongo",
+      "name": "Hi Bongo Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Conga-Open-TubeAmp-Clean.wav",
+      "note": 105,
+      "family": "conga",
+      "name": "Hi Conga Open Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Hi-Timbale-TubeAmp-Clean.wav",
+      "note": 106,
+      "family": "timbale",
+      "name": "Hi Timbale Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Long-Whistle-TubeAmp-Clean.wav",
+      "note": 107,
+      "family": "whistle",
+      "name": "Long Whistle Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Agogo-TubeAmp-Clean.wav",
+      "note": 108,
+      "family": "agogo",
+      "name": "Low Agogo Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Bongo-TubeAmp-Clean.wav",
+      "note": 109,
+      "family": "bongo",
+      "name": "Low Bongo Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Conga-TubeAmp-Clean.wav",
+      "note": 110,
+      "family": "conga",
+      "name": "Low Conga Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Low-Timbale-TubeAmp-Clean.wav",
+      "note": 111,
+      "family": "timbale",
+      "name": "Low Timbale Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Quijada-TubeAmp-Clean.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Quijada Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Short-Whistle-TubeAmp-Clean.wav",
+      "note": 113,
+      "family": "whistle",
+      "name": "Short Whistle Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Clean/Star-Chime-TubeAmp-Clean.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Star Chime Tubeamp Clean",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Agogo-TubeAmp-Dirty.wav",
+      "note": 115,
+      "family": "agogo",
+      "name": "Hi Agogo Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Bongo-TubeAmp-Dirty.wav",
+      "note": 116,
+      "family": "bongo",
+      "name": "Hi Bongo Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Conga-Mute-TubeAmp-Dirty.wav",
+      "note": 117,
+      "family": "conga",
+      "name": "Hi Conga Mute Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Conga-Open-TubeAmp-Dirty.wav",
+      "note": 118,
+      "family": "conga",
+      "name": "Hi Conga Open Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Hi-Timbale-TubeAmp-Dirty.wav",
+      "note": 119,
+      "family": "timbale",
+      "name": "Hi Timbale Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Long-Whistle-TubeAmp-Dirty.wav",
+      "note": 120,
+      "family": "whistle",
+      "name": "Long Whistle Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Agogo-TubeAmp-Dirty.wav",
+      "note": 121,
+      "family": "agogo",
+      "name": "Low Agogo Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Bongo-TubeAmp-Dirty.wav",
+      "note": 122,
+      "family": "bongo",
+      "name": "Low Bongo Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Low-Timbale-TubeAmp-Durty.wav",
+      "note": 123,
+      "family": "timbale",
+      "name": "Low Timbale Tubeamp Durty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/LowConga-TubeAmp-Dirty.wav",
+      "note": 124,
+      "family": "conga",
+      "name": "Lowconga Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Quijada-TubeAmp-Dirty.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Quijada Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Short-Whistle-TubeAmp-Dirty.wav",
+      "note": 126,
+      "family": "whistle",
+      "name": "Short Whistle Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TubeAmp-Dirty/Star-Chime-TubeAmp-Dirty.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Star Chime Tubeamp Dirty",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

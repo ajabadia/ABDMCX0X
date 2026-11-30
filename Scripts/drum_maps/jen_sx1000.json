@@ -1,0 +1,489 @@
+{
+  "machine": "jen_sx1000",
+  "folder": "Jen SX1000",
+  "bank": "Jen_SX1000_Drums.abdbank",
+  "id": "jen_sx1000_drums",
+  "bankId": "jen_sx1000_drums",
+  "bankName": "Jen SX1000",
+  "name": "Jen SX1000",
+  "author": "Jen / ABDSynths",
+  "description": "59 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "HiHat-03.wav",
+      "note": 24,
+      "family": "hh_closed",
+      "name": "Hihat 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-04.wav",
+      "note": 25,
+      "family": "hh_closed",
+      "name": "Hihat 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-05.wav",
+      "note": 26,
+      "family": "hh_closed",
+      "name": "Hihat 05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-06.wav",
+      "note": 27,
+      "family": "hh_closed",
+      "name": "Hihat 06",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-07.wav",
+      "note": 28,
+      "family": "hh_closed",
+      "name": "Hihat 07",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-08.wav",
+      "note": 29,
+      "family": "hh_closed",
+      "name": "Hihat 08",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-09.wav",
+      "note": 30,
+      "family": "hh_closed",
+      "name": "Hihat 09",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-10.wav",
+      "note": 31,
+      "family": "hh_closed",
+      "name": "Hihat 10",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-11.wav",
+      "note": 32,
+      "family": "hh_closed",
+      "name": "Hihat 11",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-12.wav",
+      "note": 33,
+      "family": "hh_closed",
+      "name": "Hihat 12",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-13.wav",
+      "note": 34,
+      "family": "hh_closed",
+      "name": "Hihat 13",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-14.wav",
+      "note": 35,
+      "family": "hh_closed",
+      "name": "Hihat 14",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-02.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hihat 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Drumfx 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Drumfx 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-15.wav",
+      "note": 84,
+      "family": "hh_closed",
+      "name": "Hihat 15",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat-16.wav",
+      "note": 85,
+      "family": "hh_closed",
+      "name": "Hihat 16",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-02.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-03.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Kick 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-04.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Kick 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-05.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "Kick 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-06.wav",
+      "note": 90,
+      "family": "kick",
+      "name": "Kick 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-07.wav",
+      "note": 91,
+      "family": "kick",
+      "name": "Kick 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-08.wav",
+      "note": 92,
+      "family": "kick",
+      "name": "Kick 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-09.wav",
+      "note": 93,
+      "family": "kick",
+      "name": "Kick 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-10.wav",
+      "note": 94,
+      "family": "kick",
+      "name": "Kick 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-11.wav",
+      "note": 95,
+      "family": "kick",
+      "name": "Kick 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-03.wav",
+      "note": 96,
+      "family": "snare",
+      "name": "Snare 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-04.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Snare 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-05.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Snare 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-06.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Snare 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-07.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Snare 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-08.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Snare 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-09.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Snare 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-10.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Snare 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-11.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Snare 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-12.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Snare 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-13.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Snare 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-14.wav",
+      "note": 107,
+      "family": "snare",
+      "name": "Snare 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-03.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Drumfx 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-04.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Drumfx 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-05.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Drumfx 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-06.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Drumfx 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-07.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Drumfx 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-08.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Drumfx 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-09.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Drumfx 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-10.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Drumfx 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-11.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Drumfx 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-12.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Drumfx 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-13.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Drumfx 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-14.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Drumfx 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-15.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Drumfx 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-16.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Drumfx 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-17.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Drumfx 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DrumFX-18.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Drumfx 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

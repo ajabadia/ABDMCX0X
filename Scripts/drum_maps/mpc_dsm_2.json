@@ -1,0 +1,385 @@
+{
+  "machine": "mpc_dsm_2",
+  "folder": "MPC DSM-2",
+  "bank": "MPC_DSM_2_Drums.abdbank",
+  "id": "mpc_dsm_2_drums",
+  "bankId": "mpc_dsm_2_drums",
+  "bankName": "MPC DSM 2",
+  "name": "MPC DSM 2",
+  "author": "MPC / ABDSynths",
+  "description": "46 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick 3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1g.wav",
+      "note": 26,
+      "family": "tom",
+      "name": "Tom 1G",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1h.wav",
+      "note": 27,
+      "family": "tom",
+      "name": "Tom 1H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1i.wav",
+      "note": 28,
+      "family": "tom",
+      "name": "Tom 1I",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2a.wav",
+      "note": 29,
+      "family": "tom",
+      "name": "Tom 2A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2b.wav",
+      "note": 30,
+      "family": "tom",
+      "name": "Tom 2B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2c.wav",
+      "note": 31,
+      "family": "tom",
+      "name": "Tom 2C",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2d.wav",
+      "note": 32,
+      "family": "tom",
+      "name": "Tom 2D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2e.wav",
+      "note": 33,
+      "family": "tom",
+      "name": "Tom 2E",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2f.wav",
+      "note": 34,
+      "family": "tom",
+      "name": "Tom 2F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1a.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1b.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1c.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 1C",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1d.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 1D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1e.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 1E",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1f.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom 1F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 10.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Fx 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Fx 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3a.wav",
+      "note": 84,
+      "family": "tom",
+      "name": "Tom 3A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3b.wav",
+      "note": 85,
+      "family": "tom",
+      "name": "Tom 3B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3c.wav",
+      "note": 86,
+      "family": "tom",
+      "name": "Tom 3C",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3d.wav",
+      "note": 87,
+      "family": "tom",
+      "name": "Tom 3D",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Fx 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 3.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Fx 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 4.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Fx 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 5.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Fx 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 6.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Fx 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 7.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Fx 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 8.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Fx 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX 9.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Fx 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 1.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Perc 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 2.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Perc 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc 3.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Perc 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 1.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Sub 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 10.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Sub 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 2.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Sub 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 3.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Sub 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 4.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Sub 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 5.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Sub 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 6.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Sub 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 7.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Sub 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 8.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Sub 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sub 9.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Sub 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

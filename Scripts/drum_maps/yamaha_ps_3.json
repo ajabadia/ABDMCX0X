@@ -1,0 +1,65 @@
+{
+  "machine": "yamaha_ps_3",
+  "folder": "Yamaha PS-3",
+  "bank": "Yamaha_PS_3_Drums.abdbank",
+  "id": "yamaha_ps_3_drums",
+  "bankId": "yamaha_ps_3_drums",
+  "bankName": "Yamaha PS 3",
+  "name": "Yamaha PS 3",
+  "author": "Yamaha / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit mono y estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Perc1.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Perc1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc2.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Perc2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

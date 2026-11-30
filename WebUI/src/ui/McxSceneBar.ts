@@ -51,7 +51,7 @@ export class McxSceneBar {
         <button type="button" class="mcx-sbar-mode-btn" id="mcx-sbar-mode" aria-pressed="false" title="${t('mcx.songOpenBtnHint')}">${t('mcx.liveModeShort')}</button>
         <span class="mcx-sbar-status" id="mcx-sbar-status">S1 · Full</span>
         <button type="button" class="mcx-sbar-drawer-btn" id="mcx-sbar-drawer" aria-expanded="false" title="${t('mcx.songOpenBtnHint')}">SONG ${ICON_MENU}</button>
-        <button type="button" class="mcx-sbar-drawer-btn" id="mcx-sbar-mix" title="Megamix (Bar-Quantized Project Switcher)">MIX</button>
+        <button type="button" class="mcx-sbar-drawer-btn" id="mcx-sbar-mix" title="Megamix (Bar-Quantized Project Transition)">MEGAMIX</button>
       </div>
       <div class="mcx-sbar-pads" role="group" aria-label="Scenes 1 to 8">${pads}</div>
     `;
@@ -87,6 +87,10 @@ export class McxSceneBar {
     const btn = this.root.querySelector('#mcx-sbar-drawer');
     btn?.classList.toggle('is-open', open);
     btn?.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (btn) {
+      btn.innerHTML = open ? 'MIXER ▤' : `SONG ${ICON_MENU}`;
+      btn.setAttribute('title', open ? 'Cerrar Modo Canción y volver al Mezclador (M / Esc)' : t('mcx.songOpenBtnHint'));
+    }
   }
 
   public updateLiveState(active: number, queued: number, songMode: boolean, blockIdx: number, barInBlock: number, blockCount: number): void {

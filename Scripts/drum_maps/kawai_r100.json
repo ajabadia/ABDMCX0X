@@ -1,0 +1,209 @@
+{
+  "machine": "kawai_r100",
+  "folder": "Kawai R-100",
+  "bank": "Kawai_R100_Drums.abdbank",
+  "id": "kawai_r100_drums",
+  "bankId": "kawai_r100_drums",
+  "bankName": "Kawai R-100 Rhythm Composer",
+  "name": "Kawai R-100 Rhythm Composer",
+  "author": "Kawai / ABDSynths",
+  "description": "24 sonidos de la R-100 a 48 kHz, float32 convertido a PCM24 sin cambiar la frecuencia.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos con sufijo de canal; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BassDrum1--Ch3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum1 Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2--Ch3.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum2 Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc-Ch3.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Perc Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conghch3.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Conghch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Conglch3.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Conglch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quijach3.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Quijach3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Trialch3.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Trialch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triamch3.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Triamch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Woodbch3.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Woodbch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshch3.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum_1--Ch3.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum 1 Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum_2--Ch3.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum 2 Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomh-Ch3.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomh Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_cl-Ch3.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl Ch3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Toml-Ch3.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Toml Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_cl2ch3.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hh Cl2Ch3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_op-Ch3.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op Ch3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crashch3.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crashch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride1ch3.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride1Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowb-Ch3.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowb Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride2ch3.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride2Ch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chimech3.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Chimech3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brushch3.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Brushch3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shakech3.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shakech3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

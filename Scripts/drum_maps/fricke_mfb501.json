@@ -1,0 +1,241 @@
+{
+  "machine": "fricke_mfb501",
+  "folder": "Fricke MFB 501",
+  "bank": "Fricke_MFB501_Drums.abdbank",
+  "id": "fricke_mfb501_drums",
+  "bankId": "fricke_mfb501_drums",
+  "bankName": "Fricke MFB 501",
+  "name": "Fricke MFB 501",
+  "author": "Fricke / ABDSynths",
+  "description": "28 sonidos del MFB 501 a 44,1 kHz / 16 bit mono.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Rima 2.wav",
+      "note": 24,
+      "family": "rim",
+      "name": "Rima 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimb 1.wav",
+      "note": 25,
+      "family": "rim",
+      "name": "Rimb 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimb 2.wav",
+      "note": 26,
+      "family": "rim",
+      "name": "Rimb 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd03.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Sd03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd04.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Sd04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum01.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Bassdrum01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum02.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Bassdrum02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum03.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Bassdrum03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum04.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Bassdrum04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 03.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Hh 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 04.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Hh 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 05.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Hh 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rima 1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rima 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Sd01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sd02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Sd02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Toma 1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Toma 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Toma 2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Toma 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Toma 3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Toma 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o 01.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh O 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomb 1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tomb 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomb 2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tomb 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomb 3.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tomb 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_ 06.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Hh 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o 02.wav",
+      "note": 85,
+      "family": "hh_open",
+      "name": "Hh O 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o 03.wav",
+      "note": 86,
+      "family": "hh_open",
+      "name": "Hh O 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_o 04.wav",
+      "note": 87,
+      "family": "hh_open",
+      "name": "Hh O 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

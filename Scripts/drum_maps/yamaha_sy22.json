@@ -1,0 +1,489 @@
+{
+  "machine": "yamaha_sy22",
+  "folder": "Yamaha SY22",
+  "bank": "Yamaha_SY22_Drums.abdbank",
+  "id": "yamaha_sy22_drums",
+  "bankId": "yamaha_sy22_drums",
+  "bankName": "Yamaha SY22",
+  "name": "Yamaha SY22",
+  "author": "Yamaha / ABDSynths",
+  "description": "59 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kik3sy38.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kik3Sy38",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr3sy41.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snr3Sy41",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr4sy42.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snr4Sy42",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr5sy43.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snr5Sy43",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4elsy47.wav",
+      "note": 28,
+      "family": "tom",
+      "name": "Tom4Elsy47",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom4sy51.wav",
+      "note": 29,
+      "family": "tom",
+      "name": "Tom4Sy51",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Brokesy66.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Brokesy66",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabcsy67.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Cabcsy67",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cbcsy68.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Cbcsy68",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cg1sy58.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Cg1Sy58",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cg2sy59.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Cg2Sy59",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kik2sy37.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kik2Sy37",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kik1sy36.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kik1Sy36",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tmborimsy90.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Tmborimsy90",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr1sy39.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snr1Sy39",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clapsy61.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clapsy61",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snr2sy40.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snr2Sy40",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1elsy44.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1Elsy44",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hhclsy52.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hhclsy52",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1sy48.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom1Sy48",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2elsy45.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom2Elsy45",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hhopsy53.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hhopsy53",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2sy49.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom2Sy49",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3elsy46.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom3Elsy46",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3sy50.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom3Sy50",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride2sy54.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride2Sy54",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowsy63.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowsy63",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ridesy55.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ridesy55",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timbl2sy86.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbl2Sy86",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timblsy87.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timblsy87",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agosy65.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Agosy65",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Agosy64.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Agosy64",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuica2sy69.wav",
+      "note": 78,
+      "family": "cuica",
+      "name": "Cuica2Sy69",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cuicasy70.wav",
+      "note": 79,
+      "family": "cuica",
+      "name": "Cuicasy70",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cg3sy60.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Cg3Sy60",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cleptsy62.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Cleptsy62",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crsh2sy56.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Crsh2Sy56",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crshsy57.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Crshsy57",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ind2sy71.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Ind2Sy71",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Indsy72.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Indsy72",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Indy3sy73.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Indy3Sy73",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracsy74.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Maracsy74",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pauzimsy75.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Pauzimsy75",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Revsymbsy76.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Revsymbsy76",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scrsh1sy77.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Scrsh1Sy77",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Scrsh2sy78.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Scrsh2Sy78",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Side2sy79.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Side2Sy79",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidesy80.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Sidesy80",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Splshsy81.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Splshsy81",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Squishsy82.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Squishsy82",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Surdo2sy83.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Surdo2Sy83",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Surdosy84.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Surdosy84",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sy87.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Sy87",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tecsy85.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Tecsy85",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timp1sy88.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Timp1Sy88",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Timp2sy89.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Timp2Sy89",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tmbrsy91.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Tmbrsy91",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triclosesy92.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Triclosesy92",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Triopsy93.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Triopsy93",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

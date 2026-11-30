@@ -12,6 +12,7 @@ import { CATEGORY_32_PALETTE, getBankCategoryLabel } from '@abdsynths/shared/com
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { getDefaultFactoryItems } from './McxDefaultCatalog';
 import { renderCatalogGrid, renderCatalogTable } from './McxBankDrawerViews';
+import { McxBankFavoritesStorage } from '../app/McxBankFavoritesStorage';
 import { t } from '../i18n/mcxI18n';
 
 export interface McxCatalogItem {
@@ -88,15 +89,27 @@ export class McxBankDrawer {
     const targetPart = this.cb.getTargetPart();
     const partOpts = this.cb.getPlacedParts?.()
       ?? Array.from({ length: 16 }, (_, i) => ({ partId: i, label: `PART ${String(i + 1).padStart(2, '0')}` }));
+    const sublibs = Array.from(new Set(this.items.map((x) => x.sublibrary).filter(Boolean))) as string[];
+    const subOpts = sublibs.map((s) => `<option value="${s}"${this.state.selectedSublibrary === s ? ' selected' : ''}>${s}</option>`).join('');
+
     this.shell.toolbarEl.innerHTML = `
       <div class="mcx-bank-target-bar">
         <span class="mcx-bank-target-label">${t('mcx.destination')}</span>
         <select class="mcx-bank-part-select" id="mcx-bank-part-select">
           ${partOpts.map((o) => `<option value="${o.partId}"${o.partId === targetPart ? ' selected' : ''}>${o.label}</option>`).join('')}
         </select>
+        <select class="mcx-bank-part-select" id="mcx-bank-sub-select" title="${t('mcx.sublibrary') || 'Sublibrary'}">
+          <option value="all"${this.state.selectedSublibrary === 'all' ? ' selected' : ''}>ALL SUB-LIBS</option>
+          ${subOpts}
+        </select>
         <button type="button" class="btn btn-xs ${this.state.favoritesOnly ? 'btn-warning' : 'btn-outline'}" id="mcx-bank-favs-btn" title="${t('mcx.filterFavorites')}">
           ${BANK_ICONS.starFilled} ${t('mcx.favs')}
         </button>
+        <button type="button" class="btn btn-xs ${this.state.autoAudition ? 'btn-primary' : 'btn-outline'}" id="mcx-bank-auto-btn" title="${t('mcx.autoAudition') || 'Auto Audition'}">
+          ${this.state.autoAudition ? 'AUTO ▶' : 'AUTO ⏸'}
+        </button>
+        <button type="button" class="btn btn-xs btn-outline" id="mcx-bank-fav-export" title="Export favorites.json">↓FAV</button>
+        <button type="button" class="btn btn-xs btn-outline" id="mcx-bank-fav-import" title="Import favorites.json">↑FAV</button>
         <button type="button" class="btn btn-xs ${this.state.viewMode === 'grid' ? 'btn-primary' : 'btn-outline'}" id="mcx-bank-grid-btn" title="${t('mcx.gridView')}">
           ${BANK_ICONS.viewGrid}
         </button>
@@ -109,11 +122,18 @@ export class McxBankDrawer {
 
     const sel = this.shell.toolbarEl.querySelector('#mcx-bank-part-select') as HTMLSelectElement | null;
     sel?.addEventListener('change', () => this.cb.setTargetPart(parseInt(sel.value, 10)));
+    const subSel = this.shell.toolbarEl.querySelector('#mcx-bank-sub-select') as HTMLSelectElement | null;
+    subSel?.addEventListener('change', () => { this.state.setSublibrary(subSel.value); this.render(); });
     this.shell.toolbarEl.querySelector('#mcx-bank-favs-btn')?.addEventListener('click', () => {
       this.state.setFavoritesOnly(!this.state.favoritesOnly);
-      this.renderToolbar();
-      this.render();
+      this.renderToolbar(); this.render();
     });
+    this.shell.toolbarEl.querySelector('#mcx-bank-auto-btn')?.addEventListener('click', () => {
+      this.state.setAutoAudition(!this.state.autoAudition);
+      this.renderToolbar();
+    });
+    this.shell.toolbarEl.querySelector('#mcx-bank-fav-export')?.addEventListener('click', () => McxBankFavoritesStorage.triggerFavoritesDownload(this.state));
+    this.shell.toolbarEl.querySelector('#mcx-bank-fav-import')?.addEventListener('click', () => McxBankFavoritesStorage.openFavoritesUploadDialog(this.state, () => this.render()));
     this.shell.toolbarEl.querySelector('#mcx-bank-grid-btn')?.addEventListener('click', () => { this.state.setViewMode('grid'); this.renderToolbar(); this.render(); });
     this.shell.toolbarEl.querySelector('#mcx-bank-table-btn')?.addEventListener('click', () => { this.state.setViewMode('table'); this.renderToolbar(); this.render(); });
     this.renderCategoryChips();
@@ -153,7 +173,7 @@ export class McxBankDrawer {
     const filtered = this.state.filterItems(byTab(this.state.activeTab || 'parts'));
     (['models', 'parts', 'multis', 'banks'] as const).forEach((tId) => { this.shell.setTabCount(tId, this.state.filterItems(byTab(tId)).length); });
     this.cardUnbind?.();
-    if (this.state.viewMode === 'table') renderCatalogTable(this.shell.contentEl, filtered, this.cb);
+    if (this.state.viewMode === 'table') renderCatalogTable(this.shell.contentEl, filtered, this.cb, this.state);
     else this.cardUnbind = renderCatalogGrid(this.shell.contentEl, filtered, this.state, this.cb, () => this.render());
   }
 }

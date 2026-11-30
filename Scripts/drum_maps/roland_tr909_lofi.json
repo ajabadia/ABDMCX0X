@@ -1,0 +1,193 @@
+{
+  "machine": "roland_tr909_lofi",
+  "folder": "Roland TR909 lofi set",
+  "bank": "Roland_TR909_Lofi_Drums.abdbank",
+  "id": "roland_tr909_lofi_drums",
+  "bankId": "roland_tr909_lofi_drums",
+  "bankName": "Roland TR-909 Lo-Fi Set",
+  "name": "Roland TR-909 Lo-Fi Set",
+  "author": "Roland / ABDSynths",
+  "description": "Set descriptivo de la TR-909 (22 sonidos) sobre el mapa MIDI original 35-51.",
+  "mode": "hardware_native",
+  "sources": [
+    "Mapa TR-909 service manual: 35/36 BD, 37 rim, 38/40 SD, 39 CP, 41/43 LT, 42/44 CH, 45/47 MT, 46 OH, 48/50 HT, 49 crash, 51 ride."
+  ],
+  "assignments": [
+    {
+      "file": "Flnge_Bd.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Flnge Bd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Flngesd1.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Flngesd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Flngesd2.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Flngesd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gate_Sd.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Gate Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Gateclap.wav",
+      "note": 28,
+      "family": "clap",
+      "name": "Gateclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Knock_Bd.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Knock Bd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noizcrsh.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Noizcrsh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rough_Sd.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Rough Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Boing_Bd.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Boing Bd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dark_Bd.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Dark Bd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Syn_Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Syn Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "909_Sd.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "909 Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap_Sd.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Deep_Sd.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Deep Sd",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi_Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hi Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noizclhh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Noizclhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lo_Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lo Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mid_Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noizophh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Noizophh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal1.wav",
+      "note": 52,
+      "family": "perc",
+      "name": "Metal1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Metal2.wav",
+      "note": 53,
+      "family": "perc",
+      "name": "Metal2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Dirtcrsh.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Dirtcrsh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

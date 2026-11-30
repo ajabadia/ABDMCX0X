@@ -1,0 +1,793 @@
+{
+  "machine": "vermona_drm1_mk3",
+  "folder": "Vermona DRM1-MK3",
+  "bank": "Vermona_DRM1_MK3_Drums.abdbank",
+  "id": "vermona_drm1_mk3_drums",
+  "bankId": "vermona_drm1_mk3_drums",
+  "bankName": "Vermona DRM1 MK3",
+  "name": "Vermona DRM1 MK3",
+  "author": "Vermona / ABDSynths",
+  "description": "97 sonidos del DRM1 MK3 a 44,1 kHz / 16 bit estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BassDrum32.wav",
+      "note": 1,
+      "family": "snare",
+      "name": "Bassdrum32",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum34.wav",
+      "note": 2,
+      "family": "snare",
+      "name": "Bassdrum34",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX03.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Fx03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX04.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "Fx04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX05.wav",
+      "note": 5,
+      "family": "perc",
+      "name": "Fx05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX06.wav",
+      "note": 6,
+      "family": "perc",
+      "name": "Fx06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX07.wav",
+      "note": 7,
+      "family": "perc",
+      "name": "Fx07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX08.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Fx08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX09.wav",
+      "note": 9,
+      "family": "perc",
+      "name": "Fx09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX10.wav",
+      "note": 10,
+      "family": "perc",
+      "name": "Fx10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH01.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "Hh01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH02.wav",
+      "note": 12,
+      "family": "perc",
+      "name": "Hh02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH03.wav",
+      "note": 13,
+      "family": "perc",
+      "name": "Hh03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH04.wav",
+      "note": 14,
+      "family": "perc",
+      "name": "Hh04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH05.wav",
+      "note": 15,
+      "family": "perc",
+      "name": "Hh05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH06.wav",
+      "note": 16,
+      "family": "perc",
+      "name": "Hh06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH07.wav",
+      "note": 17,
+      "family": "perc",
+      "name": "Hh07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH08.wav",
+      "note": 18,
+      "family": "perc",
+      "name": "Hh08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH09.wav",
+      "note": 19,
+      "family": "perc",
+      "name": "Hh09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH10.wav",
+      "note": 20,
+      "family": "perc",
+      "name": "Hh10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH11.wav",
+      "note": 21,
+      "family": "perc",
+      "name": "Hh11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH12.wav",
+      "note": 22,
+      "family": "perc",
+      "name": "Hh12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH13.wav",
+      "note": 23,
+      "family": "perc",
+      "name": "Hh13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap02.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap03.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap04.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap05.wav",
+      "note": 27,
+      "family": "clap",
+      "name": "Clap05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap06.wav",
+      "note": 28,
+      "family": "clap",
+      "name": "Clap06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap07.wav",
+      "note": 29,
+      "family": "clap",
+      "name": "Clap07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap08.wav",
+      "note": 30,
+      "family": "clap",
+      "name": "Clap08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap09.wav",
+      "note": 31,
+      "family": "clap",
+      "name": "Clap09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap10.wav",
+      "note": 32,
+      "family": "clap",
+      "name": "Clap10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum03.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snaredrum03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum04.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snaredrum04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum05.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Snaredrum05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH14.wav",
+      "note": 36,
+      "family": "perc",
+      "name": "Hh14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH15.wav",
+      "note": 37,
+      "family": "perc",
+      "name": "Hh15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap01.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH16.wav",
+      "note": 42,
+      "family": "perc",
+      "name": "Hh16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH17.wav",
+      "note": 44,
+      "family": "perc",
+      "name": "Hh17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH18.wav",
+      "note": 46,
+      "family": "perc",
+      "name": "Hh18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom05.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH19.wav",
+      "note": 49,
+      "family": "perc",
+      "name": "Hh19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom06.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH20.wav",
+      "note": 51,
+      "family": "perc",
+      "name": "Hh20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Fx02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FX01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Fx01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum06.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snaredrum06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum07.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snaredrum07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum08.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snaredrum08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum09.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snaredrum09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum10.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snaredrum10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom07.wav",
+      "note": 89,
+      "family": "tom",
+      "name": "Tom07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom08.wav",
+      "note": 90,
+      "family": "tom",
+      "name": "Tom08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom09.wav",
+      "note": 91,
+      "family": "tom",
+      "name": "Tom09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom10.wav",
+      "note": 92,
+      "family": "tom",
+      "name": "Tom10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom11.wav",
+      "note": 93,
+      "family": "tom",
+      "name": "Tom11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom12.wav",
+      "note": 94,
+      "family": "tom",
+      "name": "Tom12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom13.wav",
+      "note": 95,
+      "family": "tom",
+      "name": "Tom13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom14.wav",
+      "note": 96,
+      "family": "tom",
+      "name": "Tom14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum01.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Bassdrum01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum02.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Bassdrum02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum03.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Bassdrum03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum04.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Bassdrum04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum05.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Bassdrum05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum06.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Bassdrum06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum07.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Bassdrum07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum08.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Bassdrum08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum09.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Bassdrum09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum10.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Bassdrum10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum11.wav",
+      "note": 107,
+      "family": "snare",
+      "name": "Bassdrum11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum12.wav",
+      "note": 108,
+      "family": "snare",
+      "name": "Bassdrum12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum13.wav",
+      "note": 109,
+      "family": "snare",
+      "name": "Bassdrum13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum14.wav",
+      "note": 110,
+      "family": "snare",
+      "name": "Bassdrum14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum15.wav",
+      "note": 111,
+      "family": "snare",
+      "name": "Bassdrum15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum16.wav",
+      "note": 112,
+      "family": "snare",
+      "name": "Bassdrum16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum17.wav",
+      "note": 113,
+      "family": "snare",
+      "name": "Bassdrum17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum18.wav",
+      "note": 114,
+      "family": "snare",
+      "name": "Bassdrum18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum19.wav",
+      "note": 115,
+      "family": "snare",
+      "name": "Bassdrum19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum20.wav",
+      "note": 116,
+      "family": "snare",
+      "name": "Bassdrum20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum21.wav",
+      "note": 117,
+      "family": "snare",
+      "name": "Bassdrum21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum22.wav",
+      "note": 118,
+      "family": "snare",
+      "name": "Bassdrum22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum23.wav",
+      "note": 119,
+      "family": "snare",
+      "name": "Bassdrum23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum24.wav",
+      "note": 120,
+      "family": "snare",
+      "name": "Bassdrum24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum25.wav",
+      "note": 121,
+      "family": "snare",
+      "name": "Bassdrum25",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum26.wav",
+      "note": 122,
+      "family": "snare",
+      "name": "Bassdrum26",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum27.wav",
+      "note": 123,
+      "family": "snare",
+      "name": "Bassdrum27",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum28.wav",
+      "note": 124,
+      "family": "snare",
+      "name": "Bassdrum28",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum29.wav",
+      "note": 125,
+      "family": "snare",
+      "name": "Bassdrum29",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum30.wav",
+      "note": 126,
+      "family": "snare",
+      "name": "Bassdrum30",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum31.wav",
+      "note": 127,
+      "family": "snare",
+      "name": "Bassdrum31",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

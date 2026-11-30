@@ -1,0 +1,81 @@
+{
+  "machine": "yamaha_cs15d",
+  "folder": "Yamaha CS15D",
+  "bank": "Yamaha_CS15D_Drums.abdbank",
+  "id": "yamaha_cs15d_drums",
+  "bankId": "yamaha_cs15d_drums",
+  "bankName": "Yamaha CS15D",
+  "name": "Yamaha CS15D",
+  "author": "Yamaha / ABDSynths",
+  "description": "8 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 3.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 3.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Noise Perc.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Noise Perc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "machine": "casio_sk1",
+  "folder": "Casio SK1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37720
+      }
+    },
+    {
+      "file": "Clhat.wav",
+      "family": "hh_closed",
+      "display": "Clhat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8080
+      }
+    },
+    {
+      "file": "Cowbell_Hi.wav",
+      "family": "cowbell",
+      "display": "Cowbell Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8122
+      }
+    },
+    {
+      "file": "Cowbell_Lo.wav",
+      "family": "cowbell",
+      "display": "Cowbell Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5820
+      }
+    },
+    {
+      "file": "Cz-Bass1.wav",
+      "family": "kick",
+      "display": "Cz Bass1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 135426
+      }
+    },
+    {
+      "file": "Hitom.wav",
+      "family": "tom",
+      "display": "Hitom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8912
+      }
+    },
+    {
+      "file": "Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4676
+      }
+    },
+    {
+      "file": "Loop.wav",
+      "family": null,
+      "display": "Loop",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 167424
+      }
+    },
+    {
+      "file": "Lotom.wav",
+      "family": "tom",
+      "display": "Lotom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9824
+      }
+    },
+    {
+      "file": "Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25944
+      }
+    },
+    {
+      "file": "Ophat.wav",
+      "family": null,
+      "display": "Ophat",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19760
+      }
+    },
+    {
+      "file": "SK1Hat_C.wav",
+      "family": "hh_closed",
+      "display": "Sk1Hat C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 12042
+      }
+    },
+    {
+      "file": "SK1Hat_O.wav",
+      "family": "hh_open",
+      "display": "Sk1Hat O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 29466
+      }
+    },
+    {
+      "file": "SK1Kick.wav",
+      "family": "kick",
+      "display": "Sk1Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 6702
+      }
+    },
+    {
+      "file": "SK1Snare.wav",
+      "family": "snare",
+      "display": "Sk1Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 12132
+      }
+    },
+    {
+      "file": "SK1Tom_Hi.wav",
+      "family": "tom",
+      "display": "Sk1Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 13293
+      }
+    },
+    {
+      "file": "SK1Tom_Lo.wav",
+      "family": "tom",
+      "display": "Sk1Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 24,
+        "dataBytes": 14538
+      }
+    },
+    {
+      "file": "Snare.wav",
+      "family": "snare",
+      "display": "Snare",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8298
+      }
+    },
+    {
+      "file": "Synth Drums.wav",
+      "family": null,
+      "display": "Synth Drums",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 80740
+      }
+    },
+    {
+      "file": "Tom.wav",
+      "family": "tom",
+      "display": "Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10550
+      }
+    }
+  ]
+}

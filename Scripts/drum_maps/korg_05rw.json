@@ -1,0 +1,801 @@
+{
+  "machine": "korg_05rw",
+  "folder": "Korg 05R-W",
+  "bank": "Korg_05RW_Drums.abdbank",
+  "id": "korg_05rw_drums",
+  "bankId": "korg_05rw_drums",
+  "bankName": "Korg 05R/W",
+  "name": "Korg 05R/W",
+  "author": "Korg / ABDSynths",
+  "description": "98 sonidos del 05R/W a 44,1 kHz / 16 bit mono, organizados por subdirectorio.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Korg Snares/BrushSwirl.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Brushswirl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/BrushSwish.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Brushswish",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/BrushTap.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Brushtap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/SideStick.wav",
+      "note": 4,
+      "family": "rim",
+      "name": "Sidestick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym Crash.wav",
+      "note": 24,
+      "family": "crash",
+      "name": "Cym Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym CrashLoop.wav",
+      "note": 25,
+      "family": "crash",
+      "name": "Cym Crashloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym Orch Loop.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "Cym Orch Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym Splash.wav",
+      "note": 27,
+      "family": "crash",
+      "name": "Cym Splash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym SplashLoop.wav",
+      "note": 28,
+      "family": "crash",
+      "name": "Cym Splashloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Hihats/Hat Open.wav",
+      "note": 29,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Dance.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick Dance",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Fat.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Kick Fat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Gated.wav",
+      "note": 32,
+      "family": "kick",
+      "name": "Kick Gated",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Metal.wav",
+      "note": 33,
+      "family": "kick",
+      "name": "Kick Metal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Processed.wav",
+      "note": 34,
+      "family": "kick",
+      "name": "Kick Processed",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Crisp.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick Crisp",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Ambi.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick Ambi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Rim Syn.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim Syn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare 01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Claps Syn.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Claps Syn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare 02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Brush.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom Brush",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Hihats/Hat Cl Syn.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Cl Syn",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Hi.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Hihats/Hat Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hat Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Lo.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Hihats/Hat Open Syn.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open Syn",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Process.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom Process",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Syn 01 Hi.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom Syn 01 Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym China.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym China",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Syn 01 Lo.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom Syn 01 Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Ride Cup.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Cup",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym Crash Orch.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cym Crash Orch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Cowbell Syn.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell Syn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Cym ChinaLoop.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cym Chinaloop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Ride Edge.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride Edge",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Bongo Hi.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Bongo Lo.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Conga Mute.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Conga Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Conga Open.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Conga Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Conga Palm.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Conga Palm",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Timbale Hi.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbale Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Timbale Lo.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timbale Lo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Agogo.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Whistle Long.wav",
+      "note": 71,
+      "family": "whistle",
+      "name": "Whistle Long",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Whistle Short.wav",
+      "note": 72,
+      "family": "whistle",
+      "name": "Whistle Short",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Guiro Long.wav",
+      "note": 73,
+      "family": "guiro",
+      "name": "Guiro Long",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Guiro Short.wav",
+      "note": 74,
+      "family": "guiro",
+      "name": "Guiro Short",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Claves Syn.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves Syn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Hihats/Hat Tite.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hat Tite",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Sagat.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Sagat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Triangle Mute.wav",
+      "note": 80,
+      "family": "triangle",
+      "name": "Triangle Mute",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Triangle Open.wav",
+      "note": 81,
+      "family": "triangle",
+      "name": "Triangle Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Punch.wav",
+      "note": 84,
+      "family": "kick",
+      "name": "Kick Punch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Real.wav",
+      "note": 85,
+      "family": "kick",
+      "name": "Kick Real",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Rock.wav",
+      "note": 86,
+      "family": "kick",
+      "name": "Kick Rock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 01.wav",
+      "note": 87,
+      "family": "kick",
+      "name": "Kick Syn 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 02.wav",
+      "note": 88,
+      "family": "kick",
+      "name": "Kick Syn 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/Kick Syn 03.wav",
+      "note": 89,
+      "family": "kick",
+      "name": "Kick Syn 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Bongo Slap.wav",
+      "note": 90,
+      "family": "bongo",
+      "name": "Bongo Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Claps.wav",
+      "note": 91,
+      "family": "clap",
+      "name": "Claps",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Claves.wav",
+      "note": 92,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Conga Slap.wav",
+      "note": 93,
+      "family": "conga",
+      "name": "Conga Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Cowbell.wav",
+      "note": 94,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Timbale-R.wav",
+      "note": 95,
+      "family": "timbale",
+      "name": "Timbale R",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Timbales.wav",
+      "note": 96,
+      "family": "timbale",
+      "name": "Timbales",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/TriangleRoll.wav",
+      "note": 97,
+      "family": "triangle",
+      "name": "Triangleroll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare 03.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Snare 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare 04.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Snare 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Ambi.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Snare Ambi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Gated.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Snare Gated",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Light.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Snare Light",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Piccolo.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Snare Piccolo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Power.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Snare Power",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Rev.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Snare Rev",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare RevRev.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Snare Revrev",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Rock.wav",
+      "note": 107,
+      "family": "snare",
+      "name": "Snare Rock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Roll.wav",
+      "note": 108,
+      "family": "snare",
+      "name": "Snare Roll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Soft.wav",
+      "note": 109,
+      "family": "snare",
+      "name": "Snare Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Syn 01.wav",
+      "note": 110,
+      "family": "snare",
+      "name": "Snare Syn 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Syn 02.wav",
+      "note": 111,
+      "family": "snare",
+      "name": "Snare Syn 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Tight.wav",
+      "note": 112,
+      "family": "snare",
+      "name": "Snare Tight",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Vocal 01.wav",
+      "note": 113,
+      "family": "snare",
+      "name": "Snare Vocal 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/Snare Vocal 02.wav",
+      "note": 114,
+      "family": "snare",
+      "name": "Snare Vocal 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/SnareRoll.wav",
+      "note": 115,
+      "family": "snare",
+      "name": "Snareroll",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Toms/Tom Syn 02.wav",
+      "note": 116,
+      "family": "tom",
+      "name": "Tom Syn 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Ride Cym 01.wav",
+      "note": 117,
+      "family": "crash",
+      "name": "Ride Cym 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Cymbals/Ride Cym 02.wav",
+      "note": 118,
+      "family": "crash",
+      "name": "Ride Cym 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Kicks/BassDrum Orch.wav",
+      "note": 119,
+      "family": "snare",
+      "name": "Bassdrum Orch",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/BellTree.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Belltree",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/FingerSnap.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Fingersnap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/JingleBell.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Jinglebell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/Thing.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Thing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 01.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Woodblock 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 02.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Woodblock 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Percussion/WoodBlock 03.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Woodblock 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Korg Snares/BrushSlap.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Brushslap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

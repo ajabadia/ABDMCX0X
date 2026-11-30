@@ -12,7 +12,6 @@
 #include "../../MIDI/McxMidiOutQueue.h"
 #include "SynthCore/DiagnosticSignalProbe.h"
 #include "SynthCore/MusicalScaleTransposer.h"
-
 #include <array>
 #include <cstddef>
 #include <cstdint>
@@ -179,7 +178,7 @@ public:
     void triggerNote(int partIndex, int midiNote, float velocity, std::int32_t sampleOffset = 0) noexcept;
     void releaseNote(int partIndex, int midiNote, std::int32_t sampleOffset = 0) noexcept;
 
-    void processAudio(float* left, float* right, int numSamples) noexcept;
+    void processAudio(float* left, float* right, int numSamples, float* stemL = nullptr, float* stemR = nullptr, std::uint64_t auxRoutedMask = 0ull) noexcept;
 
     [[nodiscard]] int getActiveVoiceCount() const noexcept;
     [[nodiscard]] int getActivePartialCount() const noexcept;

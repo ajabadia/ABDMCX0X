@@ -1,0 +1,730 @@
+{
+  "machine": "quintronics_drum_buddy",
+  "folder": "Quintronics Drum-Buddy",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bass1.wav",
+      "family": "kick",
+      "display": "Bass1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 61244
+      }
+    },
+    {
+      "file": "Bass10.WAV",
+      "family": "kick",
+      "display": "Bass10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49266
+      }
+    },
+    {
+      "file": "Bass11.WAV",
+      "family": "kick",
+      "display": "Bass11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49374
+      }
+    },
+    {
+      "file": "Bass12.WAV",
+      "family": "kick",
+      "display": "Bass12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54020
+      }
+    },
+    {
+      "file": "Bass13.WAV",
+      "family": "kick",
+      "display": "Bass13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47972
+      }
+    },
+    {
+      "file": "Bass2.wav",
+      "family": "kick",
+      "display": "Bass2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56224
+      }
+    },
+    {
+      "file": "Bass3.wav",
+      "family": "kick",
+      "display": "Bass3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 59236
+      }
+    },
+    {
+      "file": "Bass4.wav",
+      "family": "kick",
+      "display": "Bass4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42168
+      }
+    },
+    {
+      "file": "Bass5.wav",
+      "family": "kick",
+      "display": "Bass5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39156
+      }
+    },
+    {
+      "file": "Bass6.wav",
+      "family": "kick",
+      "display": "Bass6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 90360
+      }
+    },
+    {
+      "file": "Bass7.wav",
+      "family": "kick",
+      "display": "Bass7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58344
+      }
+    },
+    {
+      "file": "Bass8.wav",
+      "family": "kick",
+      "display": "Bass8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81176
+      }
+    },
+    {
+      "file": "Bass9.wav",
+      "family": "kick",
+      "display": "Bass9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74254
+      }
+    },
+    {
+      "file": "Kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35368
+      }
+    },
+    {
+      "file": "Kick10.wav",
+      "family": "kick",
+      "display": "Kick10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29976
+      }
+    },
+    {
+      "file": "Kick11.wav",
+      "family": "kick",
+      "display": "Kick11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34414
+      }
+    },
+    {
+      "file": "Kick12.wav",
+      "family": "kick",
+      "display": "Kick12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30872
+      }
+    },
+    {
+      "file": "Kick13.wav",
+      "family": "kick",
+      "display": "Kick13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26908
+      }
+    },
+    {
+      "file": "Kick2.wav",
+      "family": "kick",
+      "display": "Kick2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25056
+      }
+    },
+    {
+      "file": "Kick3.wav",
+      "family": "kick",
+      "display": "Kick3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30948
+      }
+    },
+    {
+      "file": "Kick4.wav",
+      "family": "kick",
+      "display": "Kick4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29472
+      }
+    },
+    {
+      "file": "Kick5.wav",
+      "family": "kick",
+      "display": "Kick5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29472
+      }
+    },
+    {
+      "file": "Kick6.wav",
+      "family": "kick",
+      "display": "Kick6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44212
+      }
+    },
+    {
+      "file": "Kick7.WAV",
+      "family": "kick",
+      "display": "Kick7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25460
+      }
+    },
+    {
+      "file": "Kick8.wav",
+      "family": "kick",
+      "display": "Kick8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15790
+      }
+    },
+    {
+      "file": "Kick9.wav",
+      "family": "kick",
+      "display": "Kick9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21760
+      }
+    },
+    {
+      "file": "Low1.wav",
+      "family": null,
+      "display": "Low1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52560
+      }
+    },
+    {
+      "file": "Low2.wav",
+      "family": null,
+      "display": "Low2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52560
+      }
+    },
+    {
+      "file": "Low3.wav",
+      "family": null,
+      "display": "Low3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19548
+      }
+    },
+    {
+      "file": "Low4.wav",
+      "family": null,
+      "display": "Low4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23740
+      }
+    },
+    {
+      "file": "Low5.wav",
+      "family": null,
+      "display": "Low5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35534
+      }
+    },
+    {
+      "file": "Low6.wav",
+      "family": null,
+      "display": "Low6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45610
+      }
+    },
+    {
+      "file": "Misc1.wav",
+      "family": null,
+      "display": "Misc1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51506
+      }
+    },
+    {
+      "file": "Misc2.wav",
+      "family": null,
+      "display": "Misc2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54218
+      }
+    },
+    {
+      "file": "Scratch1.wav",
+      "family": null,
+      "display": "Scratch1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51860
+      }
+    },
+    {
+      "file": "Scratch2.wav",
+      "family": null,
+      "display": "Scratch2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44002
+      }
+    },
+    {
+      "file": "Scratch3.wav",
+      "family": null,
+      "display": "Scratch3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30644
+      }
+    },
+    {
+      "file": "Scratch4.wav",
+      "family": null,
+      "display": "Scratch4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25930
+      }
+    },
+    {
+      "file": "Scratch5.wav",
+      "family": null,
+      "display": "Scratch5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38502
+      }
+    },
+    {
+      "file": "Scratch6.wav",
+      "family": null,
+      "display": "Scratch6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49504
+      }
+    },
+    {
+      "file": "Scratch7.wav",
+      "family": null,
+      "display": "Scratch7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18860
+      }
+    },
+    {
+      "file": "Scratch8.wav",
+      "family": null,
+      "display": "Scratch8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 72268
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37160
+      }
+    },
+    {
+      "file": "Snare2.wav",
+      "family": "snare",
+      "display": "Snare2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24772
+      }
+    },
+    {
+      "file": "Snare3.wav",
+      "family": "snare",
+      "display": "Snare3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25396
+      }
+    },
+    {
+      "file": "Snare4.wav",
+      "family": "snare",
+      "display": "Snare4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25396
+      }
+    },
+    {
+      "file": "Snare5.wav",
+      "family": "snare",
+      "display": "Snare5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26712
+      }
+    },
+    {
+      "file": "Snare6.wav",
+      "family": "snare",
+      "display": "Snare6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25584
+      }
+    },
+    {
+      "file": "Snare7.wav",
+      "family": "snare",
+      "display": "Snare7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25584
+      }
+    },
+    {
+      "file": "Snare8.wav",
+      "family": "snare",
+      "display": "Snare8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13398
+      }
+    },
+    {
+      "file": "Space1.wav",
+      "family": null,
+      "display": "Space1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98628
+      }
+    },
+    {
+      "file": "Space10.wav",
+      "family": null,
+      "display": "Space10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32116
+      }
+    },
+    {
+      "file": "Space2.wav",
+      "family": null,
+      "display": "Space2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42568
+      }
+    },
+    {
+      "file": "Space3.wav",
+      "family": null,
+      "display": "Space3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41528
+      }
+    },
+    {
+      "file": "Space4.wav",
+      "family": null,
+      "display": "Space4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52948
+      }
+    },
+    {
+      "file": "Space5.wav",
+      "family": null,
+      "display": "Space5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 57100
+      }
+    },
+    {
+      "file": "Space6.wav",
+      "family": null,
+      "display": "Space6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51908
+      }
+    },
+    {
+      "file": "Space7.wav",
+      "family": null,
+      "display": "Space7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74748
+      }
+    },
+    {
+      "file": "Space8.wav",
+      "family": null,
+      "display": "Space8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 55944
+      }
+    },
+    {
+      "file": "Space9.wav",
+      "family": null,
+      "display": "Space9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 95020
+      }
+    }
+  ]
+}

@@ -86,6 +86,7 @@ struct McxUiCommand
     float value2 { 0.0f };
     float value3 { 1.0f };
     char key[40] {};
+    std::int32_t sampleOffset { 0 };
 
     static McxUiCommand makeKeyed(Type t, std::uint8_t a8, std::int16_t pid, float v, std::string_view str) noexcept
     {
@@ -212,7 +213,7 @@ inline void drainCommandQueue(McxCommandQueue<Capacity>& queue,
         const int partIdx = std::clamp<int>(static_cast<int>(cmd.partIdx), 0, McxEngine::kNumParts - 1);
         switch (cmd.type)
         {
-            case McxUiCommand::Type::PartNoteOn: engine.triggerPartNoteOn(partIdx, static_cast<int>(cmd.argU8), cmd.value, 0); break;
+            case McxUiCommand::Type::PartNoteOn: engine.triggerPartNoteOn(partIdx, static_cast<int>(cmd.argU8), cmd.value, cmd.sampleOffset); break;
             case McxUiCommand::Type::PartNoteOff: engine.releasePartNoteOff(partIdx, static_cast<int>(cmd.argU8), 0); break;
             case McxUiCommand::Type::AllNotesOff: engine.allNotesOff(); break;
             case McxUiCommand::Type::SetPartParam: applyWebPartParam(engine, partIdx, static_cast<int>(cmd.paramId), cmd.value); break;

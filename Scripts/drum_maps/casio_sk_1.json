@@ -1,0 +1,65 @@
+{
+  "machine": "casio_sk_1",
+  "folder": "Casio SK-1",
+  "bank": "Casio_SK_1_Drums.abdbank",
+  "id": "casio_sk_1_drums",
+  "bankId": "casio_sk_1_drums",
+  "bankName": "Casio SK 1",
+  "name": "Casio SK 1",
+  "author": "Casio / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snaredrum.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom H.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom L.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

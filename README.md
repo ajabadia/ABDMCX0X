@@ -13,6 +13,8 @@
    - Aloja ranuras de motor intercambiables independientemente en cada una de las pistas (1..64):
      - **`ABDShared::StructuredRompler`:** Reproductor de muestras estructurado de 4 Partials estéreo + Drum Synth, con vector 2D, modulación en anillo, booster, 6 modelos de filtro en serie (`TC6116AF`, `Z-Plane Morph`), envolventes multietapa `5-Stage` con curvas LUT `IC7`, acento dinámico Roland (`velocity > 100`) y DACs vintage (`HD`, `16-bit`, `12-bit`).
      - **`ABDShared::EmaxSoundEngine` (`emax_synth`, ranura `7`):** Reproductor clean-room de E-mu Emax II centrado en la topología de menús del OS y la reproducción desde `.abdbank`: interpolación windowed-sinc de 8 tapas sobre acumulador 32.32, filtro H-Chip de 4 polos en Q2.14 y envolventes AHDSR. Sin keybed ni CC locales (responsabilidad del host).
+     - **`ABDShared::AkaiS56SoundEngine` (`akai_s56_synth`, ranura `13`):** Sampler clean-room de Akai S5000/S6000: 99 zonas, 2 capas, PCM con bucle y guarda de 15 frames, tres envolventes, dos LFO y filtro TPT propio. Carga `.abdbank` convertidos desde `.AKP`/WAV mediante el bloque `akaiS56` del `manifest.json`; los FX se seleccionan con perfiles data-only sobre motores ya existentes. Sin WebUI dedicada en v1.
+     - **`ABDShared::AkaiS950SoundEngine` (`akai_s950_synth`, ranura `14`):** Sampler clean-room de Akai S900/S950: 64 keygroups con dos zonas de velocidad, 8 voces, envolventes escalonadas, LFO con retardo, `WARP` como bend de ataque y filtro resonante de tres etapas. Carga `.abdbank` con bloque data-only `akaiS950` o imágenes de disco S950; curvas declaradas sin medir con tolerancia explícita. Sin WebUI dedicada en v1.
      - **`Virtual Analog (VA)`:** Motor sustractivo analógico virtual (`va_subtractive`).
      - **`FM Operator`:** Motor de síntesis FM por modulación de frecuencia (`fm_operator`).
      - **`Acid 303`:** Emulación analógica de bajo ácido monofónico con acento y slide (`acid_303`).
@@ -51,6 +53,7 @@
 - [`DOCS/PLAN_RACK_FX_ARMARIO_MODULAR.md`](DOCS/PLAN_RACK_FX_ARMARIO_MODULAR.md) — Arquitectura y especificación del Armario Rack FX Modular 19'' y Patchbay.
 - [`DOCS/INTEGRACION_CARATULAS_Y_BANCOS.md`](DOCS/INTEGRACION_CARATULAS_Y_BANCOS.md) — Frontera Host vs. Plugin, jerarquía de carátulas `.abdbank` y metadatos de motor.
 - [`DOCS/EMAX_II_INTEGRACION.md`](DOCS/EMAX_II_INTEGRACION.md) — Motor `emax_synth`, menús del OS, contenedor `.abdbank` e ingesta `emax2_disk`.
+- [`DOCS/AKAI_S5000_S6000/`](DOCS/AKAI_S5000_S6000/) — Ports clean-room de Akai S5000/S6000 (curvas Q14, perfil FX y conversión `.AKP`/WAV → `.abdbank`) y de la variante S900/S950 (`13_variante_s950.md`).
 - [`DOCS/EMAX_II_DSP_MODEL.md`](DOCS/EMAX_II_DSP_MODEL.md) — Modelo DSP clean-room G-Chip/H-Chip, hallazgos del OS y límites de fidelidad.
 - [`DOCS/ANALISIS_Y_PLAN_PLUGINS_MIDI_Y_ARQUITECTURA_INSERCIONES.md`](DOCS/ANALISIS_Y_PLAN_PLUGINS_MIDI_Y_ARQUITECTURA_INSERCIONES.md) — Análisis de plugins MIDI e inserciones de canal.
 - [`ROADMAP.md`](ROADMAP.md) — Fases de desarrollo, Definition of Done y estado vivo.

@@ -1,0 +1,1354 @@
+{
+  "machine": "sony_dpsf7",
+  "folder": "Sony DPS-F7",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "F7_Kit1/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit1/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit1/Clap Deep.wav",
+      "family": "clap",
+      "display": "Clap Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22844
+      }
+    },
+    {
+      "file": "F7_Kit1/Cowb Deep.wav",
+      "family": "cowbell",
+      "display": "Cowb Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14458
+      }
+    },
+    {
+      "file": "F7_Kit1/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit1/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit1/Hatc Deep.wav",
+      "family": "hh_closed",
+      "display": "Hatc Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18090
+      }
+    },
+    {
+      "file": "F7_Kit1/Kick Deep.wav",
+      "family": "kick",
+      "display": "Kick Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29440
+      }
+    },
+    {
+      "file": "F7_Kit1/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit1/S D  Deep.wav",
+      "family": null,
+      "display": "S D Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48446
+      }
+    },
+    {
+      "file": "F7_Kit1/S D  Tigt.wav",
+      "family": null,
+      "display": "S D Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48502
+      }
+    },
+    {
+      "file": "F7_Kit1/Swoshlong.wav",
+      "family": null,
+      "display": "Swoshlong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 106700
+      }
+    },
+    {
+      "file": "F7_Kit1/Swoshshort.wav",
+      "family": null,
+      "display": "Swoshshort",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56846
+      }
+    },
+    {
+      "file": "F7_Kit1/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit1/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit1/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit1/Tom  Deep.wav",
+      "family": "tom",
+      "display": "Tom Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36472
+      }
+    },
+    {
+      "file": "F7_Kit2/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit2/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit2/Clap Deep.wav",
+      "family": "clap",
+      "display": "Clap Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22844
+      }
+    },
+    {
+      "file": "F7_Kit2/Cowb Deep.wav",
+      "family": "cowbell",
+      "display": "Cowb Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14458
+      }
+    },
+    {
+      "file": "F7_Kit2/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit2/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit2/Cymbmelec.wav",
+      "family": null,
+      "display": "Cymbmelec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44486
+      }
+    },
+    {
+      "file": "F7_Kit2/Hatc Deep.wav",
+      "family": "hh_closed",
+      "display": "Hatc Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18090
+      }
+    },
+    {
+      "file": "F7_Kit2/Kick Deep.wav",
+      "family": "kick",
+      "display": "Kick Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29440
+      }
+    },
+    {
+      "file": "F7_Kit2/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit2/S D  Deep.wav",
+      "family": null,
+      "display": "S D Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48446
+      }
+    },
+    {
+      "file": "F7_Kit2/S D  Tigt.wav",
+      "family": null,
+      "display": "S D Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48502
+      }
+    },
+    {
+      "file": "F7_Kit2/Swoshdeep.wav",
+      "family": null,
+      "display": "Swoshdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168850
+      }
+    },
+    {
+      "file": "F7_Kit2/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit2/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit2/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit2/Tom  Deep.wav",
+      "family": "tom",
+      "display": "Tom Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36472
+      }
+    },
+    {
+      "file": "F7_Kit3/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit3/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit3/Clap Tigt.wav",
+      "family": "clap",
+      "display": "Clap Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18474
+      }
+    },
+    {
+      "file": "F7_Kit3/Cowb Deep.wav",
+      "family": "cowbell",
+      "display": "Cowb Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14458
+      }
+    },
+    {
+      "file": "F7_Kit3/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit3/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit3/Cymbmelec.wav",
+      "family": null,
+      "display": "Cymbmelec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44486
+      }
+    },
+    {
+      "file": "F7_Kit3/Hatc Tigt.wav",
+      "family": "hh_closed",
+      "display": "Hatc Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12492
+      }
+    },
+    {
+      "file": "F7_Kit3/Kick Tigt.wav",
+      "family": "kick",
+      "display": "Kick Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42462
+      }
+    },
+    {
+      "file": "F7_Kit3/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit3/S D  Deep.wav",
+      "family": null,
+      "display": "S D Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48446
+      }
+    },
+    {
+      "file": "F7_Kit3/S D  Tigt.wav",
+      "family": null,
+      "display": "S D Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48502
+      }
+    },
+    {
+      "file": "F7_Kit3/Swoshdeep.wav",
+      "family": null,
+      "display": "Swoshdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168850
+      }
+    },
+    {
+      "file": "F7_Kit3/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit3/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit3/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit3/Tom  Tigt.wav",
+      "family": "tom",
+      "display": "Tom Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 49498
+      }
+    },
+    {
+      "file": "F7_Kit4/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit4/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit4/Clap Elec.wav",
+      "family": "clap",
+      "display": "Clap Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38492
+      }
+    },
+    {
+      "file": "F7_Kit4/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit4/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit4/Cymbmelec.wav",
+      "family": null,
+      "display": "Cymbmelec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44486
+      }
+    },
+    {
+      "file": "F7_Kit4/Hatc Tigt.wav",
+      "family": "hh_closed",
+      "display": "Hatc Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12492
+      }
+    },
+    {
+      "file": "F7_Kit4/Kick Elec.wav",
+      "family": "kick",
+      "display": "Kick Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38474
+      }
+    },
+    {
+      "file": "F7_Kit4/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit4/S D  Deep.wav",
+      "family": null,
+      "display": "S D Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48446
+      }
+    },
+    {
+      "file": "F7_Kit4/S D  Tigt.wav",
+      "family": null,
+      "display": "S D Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48502
+      }
+    },
+    {
+      "file": "F7_Kit4/Swoshdeep.wav",
+      "family": null,
+      "display": "Swoshdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168850
+      }
+    },
+    {
+      "file": "F7_Kit4/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit4/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit4/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit4/Tom1 Elec.wav",
+      "family": "tom",
+      "display": "Tom1 Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54472
+      }
+    },
+    {
+      "file": "F7_Kit4/Tom2 Elec.wav",
+      "family": "tom",
+      "display": "Tom2 Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56486
+      }
+    },
+    {
+      "file": "F7_Kit5/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit5/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit5/Clap Elec.wav",
+      "family": "clap",
+      "display": "Clap Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38492
+      }
+    },
+    {
+      "file": "F7_Kit5/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit5/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit5/Cymbmelec.wav",
+      "family": null,
+      "display": "Cymbmelec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44486
+      }
+    },
+    {
+      "file": "F7_Kit5/Hatc Tigt.wav",
+      "family": "hh_closed",
+      "display": "Hatc Tigt",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12492
+      }
+    },
+    {
+      "file": "F7_Kit5/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit5/Swoshdeep.wav",
+      "family": null,
+      "display": "Swoshdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168850
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D Kick.wav",
+      "family": "kick",
+      "display": "Sy D Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23840
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D S D.wav",
+      "family": null,
+      "display": "Sy D S D",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36606
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit5/Sy D Tom.wav",
+      "family": "tom",
+      "display": "Sy D Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32444
+      }
+    },
+    {
+      "file": "F7_Kit5/Tom Lo.wav",
+      "family": "tom",
+      "display": "Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84478
+      }
+    },
+    {
+      "file": "F7_Kit6/Blockdeep.wav",
+      "family": null,
+      "display": "Blockdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10496
+      }
+    },
+    {
+      "file": "F7_Kit6/Chirp.wav",
+      "family": null,
+      "display": "Chirp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24088
+      }
+    },
+    {
+      "file": "F7_Kit6/Clap Elec.wav",
+      "family": "clap",
+      "display": "Clap Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38492
+      }
+    },
+    {
+      "file": "F7_Kit6/Cowb Deep.wav",
+      "family": "cowbell",
+      "display": "Cowb Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14458
+      }
+    },
+    {
+      "file": "F7_Kit6/Cowb Elec.wav",
+      "family": "cowbell",
+      "display": "Cowb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47274
+      }
+    },
+    {
+      "file": "F7_Kit6/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Kit6/Cymbmelec.wav",
+      "family": null,
+      "display": "Cymbmelec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44486
+      }
+    },
+    {
+      "file": "F7_Kit6/Hat C.wav",
+      "family": "hh_closed",
+      "display": "Hat C",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9606
+      }
+    },
+    {
+      "file": "F7_Kit6/Hat O.wav",
+      "family": "hh_open",
+      "display": "Hat O",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 56606
+      }
+    },
+    {
+      "file": "F7_Kit6/Kick.wav",
+      "family": "kick",
+      "display": "Kick",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 28006
+      }
+    },
+    {
+      "file": "F7_Kit6/Mcym Deep.wav",
+      "family": null,
+      "display": "Mcym Deep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48358
+      }
+    },
+    {
+      "file": "F7_Kit6/S D.wav",
+      "family": null,
+      "display": "S D",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24206
+      }
+    },
+    {
+      "file": "F7_Kit6/Sy D Clin.wav",
+      "family": null,
+      "display": "Sy D Clin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36194
+      }
+    },
+    {
+      "file": "F7_Kit6/Sy D Meta.wav",
+      "family": null,
+      "display": "Sy D Meta",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 39008
+      }
+    },
+    {
+      "file": "F7_Kit6/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3312
+      }
+    },
+    {
+      "file": "F7_Kit6/Tom Hi.wav",
+      "family": "tom",
+      "display": "Tom Hi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64606
+      }
+    },
+    {
+      "file": "F7_Kit6/Tom Lo.wav",
+      "family": "tom",
+      "display": "Tom Lo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 84478
+      }
+    },
+    {
+      "file": "F7_Kit6/Tom Mid.wav",
+      "family": "tom",
+      "display": "Tom Mid",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64606
+      }
+    },
+    {
+      "file": "F7_Syn/Bingo Bell.wav",
+      "family": null,
+      "display": "Bingo Bell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24256
+      }
+    },
+    {
+      "file": "F7_Syn/Bubbles.wav",
+      "family": null,
+      "display": "Bubbles",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46798
+      }
+    },
+    {
+      "file": "F7_Syn/Cymb Elec.wav",
+      "family": "crash",
+      "display": "Cymb Elec",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42402
+      }
+    },
+    {
+      "file": "F7_Syn/Deep Sigh.wav",
+      "family": null,
+      "display": "Deep Sigh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 115840
+      }
+    },
+    {
+      "file": "F7_Syn/Monster.wav",
+      "family": null,
+      "display": "Monster",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64384
+      }
+    },
+    {
+      "file": "F7_Syn/Noise Pan.wav",
+      "family": "perc",
+      "display": "Noise Pan",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 214854
+      }
+    },
+    {
+      "file": "F7_Syn/Rachet.wav",
+      "family": null,
+      "display": "Rachet",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 160870
+      }
+    },
+    {
+      "file": "F7_Syn/Shortspring.wav",
+      "family": null,
+      "display": "Shortspring",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 91392
+      }
+    },
+    {
+      "file": "F7_Syn/Swoshdeep.wav",
+      "family": null,
+      "display": "Swoshdeep",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168850
+      }
+    },
+    {
+      "file": "F7_Syn/Sy D Scrc.wav",
+      "family": null,
+      "display": "Sy D Scrc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 3044
+      }
+    }
+  ]
+}

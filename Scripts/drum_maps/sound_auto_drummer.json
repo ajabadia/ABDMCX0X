@@ -1,0 +1,81 @@
+{
+  "machine": "sound_auto_drummer",
+  "folder": "Sound Auto-Drummer",
+  "bank": "Sound_Auto_Drummer_Drums.abdbank",
+  "id": "sound_auto_drummer_drums",
+  "bankId": "sound_auto_drummer_drums",
+  "bankName": "Sound Auto Drummer",
+  "name": "Sound Auto Drummer",
+  "author": "Sound / ABDSynths",
+  "description": "8 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "BD2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BD1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bd1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HiHat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tomhh.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tomhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

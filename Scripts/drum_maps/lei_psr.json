@@ -1,0 +1,225 @@
+{
+  "machine": "lei_psr",
+  "folder": "Lei PSR",
+  "bank": "Lei_PSR_Drums.abdbank",
+  "id": "lei_psr_drums",
+  "bankId": "lei_psr_drums",
+  "bankName": "Lei PSR",
+  "name": "Lei PSR",
+  "author": "Varios / ABDSynths",
+  "description": "26 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap_Lell_Raw.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell_Lell_Raw.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cowbell Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick2_Lell_Raw.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick2 Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot_Lell_Raw.wav",
+      "note": 28,
+      "family": "rim",
+      "name": "Rimshot Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Openhat_Lell_Raw.wav",
+      "note": 29,
+      "family": "hh_open",
+      "name": "Openhat Lell Raw",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1_Lell_Raw.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick1 Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare_Lell_Raw.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Chh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1_Lell_Raw.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom1 Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closedhat_Lell_Raw.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Closedhat Lell Raw",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ohh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2_Lell_Raw.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom2 Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cym.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3_Lell_Raw.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom3 Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal_Lell_Raw.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bongo_Lell_Raw.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongo Lell Raw",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

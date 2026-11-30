@@ -1,0 +1,310 @@
+{
+  "machine": "yamaha_rx21",
+  "folder": "Yamaha RX-21",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos y códigos de voz; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "AgogoHi.wav",
+      "family": "agogo",
+      "display": "Agogohi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30976
+      }
+    },
+    {
+      "file": "AgogoLo.wav",
+      "family": "agogo",
+      "display": "Agogolo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31756
+      }
+    },
+    {
+      "file": "Bongo.wav",
+      "family": "bongo",
+      "display": "Bongo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14720
+      }
+    },
+    {
+      "file": "CCRX21.wav",
+      "family": null,
+      "display": "Ccrx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 92160
+      }
+    },
+    {
+      "file": "Clave.wav",
+      "family": "clave",
+      "display": "Clave",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11768
+      }
+    },
+    {
+      "file": "Click.wav",
+      "family": null,
+      "display": "Click",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29504
+      }
+    },
+    {
+      "file": "CLRX21.wav",
+      "family": null,
+      "display": "Clrx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16128
+      }
+    },
+    {
+      "file": "Conga.wav",
+      "family": "conga",
+      "display": "Conga",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19792
+      }
+    },
+    {
+      "file": "Cowbell.wav",
+      "family": "cowbell",
+      "display": "Cowbell",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12616
+      }
+    },
+    {
+      "file": "HCRX21.wav",
+      "family": null,
+      "display": "Hcrx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25344
+      }
+    },
+    {
+      "file": "HORX21.wav",
+      "family": null,
+      "display": "Horx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 62208
+      }
+    },
+    {
+      "file": "KIRX21.wav",
+      "family": null,
+      "display": "Kirx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29952
+      }
+    },
+    {
+      "file": "Metal.wav",
+      "family": "perc",
+      "display": "Metal",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11616
+      }
+    },
+    {
+      "file": "Slap.wav",
+      "family": null,
+      "display": "Slap",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15116
+      }
+    },
+    {
+      "file": "SNRX21.wav",
+      "family": "snare",
+      "display": "Snrx21",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "SqueakHi.wav",
+      "family": null,
+      "display": "Squeakhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16624
+      }
+    },
+    {
+      "file": "SqueakLo.wav",
+      "family": null,
+      "display": "Squeaklo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16328
+      }
+    },
+    {
+      "file": "Tamb.wav",
+      "family": "tambourine",
+      "display": "Tamb",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11968
+      }
+    },
+    {
+      "file": "TimbHi.wav",
+      "family": "timbale",
+      "display": "Timbhi",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47468
+      }
+    },
+    {
+      "file": "TimbLo.wav",
+      "family": "timbale",
+      "display": "Timblo",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 47272
+      }
+    },
+    {
+      "file": "TMRX211.wav",
+      "family": null,
+      "display": "Tmrx211",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "TMRX212.wav",
+      "family": null,
+      "display": "Tmrx212",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 48384
+      }
+    },
+    {
+      "file": "TMRX213.wav",
+      "family": null,
+      "display": "Tmrx213",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50688
+      }
+    },
+    {
+      "file": "WhistleLong.wav",
+      "family": "whistle",
+      "display": "Whistlelong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51056
+      }
+    },
+    {
+      "file": "WhistleShort.wav",
+      "family": "whistle",
+      "display": "Whistleshort",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6944
+      }
+    }
+  ]
+}

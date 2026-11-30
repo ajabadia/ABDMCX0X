@@ -1,0 +1,313 @@
+{
+  "machine": "wiard_300_series_modular",
+  "folder": "Wiard 300-Series-Modular",
+  "bank": "Wiard_300_Series_Modular_Drums.abdbank",
+  "id": "wiard_300_series_modular_drums",
+  "bankId": "wiard_300_series_modular_drums",
+  "bankName": "Wiard 300 Series Modular",
+  "name": "Wiard 300 Series Modular",
+  "author": "Wiard / ABDSynths",
+  "description": "37 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap 02 - Hi.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap 02 Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell 02 - Hi.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cowbell 02 Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal 04 - 4 Osc Ping.wav",
+      "note": 26,
+      "family": "crash",
+      "name": "Cymbal 04 4 Osc Ping",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal 05 - Hi Ping.wav",
+      "note": 27,
+      "family": "crash",
+      "name": "Cymbal 05 Hi Ping",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 03 - Middle.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick 03 Middle",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 04 - Long.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick 04 Long",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 05 - Longer.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick 05 Longer",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot 02 - Rim.wav",
+      "note": 31,
+      "family": "rim",
+      "name": "Rimshot 02 Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot 03 - Rim.wav",
+      "note": 32,
+      "family": "rim",
+      "name": "Rimshot 03 Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 03 - Damped Pic.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare 03 Damped Pic",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 04 - Hi Simmons1.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare 04 Hi Simmons1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 02 - Short2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 02 Short2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 01 - Short1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 01 Short1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rimshot 01 - Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot 01 Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 01 - Damped Low.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01 Damped Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap 01 - Low.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 01 Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 02 - Damped Hi.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 02 Damped Hi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 01 - Hi Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 01 Hi Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 02 - Mid Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 02 Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 05 - Ticky Hi Pedal.wav",
+      "note": 44,
+      "family": "hh_pedal",
+      "name": "Hats 05 Ticky Hi Pedal",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 03 - Mid-Hi Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 03 Mid Hi Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 04 - Low Tom1.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 04 Low Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 05 - Low Tom2.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 05 Low Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal 01 - Dirty Noise.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal 01 Dirty Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal 03 - 4 Osc Ride.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal 03 4 Osc Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell 01 - Low.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell 01 Low",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal 02 - Clean Noise.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal 02 Clean Noise",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 01 - Ticky.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hats 01 Ticky",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Click 01 - Short.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Click 01 Short",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 04 - Hi Simmons2.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare 04 Hi Simmons2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 05 - Low Simmons1.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare 05 Low Simmons1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 06 - Low Simmons2.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare 06 Low Simmons2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 02 - Ticky Hi1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Hats 02 Ticky Hi1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 03 - Ticky Hi2.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Hats 03 Ticky Hi2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 04 - Ticky Hi3.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hats 04 Ticky Hi3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 06 - Ticky Hi Open.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Hats 06 Ticky Hi Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hats 07 - Ticky Open.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hats 07 Ticky Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

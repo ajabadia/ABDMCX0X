@@ -1,0 +1,94 @@
+{
+  "machine": "mattel_electronics_synsonics_drm",
+  "folder": "Mattel Electronics Synsonics DRM",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Matbd.wav",
+      "family": "kick",
+      "display": "Matbd",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 140032
+      }
+    },
+    {
+      "file": "Matcym.wav",
+      "family": null,
+      "display": "Matcym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 571470
+      }
+    },
+    {
+      "file": "Mathit.wav",
+      "family": null,
+      "display": "Mathit",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 146026
+      }
+    },
+    {
+      "file": "Mathit2.wav",
+      "family": null,
+      "display": "Mathit2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 128416
+      }
+    },
+    {
+      "file": "Mathit3.wav",
+      "family": null,
+      "display": "Mathit3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 123326
+      }
+    },
+    {
+      "file": "Matlot.wav",
+      "family": null,
+      "display": "Matlot",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 145576
+      }
+    },
+    {
+      "file": "Matsn.wav",
+      "family": null,
+      "display": "Matsn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 168038
+      }
+    }
+  ]
+}

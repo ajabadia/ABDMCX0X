@@ -1,0 +1,106 @@
+{
+  "machine": "serge_modular",
+  "folder": "Serge Modular",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Claves.wav",
+      "family": "clave",
+      "display": "Claves",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8210
+      }
+    },
+    {
+      "file": "Click1.wav",
+      "family": null,
+      "display": "Click1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5860
+      }
+    },
+    {
+      "file": "Click2.wav",
+      "family": null,
+      "display": "Click2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7142
+      }
+    },
+    {
+      "file": "Click3.wav",
+      "family": null,
+      "display": "Click3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1850
+      }
+    },
+    {
+      "file": "Click4.wav",
+      "family": null,
+      "display": "Click4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 272
+      }
+    },
+    {
+      "file": "Clink1.wav",
+      "family": null,
+      "display": "Clink1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12004
+      }
+    },
+    {
+      "file": "Whoomp.wav",
+      "family": null,
+      "display": "Whoomp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35910
+      }
+    },
+    {
+      "file": "ZBass.wav",
+      "family": "kick",
+      "display": "Zbass",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 10970
+      }
+    }
+  ]
+}

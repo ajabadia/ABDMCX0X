@@ -1,0 +1,202 @@
+{
+  "machine": "teenage_engineering_po_12",
+  "folder": "Teenage-Engineering  PO-12",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "001.wav",
+      "family": null,
+      "display": "001",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 79148
+      }
+    },
+    {
+      "file": "002.wav",
+      "family": null,
+      "display": "002",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 22528
+      }
+    },
+    {
+      "file": "003.wav",
+      "family": null,
+      "display": "003",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 5040
+      }
+    },
+    {
+      "file": "004.wav",
+      "family": null,
+      "display": "004",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 35868
+      }
+    },
+    {
+      "file": "005.wav",
+      "family": null,
+      "display": "005",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 6520
+      }
+    },
+    {
+      "file": "006.wav",
+      "family": null,
+      "display": "006",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 4000
+      }
+    },
+    {
+      "file": "007.wav",
+      "family": null,
+      "display": "007",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 7560
+      }
+    },
+    {
+      "file": "008.wav",
+      "family": null,
+      "display": "008",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 66400
+      }
+    },
+    {
+      "file": "009.wav",
+      "family": null,
+      "display": "009",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 21196
+      }
+    },
+    {
+      "file": "010.wav",
+      "family": null,
+      "display": "010",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 5188
+      }
+    },
+    {
+      "file": "011.wav",
+      "family": null,
+      "display": "011",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 81812
+      }
+    },
+    {
+      "file": "012.wav",
+      "family": null,
+      "display": "012",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 50540
+      }
+    },
+    {
+      "file": "013.wav",
+      "family": null,
+      "display": "013",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 11708
+      }
+    },
+    {
+      "file": "014.wav",
+      "family": null,
+      "display": "014",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 6816
+      }
+    },
+    {
+      "file": "015.wav",
+      "family": null,
+      "display": "015",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 17640
+      }
+    },
+    {
+      "file": "016.wav",
+      "family": null,
+      "display": "016",
+      "wav": {
+        "format": 1,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bits": 16,
+        "dataBytes": 19268
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "machine": "yamaha_mr_10",
+  "folder": "Yamaha MR-10",
+  "bank": "Yamaha_MR_10_Drums.abdbank",
+  "id": "yamaha_mr_10_drums",
+  "bankId": "yamaha_mr_10_drums",
+  "bankName": "Yamaha MR 10",
+  "name": "Yamaha MR 10",
+  "author": "Yamaha / ABDSynths",
+  "description": "25 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snare(Medium).wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snare(Medium)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mambo.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Mambo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "March.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "March",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Disco.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Disco",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Jazz Rock.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Jazz Rock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rhumba.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Rhumba",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Samba.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Samba",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Slow Rock.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Slow Rock",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Swing.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Swing",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tango.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Tango",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Waltz.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Waltz",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass Drum.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass Drum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare(High).wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare(High)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare(Low).wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare(Low)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Tom(High).wav",
+      "note": 41,
+      "family": "tom",
+      "name": "High Tom(High)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Tom(Low).wav",
+      "note": 43,
+      "family": "tom",
+      "name": "High Tom(Low)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Tom(Medium).wav",
+      "note": 45,
+      "family": "tom",
+      "name": "High Tom(Medium)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Tom(High).wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Low Tom(High)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Tom(Low).wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Low Tom(Low)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal(High).wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymbal(High)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Tom(Medium).wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Low Tom(Medium)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal(Medium).wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Cymbal(Medium)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymbal(Low).wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Cymbal(Low)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bossanova.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Bossanova",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "16 Beat.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "16 Beat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "machine": "fricke_mfb_712",
+  "folder": "Fricke MFB 712",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "1hhc.wav",
+      "family": "hh_closed",
+      "display": "1Hhc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6320
+      }
+    },
+    {
+      "file": "1rim.wav",
+      "family": "rim",
+      "display": "1Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5376
+      }
+    },
+    {
+      "file": "1tom.wav",
+      "family": "tom",
+      "display": "1Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 40704
+      }
+    },
+    {
+      "file": "2rim.wav",
+      "family": "rim",
+      "display": "2Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5632
+      }
+    },
+    {
+      "file": "2tom.wav",
+      "family": "tom",
+      "display": "2Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38108
+      }
+    },
+    {
+      "file": "3rim.wav",
+      "family": "rim",
+      "display": "3Rim",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4872
+      }
+    },
+    {
+      "file": "3tom.wav",
+      "family": "tom",
+      "display": "3Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33100
+      }
+    },
+    {
+      "file": "4tom.wav",
+      "family": "tom",
+      "display": "4Tom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33678
+      }
+    },
+    {
+      "file": "BassDrum_1.wav",
+      "family": "snare",
+      "display": "Bassdrum 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12346
+      }
+    },
+    {
+      "file": "BassDrum_2.wav",
+      "family": "snare",
+      "display": "Bassdrum 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13322
+      }
+    },
+    {
+      "file": "Bong.wav",
+      "family": null,
+      "display": "Bong",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14512
+      }
+    },
+    {
+      "file": "HH_cl.wav",
+      "family": "hh_closed",
+      "display": "Hh Cl",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 6512
+      }
+    },
+    {
+      "file": "HH_op.wav",
+      "family": "hh_open",
+      "display": "Hh Op",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 101264
+      }
+    },
+    {
+      "file": "Sn.wav",
+      "family": null,
+      "display": "Sn",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16640
+      }
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 /**
  * ABDMCX0X -- McxSysExInspectorModal.ts
  * Modeless SysEx workbench wrapping the ABDShared LiveSysExInspector component.
- * Strict limit: < 180 lines. 0 #hex colors.
+ * Canonical WebFrame createModalDialog implementation (< 150 lines).
  */
 import '@abdsynths/shared/components/live-sysex-inspector/LiveSysExInspector.css';
 import '../styles/mcx-sysex-inspector.css';
 import { createLiveSysExInspector, type LiveSysExInspector } from '@abdsynths/shared/components/live-sysex-inspector';
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { decodeHex, formatHex, validateSysExFrame } from '../midi/McxHardwareMidiOutput';
 import { nativeHardwareEvents } from '../midi/McxHardwareNativeBus';
@@ -20,7 +20,7 @@ export interface McxSysExInspectorOptions {
 }
 
 export class McxSysExInspectorModal {
-  private readonly dialog: HTMLDialogElement;
+  private readonly shell: ModalDialogInstance;
   private readonly inspector: LiveSysExInspector;
   private readonly opts: McxSysExInspectorOptions;
   private readonly offTrace: () => void;
@@ -33,50 +33,56 @@ export class McxSysExInspectorModal {
 
   constructor(opts: McxSysExInspectorOptions) {
     this.opts = opts;
-    this.dialog = document.createElement('dialog');
-    this.dialog.className = 'mcx-sysex-inspector-dialog';
-    this.dialog.setAttribute('aria-label', 'SysEx Inspector');
-    this.dialog.innerHTML = '<div class="mcx-sysex-inspector-head"><span class="mcx-sysex-inspector-title">SYSEX INSPECTOR</span></div>'
-      + '<div class="mcx-sysex-toolbar"><button type="button" data-act="identity">Identity Req</button>'
-      + '<button type="button" data-act="send">Send Edited</button>'
-      + '<button type="button" data-act="close">Close</button></div><div class="mcx-sysex-mount"></div>';
-    document.body.appendChild(this.dialog);
-    const mount = this.dialog.querySelector<HTMLElement>('.mcx-sysex-mount')!;
+    this.shell = createModalDialog({
+      id: 'mcx-sysex-inspector-dialog',
+      badge: 'SYSEX',
+      title: 'INSPECTOR & EDITOR SYSEX',
+      subtitle: 'Live Hex Workbench',
+      className: 'mcx-sysex-inspector-dialog',
+      closeLabel: 'Cerrar (Esc)',
+    });
+
+    this.shell.actionsWrap.innerHTML = `
+      <button type="button" class="btn btn-xs btn-outline" data-act="identity">Identity Req</button>
+      <button type="button" class="btn btn-xs btn-primary" data-act="send">Send Edited</button>
+    `;
+    this.shell.actionsWrap.appendChild(this.shell.closeBtn);
+
+    const mount = document.createElement('div');
+    mount.className = 'mcx-sysex-mount';
+    this.shell.body.appendChild(mount);
+
     this.inspector = createLiveSysExInspector({
       container: mount, title: 'SysEx Inspector', bytesPerRow: 16,
       onByteEdited: () => this.opts.setLcdLine2?.('SYSEX EDIT READY'),
     });
-    const head = this.dialog.querySelector<HTMLElement>('.mcx-sysex-inspector-head')!;
-    attachDialogDrag(this.dialog, head);
-    this.dialog.addEventListener('click', (ev) => {
+
+    this.shell.dialog.addEventListener('click', (ev) => {
       const act = (ev.target as HTMLElement | null)?.closest<HTMLElement>('[data-act]')?.dataset.act;
       if (act === 'identity') this.sendIdentity();
       else if (act === 'send') this.sendEdited();
-      else if (act === 'close') this.close();
     });
+
     this.offTrace = nativeHardwareEvents.on((ev) => {
       if (ev.type === 'midiSysExTrace') this.applyTrace(ev.direction, ev.portIndex, ev.bytesHex);
     });
   }
+
+  public isOpen(): boolean { return this.shell.isOpen(); }
 
   public open(partIdx: number): void {
     this.currentPart = partIdx;
     if (this.opts.bridge.isNative) {
       this.opts.bridge.sendCommand?.({ type: 'openSysExMonitor' }, { type: 'NOOP' });
     } else void this.ensureWebMidi();
-    if (!this.dialog.open) {
-      if (typeof (this.dialog as any).show === 'function') (this.dialog as any).show();
-      else this.dialog.setAttribute('open', '');
-    }
-    bringToFront(this.dialog);
+    this.shell.open();
     this.inspector.show();
   }
 
   public close(): void {
     if (this.opts.bridge.isNative) this.opts.bridge.sendCommand?.({ type: 'closeSysExMonitor' }, { type: 'NOOP' });
     this.inspector.hide();
-    if (typeof (this.dialog as any).close === 'function') (this.dialog as any).close();
-    else this.dialog.removeAttribute('open');
+    this.shell.close();
   }
 
   public destroy(): void {
@@ -85,7 +91,7 @@ export class McxSysExInspectorModal {
     this.bindings.forEach(([input, cb]) => input.removeEventListener?.('midimessage', cb));
     this.bindings.length = 0;
     this.inspector.destroy();
-    this.dialog.remove();
+    this.shell.destroy();
   }
 
   private async ensureWebMidi(): Promise<boolean> {

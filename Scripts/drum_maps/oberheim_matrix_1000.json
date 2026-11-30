@@ -1,0 +1,417 @@
+{
+  "machine": "oberheim_matrix_1000",
+  "folder": "Oberheim Matrix 1000",
+  "bank": "Oberheim_Matrix_1000_Drums.abdbank",
+  "id": "oberheim_matrix_1000_drums",
+  "bankId": "oberheim_matrix_1000_drums",
+  "bankName": "Oberheim Matrix 1000",
+  "name": "Oberheim Matrix 1000",
+  "author": "Oberheim / ABDSynths",
+  "description": "50 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "009.WAV",
+      "note": 24,
+      "family": "perc",
+      "name": "009",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "011.WAV",
+      "note": 25,
+      "family": "perc",
+      "name": "011",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "012.WAV",
+      "note": 26,
+      "family": "perc",
+      "name": "012",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "006.WAV",
+      "note": 27,
+      "family": "perc",
+      "name": "006",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "007.WAV",
+      "note": 28,
+      "family": "perc",
+      "name": "007",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "013.WAV",
+      "note": 29,
+      "family": "perc",
+      "name": "013",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "014.WAV",
+      "note": 30,
+      "family": "perc",
+      "name": "014",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "017.WAV",
+      "note": 31,
+      "family": "perc",
+      "name": "017",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "018.WAV",
+      "note": 32,
+      "family": "perc",
+      "name": "018",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "019.WAV",
+      "note": 33,
+      "family": "perc",
+      "name": "019",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "020.WAV",
+      "note": 34,
+      "family": "perc",
+      "name": "020",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "021.WAV",
+      "note": 35,
+      "family": "perc",
+      "name": "021",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "001.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "000.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "000",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "022.WAV",
+      "note": 84,
+      "family": "perc",
+      "name": "022",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "023.WAV",
+      "note": 85,
+      "family": "perc",
+      "name": "023",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "024.WAV",
+      "note": 86,
+      "family": "perc",
+      "name": "024",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "025.WAV",
+      "note": 87,
+      "family": "perc",
+      "name": "025",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "026.WAV",
+      "note": 88,
+      "family": "perc",
+      "name": "026",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "032.WAV",
+      "note": 89,
+      "family": "perc",
+      "name": "032",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "033.WAV",
+      "note": 90,
+      "family": "perc",
+      "name": "033",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "034.WAV",
+      "note": 91,
+      "family": "perc",
+      "name": "034",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "035.WAV",
+      "note": 92,
+      "family": "perc",
+      "name": "035",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "036.WAV",
+      "note": 93,
+      "family": "perc",
+      "name": "036",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "037.WAV",
+      "note": 94,
+      "family": "perc",
+      "name": "037",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "038.WAV",
+      "note": 95,
+      "family": "perc",
+      "name": "038",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "039.WAV",
+      "note": 96,
+      "family": "perc",
+      "name": "039",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "042.WAV",
+      "note": 97,
+      "family": "perc",
+      "name": "042",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "043.WAV",
+      "note": 98,
+      "family": "perc",
+      "name": "043",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "044.WAV",
+      "note": 99,
+      "family": "perc",
+      "name": "044",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "045.WAV",
+      "note": 100,
+      "family": "perc",
+      "name": "045",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "047.WAV",
+      "note": 101,
+      "family": "perc",
+      "name": "047",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "051.WAV",
+      "note": 102,
+      "family": "perc",
+      "name": "051",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "052.WAV",
+      "note": 103,
+      "family": "perc",
+      "name": "052",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "055.WAV",
+      "note": 104,
+      "family": "perc",
+      "name": "055",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "059.WAV",
+      "note": 105,
+      "family": "perc",
+      "name": "059",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "060.WAV",
+      "note": 106,
+      "family": "perc",
+      "name": "060",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "065.WAV",
+      "note": 107,
+      "family": "perc",
+      "name": "065",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "066.WAV",
+      "note": 108,
+      "family": "perc",
+      "name": "066",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "068.WAV",
+      "note": 109,
+      "family": "perc",
+      "name": "068",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "073.WAV",
+      "note": 110,
+      "family": "perc",
+      "name": "073",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "076.WAV",
+      "note": 111,
+      "family": "perc",
+      "name": "076",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "077.WAV",
+      "note": 112,
+      "family": "perc",
+      "name": "077",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "078.WAV",
+      "note": 113,
+      "family": "perc",
+      "name": "078",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "079.WAV",
+      "note": 114,
+      "family": "perc",
+      "name": "079",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "080.WAV",
+      "note": 115,
+      "family": "perc",
+      "name": "080",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "090.WAV",
+      "note": 116,
+      "family": "perc",
+      "name": "090",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "092.WAV",
+      "note": 117,
+      "family": "perc",
+      "name": "092",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "093.WAV",
+      "note": 118,
+      "family": "perc",
+      "name": "093",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "099.WAV",
+      "note": 119,
+      "family": "perc",
+      "name": "099",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

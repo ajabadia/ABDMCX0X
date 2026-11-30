@@ -1,0 +1,337 @@
+{
+  "machine": "roland_mc09",
+  "folder": "Roland MC09",
+  "bank": "Roland_MC09_Drums.abdbank",
+  "id": "roland_mc09_drums",
+  "bankId": "roland_mc09_drums",
+  "bankName": "Roland MC09",
+  "name": "Roland MC09",
+  "author": "Roland / ABDSynths",
+  "description": "40 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick03.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick04.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick05.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick06.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick07.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick08.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick09.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick10.wav",
+      "note": 31,
+      "family": "kick",
+      "name": "Kick10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare03.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare04.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare05.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick02.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick01.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_01.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hatc 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_02.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hatc 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_01.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hato 01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare06.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare07.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare08.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare09.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snare09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare10.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snare10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_03.wav",
+      "note": 89,
+      "family": "hh_closed",
+      "name": "Hatc 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_04.wav",
+      "note": 90,
+      "family": "hh_closed",
+      "name": "Hatc 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_05.wav",
+      "note": 91,
+      "family": "hh_closed",
+      "name": "Hatc 05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_06.wav",
+      "note": 92,
+      "family": "hh_closed",
+      "name": "Hatc 06",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_07.wav",
+      "note": 93,
+      "family": "hh_closed",
+      "name": "Hatc 07",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_08.wav",
+      "note": 94,
+      "family": "hh_closed",
+      "name": "Hatc 08",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_09.wav",
+      "note": 95,
+      "family": "hh_closed",
+      "name": "Hatc 09",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatC_10.wav",
+      "note": 96,
+      "family": "hh_closed",
+      "name": "Hatc 10",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_02.wav",
+      "note": 97,
+      "family": "hh_open",
+      "name": "Hato 02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_03.wav",
+      "note": 98,
+      "family": "hh_open",
+      "name": "Hato 03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_04.wav",
+      "note": 99,
+      "family": "hh_open",
+      "name": "Hato 04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_05.wav",
+      "note": 100,
+      "family": "hh_open",
+      "name": "Hato 05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_06.wav",
+      "note": 101,
+      "family": "hh_open",
+      "name": "Hato 06",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_07.wav",
+      "note": 102,
+      "family": "hh_open",
+      "name": "Hato 07",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_08.wav",
+      "note": 103,
+      "family": "hh_open",
+      "name": "Hato 08",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_09.wav",
+      "note": 104,
+      "family": "hh_open",
+      "name": "Hato 09",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatO_10.wav",
+      "note": 105,
+      "family": "hh_open",
+      "name": "Hato 10",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

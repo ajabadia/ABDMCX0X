@@ -1,0 +1,273 @@
+{
+  "machine": "akai_xe8",
+  "folder": "Akai XE8",
+  "bank": "Akai_XE8_Drums.abdbank",
+  "id": "akai_xe8_drums",
+  "bankId": "akai_xe8_drums",
+  "bankName": "Akai XE8",
+  "name": "Akai XE8",
+  "author": "Akai / ABDSynths",
+  "description": "32 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cowbell 2 Ext_13.wav",
+      "note": 24,
+      "family": "cowbell",
+      "name": "Cowbell 2 Ext 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open Int_7.wav",
+      "note": 25,
+      "family": "hh_open",
+      "name": "Hat Open Int 7",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 3 Int_3.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick 3 Int 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Ext_1.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick Ext 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 3 Int_10.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snare 3 Int 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Ext_2.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare Ext 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crack Int_16.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Crack Int 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Electrotom Int_4.wav",
+      "note": 31,
+      "family": "tom",
+      "name": "Electrotom Int 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Medium Int_6.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Hat Medium Int 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Orch Ext_16.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Orch Ext 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 2 Int_2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2 Int 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick 1 Int_1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1 Int 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidestick Ext_3.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Sidestick Ext 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 1 Int_8.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1 Int 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap Int_15.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap Int 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare 2 Int_9.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2 Int 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 1 Ext_6.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1 Ext 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed Ext_4.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hat Closed Ext 4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 2 Ext_7.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2 Ext 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Closed Int_5.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat Closed Int 5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 3 Ext_8.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 3 Ext 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat Open Ext_5.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hat Open Ext 5",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom 4 Ext_9.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 4 Ext 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom High Int_12.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom High Int 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Ext_11.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash Ext 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom Low Int_11.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom Low Int 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Ext_10.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Ext 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell 1 Ext_12.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell 1 Ext 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash Int_13.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash Int 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Int_14.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride Int 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Block 2 Ext_15.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Block 2 Ext 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Block 1 Ext_14.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Block 1 Ext 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

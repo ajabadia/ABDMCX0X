@@ -1,0 +1,186 @@
+/**
+ * ABDMCX0X -- mcx-chord-modal.css
+ * Performance Chord Pads, Voicing & Strum UI (100% tokenized, 0 #hex colors).
+ */
+
+dialog.mcx-chord-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  z-index: var(--z-modal, 9999);
+  padding: 0;
+  border: 1px solid var(--color-panel-border-strong, var(--color-border));
+  border-radius: var(--radius-lg, 8px);
+  background: var(--color-panel-surface, var(--color-surface));
+  color: var(--color-text-main);
+  box-shadow: var(--shadow-elevation-3, 0 20px 52px rgba(0, 0, 0, 0.5));
+  width: min(720px, 95vw);
+  max-height: 90vh;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+dialog.mcx-chord-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.mcx-chord-dialog:not([open]) {
+  display: none;
+}
+
+dialog.mcx-chord-dialog::backdrop {
+  background: transparent;
+  pointer-events: none;
+}
+
+dialog.mcx-chord-dialog.is-dragging,
+dialog.mcx-chord-dialog[style*="left"] {
+  inset: auto;
+  margin: 0;
+}
+
+.mcx-chord-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  background: var(--color-panel-header-bg, var(--color-surface-dim));
+  border-bottom: 1px solid var(--color-panel-border-dim, var(--color-border));
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.mcx-chord-head:active,
+dialog.mcx-chord-dialog.is-dragging .mcx-chord-head {
+  cursor: grabbing;
+}
+
+.mcx-chord-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+}
+
+.mcx-chord-body {
+  padding: var(--space-3, 12px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+  overflow-y: auto;
+}
+
+.mcx-chord-controls-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex-wrap: wrap;
+  padding: 6px 10px;
+  background: var(--color-panel-bg, var(--color-surface-dim));
+  border: 1px solid var(--color-panel-border-dim, var(--color-border));
+  border-radius: var(--radius-sm, 4px);
+}
+
+.mcx-chord-ctrl-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mcx-chord-ctrl-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--color-text-dim);
+  text-transform: uppercase;
+}
+
+.mcx-chord-select {
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  padding: 3px 6px;
+  border-radius: var(--radius-sm, 3px);
+  border: 1px solid var(--color-panel-border);
+  background: var(--color-panel-surface);
+  color: var(--color-text-bright);
+}
+
+.mcx-chord-pads-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2, 8px);
+}
+
+.mcx-chord-pad-btn {
+  aspect-ratio: 1.4;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm, 4px);
+  border: 1px solid var(--color-panel-border);
+  background: var(--color-panel-surface-elevated, var(--color-surface));
+  color: var(--color-text-main);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.05s ease, background-color 0.1s ease;
+}
+
+.mcx-chord-pad-btn:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+.mcx-chord-pad-btn:active,
+.mcx-chord-pad-btn.is-active {
+  background: var(--color-accent);
+  color: var(--color-bg-base);
+  border-color: var(--color-accent);
+  transform: translateY(1px);
+}
+
+.mcx-chord-pad-top {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: var(--font-mono, monospace);
+  font-size: 9px;
+  color: var(--color-text-dim);
+}
+
+.mcx-chord-pad-btn.is-active .mcx-chord-pad-top {
+  color: var(--color-bg-base);
+}
+
+.mcx-chord-pad-name {
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--color-text-bright);
+}
+
+.mcx-chord-pad-btn.is-active .mcx-chord-pad-name {
+  color: var(--color-bg-base);
+}
+
+.mcx-chord-pad-notes {
+  font-size: 8.5px;
+  color: var(--color-text-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.mcx-chord-pad-btn.is-active .mcx-chord-pad-notes {
+  color: var(--color-bg-base);
+}
+
+.mcx-chord-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-2, 8px);
+  border-top: 1px solid var(--color-panel-border-dim, var(--color-border));
+}

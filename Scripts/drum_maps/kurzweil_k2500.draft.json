@@ -1,0 +1,874 @@
+{
+  "machine": "kurzweil_k2500",
+  "folder": "Kurzweil K2500",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Clap1.wav",
+      "family": "clap",
+      "display": "Clap1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Clap2.wav",
+      "family": "clap",
+      "display": "Clap2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 153468
+      }
+    },
+    {
+      "file": "Clap3.wav",
+      "family": "clap",
+      "display": "Clap3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13274
+      }
+    },
+    {
+      "file": "Davol1.wav",
+      "family": null,
+      "display": "Davol1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105808
+      }
+    },
+    {
+      "file": "Davol2.wav",
+      "family": null,
+      "display": "Davol2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Davol3.wav",
+      "family": null,
+      "display": "Davol3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 114662
+      }
+    },
+    {
+      "file": "Dof1.wav",
+      "family": null,
+      "display": "Dof1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "Dof2.wav",
+      "family": null,
+      "display": "Dof2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 70562
+      }
+    },
+    {
+      "file": "Dof3.wav",
+      "family": null,
+      "display": "Dof3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Dof4.wav",
+      "family": null,
+      "display": "Dof4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Dof5.wav",
+      "family": null,
+      "display": "Dof5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Dof6.wav",
+      "family": null,
+      "display": "Dof6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Dohola1.wav",
+      "family": null,
+      "display": "Dohola1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Dohola2.wav",
+      "family": null,
+      "display": "Dohola2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Dohola3.wav",
+      "family": null,
+      "display": "Dohola3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "Dohola4.wav",
+      "family": null,
+      "display": "Dohola4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88190
+      }
+    },
+    {
+      "file": "Dohola5.wav",
+      "family": null,
+      "display": "Dohola5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "Rek1.wav",
+      "family": null,
+      "display": "Rek1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26462
+      }
+    },
+    {
+      "file": "Rek10.wav",
+      "family": null,
+      "display": "Rek10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Rek11.wav",
+      "family": null,
+      "display": "Rek11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35282
+      }
+    },
+    {
+      "file": "Rek12.wav",
+      "family": null,
+      "display": "Rek12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26462
+      }
+    },
+    {
+      "file": "Rek13.wav",
+      "family": null,
+      "display": "Rek13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35282
+      }
+    },
+    {
+      "file": "Rek14.wav",
+      "family": null,
+      "display": "Rek14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30872
+      }
+    },
+    {
+      "file": "Rek15.wav",
+      "family": null,
+      "display": "Rek15",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17638
+      }
+    },
+    {
+      "file": "Rek16.wav",
+      "family": null,
+      "display": "Rek16",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35282
+      }
+    },
+    {
+      "file": "Rek17.wav",
+      "family": null,
+      "display": "Rek17",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Rek18.wav",
+      "family": null,
+      "display": "Rek18",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20658
+      }
+    },
+    {
+      "file": "Rek2.wav",
+      "family": null,
+      "display": "Rek2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 20672
+      }
+    },
+    {
+      "file": "Rek3.wav",
+      "family": null,
+      "display": "Rek3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37026
+      }
+    },
+    {
+      "file": "Rek4.wav",
+      "family": null,
+      "display": "Rek4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Rek5.wav",
+      "family": null,
+      "display": "Rek5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35266
+      }
+    },
+    {
+      "file": "Rek6.wav",
+      "family": null,
+      "display": "Rek6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 36144
+      }
+    },
+    {
+      "file": "Rek7.wav",
+      "family": null,
+      "display": "Rek7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33562
+      }
+    },
+    {
+      "file": "Rek8.wav",
+      "family": null,
+      "display": "Rek8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Rek9.wav",
+      "family": null,
+      "display": "Rek9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25036
+      }
+    },
+    {
+      "file": "Sagat1.wav",
+      "family": null,
+      "display": "Sagat1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15858
+      }
+    },
+    {
+      "file": "Sagat2.wav",
+      "family": null,
+      "display": "Sagat2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15878
+      }
+    },
+    {
+      "file": "Sagat3.wav",
+      "family": null,
+      "display": "Sagat3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Tabeldom.wav",
+      "family": null,
+      "display": "Tabeldom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 114662
+      }
+    },
+    {
+      "file": "Tabeltak1.wav",
+      "family": null,
+      "display": "Tabeltak1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Tabeltak2.wav",
+      "family": null,
+      "display": "Tabeltak2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Tabla10sak.wav",
+      "family": null,
+      "display": "Tabla10Sak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 8822
+      }
+    },
+    {
+      "file": "Tabla11mute.wav",
+      "family": null,
+      "display": "Tabla11Mute",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5702
+      }
+    },
+    {
+      "file": "Tabla12sak.wav",
+      "family": null,
+      "display": "Tabla12Sak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5674
+      }
+    },
+    {
+      "file": "Tabla13mute.wav",
+      "family": null,
+      "display": "Tabla13Mute",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5734
+      }
+    },
+    {
+      "file": "Tabla14tak.wav",
+      "family": null,
+      "display": "Tabla14Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla15tak.wav",
+      "family": null,
+      "display": "Tabla15Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla16tak.wav",
+      "family": null,
+      "display": "Tabla16Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla17tak.wav",
+      "family": null,
+      "display": "Tabla17Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla18sak.wav",
+      "family": null,
+      "display": "Tabla18Sak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 5292
+      }
+    },
+    {
+      "file": "Tabla19roll.wav",
+      "family": null,
+      "display": "Tabla19Roll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 133354
+      }
+    },
+    {
+      "file": "Tabla1rak.wav",
+      "family": null,
+      "display": "Tabla1Rak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 26454
+      }
+    },
+    {
+      "file": "Tabla20sak.wav",
+      "family": null,
+      "display": "Tabla20Sak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 4412
+      }
+    },
+    {
+      "file": "Tabla21dom.wav",
+      "family": null,
+      "display": "Tabla21Dom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "Tabla2dom.wav",
+      "family": null,
+      "display": "Tabla2Dom",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44102
+      }
+    },
+    {
+      "file": "Tabla3roll1.wav",
+      "family": null,
+      "display": "Tabla3Roll1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 52856
+      }
+    },
+    {
+      "file": "Tabla4tak.wav",
+      "family": null,
+      "display": "Tabla4Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17642
+      }
+    },
+    {
+      "file": "Tabla5tak.wav",
+      "family": null,
+      "display": "Tabla5Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13274
+      }
+    },
+    {
+      "file": "Tabla6tak.wav",
+      "family": null,
+      "display": "Tabla6Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla7tak.wav",
+      "family": null,
+      "display": "Tabla7Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla8tak.wav",
+      "family": null,
+      "display": "Tabla8Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Tabla9tak.wav",
+      "family": null,
+      "display": "Tabla9Tak",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 13232
+      }
+    },
+    {
+      "file": "Zaghrouta1.wav",
+      "family": null,
+      "display": "Zaghrouta1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53640
+      }
+    },
+    {
+      "file": "Zaghrouta2.wav",
+      "family": null,
+      "display": "Zaghrouta2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41910
+      }
+    },
+    {
+      "file": "Zarb1.wav",
+      "family": null,
+      "display": "Zarb1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Zarb2.wav",
+      "family": null,
+      "display": "Zarb2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88196
+      }
+    },
+    {
+      "file": "Zarb3.wav",
+      "family": null,
+      "display": "Zarb3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Zarb4.wav",
+      "family": null,
+      "display": "Zarb4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Zarb5.wav",
+      "family": null,
+      "display": "Zarb5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 166424
+      }
+    },
+    {
+      "file": "Zarb6.wav",
+      "family": null,
+      "display": "Zarb6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88184
+      }
+    },
+    {
+      "file": "Zarb7.wav",
+      "family": null,
+      "display": "Zarb7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 88202
+      }
+    },
+    {
+      "file": "Zarb8roll.wav",
+      "family": null,
+      "display": "Zarb8Roll",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35282
+      }
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "machine": "access_virus_ti",
+  "folder": "Access Virus - TI",
+  "bank": "Access_Virus_TI_Drums.abdbank",
+  "id": "access_virus_ti_drums",
+  "bankId": "access_virus_ti_drums",
+  "bankName": "Access Virus TI",
+  "name": "Access Virus TI",
+  "author": "Access / ABDSynths",
+  "description": "102 sonidos de percusión del Virus TI a 44,1 kHz, 16 y 24 bit, mono y estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Access Virus TI - Cyberworm/Perc17.wav",
+      "note": 1,
+      "family": "perc",
+      "name": "Perc17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc18.wav",
+      "note": 2,
+      "family": "perc",
+      "name": "Perc18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/AutHat.wav",
+      "note": 3,
+      "family": "perc",
+      "name": "Authat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Cadmium 0.wav",
+      "note": 4,
+      "family": "perc",
+      "name": "Cadmium 0",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom2.wav",
+      "note": 5,
+      "family": "tom",
+      "name": "Etom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom3.wav",
+      "note": 6,
+      "family": "tom",
+      "name": "Etom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom4.wav",
+      "note": 7,
+      "family": "tom",
+      "name": "Etom4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Fat-Sn.wav",
+      "note": 8,
+      "family": "perc",
+      "name": "Fat Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/FlatHat.wav",
+      "note": 9,
+      "family": "perc",
+      "name": "Flathat",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/FM-sticksHi.wav",
+      "note": 10,
+      "family": "perc",
+      "name": "Fm Stickshi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/FM-sticksLo.wav",
+      "note": 11,
+      "family": "perc",
+      "name": "Fm Stickslo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/GateRim Single.wav",
+      "note": 12,
+      "family": "rim",
+      "name": "Gaterim Single",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/HldPdHatHi.wav",
+      "note": 13,
+      "family": "perc",
+      "name": "Hldpdhathi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/HldPdHatLo.wav",
+      "note": 14,
+      "family": "perc",
+      "name": "Hldpdhatlo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/IQsnare.wav",
+      "note": 15,
+      "family": "snare",
+      "name": "Iqsnare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Klang.wav",
+      "note": 16,
+      "family": "perc",
+      "name": "Klang",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Klunk.wav",
+      "note": 17,
+      "family": "perc",
+      "name": "Klunk",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/NewSnareHi.wav",
+      "note": 18,
+      "family": "snare",
+      "name": "Newsnarehi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/PhatKick.wav",
+      "note": 19,
+      "family": "kick",
+      "name": "Phatkick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/ShakeC.wav",
+      "note": 20,
+      "family": "shaker",
+      "name": "Shakec",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/ShakeO.wav",
+      "note": 21,
+      "family": "shaker",
+      "name": "Shakeo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Sleigher.wav",
+      "note": 22,
+      "family": "perc",
+      "name": "Sleigher",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/The-BD2.wav",
+      "note": 23,
+      "family": "kick",
+      "name": "The Bd2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap02.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap03.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap04.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap05.wav",
+      "note": 27,
+      "family": "clap",
+      "name": "Clap05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap06.wav",
+      "note": 28,
+      "family": "clap",
+      "name": "Clap06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare03.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare04.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare05.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare07.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare08.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare09.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare10.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Snare10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/KickO.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kicko",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/RimShot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare01.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Clap01.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare02.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom01.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Cl HH.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Cl Hh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom02.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat01.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hat01",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom03.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/V-Hats SV.wav",
+      "note": 46,
+      "family": "perc",
+      "name": "V Hats Sv",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom04.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Tom05.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/VR-78-2.wav",
+      "note": 49,
+      "family": "perc",
+      "name": "Vr 78 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/eTom1.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Etom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Zap.wav",
+      "note": 51,
+      "family": "perc",
+      "name": "Zap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/808Cow.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "808Cow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/CongaHi.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Congahi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/CongaLo.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Congalo",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Perc02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Perc01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Shaker01.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Shaker02.wav",
+      "note": 83,
+      "family": "shaker",
+      "name": "Shaker02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare11.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Snare12.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - TRN/Clap 2.wav",
+      "note": 86,
+      "family": "clap",
+      "name": "Clap 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_01.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Bassdrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_02.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Bassdrum 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_03.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Bassdrum 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_04.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Bassdrum 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_05.wav",
+      "note": 91,
+      "family": "snare",
+      "name": "Bassdrum 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_06.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "Bassdrum 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_07.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Bassdrum 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_08.wav",
+      "note": 94,
+      "family": "snare",
+      "name": "Bassdrum 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_09.wav",
+      "note": 95,
+      "family": "snare",
+      "name": "Bassdrum 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_10.wav",
+      "note": 96,
+      "family": "snare",
+      "name": "Bassdrum 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_11.wav",
+      "note": 97,
+      "family": "snare",
+      "name": "Bassdrum 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_12.wav",
+      "note": 98,
+      "family": "snare",
+      "name": "Bassdrum 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_13.wav",
+      "note": 99,
+      "family": "snare",
+      "name": "Bassdrum 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_14.wav",
+      "note": 100,
+      "family": "snare",
+      "name": "Bassdrum 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_15.wav",
+      "note": 101,
+      "family": "snare",
+      "name": "Bassdrum 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_16.wav",
+      "note": 102,
+      "family": "snare",
+      "name": "Bassdrum 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_17.wav",
+      "note": 103,
+      "family": "snare",
+      "name": "Bassdrum 17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_18.wav",
+      "note": 104,
+      "family": "snare",
+      "name": "Bassdrum 18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_19.wav",
+      "note": 105,
+      "family": "snare",
+      "name": "Bassdrum 19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_20.wav",
+      "note": 106,
+      "family": "snare",
+      "name": "Bassdrum 20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_21.wav",
+      "note": 107,
+      "family": "snare",
+      "name": "Bassdrum 21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/BassDrum_22.wav",
+      "note": 108,
+      "family": "snare",
+      "name": "Bassdrum 22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat02.wav",
+      "note": 109,
+      "family": "hh_closed",
+      "name": "Hat02",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat03.wav",
+      "note": 110,
+      "family": "hh_closed",
+      "name": "Hat03",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat04.wav",
+      "note": 111,
+      "family": "hh_closed",
+      "name": "Hat04",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat05.wav",
+      "note": 112,
+      "family": "hh_closed",
+      "name": "Hat05",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Hat06.wav",
+      "note": 113,
+      "family": "hh_closed",
+      "name": "Hat06",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc03.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Perc03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc04.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Perc04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc05.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Perc05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc06.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Perc06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc07.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Perc07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc08.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Perc08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc09.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Perc09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc10.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Perc10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc11.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Perc11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc12.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Perc12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc13.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Perc13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc14.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Perc14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc15.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Perc15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Access Virus TI - Cyberworm/Perc16.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Perc16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

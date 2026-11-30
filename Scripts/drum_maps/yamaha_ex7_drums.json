@@ -1,0 +1,665 @@
+{
+  "machine": "yamaha_ex7_drums",
+  "folder": "Yamaha EX7 Drums",
+  "bank": "Yamaha_EX7_Drums.abdbank",
+  "id": "yamaha_ex7_drums_drums",
+  "bankId": "yamaha_ex7_drums_drums",
+  "bankName": "Yamaha EX7 Drum Kit",
+  "name": "Yamaha EX7 Drum Kit",
+  "author": "Yamaha / ABDSynths",
+  "description": "81 sonidos Glexd01-Glexd81 del EX7, float32 a 48 kHz convertidos a PCM24.",
+  "mode": "hardware_native",
+  "sources": [
+    "Códigos Glexd01..Glexd81; asignación secuencial pendiente de contraste con el manual."
+  ],
+  "assignments": [
+    {
+      "file": "Glexd01.WAV",
+      "note": 36,
+      "family": "perc",
+      "name": "Glexd01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd02.WAV",
+      "note": 37,
+      "family": "perc",
+      "name": "Glexd02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd03.WAV",
+      "note": 38,
+      "family": "perc",
+      "name": "Glexd03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd04.WAV",
+      "note": 39,
+      "family": "perc",
+      "name": "Glexd04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd05.WAV",
+      "note": 40,
+      "family": "perc",
+      "name": "Glexd05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd06.WAV",
+      "note": 41,
+      "family": "perc",
+      "name": "Glexd06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd07.WAV",
+      "note": 42,
+      "family": "perc",
+      "name": "Glexd07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd08.WAV",
+      "note": 43,
+      "family": "perc",
+      "name": "Glexd08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd09.WAV",
+      "note": 44,
+      "family": "perc",
+      "name": "Glexd09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd10.WAV",
+      "note": 45,
+      "family": "perc",
+      "name": "Glexd10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd11.WAV",
+      "note": 46,
+      "family": "perc",
+      "name": "Glexd11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd12.WAV",
+      "note": 47,
+      "family": "perc",
+      "name": "Glexd12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd13.WAV",
+      "note": 48,
+      "family": "perc",
+      "name": "Glexd13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd14.WAV",
+      "note": 49,
+      "family": "perc",
+      "name": "Glexd14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd15.WAV",
+      "note": 50,
+      "family": "perc",
+      "name": "Glexd15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd16.WAV",
+      "note": 51,
+      "family": "perc",
+      "name": "Glexd16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd17.WAV",
+      "note": 52,
+      "family": "perc",
+      "name": "Glexd17",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd18.WAV",
+      "note": 53,
+      "family": "perc",
+      "name": "Glexd18",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd19.WAV",
+      "note": 54,
+      "family": "perc",
+      "name": "Glexd19",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd20.WAV",
+      "note": 55,
+      "family": "perc",
+      "name": "Glexd20",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd21.WAV",
+      "note": 56,
+      "family": "perc",
+      "name": "Glexd21",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd22.WAV",
+      "note": 57,
+      "family": "perc",
+      "name": "Glexd22",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd23.WAV",
+      "note": 58,
+      "family": "perc",
+      "name": "Glexd23",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd24.WAV",
+      "note": 59,
+      "family": "perc",
+      "name": "Glexd24",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd25.WAV",
+      "note": 60,
+      "family": "perc",
+      "name": "Glexd25",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd26.WAV",
+      "note": 61,
+      "family": "perc",
+      "name": "Glexd26",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd27.WAV",
+      "note": 62,
+      "family": "perc",
+      "name": "Glexd27",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd28.WAV",
+      "note": 63,
+      "family": "perc",
+      "name": "Glexd28",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd29.WAV",
+      "note": 64,
+      "family": "perc",
+      "name": "Glexd29",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd30.WAV",
+      "note": 65,
+      "family": "perc",
+      "name": "Glexd30",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd31.WAV",
+      "note": 66,
+      "family": "perc",
+      "name": "Glexd31",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd32.WAV",
+      "note": 67,
+      "family": "perc",
+      "name": "Glexd32",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd33.WAV",
+      "note": 68,
+      "family": "perc",
+      "name": "Glexd33",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd34.WAV",
+      "note": 69,
+      "family": "perc",
+      "name": "Glexd34",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd35.WAV",
+      "note": 70,
+      "family": "perc",
+      "name": "Glexd35",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd36.WAV",
+      "note": 71,
+      "family": "perc",
+      "name": "Glexd36",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd37.WAV",
+      "note": 72,
+      "family": "perc",
+      "name": "Glexd37",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd38.WAV",
+      "note": 73,
+      "family": "perc",
+      "name": "Glexd38",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd39.WAV",
+      "note": 74,
+      "family": "perc",
+      "name": "Glexd39",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd40.WAV",
+      "note": 75,
+      "family": "perc",
+      "name": "Glexd40",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd41.WAV",
+      "note": 76,
+      "family": "perc",
+      "name": "Glexd41",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd42.WAV",
+      "note": 77,
+      "family": "perc",
+      "name": "Glexd42",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd43.WAV",
+      "note": 78,
+      "family": "perc",
+      "name": "Glexd43",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd44.WAV",
+      "note": 79,
+      "family": "perc",
+      "name": "Glexd44",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd45.WAV",
+      "note": 80,
+      "family": "perc",
+      "name": "Glexd45",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd46.WAV",
+      "note": 81,
+      "family": "perc",
+      "name": "Glexd46",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd47.WAV",
+      "note": 82,
+      "family": "perc",
+      "name": "Glexd47",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd48.WAV",
+      "note": 83,
+      "family": "perc",
+      "name": "Glexd48",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd49.WAV",
+      "note": 84,
+      "family": "perc",
+      "name": "Glexd49",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd50.WAV",
+      "note": 85,
+      "family": "perc",
+      "name": "Glexd50",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd51.WAV",
+      "note": 86,
+      "family": "perc",
+      "name": "Glexd51",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd52.WAV",
+      "note": 87,
+      "family": "perc",
+      "name": "Glexd52",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd53.WAV",
+      "note": 88,
+      "family": "perc",
+      "name": "Glexd53",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd54.WAV",
+      "note": 89,
+      "family": "perc",
+      "name": "Glexd54",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd55.WAV",
+      "note": 90,
+      "family": "perc",
+      "name": "Glexd55",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd56.WAV",
+      "note": 91,
+      "family": "perc",
+      "name": "Glexd56",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd57.WAV",
+      "note": 92,
+      "family": "perc",
+      "name": "Glexd57",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd58.WAV",
+      "note": 93,
+      "family": "perc",
+      "name": "Glexd58",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd59.WAV",
+      "note": 94,
+      "family": "perc",
+      "name": "Glexd59",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd60.WAV",
+      "note": 95,
+      "family": "perc",
+      "name": "Glexd60",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd61.WAV",
+      "note": 96,
+      "family": "perc",
+      "name": "Glexd61",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd62.WAV",
+      "note": 97,
+      "family": "perc",
+      "name": "Glexd62",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd63.WAV",
+      "note": 98,
+      "family": "perc",
+      "name": "Glexd63",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd64.WAV",
+      "note": 99,
+      "family": "perc",
+      "name": "Glexd64",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd65.WAV",
+      "note": 100,
+      "family": "perc",
+      "name": "Glexd65",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd66.WAV",
+      "note": 101,
+      "family": "perc",
+      "name": "Glexd66",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd67.WAV",
+      "note": 102,
+      "family": "perc",
+      "name": "Glexd67",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd68.WAV",
+      "note": 103,
+      "family": "perc",
+      "name": "Glexd68",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd69.WAV",
+      "note": 104,
+      "family": "perc",
+      "name": "Glexd69",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd70.WAV",
+      "note": 105,
+      "family": "perc",
+      "name": "Glexd70",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd71.WAV",
+      "note": 106,
+      "family": "perc",
+      "name": "Glexd71",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd72.WAV",
+      "note": 107,
+      "family": "perc",
+      "name": "Glexd72",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd73.WAV",
+      "note": 108,
+      "family": "perc",
+      "name": "Glexd73",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd74.WAV",
+      "note": 109,
+      "family": "perc",
+      "name": "Glexd74",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd75.WAV",
+      "note": 110,
+      "family": "perc",
+      "name": "Glexd75",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd76.WAV",
+      "note": 111,
+      "family": "perc",
+      "name": "Glexd76",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd77.WAV",
+      "note": 112,
+      "family": "perc",
+      "name": "Glexd77",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd78.WAV",
+      "note": 113,
+      "family": "perc",
+      "name": "Glexd78",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd79.WAV",
+      "note": 114,
+      "family": "perc",
+      "name": "Glexd79",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd80.WAV",
+      "note": 115,
+      "family": "perc",
+      "name": "Glexd80",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Glexd81.WAV",
+      "note": 116,
+      "family": "perc",
+      "name": "Glexd81",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

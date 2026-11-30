@@ -1,0 +1,273 @@
+{
+  "machine": "kay_drm1",
+  "folder": "Kay DRM1",
+  "bank": "Kay_DRM1_Drums.abdbank",
+  "id": "kay_drm1_drums",
+  "bankId": "kay_drm1_drums",
+  "bankName": "Kay DRM1",
+  "name": "Kay DRM1",
+  "author": "Varios / ABDSynths",
+  "description": "32 sonidos de percussion a 44,1 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snaredrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum4.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snaredrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum5.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Snaredrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum6.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snaredrum6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum7.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snaredrum7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum8.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snaredrum8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum3.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Bassdrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum4.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Bassdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum5.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Bassdrum5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum6.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Bassdrum6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Cy2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Cy1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum7.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Bassdrum7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum8.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Bassdrum8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY3.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Cy3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY4.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Cy4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY5.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Cy5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY6.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Cy6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY7.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Cy7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CY8.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Cy8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH1.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Hh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH2.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH3.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Hh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH4.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hh4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH5.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Hh5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH6.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Hh6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH7.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Hh7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH8.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Hh8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -4,10 +4,12 @@
  * Strict line limit: < 200 lines.
  */
 
-import type { McxHostBridge } from '../bridge/McxHostBridge';
+import type { McxEngineDescriptorDto, McxHostBridge } from '../bridge/McxHostBridge';
+import { DEFAULT_ENGINE_CATALOG, mergeEngineCatalog } from '../ui/McxEngineCatalogDefaults';
 import { McxInstrumentRouteModal } from '../ui/McxInstrumentRouteModal';
 import { McxPerformanceModal } from '../ui/McxPerformanceModal';
 import { McxSynthModal } from '../ui/McxSynthModal';
+import { McxSysExInspectorModal } from '../ui/McxSysExInspectorModal';
 import type { ThemeManager } from '../ui/ThemeManager';
 import type { McxAppState } from './McxAppState';
 
@@ -31,9 +33,18 @@ export function mountMultiEngineUi(
     getCatalog: () => routeModal.getEngineCatalog(),
     onPartUpdated: (idx) => state.notifyPartMetadataChanged(idx),
     onOpenRouteModal: (idx) => routeModal.open(idx),
+    onOpenPerformance: () => performanceModal.open(),
+    onOpenSysExInspector: (idx) => { state.focusPart(idx); sysexInspector.open(idx); },
     setLcdLine2: state.setLcdLine2,
     state,
   });
+
+  const sysexInspector = new McxSysExInspectorModal({
+    bridge,
+    getPartState: (idx) => state.partsState[idx],
+    setLcdLine2: state.setLcdLine2,
+  });
+  state.refs.sysexInspector = sysexInspector;
 
   const performanceModal = new McxPerformanceModal({
     bridge, state, getCatalog: () => routeModal.getEngineCatalog(),
@@ -50,9 +61,10 @@ export function mountMultiEngineUi(
   state.refs.performanceModal = performanceModal;
 
   bridge.onEngineCatalog((engines) => {
-    routeModal.setEngineCatalog(engines);
-    synthModal.setEngineCatalog(engines);
-    state.refs.toneDrawer?.setEngineCatalog(engines);
+    const merged = mergeEngineCatalog(engines);
+    routeModal.setEngineCatalog(merged);
+    synthModal.setEngineCatalog(merged);
+    state.refs.toneDrawer?.setEngineCatalog(merged);
     performanceModal.syncFromAppState();
     state.refreshPartList();
   });
@@ -61,6 +73,7 @@ export function mountMultiEngineUi(
     routeModal.setPartPresets(dto);
     synthModal.setPartPresets(dto);
     state.refs.toneDrawer?.setPartPresets(dto);
+    if (dto.part === state.focusedPart) state.syncFocusedKeyboardPlayableNotes?.();
   });
 
   bridge.onPartEngineState((dto) => {

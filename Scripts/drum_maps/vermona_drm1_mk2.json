@@ -1,0 +1,521 @@
+{
+  "machine": "vermona_drm1_mk2",
+  "folder": "Vermona DRM1-MK2",
+  "bank": "Vermona_DRM1_MK2_Drums.abdbank",
+  "id": "vermona_drm1_mk2_drums",
+  "bankId": "vermona_drm1_mk2_drums",
+  "bankName": "Vermona DRM1 MK2",
+  "name": "Vermona DRM1 MK2",
+  "author": "Vermona / ABDSynths",
+  "description": "63 sonidos del DRM1 MK2 a 96 kHz / 24 bit estéreo, organizados por subdirectorio.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos por subdirectorio; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap/Clap.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap/Clap1-Reverb.wav",
+      "note": 25,
+      "family": "clap",
+      "name": "Clap1 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap/Clap2.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "Clap2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap/Clap3-Reverb.wav",
+      "note": 27,
+      "family": "clap",
+      "name": "Clap3 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare2.wav",
+      "note": 28,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare3-Reverb.wav",
+      "note": 29,
+      "family": "snare",
+      "name": "Snare3 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare3.wav",
+      "note": 30,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare4-Reverb.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare4 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare4.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare5-Reverb.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare5 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare5.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare6-Reverb.wav",
+      "note": 35,
+      "family": "snare",
+      "name": "Snare6 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap/Clap-Reverb.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare2-Reverb.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare2 Reverb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-1Closed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh1 1Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-2Closed.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Hh1 2Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-2Open.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh1 2Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-1Open.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Hh1 1Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare6.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare7.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare8.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare/Snare9.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snare9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-3Closed.wav",
+      "note": 88,
+      "family": "hh_closed",
+      "name": "Hh1 3Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-3Open.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Hh1 3Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-Closed.wav",
+      "note": 90,
+      "family": "hh_closed",
+      "name": "Hh1 Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 1/HH1-Open.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "Hh1 Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2- 1Closed.wav",
+      "note": 92,
+      "family": "hh_closed",
+      "name": "Hh2 1Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-1Open.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Hh2 1Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-2Closed.wav",
+      "note": 94,
+      "family": "hh_closed",
+      "name": "Hh2 2Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-2Open.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Hh2 2Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-3Closed.wav",
+      "note": 96,
+      "family": "hh_closed",
+      "name": "Hh2 3Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-3Open.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Hh2 3Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-4Closed.wav",
+      "note": 98,
+      "family": "hh_closed",
+      "name": "Hh2 4Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-4Open.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Hh2 4Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-Closed.wav",
+      "note": 100,
+      "family": "hh_closed",
+      "name": "Hh2 Closed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Hat 2/HH2-Open.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Hh2 Open",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-1.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Drum1 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-2.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Drum1 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-3.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Drum1 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-4.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Drum1 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-5.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Drum1 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-6.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Drum1 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum1-7.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Drum1 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum2-1.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Drum2 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum2-2.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Drum2 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum2-3.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Drum2 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum2-4.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Drum2 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum2-5.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Drum2 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum3-1.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Drum3 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum3-2.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Drum3 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum3-3.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Drum3 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum3-4.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Drum3 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kicks/Drum3-5.wav",
+      "note": 118,
+      "family": "perc",
+      "name": "Drum3 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-1.wav",
+      "note": 119,
+      "family": "perc",
+      "name": "Multi 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-2.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Multi 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-3.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Multi 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-4.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Multi 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-5.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Multi 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-6.wav",
+      "note": 124,
+      "family": "perc",
+      "name": "Multi 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-7.wav",
+      "note": 125,
+      "family": "perc",
+      "name": "Multi 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-8.wav",
+      "note": 126,
+      "family": "perc",
+      "name": "Multi 8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Multi/Multi-9.wav",
+      "note": 127,
+      "family": "perc",
+      "name": "Multi 9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "machine": "korg_ds_10",
+  "folder": "Korg DS-10",
+  "bank": "Korg_DS_10_Drums.abdbank",
+  "id": "korg_ds_10_drums",
+  "bankId": "korg_ds_10_drums",
+  "bankName": "Korg DS 10",
+  "name": "Korg DS 10",
+  "author": "Korg / ABDSynths",
+  "description": "59 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "kick3.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "Kick3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick4.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "Kick4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick5.wav",
+      "note": 26,
+      "family": "kick",
+      "name": "Kick5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick6.wav",
+      "note": 27,
+      "family": "kick",
+      "name": "Kick6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick7.wav",
+      "note": 28,
+      "family": "kick",
+      "name": "Kick7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick8.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Kick8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick9.wav",
+      "note": 30,
+      "family": "kick",
+      "name": "Kick9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare11.wav",
+      "note": 31,
+      "family": "snare",
+      "name": "Snare11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare12.wav",
+      "note": 32,
+      "family": "snare",
+      "name": "Snare12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare13.wav",
+      "note": 33,
+      "family": "snare",
+      "name": "Snare13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare14.wav",
+      "note": 34,
+      "family": "snare",
+      "name": "Snare14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "kick1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare10.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed HH1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Closed Hh1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed HH2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Closed Hh2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Bleepa02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Bleepa01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare15.wav",
+      "note": 84,
+      "family": "snare",
+      "name": "Snare15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare16.wav",
+      "note": 85,
+      "family": "snare",
+      "name": "Snare16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare2.wav",
+      "note": 86,
+      "family": "snare",
+      "name": "Snare2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare3.wav",
+      "note": 87,
+      "family": "snare",
+      "name": "Snare3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare4.wav",
+      "note": 88,
+      "family": "snare",
+      "name": "Snare4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare5.wav",
+      "note": 89,
+      "family": "snare",
+      "name": "Snare5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare6.wav",
+      "note": 90,
+      "family": "snare",
+      "name": "Snare6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare7.wav",
+      "note": 91,
+      "family": "snare",
+      "name": "Snare7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare8.wav",
+      "note": 92,
+      "family": "snare",
+      "name": "Snare8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare9.wav",
+      "note": 93,
+      "family": "snare",
+      "name": "Snare9",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA03.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Bleepa03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA04.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "Bleepa04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA05.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "Bleepa05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA06.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "Bleepa06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA07.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "Bleepa07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA08.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "Bleepa08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA09.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "Bleepa09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA10.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "Bleepa10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA11.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "Bleepa11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA12.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "Bleepa12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA13.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "Bleepa13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA14.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "Bleepa14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepA15.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "Bleepa15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB01.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "Bleepb01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB02.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "Bleepb02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB03.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "Bleepb03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB04.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "Bleepb04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB05.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "Bleepb05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB06.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "Bleepb06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB07.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "Bleepb07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB08.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "Bleepb08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB09.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "Bleepb09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB10.wav",
+      "note": 116,
+      "family": "perc",
+      "name": "Bleepb10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BleepB11.wav",
+      "note": 117,
+      "family": "perc",
+      "name": "Bleepb11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed HH3.wav",
+      "note": 118,
+      "family": "hh_closed",
+      "name": "Closed Hh3",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Closed HH4.wav",
+      "note": 119,
+      "family": "hh_closed",
+      "name": "Closed Hh4",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whoosh1.wav",
+      "note": 120,
+      "family": "perc",
+      "name": "Whoosh1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whoosh2.wav",
+      "note": 121,
+      "family": "perc",
+      "name": "Whoosh2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whoosh3.wav",
+      "note": 122,
+      "family": "perc",
+      "name": "Whoosh3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Whoosh4.wav",
+      "note": 123,
+      "family": "perc",
+      "name": "Whoosh4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

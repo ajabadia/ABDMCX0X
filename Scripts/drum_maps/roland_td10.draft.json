@@ -1,0 +1,310 @@
+{
+  "machine": "roland_td10",
+  "folder": "Roland TD10",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "a1(L).wav",
+      "family": null,
+      "display": "A1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 229560
+      }
+    },
+    {
+      "file": "a2(L).wav",
+      "family": null,
+      "display": "A2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 330462
+      }
+    },
+    {
+      "file": "B0(L).wav",
+      "family": null,
+      "display": "B0(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 66057
+      }
+    },
+    {
+      "file": "b1(L).wav",
+      "family": null,
+      "display": "B1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 266685
+      }
+    },
+    {
+      "file": "b2(L).wav",
+      "family": null,
+      "display": "B2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 542070
+      }
+    },
+    {
+      "file": "bb1(L).wav",
+      "family": null,
+      "display": "Bb1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 164256
+      }
+    },
+    {
+      "file": "bb2(L).wav",
+      "family": null,
+      "display": "Bb2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 318567
+      }
+    },
+    {
+      "file": "C1(L).wav",
+      "family": null,
+      "display": "C1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 72933
+      }
+    },
+    {
+      "file": "c2(L).wav",
+      "family": null,
+      "display": "C2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 322386
+      }
+    },
+    {
+      "file": "CS1(L).wav",
+      "family": null,
+      "display": "Cs1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 16614
+      }
+    },
+    {
+      "file": "cs2(L).wav",
+      "family": null,
+      "display": "Cs2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 342294
+      }
+    },
+    {
+      "file": "D1(L).wav",
+      "family": null,
+      "display": "D1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70242
+      }
+    },
+    {
+      "file": "d2(L).wav",
+      "family": null,
+      "display": "D2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 341685
+      }
+    },
+    {
+      "file": "DS1(L).wav",
+      "family": null,
+      "display": "Ds1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 329280
+      }
+    },
+    {
+      "file": "ds2(L).wav",
+      "family": null,
+      "display": "Ds2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 328926
+      }
+    },
+    {
+      "file": "E1(L).wav",
+      "family": null,
+      "display": "E1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 89466
+      }
+    },
+    {
+      "file": "e2(L).wav",
+      "family": null,
+      "display": "E2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 330975
+      }
+    },
+    {
+      "file": "F1(L).wav",
+      "family": null,
+      "display": "F1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 334173
+      }
+    },
+    {
+      "file": "f2(L).wav",
+      "family": null,
+      "display": "F2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 667548
+      }
+    },
+    {
+      "file": "FS1(L).wav",
+      "family": null,
+      "display": "Fs1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 70023
+      }
+    },
+    {
+      "file": "fs2(L).wav",
+      "family": null,
+      "display": "Fs2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 52245
+      }
+    },
+    {
+      "file": "G1(L).wav",
+      "family": null,
+      "display": "G1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 228624
+      }
+    },
+    {
+      "file": "g2(L).wav",
+      "family": null,
+      "display": "G2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 202290
+      }
+    },
+    {
+      "file": "GS1(L).wav",
+      "family": null,
+      "display": "Gs1(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 62694
+      }
+    },
+    {
+      "file": "gs2(L).wav",
+      "family": null,
+      "display": "Gs2(L)",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "bits": 24,
+        "dataBytes": 65619
+      }
+    }
+  ]
+}

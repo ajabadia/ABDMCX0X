@@ -1,0 +1,137 @@
+{
+  "machine": "yamaha_rx15",
+  "folder": "Yamaha RX-15",
+  "bank": "Yamaha_RX15_Drums.abdbank",
+  "id": "yamaha_rx15_drums",
+  "bankId": "yamaha_rx15_drums",
+  "bankName": "Yamaha RX-15 Rhythm Composer",
+  "name": "Yamaha RX-15 Rhythm Composer",
+  "author": "Yamaha / ABDSynths",
+  "description": "15 sonidos de la RX-15 a 44,1 kHz / 16 bit estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos/abreviados; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bass D2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Bass D2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bass D1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Bass D1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim Sht.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim Sht",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum D1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum D1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hndclap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Hndclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum D2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum D2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clhh.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Clhh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ophh.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ophh",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Shaker.wav",
+      "note": 82,
+      "family": "shaker",
+      "name": "Shaker",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

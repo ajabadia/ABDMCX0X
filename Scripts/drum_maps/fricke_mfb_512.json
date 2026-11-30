@@ -1,0 +1,97 @@
+{
+  "machine": "fricke_mfb_512",
+  "folder": "Fricke MFB 512",
+  "bank": "Fricke_MFB_512_Drums.abdbank",
+  "id": "fricke_mfb_512_drums",
+  "bankId": "fricke_mfb_512_drums",
+  "bankName": "Fricke MFB 512",
+  "name": "Fricke MFB 512",
+  "author": "Fricke / ABDSynths",
+  "description": "10 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrumrum.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrumrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hitom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Hitom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lotom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lotom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mdtom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mdtom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cymb.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Cymb",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Loop.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Loop",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "machine": "akai_mpc2000",
+  "folder": "Akai MPC2000",
+  "bank": "Akai_MPC2000_Drums.abdbank",
+  "id": "akai_mpc2000_drums",
+  "bankId": "akai_mpc2000_drums",
+  "bankName": "Akai MPC2000 Drum Kit",
+  "name": "Akai MPC2000 Drum Kit",
+  "author": "Akai / ABDSynths",
+  "description": "42 sonidos del MPC2000 a 44,1 kHz / 16 bit, mono y estéreo.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos de los pads; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "808_Kick.wav",
+      "note": 24,
+      "family": "kick",
+      "name": "808 Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808_Lng_Kick.wav",
+      "note": 25,
+      "family": "kick",
+      "name": "808 Lng Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "F_Clap_2.wav",
+      "note": 26,
+      "family": "clap",
+      "name": "F Clap 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_Thin_Op.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Hh Thin Op",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hip_HH_1.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Hip Hh 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hip_Kick.wav",
+      "note": 29,
+      "family": "kick",
+      "name": "Hip Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hip_LHH.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Hip Lhh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hip_S_Sn.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Hip S Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hip_Sn_7.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Hip Sn 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mhbb_Sn.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Mhbb Sn",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nori_Sn_0.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Nori Sn 0",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_Of_1b.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick Of 1B",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick_F.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "P_Sn_Rim.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "P Sn Rim",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808_Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "808 Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "F_Clap_1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "F Clap 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Pw_Mix_Sd02s.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Pw Mix Sd02S",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Houc_Tom_Sa.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Houc Tom Sa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808_HH_Cl.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "808 Hh Cl",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "New_Fx1tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "New Fx1Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Tom_F.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Nr Tom F",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "808_HH_Op.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "808 Hh Op",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Tom_H.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Nr Tom H",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Tom_L.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Nr Tom L",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash_1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Tom_M.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Nr Tom M",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "M16_Ride.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "M16 Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Splash.wav",
+      "note": 52,
+      "family": "crash",
+      "name": "Nr Splash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash_Cym.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Crash Cym",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thin_Ride.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Thin Ride",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HH_Thin.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Hh Thin",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Efex_Cy02_Sa.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Efex Cy02 Sa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_Crs_A.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Nr Crs A",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_HH_C_A1.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "Nr Hh C A1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Nr_HH_L_A5.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "Nr Hh L A5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Reso_Cyn_1.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "Reso Cyn 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rev_Slap.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "Rev Slap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "St_Ambsn7.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "St Ambsn7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sy_Tom_1.wav",
+      "note": 90,
+      "family": "tom",
+      "name": "Sy Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thin_Crash1.wav",
+      "note": 91,
+      "family": "crash",
+      "name": "Thin Crash1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Thin_HH_Ft.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "Thin Hh Ft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tt_HH12_F8.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Tt Hh12 F8",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

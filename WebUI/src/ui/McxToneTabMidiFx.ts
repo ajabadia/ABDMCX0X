@@ -16,6 +16,7 @@ export function buildMidiFxTabHtml(): string {
           <div class="mcx-midifx-actions">
             <button type="button" class="mcx-midifx-action-btn" data-act="open-seq">${t('mcx.midiOpenSeq')} ${LAUNCH_SVG}</button>
             <button type="button" class="mcx-midifx-action-btn" data-act="open-pads">${t('mcx.midiOpenPads')} ${LAUNCH_SVG}</button>
+            <button type="button" class="mcx-midifx-action-btn" data-act="open-chords">${t('mcx.midiOpenChords')} ${LAUNCH_SVG}</button>
             <button type="button" class="mcx-midifx-action-btn" data-act="open-groove">${t('mcx.midiOpenGroove')} ${LAUNCH_SVG}</button>
           </div>
           <p class="mcx-midifx-hint">${t('mcx.midiCard1Hint')}</p>

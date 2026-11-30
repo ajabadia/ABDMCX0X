@@ -1,0 +1,257 @@
+{
+  "machine": "roland_mt32",
+  "folder": "Roland MT32",
+  "bank": "Roland_MT32_Drums.abdbank",
+  "id": "roland_mt32_drums",
+  "bankId": "roland_mt32_drums",
+  "bankName": "Roland MT32",
+  "name": "Roland MT32",
+  "author": "Roland / ABDSynths",
+  "description": "30 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "HatOpen2.wav",
+      "note": 24,
+      "family": "hh_open",
+      "name": "Hatopen2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SmbaWhisS.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "Smbawhiss",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "KickDrum.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kickdrum",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RimShot.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rimshot",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareAcou.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snareacou",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HandClap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Handclap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareElect.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snareelect",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomHigh.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tomhigh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatClosed.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hatclosed",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomLow.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tomlow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TomMid.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tommid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HatOpen1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Hatopen1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CrashCymbl.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crashcymbl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "RideCymbal.wav",
+      "note": 57,
+      "family": "crash",
+      "name": "Ridecymbal",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BongoHigh.wav",
+      "note": 60,
+      "family": "bongo",
+      "name": "Bongohigh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BongoLow.wav",
+      "note": 61,
+      "family": "bongo",
+      "name": "Bongolow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CongaHigh.wav",
+      "note": 62,
+      "family": "conga",
+      "name": "Congahigh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CongaLow.wav",
+      "note": 63,
+      "family": "conga",
+      "name": "Congalow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CongaMutHi.wav",
+      "note": 64,
+      "family": "conga",
+      "name": "Congamuthi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbaleHi.wav",
+      "note": 65,
+      "family": "timbale",
+      "name": "Timbalehi",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "TimbaleLow.wav",
+      "note": 66,
+      "family": "timbale",
+      "name": "Timbalelow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "AgogoHigh.wav",
+      "note": 67,
+      "family": "agogo",
+      "name": "Agogohigh",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "AgogoLow.wav",
+      "note": 68,
+      "family": "agogo",
+      "name": "Agogolow",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Maracas.wav",
+      "note": 70,
+      "family": "maracas",
+      "name": "Maracas",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Claves.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Claves",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SmbaWhisL.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Smbawhisl",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Quijada.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Quijada",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

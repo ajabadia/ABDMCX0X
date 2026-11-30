@@ -1,0 +1,65 @@
+{
+  "machine": "korg_poly_800",
+  "folder": "Korg Poly-800",
+  "bank": "Korg_Poly_800_Drums.abdbank",
+  "id": "korg_poly_800_drums",
+  "bankId": "korg_poly_800_drums",
+  "bankName": "Korg Poly 800",
+  "name": "Korg Poly 800",
+  "author": "Korg / ABDSynths",
+  "description": "6 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Bassdrum-02.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Bassdrum 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-03.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-04.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Bassdrum 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-01.WAV",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap-01.WAV",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Bassdrum-01.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Bassdrum 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

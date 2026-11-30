@@ -1,0 +1,385 @@
+{
+  "machine": "roland_sp606",
+  "folder": "Roland SP-606",
+  "bank": "Roland_SP606_Drums.abdbank",
+  "id": "roland_sp606_drums",
+  "bankId": "roland_sp606_drums",
+  "bankName": "Roland SP-606 Sampler",
+  "name": "Roland SP-606 Sampler",
+  "author": "Roland / ABDSynths",
+  "description": "46 sonidos de la SP-606 a 44,1 kHz / 16 bit mono, organizados en bancos.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de banco y muestra; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "bank1/i01_05.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "I01 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_06.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "I01 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_07.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "I01 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_03.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "I01 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_04.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "I01 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_08.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "I01 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_09.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "I01 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_10.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "I01 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_11.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "I01 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_12.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "I01 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_13.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "I01 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_14.wav",
+      "note": 35,
+      "family": "perc",
+      "name": "I01 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_02.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "I01 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank1/i01_01.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "I01 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_01.wav",
+      "note": 84,
+      "family": "perc",
+      "name": "I02 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_02.wav",
+      "note": 85,
+      "family": "perc",
+      "name": "I02 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_03.wav",
+      "note": 86,
+      "family": "perc",
+      "name": "I02 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_04.wav",
+      "note": 87,
+      "family": "perc",
+      "name": "I02 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_05.wav",
+      "note": 88,
+      "family": "perc",
+      "name": "I02 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_06.wav",
+      "note": 89,
+      "family": "perc",
+      "name": "I02 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_07.wav",
+      "note": 90,
+      "family": "perc",
+      "name": "I02 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_08.wav",
+      "note": 91,
+      "family": "perc",
+      "name": "I02 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_09.wav",
+      "note": 92,
+      "family": "perc",
+      "name": "I02 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_10.wav",
+      "note": 93,
+      "family": "perc",
+      "name": "I02 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_11.wav",
+      "note": 94,
+      "family": "perc",
+      "name": "I02 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_12.wav",
+      "note": 95,
+      "family": "perc",
+      "name": "I02 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_13.wav",
+      "note": 96,
+      "family": "perc",
+      "name": "I02 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_14.wav",
+      "note": 97,
+      "family": "perc",
+      "name": "I02 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_15.wav",
+      "note": 98,
+      "family": "perc",
+      "name": "I02 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank2/i02_16.wav",
+      "note": 99,
+      "family": "perc",
+      "name": "I02 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_01.wav",
+      "note": 100,
+      "family": "perc",
+      "name": "I03 01",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_02.wav",
+      "note": 101,
+      "family": "perc",
+      "name": "I03 02",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_03.wav",
+      "note": 102,
+      "family": "perc",
+      "name": "I03 03",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_04.wav",
+      "note": 103,
+      "family": "perc",
+      "name": "I03 04",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_05.wav",
+      "note": 104,
+      "family": "perc",
+      "name": "I03 05",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_06.wav",
+      "note": 105,
+      "family": "perc",
+      "name": "I03 06",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_07.wav",
+      "note": 106,
+      "family": "perc",
+      "name": "I03 07",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_08.wav",
+      "note": 107,
+      "family": "perc",
+      "name": "I03 08",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_09.wav",
+      "note": 108,
+      "family": "perc",
+      "name": "I03 09",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_10.wav",
+      "note": 109,
+      "family": "perc",
+      "name": "I03 10",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_11.wav",
+      "note": 110,
+      "family": "perc",
+      "name": "I03 11",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_12.wav",
+      "note": 111,
+      "family": "perc",
+      "name": "I03 12",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_13.wav",
+      "note": 112,
+      "family": "perc",
+      "name": "I03 13",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_14.wav",
+      "note": 113,
+      "family": "perc",
+      "name": "I03 14",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_15.wav",
+      "note": 114,
+      "family": "perc",
+      "name": "I03 15",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bank3/i03_16.wav",
+      "note": 115,
+      "family": "perc",
+      "name": "I03 16",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

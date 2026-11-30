@@ -1,0 +1,358 @@
+{
+  "machine": "roland_spd8",
+  "folder": "Roland SPD-8",
+  "mode": "hardware_native",
+  "sources": [
+    "AIFF COMM IEEE-80 + SSND via WavAiffDecoder.ts; nombres descriptivos."
+  ],
+  "items": [
+    {
+      "file": "CL HH 001.wav",
+      "family": "hh_closed",
+      "display": "Cl Hh 001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33594
+      }
+    },
+    {
+      "file": "Kick 001.wav",
+      "family": "kick",
+      "display": "Kick 001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32646
+      }
+    },
+    {
+      "file": "Kick 002.wav",
+      "family": "kick",
+      "display": "Kick 002",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50478
+      }
+    },
+    {
+      "file": "Kick 003.wav",
+      "family": "kick",
+      "display": "Kick 003",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32632
+      }
+    },
+    {
+      "file": "Kick 004.wav",
+      "family": "kick",
+      "display": "Kick 004",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24430
+      }
+    },
+    {
+      "file": "Kick 005.wav",
+      "family": "kick",
+      "display": "Kick 005",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33784
+      }
+    },
+    {
+      "file": "Kick 006.wav",
+      "family": "kick",
+      "display": "Kick 006",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34242
+      }
+    },
+    {
+      "file": "Kick 007.wav",
+      "family": "kick",
+      "display": "Kick 007",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50036
+      }
+    },
+    {
+      "file": "Kick 008.wav",
+      "family": "kick",
+      "display": "Kick 008",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32618
+      }
+    },
+    {
+      "file": "OH 002.wav",
+      "family": "hh_open",
+      "display": "Oh 002",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67698
+      }
+    },
+    {
+      "file": "Percussion 003.wav",
+      "family": "perc",
+      "display": "Percussion 003",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 67240
+      }
+    },
+    {
+      "file": "Percussion 004.wav",
+      "family": "perc",
+      "display": "Percussion 004",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21098
+      }
+    },
+    {
+      "file": "Percussion 005.wav",
+      "family": "perc",
+      "display": "Percussion 005",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45776
+      }
+    },
+    {
+      "file": "Percussion 006.wav",
+      "family": "perc",
+      "display": "Percussion 006",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 24918
+      }
+    },
+    {
+      "file": "Percussion 007.wav",
+      "family": "perc",
+      "display": "Percussion 007",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32560
+      }
+    },
+    {
+      "file": "Percussion 008.wav",
+      "family": "perc",
+      "display": "Percussion 008",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46374
+      }
+    },
+    {
+      "file": "Percussion 009.wav",
+      "family": "perc",
+      "display": "Percussion 009",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58256
+      }
+    },
+    {
+      "file": "Percussion 010.wav",
+      "family": "perc",
+      "display": "Percussion 010",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 35042
+      }
+    },
+    {
+      "file": "Percussion 011.wav",
+      "family": "perc",
+      "display": "Percussion 011",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38042
+      }
+    },
+    {
+      "file": "Percussion 012.wav",
+      "family": "perc",
+      "display": "Percussion 012",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53844
+      }
+    },
+    {
+      "file": "Percussion 013.wav",
+      "family": "perc",
+      "display": "Percussion 013",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23524
+      }
+    },
+    {
+      "file": "Percussion 014.wav",
+      "family": "perc",
+      "display": "Percussion 014",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19902
+      }
+    },
+    {
+      "file": "Snare 001.wav",
+      "family": "snare",
+      "display": "Snare 001",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45430
+      }
+    },
+    {
+      "file": "Snare 002.wav",
+      "family": "snare",
+      "display": "Snare 002",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31952
+      }
+    },
+    {
+      "file": "Snare 003.wav",
+      "family": "snare",
+      "display": "Snare 003",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34326
+      }
+    },
+    {
+      "file": "Snare 004.wav",
+      "family": "snare",
+      "display": "Snare 004",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53902
+      }
+    },
+    {
+      "file": "Snare 005.wav",
+      "family": "snare",
+      "display": "Snare 005",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 37166
+      }
+    },
+    {
+      "file": "Snare 006.wav",
+      "family": "snare",
+      "display": "Snare 006",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58518
+      }
+    },
+    {
+      "file": "Tom 007.wav",
+      "family": "tom",
+      "display": "Tom 007",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54026
+      }
+    }
+  ]
+}

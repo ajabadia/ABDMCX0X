@@ -1,0 +1,214 @@
+{
+  "machine": "emu_proteus1",
+  "folder": "EMU Proteus1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Bassattk.wav",
+      "family": "kick",
+      "display": "Bassattk",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 43352
+      }
+    },
+    {
+      "file": "Drum1.wav",
+      "family": null,
+      "display": "Drum1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 23576
+      }
+    },
+    {
+      "file": "Drum10.wav",
+      "family": null,
+      "display": "Drum10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 41802
+      }
+    },
+    {
+      "file": "Drum11.wav",
+      "family": null,
+      "display": "Drum11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 40830
+      }
+    },
+    {
+      "file": "Drum12.wav",
+      "family": null,
+      "display": "Drum12",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 43988
+      }
+    },
+    {
+      "file": "Drum13.wav",
+      "family": null,
+      "display": "Drum13",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 50550
+      }
+    },
+    {
+      "file": "Drum14.wav",
+      "family": null,
+      "display": "Drum14",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 46906
+      }
+    },
+    {
+      "file": "Drum2.wav",
+      "family": null,
+      "display": "Drum2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 23570
+      }
+    },
+    {
+      "file": "Drum3.wav",
+      "family": null,
+      "display": "Drum3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 29296
+      }
+    },
+    {
+      "file": "Drum4.wav",
+      "family": null,
+      "display": "Drum4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 40830
+      }
+    },
+    {
+      "file": "Drum5.wav",
+      "family": null,
+      "display": "Drum5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 7832
+      }
+    },
+    {
+      "file": "Drum6.wav",
+      "family": null,
+      "display": "Drum6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 50794
+      }
+    },
+    {
+      "file": "Drum7.wav",
+      "family": null,
+      "display": "Drum7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 22360
+      }
+    },
+    {
+      "file": "Drum8.wav",
+      "family": null,
+      "display": "Drum8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 30866
+      }
+    },
+    {
+      "file": "Drum9.wav",
+      "family": null,
+      "display": "Drum9",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 22050,
+        "bits": 16,
+        "dataBytes": 21874
+      }
+    },
+    {
+      "file": "Mdicndrm.wav",
+      "family": null,
+      "display": "Mdicndrm",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 44474
+      }
+    },
+    {
+      "file": "Nativeperc.wav",
+      "family": "perc",
+      "display": "Nativeperc",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53330
+      }
+    }
+  ]
+}

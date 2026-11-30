@@ -1,0 +1,226 @@
+{
+  "machine": "sequential_studio440",
+  "folder": "Sequential Circuits Studio-440",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BassDrum0.wav",
+      "family": "snare",
+      "display": "Bassdrum0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22066
+      }
+    },
+    {
+      "file": "BassDrum20.wav",
+      "family": "snare",
+      "display": "Bassdrum20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14714
+      }
+    },
+    {
+      "file": "BassDrum30.wav",
+      "family": "snare",
+      "display": "Bassdrum30",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 29560
+      }
+    },
+    {
+      "file": "Bongo0.wav",
+      "family": "bongo",
+      "display": "Bongo0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27642
+      }
+    },
+    {
+      "file": "Clap0.wav",
+      "family": "clap",
+      "display": "Clap0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 16564
+      }
+    },
+    {
+      "file": "Closehh0.wav",
+      "family": null,
+      "display": "Closehh0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31044
+      }
+    },
+    {
+      "file": "Cowbell0.wav",
+      "family": "cowbell",
+      "display": "Cowbell0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 25360
+      }
+    },
+    {
+      "file": "Crash0.wav",
+      "family": "crash",
+      "display": "Crash0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 134048
+      }
+    },
+    {
+      "file": "Lo Conga0.wav",
+      "family": "conga",
+      "display": "Lo Conga0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53008
+      }
+    },
+    {
+      "file": "Md Conga0.wav",
+      "family": "conga",
+      "display": "Md Conga0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33866
+      }
+    },
+    {
+      "file": "Noise0.wav",
+      "family": "perc",
+      "display": "Noise0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 81594
+      }
+    },
+    {
+      "file": "Openhh0.wav",
+      "family": "hh_open",
+      "display": "Openhh0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 83734
+      }
+    },
+    {
+      "file": "Ride0.wav",
+      "family": "ride",
+      "display": "Ride0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 105102
+      }
+    },
+    {
+      "file": "Shak0.wav",
+      "family": null,
+      "display": "Shak0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 18718
+      }
+    },
+    {
+      "file": "SnareDrum0.wav",
+      "family": "snare",
+      "display": "Snaredrum0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34582
+      }
+    },
+    {
+      "file": "SnareDrum20.wav",
+      "family": "snare",
+      "display": "Snaredrum20",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11728
+      }
+    },
+    {
+      "file": "SnareDrum30.wav",
+      "family": "snare",
+      "display": "Snaredrum30",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31264
+      }
+    },
+    {
+      "file": "Zapp0.wav",
+      "family": null,
+      "display": "Zapp0",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 11668
+      }
+    }
+  ]
+}

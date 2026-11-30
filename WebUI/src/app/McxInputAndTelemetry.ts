@@ -23,40 +23,45 @@ export function bindGlobalShortcuts(state: McxAppState): void {
     if (ev.altKey && !mod) {
       const code = ev.code || '';
       if (code === 'KeyT' || key === 't') { ev.preventDefault(); state.refs.liveTranspose?.toggleArmed(); return; }
+      if (code === 'KeyL' || key === 'l') { ev.preventDefault(); state.refs.onOpenMidiLearn?.(); return; }
+      if (code === 'KeyS' || key === 's') { ev.preventDefault(); state.refs.synthModal?.open(state.focusedPart); return; }
+      if (code === 'KeyR' || key === 'r') { ev.preventDefault(); state.refs.routeModal?.open(state.focusedPart); return; }
+      if (code === 'KeyX' || key === 'x') { ev.preventDefault(); state.refs.sysexInspector?.open(state.focusedPart); return; }
+      if (code === 'KeyJ' || key === 'j') { ev.preventDefault(); state.refs.megamixModal?.toggle(); return; }
+      if (code === 'KeyG' || key === 'g') { ev.preventDefault(); state.refs.globalDrawer?.toggle(); return; }
       const scNum = code.startsWith('Digit') ? Number(code.slice(5)) : Number(ev.key);
-      if (scNum >= 1 && scNum <= 8) {
-        ev.preventDefault();
-        state.refs.triggerLiveScene?.(scNum - 1, ev.shiftKey);
-        return;
-      }
+      if (scNum >= 1 && scNum <= 8) { ev.preventDefault(); state.refs.triggerLiveScene?.(scNum - 1, ev.shiftKey); return; }
       const bankChar = code.startsWith('Key') && code.length === 4 ? code.charCodeAt(3) : key.toUpperCase().charCodeAt(0);
       if (bankChar >= 65 && bankChar <= 72) {
         const bankIdx = bankChar - 65;
         if (bankIdx < state.bankLayout.bankCount) {
           ev.preventDefault();
-          if (ev.shiftKey) state.toggleLiveMuteBank(bankIdx);
-          else state.selectBank(bankIdx);
+          if (ev.shiftKey) state.toggleLiveMuteBank(bankIdx); else state.selectBank(bankIdx);
         }
       }
       return;
     }
+    if (!mod && !ev.altKey && (ev.key === 'F1' || key === 'f1')) { ev.preventDefault(); state.refs.navbar?.showAbout?.(); return; }
     if (!mod && !ev.altKey && ev.key === 'Escape') {
       if (!document.querySelector('dialog[open], .is-open, [popover]:popover-open')) { ev.preventDefault(); state.refs.onPanic?.(); }
       return;
     }
-    if (!mod && key === 'b') { ev.preventDefault(); state.refs.bankDrawer?.toggle(state.focusedPart); return; }
     if (!mod) return;
+    if (ev.shiftKey) {
+      if (key === 'a') { ev.preventDefault(); state.refs.arpModal?.toggle(state.focusedPart); return; }
+      if (key === 'd') { ev.preventDefault(); state.refs.padModal?.toggle(state.focusedPart); return; }
+      if (key === 'c') { ev.preventDefault(); state.refs.chordModal?.toggle(state.focusedPart); return; }
+      if (key === 'l') { ev.preventDefault(); state.refs.onOpenMidiLearn?.(); return; }
+    }
     const actions: Record<string, (() => void) | undefined> = {
-      n: () => state.refs.onNewProject?.(),
-      f: () => state.refs.fxRackModal?.toggle(), l: () => state.refs.globalLfoModal?.toggle(),
+      n: () => state.refs.onNewProject?.(), f: () => state.refs.fxRackModal?.toggle(), l: () => state.refs.globalLfoModal?.toggle(),
       p: () => { state.syncPianoRollForPart(state.focusedPart); state.refs.pianoRollModal?.toggle(); },
-      k: () => state.refs.performanceModal?.toggle(),
-      g: () => state.refs.grooveModal?.open(-1), m: () => state.refs.toggleSongDrawer?.(),
-      e: () => state.refs.onOpenExport?.(),
-      s: () => state.refs.onSavePreset?.(ev.shiftKey), o: () => state.refs.onOpenBankFile?.(),
-      z: () => (ev.shiftKey ? state.refs.onRedo?.() : state.refs.onUndo?.()),
-      y: () => state.refs.onRedo?.(),
-      b: () => (ev.shiftKey ? state.refs.onToggleCompare?.() : undefined),
+      k: () => state.refs.performanceModal?.toggle(), g: () => state.refs.grooveModal?.open(-1), m: () => state.refs.toggleSongDrawer?.(),
+      e: () => state.refs.onOpenExport?.(), s: () => state.refs.onSavePreset?.(ev.shiftKey), o: () => state.refs.onOpenBankFile?.(),
+      z: () => (ev.shiftKey ? state.refs.onRedo?.() : state.refs.onUndo?.()), y: () => state.refs.onRedo?.(),
+      b: () => { if (ev.shiftKey) state.refs.onToggleCompare?.(); },
+      u: () => state.refs.onOpenMidiLearn?.(), j: () => state.refs.megamixModal?.toggle(),
+      i: () => state.refs.routeModal?.open(state.focusedPart), t: () => state.refs.toneDrawer?.toggle(state.focusedPart),
       ',': () => state.refs.settingsModal?.toggle(), '4': () => state.refs.onToggleProbe?.(),
     };
     const fn = actions[key];
@@ -102,6 +107,7 @@ export function bindTelemetry(bridge: McxHostBridge, state: McxAppState, scopeVi
 
   bridge.onTelemetry((tel) => {
     state.updateLcdLine1(tel.activeVoices);
+    state.refs.navbar?.setVoiceCount(tel.activeVoices, 64);
     scopeView?.pushTelemetry(tel);
     state.refs.onSongTelemetry?.(tel);
     state.refs.masterPanel?.updateMeter(tel.peakL, tel.peakR);

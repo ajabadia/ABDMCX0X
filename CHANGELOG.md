@@ -8,6 +8,52 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Panel Hardware Fiel para Minimoog Model D (`MinMgEnginePanel`) y Soporte `LO (-36 st)`:**
+  - Rediseño completo en [`ABDShared/Components/SynthEngines/MinMg/`](../ABDShared/Components/SynthEngines/MinMg/MinMgEnginePanel.js) (`MinMgEnginePanel.js`, `minMgControls.js`, `minMgParamSpecs.js`, `minMg-panel.css`) replicando las 5 columnas del hardware original (`CONTROLLERS`, `OSCILLATOR BANK`, `MIXER`, `MODIFIERS`, `OUTPUT`) sin scroll horizontal.
+  - Añadidos selectores de 6 posiciones (`LO`, `32'`, `16'`, `8'`, `4'`, `2'`) con ampliación de rango `-36..24` st en [`MinMgSoundEngine.cpp`](../ABDShared/Code/SynthEngines/MinMg/MinMgSoundEngine.cpp), formas de onda SVG, 4 switches basculantes azules `ON/OFF` en el Mixer, `GLIDE` en Controllers, `DECAY` en Modifiers y tira inferior `EXTENDIDO` (`Rango Bend`, `Seg. Tecl`, `Rel. VCF`, `Rel. VCA`) (`tests/minMgEnginePanel.test.js` **2/2**).
+- **Modalización de Parámetros Globales y Normalización de `GrooveShuffle`, `PerformanceDeck` y `DiagnosticProbe`:**
+  - [`McxGlobalDrawer.ts`](WebUI/src/ui/McxGlobalDrawer.ts) convertido de drawer lateral a modal flotante draggable (`mcx-global-dialog`) sobre `createModalDialog`.
+  - Unificación de cabeceras, tipografías, badges y botones `[X]` SVG 26×26px en [`grooveShuffleViews.js`](../ABDShared/Components/GrooveShuffle/grooveShuffleViews.js), [`performanceDeckViews.js`](../ABDShared/Components/PerformanceDeck/performanceDeckViews.js), [`DiagnosticProbeI18n.js`](../ABDShared/Code/DiagnosticProbe/WebUI/DiagnosticProbeI18n.js) y blindaje `flex-wrap: nowrap` en [`modal-dialog.css`](../ABDShared/Assets/styles/components/modal-dialog.css).
+- **Culminación al 100% de la Migración de Modales a `createModalDialog` (Framework WebFrame):**
+  - [`McxRenameBankModal.ts`](WebUI/src/ui/McxRenameBankModal.ts) migrado por completo a `createModalDialog` (< 115 líneas). Totalmente accesible, soporte `closedby="any"` y chips de sugerencias rápidas.
+  - [`McxExportModal.ts`](WebUI/src/ui/McxExportModal.ts) migrado por completo a `createModalDialog` (< 160 líneas). Cabecera estandarizada con badge `EXPORT`, drag to DAW y renderizado WAV multicanal / stems.
+  - [`McxSettingsModal.ts`](WebUI/src/ui/McxSettingsModal.ts) y [`McxSettingsModalView.ts`](WebUI/src/ui/McxSettingsModalView.ts) migrados a `createModalDialog` (< 175 líneas). Cabecera unificada con título Sans Bold 12px, badge `CONFIG` y botón de cierre estándar.
+  - [`McxSynthModal.ts`](WebUI/src/ui/McxSynthModal.ts), [`McxInstrumentRouteModal.ts`](WebUI/src/ui/McxInstrumentRouteModal.ts), [`McxSoundBankModal.ts`](WebUI/src/ui/McxSoundBankModal.ts), [`McxSavePresetModal.ts`](WebUI/src/ui/McxSavePresetModal.ts), [`McxMegamixModal.ts`](WebUI/src/ui/McxMegamixModal.ts), [`McxChordModal.ts`](WebUI/src/ui/McxChordModal.ts) y [`McxSysExInspectorModal.ts`](WebUI/src/ui/McxSysExInspectorModal.ts) completamente operativos sobre `createModalDialog`.
+  - Homogeneizadas las cabeceras de paneles complementarios y drawers (`mcx-bottom-drawers.css`, `mpc-pad-modal.css`, `mcx-base.css`) al estándar `[Badge 9px Mono] [Título 12px Sans Bold Uppercase] [Subtítulo 9.5px Mono] [X 26×26px]`.
+- **Estandarización Universal de Tipografías y Cabeceras de Modales (`mcx-base.css` y `ABDShared`):**
+  - Homogeneizadas todas las modales de la suite (`.mcx-*-title`, `.glfo-modal-title`, `.fx-rack-title`, `.abd-pad-title`, `.abd-modal-title`): `font-family: var(--font-sans); font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;`.
+  - Badges mono estandarizados (`.glfo-modal-badge`, `.fx-rack-badge`, `.abd-pad-badge`, etc.): `font-family: var(--font-mono); font-size: 9px; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase;`.
+  - Botones de cierre universales (`.glfo-modal-close`, `.fx-rack-close-btn`): normalizados a 26×26px con hover acento estándar.
+- **Saneamiento Definitivo de MIDI Learn Modal:**
+  - En [`McxMidiLearnWiring.ts`](WebUI/src/app/McxMidiLearnWiring.ts), retirada la cabecera interna duplicada de `createMidiLearnDrawerContent` al instanciar dentro del modal (`.drawer-header.remove()`).
+  - Botón $[X]$ de la cabecera principal con listener directo e infalible de cierre (`closeDrawer()`).
+- **Coherencia Total de Envíos por Canal (Sends A..D) y Armario Rack 19'':**
+  - Mapeo inicial 1:1 `sendTargets = [0, 1, 2, 3]` en [`McxRackColumn.ts`](WebUI/src/ui/McxRackColumn.ts), [`McxToneDrawerFxPicker.ts`](WebUI/src/ui/McxToneDrawerFxPicker.ts) y [`main.ts`](WebUI/src/main.ts).
+  - Estado interactivo cuando un envío no tiene efecto asignado: muestra `+ B{slot}: ELEGIR FX` en lugar de un `OFF SIN EFECTO` estéril con knob deshabilitado, permitiendo al usuario conectar y asignar efectos inmediatamente.
+- **Corrección en Formateo Bipolar Akai Z4/Z8 Sampler:**
+  - En [`AkaiZ48EnginePanel.js`](../ABDShared/Components/SynthEngines/AkaiZ48/AkaiZ48EnginePanel.js), implementación de redondeo simétrico (`rSym`) en `fmt()`, resolviendo la discrepancia de `Math.round(-49.5)` de JavaScript y dejando el test `akaiZ48EnginePanel.test.js` en verde (5/5).
+
+### Added
+- **Unificación Canónica de Modales y Diálogos (`MODAL_STYLE_MATRIX.md` y DRY):**
+  - Botón de cierre universal `.mcx-modal-close-btn` en [`mcx-base.css`](WebUI/src/styles/mcx-base.css) (26×26px, borde sutil, icono SVG uniforme y hover acento).
+  - Estructura canónica de cabecera: `[Badge Mono]` + `[Título Sans Bold]` + `[Subtítulo Mono]` + `[Acciones / Controles]` + `[Botón X]` en [`McxChordModal.ts`](WebUI/src/ui/McxChordModal.ts), [`McxMegamixModal.ts`](WebUI/src/ui/McxMegamixModal.ts), [`McxSysExInspectorModal.ts`](WebUI/src/ui/McxSysExInspectorModal.ts) y diálogos asociados.
+  - Ocultación de cabecera duplicada interna en MIDI Learn y estandarización del backdrop (`backdrop-filter: blur(2px)`).
+- **Revisión Profunda y Cierre Fiable en MIDI Learn:**
+  - En [`McxMidiLearnWiring.ts`](WebUI/src/app/McxMidiLearnWiring.ts) y [`midiLearnDrawer.js`](../ABDShared/Components/MidiLearn/midiLearnDrawer.js), se unificó la cabecera trasladando las acciones `[Insignias]`, `[Importar]`, `[Exportar]` y `[Limpiar]` a la cabecera principal, delegando el cierre del botón $[X]$ en el elemento `<dialog>` y soportando Escape/cancel nativo.
+  - Sincronización en [`main.ts`](WebUI/src/main.ts) con `toggleDrawer(-1)` para que `Alt+L` o el menú abran y cierren la ventana alternativamente.
+  - Traducción completa de literales e interfaz al español (i18n): `ÚLTIMA ENTRADA MIDI:`, `Aprender Movimiento`, `+ Fila Manual`, `Sin Asignaciones MIDI Learn Activas`, `PERFIL:`, `Cargar`, `Auto`, `Reescanear`.
+- **Arquitectura de Envíos (Sends A..D) y Rack de Efectos 19'' Coherente:**
+  - Corrección del ruteo en [`McxRackColumn.ts`](WebUI/src/ui/McxRackColumn.ts): mapeo predeterminado 1:1 `[0, 1, 2, 3]` (Envío A $\rightarrow$ Bahía 1 Reverb, Envío B $\rightarrow$ Bahía 2 Chorus/Modulación, Envío C $\rightarrow$ Bahía 3 Delay, Envío D $\rightarrow$ Bahía 4 Aux/Drive).
+  - Auto-conexión al montar efectos en el rack: al asignar un efecto a una bahía $k < 4$ mediante `mountSlotEffect`, si el envío correspondiente estaba en `-1`, se auto-asocia inmediatamente; al desmontar, el envío pasa a `OFF`.
+  - Interactividad completa en el panel de parte/canal ([`McxToneDrawerFxPicker.ts`](WebUI/src/ui/McxToneDrawerFxPicker.ts)): clic en cualquiera de las 4 tarjetas `[data-send-target]` abre el popover `openRackSlotPickerPopover` para rutear a cualquier bahía activa (`B1..B8`) o `DESCONECTAR (OFF)`.
+  - Insignias de asignación de envío (`ENV A`, `ENV B`, `ENV C`, `ENV D`) visibles en cada módulo ocupado del Armario Rack 19'' ([`McxRackColumnViews.ts`](WebUI/src/ui/McxRackColumnViews.ts)).
+- **Familia Akai (S950 / S3000 / Z4 / Z8) y Efectos de Estudio:**
+  - Integración de carátulas fotorealistas optimizadas a 512px para efectos Akai S5000/S6000 (`akai-s5000-multidelay.webp`, `akai-s5000-multireverb.webp`, `akai-s5000-modulation.webp`) y EB16 (`akai-eb16-multimodulation.webp`, `akai-eb16-studio-reverb.webp`).
+  - Paneles canónicos para Akai S950 y Akai S3000 con adaptación a tokens `--color-*` en `ABDShared/Components/SynthEngines/`.
+- **Cobertura Total de Atajos de Teclado Universales:**
+  - Asignados atajos a todas las herramientas: `Alt+L` (MIDI Learn), `Ctrl+J` (Megamix), `Ctrl+I` (Routing), `Alt+S` (Synth), `Ctrl+Shift+A` (Arp), `Ctrl+Shift+D` (Pads), `Ctrl+Shift+C` (Chords), `Alt+X` (SysEx), `Alt+G` (Global Session), `F1` (About).
+
+### Added
 - **Undo/Redo (`Ctrl+Z`/`Ctrl+Y`) y Compare (`A/B`, `Ctrl+Shift+B`):**
   - [`McxHistoryManager.ts`](WebUI/src/app/McxHistoryManager.ts) (179 lín.) y [`McxHistoryWiring.ts`](WebUI/src/app/McxHistoryWiring.ts) (156 lín.) con coalescencia continua de knobs (350 ms), snapshots de partes/BPM/layout y sincronización diferencial contra `McxHostBridge`.
   - Controles rápidos `↶` / `↷` / `A/B` en [`McxNavbar.ts`](WebUI/src/ui/McxNavbar.ts) (`#mcx-btn-undo`, `#mcx-btn-redo`, `#mcx-btn-compare`), entradas en el menú **Edición** ([`McxNavbarMenus.ts`](WebUI/src/ui/McxNavbarMenus.ts)) y atajos globales (`McxHistoryManager.test.ts` **8/8** + `McxHistoryWiring.test.ts` **2/2**).

@@ -1,5 +1,6 @@
 /* ABDMCX0X -- McxBankLayout.test.ts: 8x8 bank engine and pin behaviour. The route-modal port render
- * and the bank-metadata JSON live in McxBankLayoutPortsJson.test.ts (split 2026-11-29). */
+ * lives in McxInstrumentRouteModalView.test.ts and the bank-metadata JSON in McxBankLayoutJson.test.ts
+ * (split 2026-11-29, reviewed 2026-11-30). */
 
 import { describe, expect, it } from 'vitest';
 import {

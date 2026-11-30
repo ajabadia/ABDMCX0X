@@ -1,0 +1,137 @@
+{
+  "machine": "tama_ts_500",
+  "folder": "Tama TS-500",
+  "bank": "Tama_TS_500_Drums.abdbank",
+  "id": "tama_ts_500_drums",
+  "bankId": "tama_ts_500_drums",
+  "bankName": "Tama TS 500",
+  "name": "Tama TS 500",
+  "author": "Tama / ABDSynths",
+  "description": "15 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "SnareDrum3.wav",
+      "note": 24,
+      "family": "snare",
+      "name": "Snaredrum3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum1.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Bassdrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum2.wav",
+      "note": 26,
+      "family": "snare",
+      "name": "Bassdrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "BassDrum4.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Bassdrum4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HT3.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "Ht3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LT1.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "Lt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LT2.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Lt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "LT3.wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Lt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MT1.wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Mt1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MT2.wav",
+      "note": 33,
+      "family": "perc",
+      "name": "Mt2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "MT3.wav",
+      "note": 34,
+      "family": "perc",
+      "name": "Mt3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snaredrum1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "SnareDrum2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snaredrum2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HT2.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "Ht2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "HT1.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Ht1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

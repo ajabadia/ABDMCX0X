@@ -1,0 +1,82 @@
+{
+  "machine": "casio_vl_tone",
+  "folder": "Casio VL-Tone",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Casio VL1 DaDaDa.wav",
+      "family": null,
+      "display": "Casio Vl1 Dadada",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 299924
+      }
+    },
+    {
+      "file": "Casio VL1 Fantasy.wav",
+      "family": null,
+      "display": "Casio Vl1 Fantasy",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 50800
+      }
+    },
+    {
+      "file": "Casio VL1 Flute.wav",
+      "family": null,
+      "display": "Casio Vl1 Flute",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 46064
+      }
+    },
+    {
+      "file": "Casio VL1 Guitar.wav",
+      "family": null,
+      "display": "Casio Vl1 Guitar",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41280
+      }
+    },
+    {
+      "file": "Casio VL1 Piano.wav",
+      "family": null,
+      "display": "Casio Vl1 Piano",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 41180
+      }
+    },
+    {
+      "file": "Casio VL1 Violin.wav",
+      "family": null,
+      "display": "Casio Vl1 Violin",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 51312
+      }
+    }
+  ]
+}

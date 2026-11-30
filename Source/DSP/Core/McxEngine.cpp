@@ -1,8 +1,8 @@
 #include "McxEngine.h"
+#include "McxEngineStemHelpers.h"
 #include "../../Core/McxFactoryBank.h"
 #include "../../Sequencer/McxPatternSequencer.h"
 #include "../../Sequencer/McxSongAndScenes.h"
-
 #include <algorithm>
 #include <cmath>
 namespace abdmcx
@@ -96,14 +96,14 @@ void McxEngine::reset() noexcept
         channelStrips_[idx].reset();
         auto& p = parts_[idx];
         p.arp.reset();
+        p.bankSource.clear();
         p.latchedNoteMap.fill(-1);
         for (auto& slot : p.drumSlots)
             slot.activeSounding = false;
     }
     (void)engineRegistry_.collectUnusedWaves();
 }
-
-void McxEngine::processAudio(float* left, float* right, int numSamples) noexcept
+void McxEngine::processAudio(float* left, float* right, int numSamples, float* stemL, float* stemR, std::uint64_t auxRoutedMask) noexcept
 {
     if (!left || !right || numSamples <= 0)
         return;
@@ -196,13 +196,16 @@ void McxEngine::processAudio(float* left, float* right, int numSamples) noexcept
                 delL_.data(), delR_.data(), auxL_.data(), auxR_.data(),
                 chunk, csp, isPartAudible(pIdx));
 
+            const bool routedToAux = stemL != nullptr && stemR != nullptr && pIdx < 16
+                && ((auxRoutedMask >> static_cast<unsigned>(pIdx)) & 1ull) != 0ull;
+            if (routedToAux) copyPartStem(stemL, stemR, pIdx, numSamples, offset, chunk, partL_.data(), partR_.data());
+
             float pMax = 0.0f;
             for (int s = 0; s < chunk; ++s)
             {
                 const float sL = partL_[static_cast<std::size_t>(s)];
                 const float sR = partR_[static_cast<std::size_t>(s)];
-                dryL_[static_cast<std::size_t>(s)] += sL;
-                dryR_[static_cast<std::size_t>(s)] += sR;
+                if (!routedToAux) { dryL_[static_cast<std::size_t>(s)] += sL; dryR_[static_cast<std::size_t>(s)] += sR; }
                 pMax = std::max(pMax, std::max(std::abs(sL), std::abs(sR)));
             }
             partPeaks_[idx] = std::max(partPeaks_[idx], pMax);
@@ -287,13 +290,7 @@ void McxEngine::processAudio(float* left, float* right, int numSamples) noexcept
         offset += chunk;
     }
 
-    const float midiDecay = std::exp(-static_cast<float>(numSamples) / static_cast<float>(sampleRate_ * 0.14));
-    for (float& mp : partMidiPeaks_)
-    {
-        mp *= midiDecay;
-        if (mp < 1e-4f)
-            mp = 0.0f;
-    }
+    decayPartMidiPeaks(partMidiPeaks_, numSamples, sampleRate_);
 }
 
 } // namespace abdmcx

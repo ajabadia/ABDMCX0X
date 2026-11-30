@@ -16,6 +16,7 @@ set(MCX_CORE_DSP_SOURCES
     Source/Sequencer/McxPatternSequencerRecord.cpp
     Source/Sequencer/McxEngineSequencer.cpp
     Source/Sequencer/McxSongAndScenes.cpp
+    Source/Sequencer/McxChordEngine.cpp
     Source/MIDI/HardwareMirrorRouter.cpp
     Source/Hardware/McxHardwareBridge.cpp
     Source/Hardware/McxHardwareInbound.cpp
@@ -24,4 +25,14 @@ set(MCX_CORE_DSP_SOURCES
     Source/Core/McxMultiBankManager.cpp
     Source/Core/McxLibraryService.cpp
     Source/Core/McxLibraryBankScanner.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/TrDrumsCore.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/Tr808DspCore.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/Tr808SoundEngine.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/Tr909DspCore.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/Tr909SoundEngine.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/TrDigitalSoundEngine.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/TrDigitalPcmBanks.cpp
+    ../ABDShared/Code/SynthEngines/MinMg/MinMgCore.cpp
+    ../ABDShared/Code/SynthEngines/MinMg/MinMgSoundEngine.cpp
+    ../ABDShared/Code/SynthEngines/MinMg/MinMgSoundEngineRt.cpp
 )

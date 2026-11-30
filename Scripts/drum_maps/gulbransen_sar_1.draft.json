@@ -1,0 +1,406 @@
+{
+  "machine": "gulbransen_sar_1",
+  "folder": "Gulbransen SAR-1",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "BD_1.wav",
+      "family": "kick",
+      "display": "Bd 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17816
+      }
+    },
+    {
+      "file": "BD_2.wav",
+      "family": "kick",
+      "display": "Bd 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 17368
+      }
+    },
+    {
+      "file": "BD_3.wav",
+      "family": "kick",
+      "display": "Bd 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23584
+      }
+    },
+    {
+      "file": "HH_1.wav",
+      "family": null,
+      "display": "Hh 1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23264
+      }
+    },
+    {
+      "file": "HH_2.wav",
+      "family": null,
+      "display": "Hh 2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32112
+      }
+    },
+    {
+      "file": "HH_3.wav",
+      "family": null,
+      "display": "Hh 3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32024
+      }
+    },
+    {
+      "file": "HH_4.wav",
+      "family": null,
+      "display": "Hh 4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32296
+      }
+    },
+    {
+      "file": "HH_5.wav",
+      "family": null,
+      "display": "Hh 5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32408
+      }
+    },
+    {
+      "file": "HH_o1.wav",
+      "family": null,
+      "display": "Hh O1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 54208
+      }
+    },
+    {
+      "file": "HH_o2.wav",
+      "family": null,
+      "display": "Hh O2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 53216
+      }
+    },
+    {
+      "file": "Per1.wav",
+      "family": "perc",
+      "display": "Per1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30200
+      }
+    },
+    {
+      "file": "Per2.wav",
+      "family": "perc",
+      "display": "Per2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30828
+      }
+    },
+    {
+      "file": "Per3.wav",
+      "family": "perc",
+      "display": "Per3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32416
+      }
+    },
+    {
+      "file": "Per4.wav",
+      "family": "perc",
+      "display": "Per4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 31796
+      }
+    },
+    {
+      "file": "Per6.wav",
+      "family": "perc",
+      "display": "Per6",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 30148
+      }
+    },
+    {
+      "file": "Per7.wav",
+      "family": "perc",
+      "display": "Per7",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 42128
+      }
+    },
+    {
+      "file": "Per8.wav",
+      "family": "perc",
+      "display": "Per8",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 64512
+      }
+    },
+    {
+      "file": "Rim1.wav",
+      "family": "rim",
+      "display": "Rim1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 1492
+      }
+    },
+    {
+      "file": "Rim2.wav",
+      "family": "rim",
+      "display": "Rim2",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15300
+      }
+    },
+    {
+      "file": "Rim3.wav",
+      "family": "rim",
+      "display": "Rim3",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 840
+      }
+    },
+    {
+      "file": "Rim4.wav",
+      "family": "rim",
+      "display": "Rim4",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 2024
+      }
+    },
+    {
+      "file": "Rim5.wav",
+      "family": "rim",
+      "display": "Rim5",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7944
+      }
+    },
+    {
+      "file": "SD_01.wav",
+      "family": "snare",
+      "display": "Sd 01",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 23560
+      }
+    },
+    {
+      "file": "SD_02.wav",
+      "family": "snare",
+      "display": "Sd 02",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21704
+      }
+    },
+    {
+      "file": "SD_03.wav",
+      "family": "snare",
+      "display": "Sd 03",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19392
+      }
+    },
+    {
+      "file": "SD_04.wav",
+      "family": "snare",
+      "display": "Sd 04",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21764
+      }
+    },
+    {
+      "file": "SD_05.wav",
+      "family": "snare",
+      "display": "Sd 05",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 45184
+      }
+    },
+    {
+      "file": "SD_06.wav",
+      "family": "snare",
+      "display": "Sd 06",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34912
+      }
+    },
+    {
+      "file": "SD_07.wav",
+      "family": "snare",
+      "display": "Sd 07",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15288
+      }
+    },
+    {
+      "file": "SD_08.wav",
+      "family": "snare",
+      "display": "Sd 08",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 12320
+      }
+    },
+    {
+      "file": "SD_09.wav",
+      "family": "snare",
+      "display": "Sd 09",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 15104
+      }
+    },
+    {
+      "file": "SD_10.wav",
+      "family": "snare",
+      "display": "Sd 10",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14976
+      }
+    },
+    {
+      "file": "SD_11.wav",
+      "family": "snare",
+      "display": "Sd 11",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 14880
+      }
+    }
+  ]
+}

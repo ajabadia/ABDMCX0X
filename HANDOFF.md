@@ -1,20 +1,46 @@
 # HANDOFF — ABDMCX0X
 
-> **Última actualización:** 2026-11-25 · **Estado actual:** **Fases 0–14 (`64` pistas + Emax II), Print→SEQ, Sequences Library, `PerformanceDeck` + Picker modal (`14/14` specs), Autodetección MIDI Learn en disco, y Bloque 5 completo (Track/Bank Mute `Q·BAR`, `16` `motionLanes` por hash `uint32_t`, Tap Tempo + `SYNC: HOST|INT`, Q-Links contextuales y Megamix cuantizado al compás) implementados.** Compilación C++20 + CTest pendiente de ejecución del usuario (`.\build.bat full`).
+> **Última actualización:** 2026-11-27 · **Estado actual:** **Migración total al 100% de modales en ABDMCX0X a `createModalDialog` (`WebFrame`) incluyendo `McxGlobalDrawer` y `GrooveShuffleModal`, Unificación canónica de cabeceras (`[Badge 9px Mono] [Título 12px Sans Bold Uppercase] [Subtítulo 9.5px Mono] [X 26×26px]`), Panel Hardware Fiel de Minimoog Model D (5 columnas + tira extendida + 6 rangos `LO..2'` + switches Mixer/Glide/Decay), Multi-Out DAW `16×2` verificado con `pluginval` (Nivel 5, exit `0`) y Familia Akai (S950/S3000/S5000/Z4/Z8/MPC4000) completada.** Vitest: **141/141 en ABDMCX0X (28 suites)** y **ABDShared** en verde (`minMgEnginePanel.test.js` 2/2, `akaiZ48EnginePanel.test.js` 6/6, `grooveShuffleModal.test.js` 4/4).
 
 ---
 
-## 0. Estado Actualizado (2026-11-25)
+## 0. Estado Actualizado (2026-11-27)
 
-- **Arquitectura multi-motor y secuenciador:** `64` pistas en 4 bancos (`A..D`), motores `StructuredRompler` (Z-Plane + efectos), `EmaxSynth` (EMAX / Emax II `.EB2`/`.EM2`), `LinearArithmetic`, `Mcs48Synth` (TR-707/727) y `Tb303Synth`, además de `Print→SEQ` y **Sequences Library** (browsing `.mcxseq`/`.mid` + importación/exportación MIDI/SF2).
-- **Performance en directo (Bloque 3B + Bloque 5):**
-  - **`PerformanceDeck` (`Nuke`) compartido en `ABDShared/Components/PerformanceDeck/`:** estilo circular Nuke, transporte inferior junto a `M/S`, diálogo modal de selección agrupada y buscable por literal (`PerformanceParamPickerModal.ts`), desfase visual de latido en modo `Edit` y **specs completas de Nuke en los `14/14` engines** en `Docs/specs/ENGINE_CREATION_GUIDE.md`.
-  - **Mutación / Capas / Carriles C++20:** `McxQuantizedMuteState.h` (`Q·BAR`), `McxPadLayerSelector.h` (Velocity Zones / Round-Robin / Random), `McxPatternSequencer.h` ampliado a **`16` `motionLanes` RT-safe** por hash `uint32_t` FNV-1a de `paramId`, y toggle **`SYNC: HOST | INT`** en `McxEngine::setHostSyncEnabled(...)` (`Tests/McxPhase15LivePerfTests.cpp` T1–T6).
-  - **Transporte y Performance UI:** `CompactTransportBar` + `McxMasterPanel` con **Tap Tempo** dedicado y **`SYNC: HOST | INT`**; barra colapsable de **4 Q-Links contextuales** (`McxQLinksBar.ts`: `MIX|TONE|RACK|PADS|MST` + `AUTO`); y diálogo modeless **Megamix cuantizado al compás** (`McxMegamixController.ts` + `McxMegamixModal.ts`: 8 slots `.mcxprj`, `Q: 1B|2B|4B`, `BPM: LOCK|PROJ`).
+- **Migración Total al 100% de Modales Locales a `createModalDialog` (`WebFrame` en `ABDShared`):**
+  - **`McxMegamixModal.ts` (< 90 lín.):** Migrado a `createModalDialog`, con `qbars` y `bpm-lock` en `actionsWrap`, renderizado de tarjetas en `body`.
+  - **`McxChordModal.ts` (< 175 lín.):** Migrado a `createModalDialog`, integrando los 16 pads, selectores de escala/voicing/strum y botones de acción en `body`.
+  - **`McxSysExInspectorModal.ts` (< 150 lín.):** Migrado a `createModalDialog`, montando `Identity Req` y `Send Edited` en `actionsWrap`.
+  - **`McxSynthModal.ts` (< 160 lín.):** Migrado a `createModalDialog`, integrando `[Cambiar Instrumento]` en `actionsWrap` y `EnginePanelHost` en `body`.
+  - **`McxInstrumentRouteModal.ts` (< 190 lín.):** Migrado a `createModalDialog`, con píldora de pista en cabecera y pestañas de ruteo/presets.
+  - **`McxSoundBankModal.ts` (< 140 lín.):** Migrado a `createModalDialog`, con lista de bancos y buscador.
+  - **`McxSavePresetModal.ts` (< 110 lín.):** Migrado a `createModalDialog`, con formulario de guardado y badges.
+  - **`McxRenameBankModal.ts` (< 115 lín.):** Migrado a `createModalDialog`, con chips rápidos, soporte `closedby="any"` y persistencia reactiva.
+  - **`McxExportModal.ts` (< 160 lín.):** Migrado a `createModalDialog`, con SMF Type 1, drag-to-DAW y bounce offline WAV.
+  - **`McxSettingsModal.ts` (< 175 lín.) y `McxSettingsModalView.ts`:** Migrados a `createModalDialog`, eliminando cabecera duplicada y normalizando título/badge.
+- **Estandarización Universal de Tipografías y Cabeceras en toda la Suite:**
+  - Homogeneizadas todas las modales en `WebUI/src/styles/mcx-base.css`, `mcx-bottom-drawers.css` y `ABDShared/Assets/styles/components/`:
+    * Títulos: `font-family: var(--font-sans); font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;`.
+    * Badges: `font-family: var(--font-mono); font-size: 9px; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase;`.
+    * Subtítulos: `font-family: var(--font-mono); font-size: 9.5px; font-weight: 600; color: var(--color-text-dim);`.
+    * Botón de cierre: universal de 26×26px con SVG 14×14 en viewBox 24×24 y hover acento.
+  - Ajustados `global-lfo-modal/shell.css`, `multi-bus-fx-rack/shell-lcd.css`, `mpc-pad-modal.css` y `mcx-bottom-drawers.css`.
+- **Saneamiento Definitivo de MIDI Learn:**
+  - Eliminada la segunda cabecera interna redundante en `McxMidiLearnWiring.ts` (`.drawer-header.remove()`).
+  - Listener directo de cierre en el botón $[X]$ de la cabecera principal (`closeDrawer()`), asegurando cierre inmediato tanto por botón como por Escape nativo.
+  - Traducción al español (i18n): `ÚLTIMA ENTRADA MIDI:`, `Aprender Movimiento`, `+ Fila Manual`, `Sin Asignaciones MIDI Learn Activas`, etc.
+- **Arquitectura de Envíos (Sends A..D) y Rack de Efectos 19'' Coherente:**
+  - Mapeo inicial 1:1 `sendTargets = [0, 1, 2, 3]` en `McxRackColumn.ts`, `McxToneDrawerFxPicker.ts` y `main.ts`.
+  - Tarjetas de envío interactivas: al hacer clic en cualquiera de las 4 tarjetas `[data-send-target]` se abre el popover selector para rutear a cualquier bahía activa (`B1..B8`) o `DESCONECTAR (OFF)`. Si no hay efecto cargado, muestra `+ B{slot}: ELEGIR FX` para permitir carga directa.
+  - Insignias visuales `ENV A..D` en los módulos ocupados del Armario Rack 19''.
+- **Corrección en Formateo Bipolar Akai Z4/Z8 Sampler:**
+  - En `AkaiZ48EnginePanel.js`, implementación de redondeo simétrico (`rSym`) en `fmt()`, resolviendo la discrepancia de `Math.round(-49.5)` de JavaScript y dejando el test `akaiZ48EnginePanel.test.js` en verde (5/5).
+- **Pruebas y Verificación Automatizada:**
+  - **ABDMCX0X:** 141/141 tests pasando (28 suites de Vitest).
+  - **ABDShared:** 838/839 tests pasando (80 suites de Vitest, 1 skipped intencional).
 - **Pendientes activos priorizados (ver `ROADMAP.md`):**
-  1. Hardware Externo (`H1–H4`): integración con `ABDShared/Code/HardwareMidiDetect`, `HardwareDrivers` y `LiveSysExInspector`.
-  2. Chord Mode / Harmonizer (`McxChordGenerator` + pad chords) y Slice 2 de `BankManager` compartido.
-  3. Soporte nativo `REX2` / `.rcy` (wrapper SDK REX), salidas DAW multi-out (`16×2`), validación `pluginval` strictness 5+, e integración final de DSP `ABDMCX0X` en `ABDAudioLab`.
+  1. **Migración `WebFrame` en otros sintetizadores de la suite:** Extender `createModalDialog` hacia los proyectos independientes (`ABDMS2000`, `ABDEep`, `ABDJX3P`).
+  2. **Ingesta REX2 (`.rx2`) en `ABDNeuModMakr`:** Integrar la decodificación de slices hacia keygroups de `.abdbank`.
+  3. **Calibración física en `ABDAudioLab` (no bloqueante):** Capturar respuestas al impulso de unidades hardware físicas para curvas de efectos (`kMeasuredHardware = false`).
 
 ---
 

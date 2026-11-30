@@ -13,6 +13,34 @@
 namespace abdmcx
 {
 
+/** @brief Lightweight, allocation-free reference to the bank item loaded into a part. */
+struct McxBankSourceBinding
+{
+    enum Kind : int { None = 0, Tone = 1, DrumKit = 2, Wave = 3 };
+    static constexpr std::size_t kIdSize = 64;
+
+    int bankSlot { -1 };
+    int itemIndex { -1 };
+    int kind { None };
+    char bankId[kIdSize] {};
+    char itemId[kIdSize] {};
+
+    static void copy(char* dst, std::string_view src) noexcept
+    {
+        const std::size_t n = std::min(src.size(), kIdSize - 1);
+        std::memset(dst, 0, kIdSize);
+        if (n > 0) std::memcpy(dst, src.data(), n);
+    }
+
+    void set(int slot, int index, int itemKind, std::string_view bank, std::string_view item) noexcept
+    {
+        bankSlot = slot; itemIndex = index; kind = itemKind;
+        copy(bankId, bank); copy(itemId, item);
+    }
+
+    void clear() noexcept { bankSlot = -1; itemIndex = -1; kind = None; bankId[0] = '\0'; itemId[0] = '\0'; }
+};
+
 /**
  * @brief Per-part Groovebox workstation track state (mixer strip, MIDI/hardware
  * routing, modulation offsets, arpeggiator, and facade views into Rompler state).
@@ -47,6 +75,7 @@ struct McxPartState
     char midiOutDeviceName[64] {};
     char midiInDeviceName[64] {};
     char customPresetName[48] {};
+    McxBankSourceBinding bankSource {};
 
     void setMidiOutDeviceName(std::string_view name) noexcept
     {

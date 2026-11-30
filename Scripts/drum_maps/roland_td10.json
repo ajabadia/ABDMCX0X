@@ -1,0 +1,217 @@
+{
+  "machine": "roland_td10",
+  "folder": "Roland TD10",
+  "bank": "Roland_TD10_Drums.abdbank",
+  "id": "roland_td10_drums",
+  "bankId": "roland_td10_drums",
+  "bankName": "Roland TD10",
+  "name": "Roland TD10",
+  "author": "Roland / ABDSynths",
+  "description": "25 sonidos de percussion a 48 kHz / 24 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "b2(L).wav",
+      "note": 24,
+      "family": "perc",
+      "name": "B2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bb1(L).wav",
+      "note": 25,
+      "family": "perc",
+      "name": "Bb1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "bb2(L).wav",
+      "note": 26,
+      "family": "perc",
+      "name": "Bb2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "B0(L).wav",
+      "note": 27,
+      "family": "perc",
+      "name": "B0(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "b1(L).wav",
+      "note": 28,
+      "family": "perc",
+      "name": "B1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "C1(L).wav",
+      "note": 29,
+      "family": "perc",
+      "name": "C1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "c2(L).wav",
+      "note": 30,
+      "family": "perc",
+      "name": "C2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CS1(L).wav",
+      "note": 31,
+      "family": "perc",
+      "name": "Cs1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "cs2(L).wav",
+      "note": 32,
+      "family": "perc",
+      "name": "Cs2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "D1(L).wav",
+      "note": 33,
+      "family": "perc",
+      "name": "D1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "d2(L).wav",
+      "note": 34,
+      "family": "perc",
+      "name": "D2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "DS1(L).wav",
+      "note": 35,
+      "family": "perc",
+      "name": "Ds1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "a2(L).wav",
+      "note": 76,
+      "family": "perc",
+      "name": "A2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "a1(L).wav",
+      "note": 77,
+      "family": "perc",
+      "name": "A1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "ds2(L).wav",
+      "note": 84,
+      "family": "perc",
+      "name": "Ds2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "E1(L).wav",
+      "note": 85,
+      "family": "perc",
+      "name": "E1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "e2(L).wav",
+      "note": 86,
+      "family": "perc",
+      "name": "E2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "F1(L).wav",
+      "note": 87,
+      "family": "perc",
+      "name": "F1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "f2(L).wav",
+      "note": 88,
+      "family": "perc",
+      "name": "F2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "FS1(L).wav",
+      "note": 89,
+      "family": "perc",
+      "name": "Fs1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "fs2(L).wav",
+      "note": 90,
+      "family": "perc",
+      "name": "Fs2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "G1(L).wav",
+      "note": 91,
+      "family": "perc",
+      "name": "G1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "g2(L).wav",
+      "note": 92,
+      "family": "perc",
+      "name": "G2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "GS1(L).wav",
+      "note": 93,
+      "family": "perc",
+      "name": "Gs1(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "gs2(L).wav",
+      "note": 94,
+      "family": "perc",
+      "name": "Gs2(L)",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

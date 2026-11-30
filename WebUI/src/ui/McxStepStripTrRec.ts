@@ -1,7 +1,7 @@
 /**
  * ABDMCX0X -- McxStepStripTrRec.ts
  * TR-REC Step Sequencer logic distinguishing Drum Mode vs Chromatic/Melodic Mode.
- * Strict line limit: < 200 lines. 100% tokenized.
+ * Line limit: < 200 (exception 2026-11-28 — 4 pure functions of one responsibility; see DOCS/AUDITORIA_LIMITES_LINEAS.md). 100% tokenized.
  */
 
 import { getDrumInstrument, midiToNoteName, type StepStripMode } from './McxStepStripHelpers';

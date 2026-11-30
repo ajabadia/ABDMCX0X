@@ -1,0 +1,113 @@
+{
+  "machine": "hing_hon_ek001",
+  "folder": "Hing-Hon EK001",
+  "bank": "Hing_Hon_EK001_Drums.abdbank",
+  "id": "hing_hon_ek001_drums",
+  "bankId": "hing_hon_ek001_drums",
+  "bankName": "Hing Hon EK001",
+  "name": "Hing Hon EK001",
+  "author": "Hing / ABDSynths",
+  "description": "12 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "05Ballad_HinHongEK001.wav",
+      "note": 24,
+      "family": "perc",
+      "name": "05Ballad Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "06Waltz_HinHongEK001.wav",
+      "note": 25,
+      "family": "perc",
+      "name": "06Waltz Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "07Tango_HinHongEK001.wav",
+      "note": 26,
+      "family": "perc",
+      "name": "07Tango Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "03Disco_HinHongEK001.wav",
+      "note": 27,
+      "family": "perc",
+      "name": "03Disco Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "04Pop_HinHongEK001.wav",
+      "note": 28,
+      "family": "perc",
+      "name": "04Pop Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "08Swing_HinHongEK001.wav",
+      "note": 29,
+      "family": "perc",
+      "name": "08Swing Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hat-Hin Hong.wav",
+      "note": 30,
+      "family": "perc",
+      "name": "Hat Hin Hong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-Hin Hong.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick Hin Hong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-Hin Hong.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Hin Hong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell-Hin Hong.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell Hin Hong",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "02Rhumba_HinHongEK001.wav",
+      "note": 76,
+      "family": "perc",
+      "name": "02Rhumba Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "01March_HinHongEK001.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "01March Hinhongek001",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

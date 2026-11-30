@@ -1,0 +1,201 @@
+{
+  "machine": "linn_lm2",
+  "folder": "Linn LM-2",
+  "bank": "Linn_LM2_Drums.abdbank",
+  "id": "linn_lm2_drums",
+  "bankId": "linn_lm2_drums",
+  "bankName": "Linn LM-2 LinnDrum",
+  "name": "Linn LM-2 LinnDrum",
+  "author": "Linn / ABDSynths",
+  "description": "23 sonidos de la Linn LM-2 con sus variantes Hard/Soft/Mid.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres descriptivos; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Cabasa Soft.wav",
+      "note": 24,
+      "family": "cabasa",
+      "name": "Cabasa Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Soft.wav",
+      "note": 25,
+      "family": "snare",
+      "name": "Snare Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine Soft.wav",
+      "note": 26,
+      "family": "tambourine",
+      "name": "Tambourine Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Soft.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick Hard.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Sidestick.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Sidestick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Hard.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare Mid.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare Mid",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "High Tom.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "High Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cl Hat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Cl Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Lo Tom.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Lo Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Med Hat.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Med Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Mid Tom.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Mid Tom",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Open Hat.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Open Hat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Hard.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tambourine Hard.wav",
+      "note": 54,
+      "family": "tambourine",
+      "name": "Tambourine Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cowbell.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cowbell",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride Soft.wav",
+      "note": 59,
+      "family": "ride",
+      "name": "Ride Soft",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hi Conga.wav",
+      "note": 60,
+      "family": "conga",
+      "name": "Hi Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Low Conga.wav",
+      "note": 61,
+      "family": "conga",
+      "name": "Low Conga",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cabasa Hard.wav",
+      "note": 69,
+      "family": "cabasa",
+      "name": "Cabasa Hard",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

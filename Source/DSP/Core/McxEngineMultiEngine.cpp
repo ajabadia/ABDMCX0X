@@ -16,35 +16,19 @@ void McxEngine::switchToResolvedEngine(int idx, int typeIdx, IMcxSoundEngine* ne
     if (nextEng == nullptr)
         return;
 
-    if (IMcxSoundEngine* prev = engineSlots_[uIdx]; prev != nullptr)
-    {
-        prev->allNotesOff();
-        prev->clearControlInputs();
-    }
-
-    auto& mr = modRouters_[uIdx];
-    mr.clearRoutes();
-    mr.clearDirectOffsets();
+    if (IMcxSoundEngine* prev = engineSlots_[uIdx]; prev != nullptr) { prev->allNotesOff(); prev->clearControlInputs(); }
+    auto& mr = modRouters_[uIdx]; mr.clearRoutes(); mr.clearDirectOffsets();
     lastSemanticOffsets_[uIdx] = McxTrackSemanticOffsets {};
-    parts_[uIdx].latchedNoteMap.fill(-1);
-    parts_[uIdx].arp.reset();
+    parts_[uIdx].latchedNoteMap.fill(-1); parts_[uIdx].arp.reset();
+    std::memset(parts_[uIdx].customPresetName, 0, sizeof(parts_[uIdx].customPresetName));
+    engineSlots_[uIdx] = nextEng; partEngineTypeIdx_[uIdx] = typeIdx;
+    if (callPrepare) nextEng->prepare(sampleRate_, McxOutputAndFx::kMaxChunk);
+    else { nextEng->allNotesOff(); nextEng->clearControlInputs(); }
 
-    engineSlots_[uIdx] = nextEng;
-    partEngineTypeIdx_[uIdx] = typeIdx;
-    if (callPrepare)
-        nextEng->prepare(sampleRate_, McxOutputAndFx::kMaxChunk);
-    else
-    {
-        nextEng->allNotesOff();
-        nextEng->clearControlInputs();
-    }
-
-    if (!nextEng->supportsDrumMode() && parts_[uIdx].isDrumKit)
-    {
-        parts_[uIdx].isDrumKit = false;
-        parts_[uIdx].kind = McxPartKind::Chromatic;
-        parts_[uIdx].followGlobalTranspose = true;
-    }
+    const std::string_view tid = nextEng->getEngineTypeId();
+    const bool isPureDrum = (tid == "tr808_synth" || tid == "tr909_synth" || tid == "tr_digital_synth");
+    if (isPureDrum) { parts_[uIdx].isDrumKit = true; parts_[uIdx].kind = McxPartKind::DrumMap; parts_[uIdx].followGlobalTranspose = false; }
+    else if (!nextEng->supportsDrumMode() && parts_[uIdx].isDrumKit) { parts_[uIdx].isDrumKit = false; parts_[uIdx].kind = McxPartKind::Chromatic; parts_[uIdx].followGlobalTranspose = true; }
     if (nextEng == &engineRegistry_.rompler(idx))
         engineRegistry_.rompler(idx).setDrumMode(parts_[uIdx].isDrumKit);
     else if (nextEng == &engineRegistry_.jv880(idx))
@@ -76,6 +60,7 @@ bool McxEngine::selectPartEngineType(int partIndex, int engineTypeIndex) noexcep
     if (nextEng == nullptr)
         return false;
     switchToResolvedEngine(idx, engineTypeIndex, nextEng, false);
+    (void)loadPartFactoryPreset(idx, 0);
     return true;
 }
 
@@ -163,6 +148,17 @@ bool McxEngine::loadPartFactoryPreset(int partIndex, int presetIndex) noexcept
         rompler.patch().pan = 0.0f;
     }
     else if (eng == &engineRegistry_.jv880(idx)) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
+    else
+    {
+        const std::string_view tid = eng->getEngineTypeId();
+        if (tid == "tr808_synth" || tid == "tr909_synth" || tid == "tr_digital_synth")
+        {
+            parts_[uIdx].isDrumKit = true;
+            parts_[uIdx].kind = McxPartKind::DrumMap;
+            parts_[uIdx].followGlobalTranspose = false;
+        }
+    }
+    setPartPresetName(idx, eng->getCurrentPresetName());
     return true;
 }
 
@@ -212,6 +208,17 @@ bool McxEngine::deserializePartEngineStateJson(int partIndex, std::string_view j
         rompler.patch().pan = 0.0f;
     }
     else if (eng == &engineRegistry_.jv880(idx)) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
+    else
+    {
+        const std::string_view tid = eng->getEngineTypeId();
+        if (tid == "tr808_synth" || tid == "tr909_synth" || tid == "tr_digital_synth")
+        {
+            parts_[uIdx].isDrumKit = true;
+            parts_[uIdx].kind = McxPartKind::DrumMap;
+            parts_[uIdx].followGlobalTranspose = false;
+        }
+    }
+    setPartPresetName(idx, eng->getCurrentPresetName());
     return true;
 }
 

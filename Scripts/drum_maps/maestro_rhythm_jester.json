@@ -1,0 +1,49 @@
+{
+  "machine": "maestro_rhythm_jester",
+  "folder": "Maestro Rhythm-Jester",
+  "bank": "Maestro_Rhythm_Jester_Drums.abdbank",
+  "id": "maestro_rhythm_jester_drums",
+  "bankId": "maestro_rhythm_jester_drums",
+  "bankName": "Maestro Rhythm Jester",
+  "name": "Maestro Rhythm Jester",
+  "author": "Maestro / ABDSynths",
+  "description": "4 sonidos de percussion a 44,1 kHz / 16 bit mono; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Kick.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Hihat.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Hihat",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Perc.wav",
+      "note": 77,
+      "family": "perc",
+      "name": "Perc",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

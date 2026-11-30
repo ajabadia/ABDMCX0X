@@ -1,0 +1,209 @@
+{
+  "machine": "rsf_dd_30",
+  "folder": "RSF DD-30",
+  "bank": "RSF_DD_30_Drums.abdbank",
+  "id": "rsf_dd_30_drums",
+  "bankId": "rsf_dd_30_drums",
+  "bankName": "RSF DD 30",
+  "name": "RSF DD 30",
+  "author": "Varios / ABDSynths",
+  "description": "24 sonidos de percussion a 44,1 kHz / 16 bit estereo; frecuencias originales conservadas.",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "assignments": [
+    {
+      "file": "Clap-2.wav",
+      "note": 24,
+      "family": "clap",
+      "name": "Clap 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow-2.wav",
+      "note": 25,
+      "family": "cowbell",
+      "name": "Cow 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow-3.wav",
+      "note": 26,
+      "family": "cowbell",
+      "name": "Cow 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-3.wav",
+      "note": 27,
+      "family": "snare",
+      "name": "Snare 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-7.wav",
+      "note": 28,
+      "family": "tom",
+      "name": "Tom 7",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-2.wav",
+      "note": 35,
+      "family": "kick",
+      "name": "Kick 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Kick-1.wav",
+      "note": 36,
+      "family": "kick",
+      "name": "Kick 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Rim-1.wav",
+      "note": 37,
+      "family": "rim",
+      "name": "Rim 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-1.wav",
+      "note": 38,
+      "family": "snare",
+      "name": "Snare 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clap-1.wav",
+      "note": 39,
+      "family": "clap",
+      "name": "Clap 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Snare-2.wav",
+      "note": 40,
+      "family": "snare",
+      "name": "Snare 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-1.wav",
+      "note": 41,
+      "family": "tom",
+      "name": "Tom 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH-1.wav",
+      "note": 42,
+      "family": "hh_closed",
+      "name": "Chh 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-2.wav",
+      "note": 43,
+      "family": "tom",
+      "name": "Tom 2",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "CHH-2.wav",
+      "note": 44,
+      "family": "hh_closed",
+      "name": "Chh 2",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-3.wav",
+      "note": 45,
+      "family": "tom",
+      "name": "Tom 3",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "OHH-1.wav",
+      "note": 46,
+      "family": "hh_open",
+      "name": "Ohh 1",
+      "muteGroup": 1,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-4.wav",
+      "note": 47,
+      "family": "tom",
+      "name": "Tom 4",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-5.wav",
+      "note": 48,
+      "family": "tom",
+      "name": "Tom 5",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Crash-1.wav",
+      "note": 49,
+      "family": "crash",
+      "name": "Crash 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Tom-6.wav",
+      "note": 50,
+      "family": "tom",
+      "name": "Tom 6",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Ride-1.wav",
+      "note": 51,
+      "family": "ride",
+      "name": "Ride 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Cow-1.wav",
+      "note": 56,
+      "family": "cowbell",
+      "name": "Cow 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    },
+    {
+      "file": "Clave-1.wav",
+      "note": 75,
+      "family": "clave",
+      "name": "Clave 1",
+      "muteGroup": 0,
+      "triggerMode": "one_shot"
+    }
+  ]
+}

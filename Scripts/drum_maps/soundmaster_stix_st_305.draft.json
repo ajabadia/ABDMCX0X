@@ -1,0 +1,94 @@
+{
+  "machine": "soundmaster_stix_st_305",
+  "folder": "SoundMaster Stix ST-305",
+  "mode": "gm_standard",
+  "sources": [
+    "Nombres de archivo; mapa GM."
+  ],
+  "items": [
+    {
+      "file": "CH1.wav",
+      "family": null,
+      "display": "Ch1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 7440
+      }
+    },
+    {
+      "file": "Cymbal1.wav",
+      "family": "crash",
+      "display": "Cymbal1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 92416
+      }
+    },
+    {
+      "file": "HiTom1.wav",
+      "family": "tom",
+      "display": "Hitom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 21952
+      }
+    },
+    {
+      "file": "kick1.wav",
+      "family": "kick",
+      "display": "Kick1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 38912
+      }
+    },
+    {
+      "file": "LoTom1.wav",
+      "family": "tom",
+      "display": "Lotom1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 27648
+      }
+    },
+    {
+      "file": "OH1.wav",
+      "family": null,
+      "display": "Oh1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 33792
+      }
+    },
+    {
+      "file": "Snare1.wav",
+      "family": "snare",
+      "display": "Snare1",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 19968
+      }
+    }
+  ]
+}

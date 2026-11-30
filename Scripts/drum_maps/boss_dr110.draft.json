@@ -1,0 +1,106 @@
+{
+  "machine": "boss_dr110",
+  "folder": "Boss DR-110",
+  "mode": "gm_standard",
+  "sources": [
+    "Abreviaturas de panel (Chh, Ohh, Clp, Snr...); mapa GM."
+  ],
+  "items": [
+    {
+      "file": "Chh.wav",
+      "family": "hh_closed",
+      "display": "Chh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 9192
+      }
+    },
+    {
+      "file": "Cht.wav",
+      "family": "hh_closed",
+      "display": "Cht",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 34722
+      }
+    },
+    {
+      "file": "Clp.wav",
+      "family": "clap",
+      "display": "Clp",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 58542
+      }
+    },
+    {
+      "file": "Cym.wav",
+      "family": "crash",
+      "display": "Cym",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 118832
+      }
+    },
+    {
+      "file": "Kik.wav",
+      "family": "kick",
+      "display": "Kik",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 22750
+      }
+    },
+    {
+      "file": "Ohh.wav",
+      "family": "hh_open",
+      "display": "Ohh",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 74642
+      }
+    },
+    {
+      "file": "Oht.wav",
+      "family": "hh_open",
+      "display": "Oht",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 98120
+      }
+    },
+    {
+      "file": "Snr.wav",
+      "family": "snare",
+      "display": "Snr",
+      "wav": {
+        "format": 1,
+        "channels": 1,
+        "sampleRate": 44100,
+        "bits": 16,
+        "dataBytes": 32964
+      }
+    }
+  ]
+}

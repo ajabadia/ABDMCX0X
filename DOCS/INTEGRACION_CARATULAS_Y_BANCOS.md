@@ -132,3 +132,30 @@ Estos scripts Regeneran **solo el audio** de bancos Roland ya validados a partir
 | `iterum_delay` (`79`) | `assets/fx/models/iterum_delay.webp` | `512×217` | `1e4bac412ba8` | Única (arte propio Krate Iterum 11-Mode Delay) |
 | `re201_wdf` (`80`) | `assets/fx/models/re201_wdf.webp` | `512×196` | `e45f2393958b` | Única (arte propio Roland RE-201 WDF) |
 | `kr106_chorus` (`81`) | `assets/fx/models/kr106_chorus.webp` | `512×164` | `72d3b5f6a173` | Única (arte propio Juno KR-106 Chorus) |
+
+---
+
+## 8. Pendiente explícito: TR-626 (estado al 2026-11-30)
+
+El kit `TR-626 Tuned` ya está cableado en el motor y en el catálogo: es el modelo `3` de
+`tr_digital_synth` (`ABDShared/Code/SynthEngines/TrDrums/TrDigitalSoundEngine.cpp`), aparece en
+`trDrumsParamSpecs.js` (`getTrDigitalSpecs`) y en `TrDrumsEnginePanel.js`
+(`TR_DIGITAL_KIT_COVERS`), así como en `engineMetadata.js` y en el host
+(`WebUI/src/ui/McxEngineCatalogDefaults.ts`, presets del índice de motor `11`);
+`McxRomplerStateFlatten.ts` resuelve `/assets/models/roland-tr626.webp`. La carátula está
+versionada en `ABDShared/Assets/models/roland-tr626.webp` (512×256, SHA256
+`51f1d7c92f5aabdc…`) y `vite.config.ts` la incluye en `MODEL_COVERS` con fallback a
+`ABDShared`, por lo que el build no depende de la copia local del host.
+
+Queda pendiente el banco, no el motor:
+
+| Pieza | Estado real | Acción pendiente |
+| :--- | :--- | :--- |
+| `Scripts/drum_maps/roland_tr626.json` | Existe sólo en el árbol de trabajo (`??`), con 30 asignaciones y `id: roland_tr626_drums` | Versionar el mapa curado si se decide mantener el kit como banco |
+| `WebUI/public/banks/PENDING/Roland_TR626_Drums.abdbank` | Existe sólo en local, dentro de `PENDING/`; no ha pasado el gate de promoción | `normalize_abdbanks.py --check --scope pending` y `add_bank_covers.py --check --scope pending`, y sólo después promoverlo a banco activo |
+| Copia en `WebUI/public/assets/models/roland-tr626.webp` | Sin versionar; duplicado de la de `ABDShared` | No hace falta para el build; borrarla o versionarla con el mismo SHA para evitar divergencia |
+
+La ROM `roms\Roland TR-626_Sound_Rom` sigue siendo oráculo de escucha offline: el PCM del motor
+es propio y no se importa su tabla; cualquier correspondencia queda como observación externa, sin
+coeficientes ni muestras copiadas al repo (`measured=false` hasta captura propia). No se ha
+promovido ningún banco ni versionado el mapa en este corte, para no mezclarlo con EOS/EIII y S2000.

@@ -44,9 +44,9 @@ export function resolveTrDigitalCover(name?: string, presetIndex?: number): stri
   if (presetIndex === 1 || n.includes('727')) return '/assets/models/roland-tr727.webp';
   if (presetIndex === 2 || n.includes('505')) return '/assets/models/roland-tr505.webp';
   if (presetIndex === 3 || n.includes('626')) return '/assets/models/roland-tr626.webp';
-  if (presetIndex === 7 || n.includes('Oberheim DX')) return '/assets/models/oberheim-dmx.webp';
-  if (presetIndex === 8 || n.includes('DR-550')) return '/assets/models/generic-drum-machine.webp';
-  if (presetIndex === 9 || n.includes('DR-660')) return '/assets/models/generic-drum-machine.webp';
+  if (presetIndex === 7 || n.includes('Oberheim DX')) return '/assets/models/oberheim-dx.webp';
+  if (presetIndex === 8 || n.includes('DR-550')) return '/assets/models/boss-dr550-mkii.webp';
+  if (presetIndex === 9 || n.includes('DR-660')) return '/assets/models/boss-dr660.webp';
   return '/assets/models/roland-tr707.webp';
 }
 

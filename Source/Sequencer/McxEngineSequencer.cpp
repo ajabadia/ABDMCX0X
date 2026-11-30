@@ -1,3 +1,6 @@
+// LÍMITE < 300 superado (2026-11-28). DEUDA: extraer transporte/reloj (setSequencerPlaying, syncHostTransport,
+// processSequencerAndClock, getters, seek/return) a McxEngineTransport.cpp; +1 línea en DspSources.cmake.
+// Ver DOCS/AUDITORIA_LIMITES_LINEAS.md
 #include "../DSP/Core/McxEngine.h"
 #include "../Core/McxParamRouter.h"
 #include "McxPatternSequencer.h"

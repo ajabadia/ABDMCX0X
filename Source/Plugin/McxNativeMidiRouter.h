@@ -1,3 +1,6 @@
+// LÍMITE < 300 superado (2026-11-28). DEUDA: clase única con ~24 métodos inline (incl. run()); mover las
+// definiciones a McxNativeMidiRouter.cpp y dar de alta la unidad en CMakeLists.txt.
+// Ver DOCS/AUDITORIA_LIMITES_LINEAS.md
 #pragma once
 
 #include <juce_audio_devices/juce_audio_devices.h>

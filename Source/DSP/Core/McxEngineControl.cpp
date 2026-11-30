@@ -1,3 +1,5 @@
+// LÍMITE < 300 superado (2026-11-28). DEUDA: extraer el routing de notas (emitExternal*/dispatch*/trigger*/release*)
+// a McxEngineNotes.cpp; +1 línea en DspSources.cmake. Ver DOCS/AUDITORIA_LIMITES_LINEAS.md
 #include "McxEngine.h"
 
 #include <algorithm>

@@ -165,9 +165,9 @@ proveniencia ahora es ROM original, no medición de hardware.
 
 ---
 
-## 9. Primer corte de P4: SP-12 / DMX / RZ-1
+## 9. Primer corte de P4: SP-12 / DMX / RZ-1 / DX / Boss
 
-El motor `tr_digital_synth` pasa de 4 a 7 kits. Los modelos `4`, `5` y `6` son SP-12, DMX y RZ-1;
+El motor `tr_digital_synth` pasa de 4 a 10 kits. Los modelos `4`–`9` son SP-12, DMX, RZ-1, Oberheim DX, Boss DR-550MKII y Boss DR-660;
 tras el cambio de regla usan PCM original/decodificado desde ROM o dumps WAV, generado por
 `Scripts/generate_tr_drums_rom_samples.py` y servido por `TrDrumsRomSampleLoader.cpp`.
 `TrP4PcmGenerators.cpp` y `quantizeP4TwelveBit` permanecen como referencia de la ley derivada
@@ -183,6 +183,11 @@ manifest de `PENDING/` como oráculo de `rootKey → pad`, pero el audio ya vien
 **DX añade Oberheim DX (modelo 7)**: usa `Oberheim DMX Stock DX Sounds EPROM dump` en µ-law para
 kick/snare/tom/rim/cowbell/shaker/hats y WAV del banco para clap/crash/ride; correlaciones
 EPROM↔WAV parciales (0.5–0.75) porque los WAV históricos pasan por EG/VCA, `measured=false`.
+**DR-550MKII y DR-660 (modelos 8 y 9)**: no hay ROM de samples local en `_RESOURCES/roms`; se
+cargan desde WAV de `PENDING/Boss_DR550_MK2_Drums.abdbank` y `PENDING/boss_dr_660_Library.abdbank`
+vía `pads_from_waves()`, remuestreados a 44,1 kHz, misma vía que TR-727. DR-550MKII tiene 15/16
+pads GM mapeados en el banco fuente; el pad 16 queda cubierto por el fallback del generador. Sin
+calibración de hardware (`measured=false`).
 SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
 PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 y las tablas de 19 bytes por
 instrumento están localizadas al final de las ROM MS, pero el mapa completo offsets↔pads aún no
@@ -195,13 +200,13 @@ driver MAME marca `IC34/IC35/IC19/IC22` como `NO_DUMP`; con esos cuatro volcados
 esta recreación por el decodificador validado en TR-707. La calibración DSP continúa
 `measured=false`: ni las ROM ni estos WAV equivalen a medir hardware propio.
 
-Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`), carátula vectorial propia
-(`trDrumsP4Covers.js`, `data:image/svg+xml`, sin assets copiados) y resolución por nombre o índice
-de preset en el panel y en el host (`resolveTrDigitalCover`). El catálogo del host expone los
-presets `SP-12 Sampled Kit`, `DMX Punch Kit` y `RZ-1 Digital Kit` bajo el mismo índice de motor
-`11`. `DspSourcesP4.cmake` registra el nuevo `.cpp` sin tocar la lista general, y
-`TrDrumsP4Tests.cpp` cubre la ley, la identidad de los 7 presets, el audio, el mute group, la
-afinación, el JSON y cero asignaciones en `renderBlock`.
+Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`) y resolución por nombre o índice de
+preset en el panel y en el host (`resolveTrDigitalCover`). SP-12/DMX/RZ-1 conservan carátulas
+vectoriales dedicadas (`trDrumsP4Covers.js`); DX, DR-550MKII y DR-660 usan faceplates WebP 512 px
+en `ABDShared/Assets/models/` (`oberheim-dx.webp`, `boss-dr550-mkii.webp`, `boss-dr660.webp`). El
+catálogo del host expone 10 presets bajo el motor `11`. `TrDrumsP4Tests.cpp` cubre la ley, la
+identidad de los 10 presets, el audio 4..9, mute group, afinación, JSON y cero asignaciones en
+`renderBlock`.
 
 SP-1200 queda fuera de este corte: se solapa con P2 y se abordará en el siguiente tramo junto con
 Proteus y Vintage Keys.

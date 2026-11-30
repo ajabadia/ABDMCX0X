@@ -26,7 +26,8 @@ import { ThemeManager, type ThemeFamilyKey } from './ui/ThemeManager'; import { 
 import { McxSettingsModal } from './ui/McxSettingsModal'; import { wireBankDropZone } from './ui/McxPanels';
 import { McxScopeCanvas } from './ui/McxScopeCanvas'; import { McxStepStrip } from './ui/McxStepStrip';
 import { McxBankRail } from './ui/McxBankRail';
-import { defaultChannelForSlot, deserializeBankLayoutJson, findPartLocation, SLOTS_PER_BANK } from './ui/McxBankLayout';
+import { defaultChannelForSlot, findPartLocation, SLOTS_PER_BANK } from './ui/McxBankLayout';
+import { deserializeBankLayoutJson } from './ui/McxBankLayoutJson';
 import { McxToneDrawer } from './ui/McxToneDrawer'; import { McxGlobalDrawer } from './ui/McxGlobalDrawer';
 import { McxAppState } from './app/McxAppState'; import { bindGlobalShortcuts, bindTelemetry, mountKeyboardDock } from './app/McxInputAndTelemetry';
 import { buildProbeDestinations, createBankDrawer, createProbeModal, createStudioModals, openSavePresetModal } from './app/McxModalsFactory';

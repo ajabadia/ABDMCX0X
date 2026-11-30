@@ -5,7 +5,7 @@
  */
 
 import type { McxHostBridge, McxParamKey } from '../bridge/McxHostBridge';
-import { deserializeBankLayoutJson, serializeBankLayoutJson } from '../ui/McxBankLayout';
+import { deserializeBankLayoutJson, serializeBankLayoutJson } from '../ui/McxBankLayoutJson';
 import type { McxPartUiState } from '../ui/McxPartState';
 import type { McxAppState } from './McxAppState';
 import { createHistoryManager, type HistoryStatus } from './McxHistoryManager';

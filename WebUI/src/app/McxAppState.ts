@@ -7,11 +7,8 @@ import type { McxHostBridge, McxMidiDevicesDto, McxSystemSettingsDto, McxTelemet
 import type { MultiBusFxRackModal, GlobalLfoModal, PianoRollModal, GrooveShuffleModal, MpcPadModal, GrooveArpeggiatorModal } from '@abdsynths/shared/components';
 import { t } from '../i18n/mcxI18n';
 import {
-  addBank,
-  addPartInFirstFreeSlot,
   BANK_LETTERS,
   createDefaultBankLayout,
-  deletePart,
   findPartLocation,
   formatBankDisplayName,
   formatSlotLabel,
@@ -22,17 +19,14 @@ import {
   isBankSoloed,
   MAX_PARTS,
   type McxBankLayoutData,
-  movePart,
-  movePartToBank,
-  pinBank,
   removeBankBit,
-  serializeBankLayoutJson,
   setBankMuted,
   setBankName,
   setBankSoloed,
-  togglePin,
-  unpinBank,
 } from '../ui/McxBankLayout';
+import { serializeBankLayoutJson } from '../ui/McxBankLayoutJson';
+import { movePart, movePartToBank } from '../ui/McxBankLayoutMoves';
+import { addBank, addPartInFirstFreeSlot, deletePart, pinBank, togglePin, unpinBank } from '../ui/McxBankLayoutOps';
 import type { McxBankRail } from '../ui/McxBankRail';
 import { openRenameBankModal } from '../ui/McxRenameBankModal';
 import { renderMixerConsole, createDefaultPartState, type McxMixerCallbacks, type McxPartUiState } from '../ui/McxMixerConsole';

@@ -7,7 +7,8 @@
 import type { FxRackBridgeAdapter } from '@abdsynths/shared/components';
 import type { McxHostBridge, McxParamKey, McxSessionStateDto } from '../bridge/McxHostBridge';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
-import { deserializeBankLayoutJson, findPartLocation } from '../ui/McxBankLayout';
+import { findPartLocation } from '../ui/McxBankLayout';
+import { deserializeBankLayoutJson } from '../ui/McxBankLayoutJson';
 import type { McxPartUiState } from '../ui/McxMixerConsole';
 import type { McxAppState } from './McxAppState';
 import { ensureBankLoaded, ensureEngineWaveDependencies, loadInstrumentIntoPart, soundBankRegistry } from './McxSoundBankManager';

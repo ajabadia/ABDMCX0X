@@ -113,7 +113,7 @@ export function getFallbackPresetsForEngine(engineTypeIndex: number): Array<{ in
     return ['909 Classic Dance Kit', '909 Punchy Techno Kit'].map((name, index) => ({ index, name }));
   }
   if (engineTypeIndex === 11) {
-    return ['TR-707 Rhythm Kit', 'TR-727 Latin Percussion', 'TR-505 Compact Kit', 'TR-626 Tuned Kit', 'SP-12 Sampled Kit', 'DMX Punch Kit', 'RZ-1 Digital Kit', 'Oberheim DX Kit'].map((name, index) => ({ index, name }));
+    return ['TR-707 Rhythm Kit', 'TR-727 Latin Percussion', 'TR-505 Compact Kit', 'TR-626 Tuned Kit', 'SP-12 Sampled Kit', 'DMX Punch Kit', 'RZ-1 Digital Kit', 'Oberheim DX Kit', 'Boss DR-550MKII Kit', 'Boss DR-660 Kit'].map((name, index) => ({ index, name }));
   }
   if (engineTypeIndex === 12) {
     return ['Classic Lead', 'Fat Sub Bass', 'Plucked Staccato', 'Cosmic Noise FX'].map((name, index) => ({ index, name }));

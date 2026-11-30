@@ -23,10 +23,10 @@ ROMS = ROOT.parent / '_RESOURCES' / 'roms'
 WAVS = Path(r'C:\Users\ajaba\Downloads\drum machines')
 BANKS = ['Roland_TR707_Drums', 'Roland_TR727_Drums', 'Roland_TR505_Drums',
          'Roland_TR626_Drums', 'Emu_SP12_Drums', 'Oberheim_DMX_Drums', 'Casio_RZ1_Drums',
-         'Oberheim_DX_Drums']
+         'Oberheim_DX_Drums', 'Boss_DR550_MK2_Drums', 'boss_dr_660_Library']
 SOURCES = [WAVS / 'Roland TR707', None, WAVS / 'Roland TR505', WAVS / 'Roland TR626',
            WAVS / 'EMU SP-12', WAVS / 'Oberheim DMX', WAVS / 'Casio RZ-1',
-           WAVS / 'Oberheim DX']
+           WAVS / 'Oberheim DX', None, None]
 NOTES = [36, 35, 38, 40, 41, 45, 48, 37, 56, 39, 54, 42, 46, 49, 51, 44]
 FRAMES = 4096
 TARGET_SR = 44100
@@ -333,6 +333,8 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
         samples_dmx(),
         samples_rz1(),
         samples_dx(),
+        {p: resample(*w) for p, w in pads_from_waves(8).items()},
+        {p: resample(*w) for p, w in pads_from_waves(9).items()},
     ]
     for model, pads in enumerate(all_samples):
         fallback = max((p for p in pads if len(pads[p]) > 100), default=0)

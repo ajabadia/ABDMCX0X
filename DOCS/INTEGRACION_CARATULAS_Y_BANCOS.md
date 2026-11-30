@@ -184,10 +184,13 @@ SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se des
 PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 y las tablas de 19 bytes por
 instrumento están localizadas al final de las ROM MS, pero el mapa completo offsets↔pads aún no
 está verificado contra los 32 WAV de referencia; no se promueve a generator sin esa verificación.
-TR-727 sigue con el dump WAV: la ROM local (`___TR-727_OSv_1.0_HN4827128.BIN`, 16 KiB) es de
-sistema operativo, no contiene samples, y la búsqueda por correlación contra los 15 WAV `Orig/`
-no encontró ninguna región de sample fiable. La calibración DSP continúa `measured=false`:
-sustituir muestras por ROM no equivale a medir hardware propio.
+TR-727 usa una recreación desde los 15 WAV `Orig/` del ZIP histórico (`Roland TR727.zip`),
+mapeados 1:1 a los 16 pads (Short Whistle duplicado en 12/13) y remuestreados a 44,1 kHz sin
+cuantizar a 8/6 bits para no añadir ruido de DAC. La ROM local
+(`___TR-727_OSv_1.0_HN4827128.BIN`, 16 KiB) es de sistema operativo, no contiene samples, y el
+driver MAME marca `IC34/IC35/IC19/IC22` como `NO_DUMP`; con esos cuatro volcados se sustituirá
+esta recreación por el decodificador validado en TR-707. La calibración DSP continúa
+`measured=false`: ni las ROM ni estos WAV equivalen a medir hardware propio.
 
 Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`), carátula vectorial propia
 (`trDrumsP4Covers.js`, `data:image/svg+xml`, sin assets copiados) y resolución por nombre o índice

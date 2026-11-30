@@ -30,8 +30,7 @@ FRAMES = 4096
 TARGET_SR = 44100
 
 
-def read_wav(path: Path) -> tuple[int, np.ndarray]:
-    b = path.read_bytes()
+def read_wav_bytes(b: bytes) -> tuple[int, np.ndarray]:
     rate = struct.unpack_from('<I', b, 24)[0]
     bits = struct.unpack_from('<H', b, 34)[0]
     ch = struct.unpack_from('<H', b, 22)[0]
@@ -50,6 +49,10 @@ def read_wav(path: Path) -> tuple[int, np.ndarray]:
     else:
         raise ValueError(f'WAV bits no soportado: {bits}')
     return rate, (a.reshape(-1, ch).mean(axis=1) if ch > 1 else a).astype(np.float32)
+
+
+def read_wav(path: Path) -> tuple[int, np.ndarray]:
+    return read_wav_bytes(path.read_bytes())
 
 
 def resample(sr: int, a: np.ndarray) -> np.ndarray:
@@ -189,6 +192,33 @@ def samples707() -> dict[int, np.ndarray]:
     return out
 
 
+def samples_tr727() -> dict[int, np.ndarray]:
+    """Reconstruye los 16 pads desde los 15 WAV `Orig/` del ZIP historico.
+
+    No existe ROM de samples local: solo la ROM de OS de 16 KiB. Los WAV `Orig/`
+    son la salida directa de la maquina; se remuestrean a 44,1 kHz sin cuantizar
+    a 8/6 bits para no anadir ruido de DAC. La calibracion sigue `measured=false`.
+    """
+    names = {
+        0: 'Hi-Bongo-Orig.wav', 1: 'Low-Bongo-Orig.wav',
+        2: 'Hi-Conga-Mute-Orig.wav', 3: 'Hi-Conga-Open-Orig.wav',
+        4: 'Low-Conga-Orig.wav', 5: 'Hi-Timbale-Orig.wav',
+        6: 'Low-Timbale-Orig.wav', 7: 'Hi-Agogo-Orig.wav',
+        8: 'Low-Agogo-Orig.wav', 9: 'Cabasa-Orig.wav',
+        10: 'Maracas-Orig.wav', 11: 'Short-Whistle-Orig.wav',
+        12: 'Short-Whistle-Orig.wav', 13: 'Long-Whistle-Orig.wav',
+        14: 'Quijada-Orig.wav', 15: 'Star-Chime-Orig.wav',
+    }
+    out: dict[int, np.ndarray] = {}
+    with zipfile.ZipFile(WAVS / 'Roland TR727.zip') as z:
+        cache: dict[str, tuple[int, np.ndarray]] = {}
+        for pad, name in names.items():
+            if name not in cache:
+                cache[name] = read_wav_bytes(z.read(f'Roland TR727/Orig/{name}'))
+            out[pad] = resample(*cache[name])
+    return out
+
+
 def aup_regions(path: Path) -> dict[str, tuple[int, int]]:
     text = path.read_text(encoding='utf-8')
     return {title: (int(float(t) * 20000), int(float(t1) * 20000))
@@ -266,7 +296,7 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
     d626 = ROMS / 'Roland TR-626_Sound_Rom' / 'Roland TR-626_Sound_Rom' / 'TR-626_Sound_Rom_UnScrambled.bin'
     all_samples = [
         samples707(),
-        {p: resample(*w) for p, w in pads_from_waves(1).items()},
+        samples_tr727(),
         samples_searched(2, d505, 'dac8', [26040, 30000, 32000]),
         samples_searched(3, d626, 'dac8', [25000, 24750, 26040]),
         {p: resample(*w) for p, w in pads_from_waves(4).items()},

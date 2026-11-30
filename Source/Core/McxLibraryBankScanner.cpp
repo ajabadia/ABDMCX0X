@@ -3,6 +3,7 @@
 #include "SynthEngines/StructuredRompler/RomplerBankIndex.h"
 
 #include <cctype>
+#include <fstream>
 #include <sstream>
 
 namespace abdmcx
@@ -45,26 +46,65 @@ void McxLibraryService::scanBanksFolder(const std::filesystem::path& root)
     if (!std::filesystem::exists(root, ec))
         return;
 
-    for (const auto& entry : std::filesystem::directory_iterator(root, ec))
+    const auto opts = std::filesystem::directory_options::skip_permission_denied;
+    for (const auto& entry : std::filesystem::recursive_directory_iterator(root, opts, ec))
     {
-        if (!entry.is_regular_file(ec) || entry.path().extension() != ".abdbank")
+        if (!entry.is_regular_file(ec))
             continue;
+
+        std::string ext = entry.path().extension().string();
+        for (char& ch : ext) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
 
         const std::string filePath = entry.path().generic_string();
         const std::string bankStem = entry.path().stem().string();
+        const std::string parentName = entry.path().parent_path().filename().string();
+
+        if (ext == ".syx" || ext == ".d50" || ext == ".jv8" || ext == ".m32" || ext == ".sysex")
+        {
+            std::vector<std::uint8_t> hdr(16, 0);
+            std::ifstream in(entry.path(), std::ios::binary);
+            std::size_t nRead = 0;
+            if (in.is_open())
+            {
+                in.read(reinterpret_cast<char*>(hdr.data()), static_cast<std::streamsize>(hdr.size()));
+                nRead = static_cast<std::size_t>(in.gcount());
+            }
+            hdr.resize(nRead);
+            const std::string kind = inferSysexEngineKind(entry.path(), hdr);
+            McxCatalogItem syxItem {};
+            syxItem.filePath = filePath;
+            syxItem.name = cleanBankDisplayName(bankStem);
+            syxItem.itemType = McxCatalogItemType::SoundBank;
+            syxItem.sublibrary = (entry.path().parent_path() == root) ? "Banks" : cleanBankDisplayName(parentName);
+            syxItem.categoryName = "SysEx Bank";
+            syxItem.engineKind = kind;
+            syxItem.id = sanitizeId("syx_" + parentName + "_" + bankStem);
+            syxItem.isFavorite = isFavorite(syxItem.id);
+            syxItem.bankId = sanitizeId("syx_" + bankStem);
+            syxItem.bankSlotKind = "sysex_bank";
+            items_.push_back(std::move(syxItem));
+            continue;
+        }
+
+        if (ext != ".abdbank")
+            continue;
 
         abd::rompler::RomplerBankIndex index;
         const bool indexed = index.indexFromFilePath(filePath);
         const std::string rawBankLabel = (indexed && !index.getBankName().empty()) ? index.getBankName() : bankStem;
         const std::string bankLabel = cleanBankDisplayName(rawBankLabel);
         const std::string resolvedBankId = (indexed && !index.getBankId().empty()) ? index.getBankId() : sanitizeId("bank_" + bankStem);
+        std::string lowerParent = parentName;
+        for (char& ch : lowerParent) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
+        const std::string bankEngineKind = (lowerParent == "emax") ? "emax_synth"
+            : (lowerParent == "eos" ? "eos_synth" : "structured_rompler");
 
         McxCatalogItem bankItem {};
         bankItem.filePath = filePath;
         bankItem.name = bankLabel;
         bankItem.itemType = McxCatalogItemType::SoundBank;
-        bankItem.sublibrary = "Banks";
-        bankItem.engineKind = "structured_rompler";
+        bankItem.sublibrary = (entry.path().parent_path() == root) ? "Banks" : cleanBankDisplayName(parentName);
+        bankItem.engineKind = bankEngineKind;
         bankItem.id = sanitizeId("bank_" + bankStem);
         bankItem.isFavorite = isFavorite(bankItem.id);
         bankItem.bankId = resolvedBankId;

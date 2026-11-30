@@ -193,4 +193,40 @@ inline bool loadCatalogItemFromDisk(McxAudioProcessor& proc, int part, const juc
     return false;
 }
 
+inline bool saveBankFileToDisk(McxAudioProcessor& proc, const juce::DynamicObject& obj)
+{
+    const auto wd = proc.systemSettings().workingDirectory;
+    const auto kind = obj.getProperty("engineKind").toString().toStdString();
+    const auto fileName = obj.getProperty("fileName").toString().toStdString();
+    const auto b64 = obj.getProperty("dataBase64").toString();
+    if (wd.empty() || fileName.empty() || b64.isEmpty()) return false;
+
+    juce::MemoryOutputStream mos;
+    if (!juce::Base64::convertFromBase64(mos, b64) || mos.getDataSize() == 0) return false;
+    return proc.libraryService().saveBankFile(wd, kind, fileName,
+        static_cast<const std::uint8_t*>(mos.getData()), mos.getDataSize());
+}
+
+inline juce::var buildBankFilePayload(const McxLibraryService& lib, const juce::String& itemId)
+{
+    juce::DynamicObject::Ptr obj = new juce::DynamicObject();
+    obj->setProperty("type", "bankFileData");
+    obj->setProperty("itemId", itemId);
+    const auto* item = lib.findItemById(itemId.toStdString());
+    std::vector<std::uint8_t> bytes;
+    if (item != nullptr && lib.readCatalogBankBytes(itemId.toStdString(), bytes) && !bytes.empty())
+    {
+        obj->setProperty("ok", true);
+        obj->setProperty("engineKind", juce::String(item->engineKind));
+        obj->setProperty("name", juce::String(item->name));
+        obj->setProperty("filePath", juce::String(item->filePath));
+        obj->setProperty("dataBase64", juce::Base64::toBase64(bytes.data(), bytes.size()));
+    }
+    else
+    {
+        obj->setProperty("ok", false);
+    }
+    return juce::var(obj.get());
+}
+
 } // namespace abdmcx

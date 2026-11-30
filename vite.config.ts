@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { createAbdbankVitePlugin } from './Scripts/viteAbdbankPlugin';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -167,6 +168,7 @@ export default defineConfig({
         }
       },
     },
+    createAbdbankVitePlugin(__dirname),
   ],
   build: {
     outDir: path.resolve(__dirname, 'WebUI', 'dist'),

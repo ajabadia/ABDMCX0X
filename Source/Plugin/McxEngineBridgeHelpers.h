@@ -225,6 +225,17 @@ inline bool handleEngineAndBankJsEvent(McxAudioProcessor& proc,
         if (ok && web != nullptr) web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildPartEngineStatePayload(proc.engine(), part));
         return true;
     }
+    if (type == "saveBankFile")
+    {
+        (void)saveBankFileToDisk(proc, obj);
+        if (web != nullptr) web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildLibraryCatalogPayload(proc.libraryService()));
+        return true;
+    }
+    if (type == "readBankFile")
+    {
+        if (web != nullptr) web->emitEventIfBrowserIsVisible("onNativeTelemetry", buildBankFilePayload(proc.libraryService(), obj.getProperty("itemId").toString()));
+        return true;
+    }
     if (type == "refreshMidiDevices")
     {
         proc.nativeMidiRouter().refreshDevices();

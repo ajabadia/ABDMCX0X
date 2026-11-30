@@ -35,6 +35,7 @@ import { McxAppState } from './app/McxAppState'; import { bindGlobalShortcuts, b
 import { buildProbeDestinations, createProbeModal, createStudioModals, openSavePresetModal } from './app/McxModalsFactory';
 import { createMidiModals } from './app/McxMidiModalsFactory';
 import { hydrateSessionState, parseLibraryCatalogJson } from './app/McxSessionHydrator';
+import { bindNativeSysexBankHydrator, requestMissingNativeSysexBanks } from './app/McxNativeSysexBankHydrator';
 import { bootstrapSoundBanks } from './app/McxSoundBankBootstrap';
 import { mountMultiEngineUi } from './app/McxMultiEngineWiring'; import { mountSongAndScenesUi } from './app/McxSongWiring';
 import { mountRackAndMasterUi } from './app/McxRackAndMasterWiring';
@@ -195,7 +196,12 @@ function initApp(): void {
   });
   bridge.onPartPatternState((part, json) => state.loadRecordedPatternFromHost(part, json));
   bridge.onSessionState((dto) => hydrateSessionState(state, dto));
-  bridge.onLibraryCatalog((json) => { parseLibraryCatalogJson(json); state.refs.synthModal?.refreshBrowser?.(); });
+  bindNativeSysexBankHydrator(() => state.refs.synthModal?.refreshBrowser?.());
+  bridge.onLibraryCatalog((json) => {
+    const items = parseLibraryCatalogJson(json);
+    requestMissingNativeSysexBanks(bridge, items);
+    state.refs.synthModal?.refreshBrowser?.();
+  });
   bridge.onSystemSettings((s) => {
     state.globalSettings = s;
     if (s.themeFamily) themeMgr.setFamily(s.themeFamily as ThemeFamilyKey);

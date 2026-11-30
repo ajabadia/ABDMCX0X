@@ -1,9 +1,13 @@
 #include "DSP/Core/McxEngineRegistry.h"
+#include "Core/McxLibraryService.h"
 
+#include <array>
 #include <cmath>
 #include <cstdio>
 #include <cstring>
+#include <filesystem>
 #include <memory>
+#include <vector>
 
 namespace
 {
@@ -161,9 +165,12 @@ int main()
 
         // Build packed 291-byte Behringer DeepMind Single Program Dump (cmd 0x02)
         std::array<std::uint8_t, 242> raw {};
+        raw[20] = 1;   // oscSync
         raw[39] = 128; // midpoint VCF cutoff -> ~640 Hz
         raw[41] = 100; // resonance
         raw[55] = 200; // sustain
+        raw[91] = 88;  // portaOscBal (-40)
+        raw[93] = 7; raw[94] = 19; raw[95] = 64; // mod slot 0: src=7, dst=19, depth=-64
         const char* patchTitle = "DM12TestPatch   ";
         for (int i = 0; i < 16; ++i) raw[223u + static_cast<std::size_t>(i)] = static_cast<std::uint8_t>(patchTitle[i]);
 
@@ -183,14 +190,30 @@ int main()
             syx[hdr] = msb;
         }
         const bool syxLoaded = modEng->loadDeepMindSysEx(syx.data(), syx.size());
-        float syxCutoff = 0.0f;
+        float syxCutoff = 0.0f, syxSync = 0.0f, syxBal = 0.0f, syxModSrc = 0.0f, syxModDep = 0.0f;
         modEng->getParamByKey("cutoffHz", syxCutoff);
+        modEng->getParamByKey("oscSync", syxSync);
+        modEng->getParamByKey("portaOscBal", syxBal);
+        modEng->getParamByKey("mod.0.source", syxModSrc);
+        modEng->getParamByKey("mod.0.depth", syxModDep);
         const bool syxOk = syxLoaded
             && std::strcmp(modEng->getCurrentPresetName(), "DM12TestPatch") == 0
-            && syxCutoff > 550.0f && syxCutoff < 750.0f;
+            && syxCutoff > 550.0f && syxCutoff < 750.0f
+            && std::fabs(syxSync - 1.0f) < 0.01f
+            && std::fabs(syxBal + 40.0f) < 0.01f
+            && std::fabs(syxModSrc - 7.0f) < 0.01f
+            && std::fabs(syxModDep + 64.0f) < 0.01f;
 
-        check(maxDiff > 0.005f && modOk && syxOk,
-              "T6: BBD chorus alters signal, modMatrix roundtrips, and DeepMind SysEx loads");
+        std::string hexJson = "{\"typeId\":\"abyssmind_synth\",\"dm12SyxHex\":\"";
+        static constexpr char kHex[] = "0123456789abcdef";
+        for (std::uint8_t b : raw) { hexJson += kHex[(b >> 4) & 0xF]; hexJson += kHex[b & 0xF]; }
+        hexJson += "\"}";
+        const bool hexDeserOk = modEng->deserializeStateJson(hexJson);
+        float hexSync = 0.0f, hexBal = 0.0f;
+        modEng->getParamByKey("oscSync", hexSync);
+        modEng->getParamByKey("portaOscBal", hexBal);
+        check(maxDiff > 0.005f && modOk && syxOk && hexDeserOk && std::fabs(hexSync - 1.0f) < 0.01f && std::fabs(hexBal + 40.0f) < 0.01f,
+              "T6: BBD chorus, modMatrix, full DM12 SysEx + dm12SyxHex JSON roundtrip");
 
         const bool deepSet = modEng->setParamByKey("oscSync", 1.0f)
             && modEng->setParamByKey("vcfVoicingMode", 1.0f)
@@ -226,6 +249,41 @@ int main()
             && std::fabs(dArpS - 1.0f) < 0.01f
             && std::fabs(dBal + 32.0f) < 0.01f;
         check(deepOk, "T7: Deep SynthVoiceParams roundtrip via setParamByKey/getParamByKey");
+    }
+
+    {
+        namespace fs = std::filesystem;
+        std::error_code ec;
+        const fs::path tmpDir = fs::temp_directory_path(ec) / "abdmcx_lib_syx_test";
+        fs::remove_all(tmpDir, ec);
+        fs::create_directories(tmpDir, ec);
+
+        abdmcx::McxLibraryService lib;
+        const std::array<std::uint8_t, 8> dmHdr  { 0xF0, 0x00, 0x20, 0x32, 0x20, 0x00, 0x02, 0xF7 };
+        const std::array<std::uint8_t, 6> d50Hdr { 0xF0, 0x41, 0x00, 0x14, 0x12, 0xF7 };
+        const std::array<std::uint8_t, 6> cmHdr  { 0xF0, 0x41, 0x10, 0x16, 0x12, 0xF7 };
+        const std::array<std::uint8_t, 6> jvHdr  { 0xF0, 0x41, 0x10, 0x46, 0x12, 0xF7 };
+
+        const bool s1 = lib.saveBankFile(tmpDir.string(), "abyssmind_synth", "DMTest.syx", dmHdr.data(), dmHdr.size());
+        const bool s2 = lib.saveBankFile(tmpDir.string(), "la50_synth", "D50Test.syx", d50Hdr.data(), d50Hdr.size());
+        const bool s3 = lib.saveBankFile(tmpDir.string(), "cm32_synth", "CM32Test.syx", cmHdr.data(), cmHdr.size());
+        const bool s4 = lib.saveBankFile(tmpDir.string(), "jv880_synth", "JVTest.syx", jvHdr.data(), jvHdr.size());
+        const bool sClamp = lib.saveBankFile(tmpDir.string(), "abyssmind_synth", "../../Escape.syx", dmHdr.data(), dmHdr.size());
+
+        bool foundDm = false, foundD50 = false, foundCm = false, foundJv = false, clampedInside = false;
+        std::vector<std::uint8_t> readBack;
+        for (const auto& it : lib.getItems())
+        {
+            if (it.name == "DMTest" && it.engineKind == "abyssmind_synth") foundDm = lib.readCatalogBankBytes(it.id, readBack) && readBack.size() == dmHdr.size();
+            if (it.name == "D50Test" && it.engineKind == "la50_synth") foundD50 = true;
+            if (it.name == "CM32Test" && it.engineKind == "cm32_synth") foundCm = true;
+            if (it.name == "JVTest" && it.engineKind == "jv880_synth") foundJv = true;
+            if (it.name == "Escape" && fs::exists(tmpDir / "Banks" / "AbyssMind" / "Escape.syx", ec)) clampedInside = true;
+        }
+        const bool noRootEscape = !fs::exists(tmpDir / "Escape.syx", ec);
+        fs::remove_all(tmpDir, ec);
+        check(s1 && s2 && s3 && s4 && sClamp && foundDm && foundD50 && foundCm && foundJv && clampedInside && noRootEscape,
+              "T8: McxLibraryService saves, scans recursively and classifies SysEx banks for all engines safely");
     }
 
     std::printf("AbyssMind Tests: %d passed, %d failed\n", gPassed, gFailed);

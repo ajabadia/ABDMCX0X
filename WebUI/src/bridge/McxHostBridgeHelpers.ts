@@ -59,12 +59,22 @@ export type SequenceNativeEvent =
 /** Compact in-process bus: McxHostBridge forwards native sequence telemetry here. */
 export const nativeSequenceEvents = {
   listeners: new Set<(ev: SequenceNativeEvent) => void>(),
-  on(cb: (ev: SequenceNativeEvent) => void): () => void {
-    this.listeners.add(cb);
-    return () => { this.listeners.delete(cb); };
-  },
+  on(cb: (ev: SequenceNativeEvent) => void): () => void { this.listeners.add(cb); return () => { this.listeners.delete(cb); }; },
   emit(ev: SequenceNativeEvent): void { this.listeners.forEach((cb) => cb(ev)); },
 };
+
+export interface BankFileDataEvent { ok: boolean; itemId: string; engineKind?: string; name?: string; filePath?: string; dataBase64?: string; }
+export const nativeBankFileEvents = {
+  listeners: new Set<(ev: BankFileDataEvent) => void>(),
+  on(cb: (ev: BankFileDataEvent) => void): () => void { this.listeners.add(cb); return () => { this.listeners.delete(cb); }; },
+  emit(ev: BankFileDataEvent): void { this.listeners.forEach((cb) => cb(ev)); },
+};
+
+export function base64ToArrayBuffer(b64: string): ArrayBuffer {
+  const bin = atob(b64), out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; ++i) out[i] = bin.charCodeAt(i);
+  return out.buffer;
+}
 
 export function arrayBufferToBase64(buffer: ArrayBuffer): string {
   const bytes = new Uint8Array(buffer);
@@ -125,6 +135,12 @@ export function routeNativeBridgeEvent(data: any, cbs: NativeBridgeCallbacks): v
     cbs.onSequenceSaved?.({ ok: Boolean(data.ok), slug: String(data.slug ?? '') });
   } else if (data.type === 'sequenceLoaded') {
     cbs.onSequenceLoaded?.({ ok: Boolean(data.ok), slug: String(data.slug ?? ''), content: String(data.content ?? '') });
+  } else if (data.type === 'bankFileData') {
+    nativeBankFileEvents.emit({
+      ok: Boolean(data.ok), itemId: String(data.itemId ?? ''),
+      engineKind: data.engineKind ? String(data.engineKind) : undefined, name: data.name ? String(data.name) : undefined,
+      filePath: data.filePath ? String(data.filePath) : undefined, dataBase64: data.dataBase64 ? String(data.dataBase64) : undefined,
+    });
   } else if (data.type === 'systemSettings') {
     cbs.onSystemSettings?.({
       workingDirectory: String(data.workingDirectory ?? ''),

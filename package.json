@@ -13,6 +13,7 @@
     "generate:roland-drums": "python Scripts/build_roland_phase1_banks.py",
     "generate:rm1x": "python Scripts/build_yamaha_rm1x_bank.py",
     "generate:d50": "python Scripts/extract_and_build_d50_bank.py",
+    "sync:abdbank": "node Scripts/sync_abdbank.mjs",
     "lint:lines": "python Scripts/audit_line_limits.py",
     "test": "vitest run"
   },

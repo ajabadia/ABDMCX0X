@@ -54,7 +54,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     const ps = this.opts.getPartState(), engIdx = ps.engineTypeIndex ?? ((ps.routeMode ?? 0) === 1 ? 1 : 0), catalog = this.opts.getCatalog();
     const f = catalog.find((e) => e.index === engIdx) ?? (ps.engineTypeId ? catalog.find((e) => e.typeId === ps.engineTypeId) : undefined);
     const tid = f?.typeId || ps.engineTypeId || 'structured_rompler';
-    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' ? 'sysex' : 'presets'));
+    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' ? 'sysex' : 'presets'));
     if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances, libraryMode };
     return { typeId: tid, displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16, libraryMode };
   }
@@ -158,6 +158,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
   public selectBrowserItem(item: EngineBrowserItem) { return this.bankAdapter.selectBrowserItem(item, (i) => this.loadFactoryPreset(i)); }
   public auditionBrowserItem(item: EngineBrowserItem, note?: number) { return this.bankAdapter.auditionBrowserItem(item, (i) => this.loadFactoryPreset(i), note); }
   public importBankArchive(fileName: string, buf: ArrayBuffer) { return this.bankAdapter.importBankArchive(fileName, buf); }
+  public saveWorkingDirBankFile(engineKind: string, fileName: string, buf: ArrayBuffer): void { this.opts.hostBridge.saveWorkingDirBankFile?.(engineKind || this.getDescriptor().typeId, fileName, buf); }
   public listWaveBanks() { return this.bankAdapter.listWaveBanks(); }
   public listWavesInBank(bankIdOrName: string) { return this.bankAdapter.listWavesInBank(bankIdOrName); }
   public assignWaveToTarget(b: string, w: number, k: 'partial_wave' | 'drum_wave', t: number) { return this.bankAdapter.assignWaveToTarget(b, w, k, t); }

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <filesystem>
 #include <string>
 #include <unordered_set>
@@ -72,6 +73,19 @@ public:
                              const std::string& presetName,
                              int categoryId,
                              const std::string& jsonContent);
+
+    bool saveBankFile(const std::string& workingDir,
+                      const std::string& engineKind,
+                      const std::string& fileName,
+                      const std::uint8_t* data,
+                      std::size_t size);
+
+    bool readCatalogBankBytes(const std::string& itemId,
+                              std::vector<std::uint8_t>& outBytes) const;
+
+    [[nodiscard]] static std::string engineBankSubfolder(const std::string& engineKind);
+    [[nodiscard]] static std::string inferSysexEngineKind(const std::filesystem::path& filePath,
+                                                          const std::vector<std::uint8_t>& headerBytes);
 
     [[nodiscard]] std::string serializeCatalogJson() const;
 

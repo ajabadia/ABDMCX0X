@@ -155,6 +155,8 @@ export class McxHostBridge {
   public setPartEngineStateJson(part: number, stateJson: string): void { if (!this.isNative) this.wasm?.setPartEngineStateJson(part, stateJson); else this.postNative({ type: 'setPartEngineStateJson', part, stateJson }); }
   public loadBankItemOnDemand(part: number, bankSlot: number, kind: 'tone' | 'drum_kit' | 'partial_wave' | 'drum_wave', itemIndex: number, targetIndex = 0): void { this.isNative ? this.postNative({ type: 'loadBankItemOnDemand', part, bankSlot, kind, itemIndex, targetIndex }) : this.wasm?.loadBankItemOnDemand(part, bankSlot, kind, itemIndex, targetIndex); }
   public savePartPreset(part: number, name: string, sublibrary: string, categoryId: number): void { if (this.isNative) this.postNative({ type: 'savePartPreset', part, name, sublibrary, categoryId }); else this.setPartPresetName(part, name); }
+  public saveWorkingDirBankFile(engineKind: string, fileName: string, buffer: ArrayBuffer): void { if (this.isNative) this.postNative({ type: 'saveBankFile', engineKind, fileName, dataBase64: arrayBufferToBase64(buffer) }); }
+  public requestWorkingDirBankFile(itemId: string): void { if (this.isNative && itemId) this.postNative({ type: 'readBankFile', itemId }); }
   public saveMultiPreset(name: string, sublibrary: string, categoryId: number): void { if (this.isNative) this.postNative({ type: 'saveMultiPreset', name, sublibrary, categoryId }); }
   public loadCatalogItem(part: number, itemId: string, filePath = ''): void { if (this.isNative) this.postNative({ type: 'loadCatalogItem', part, itemId, filePath }); }
   public setSendBusMute(bus: number, mute: boolean): void { this.sendCommand({ type: 'setSendBusMute', bus, mute }, { type: 'SET_SEND_BUS_MUTE', bus, mute }); }

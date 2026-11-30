@@ -2,4 +2,5 @@
 # DspSources.cmake para no tocar la lista general compartida con otros cortes.
 list(APPEND MCX_CORE_DSP_SOURCES
     ../ABDShared/Code/SynthEngines/TrDrums/TrP4PcmGenerators.cpp
+    ../ABDShared/Code/SynthEngines/TrDrums/TrDrumsRomSampleLoader.cpp
 )

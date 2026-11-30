@@ -155,22 +155,30 @@ Queda pendiente el banco, no el motor:
 | `WebUI/public/banks/PENDING/Roland_TR626_Drums.abdbank` | Sigue en `PENDING/`; pasó los gates `normalize_abdbanks.py --check --scope pending` (0/500 desviaciones) y `add_bank_covers.py --check --scope pending` (el banco sí tiene carátula) | **No se promueve ni se versiona**: contiene WAV extraídos de la ROM y promoverlo copiaría bytes del oráculo al repo, lo que prohíbe el clean-room. Queda como oráculo local |
 | Copia en `WebUI/public/assets/models/roland-tr626.webp` | Sin versionar; duplicado de la de `ABDShared` | No hace falta para el build; borrarla o versionarla con el mismo SHA para evitar divergencia |
 
-La ROM `roms\Roland TR-626_Sound_Rom` sigue siendo oráculo de escucha offline: el PCM del motor
-es propio y no se importa su tabla; cualquier correspondencia queda como observación externa, sin
-coeficientes ni muestras copiadas al repo (`measured=false` hasta captura propia). El mapa curado
-sí se versiona; el banco con PCM de ROM se queda en `PENDING/` y no se promueve. Con esto TR-626
-queda cerrada en motor, carátula, catálogo, mapa y gate de banco, sin romper el clean-room.
+**Cambio de regla (petición del usuario, 2026-11-30):** el PCM del motor ya no es sintetizado:
+`Scripts/generate_tr_drums_rom_samples.py` decodifica las ROM/dumps originales y genera
+`ABDShared/Code/SynthEngines/TrDrums/TrDrumsRomSamples.h`. Para TR-626 se usa
+`TR-626_Sound_Rom_UnScrambled.bin` a 25 kHz, con los WAV de `PENDING/` sólo como oráculo para
+localizar offsets. El banco de `PENDING/` sigue sin promoverse: el repo versiona muestras PCM ya
+resampleadas a 44,1 kHz, no el `.abdbank`. La calibración DSP sigue siendo `measured=false`; la
+proveniencia ahora es ROM original, no medición de hardware.
 
 ---
 
 ## 9. Primer corte de P4: SP-12 / DMX / RZ-1
 
 El motor `tr_digital_synth` pasa de 4 a 7 kits. Los modelos `4`, `5` y `6` son SP-12, DMX y RZ-1;
-usan PCM **sintetizado** en `TrP4PcmGenerators.cpp` y una ley de cuantización de 12 bits propia
-(`quantizeP4TwelveBit`): redondeo a 0.5 LSB sobre 2^11 pasos por lado con dither triangular
-determinista. `DspCz101Filter.h` sólo sirve como referencia conceptual; no se toma su escala ni su
-truncamiento como medición. Todo queda declarado `measured=false`: no hay coeficientes, curvas,
-tablas ni muestras de las ROM `SP12`, `DMX` o `RZ-1` dentro del repositorio.
+tras el cambio de regla usan PCM original/decodificado desde ROM o dumps WAV, generado por
+`Scripts/generate_tr_drums_rom_samples.py` y servido por `TrDrumsRomSampleLoader.cpp`.
+`TrP4PcmGenerators.cpp` y `quantizeP4TwelveBit` permanecen como referencia de la ley derivada
+anterior y para los tests de cuantización, pero ya no alimentan `prepare()`. TR-707 decodifica sus
+cuatro ROM (`IC19/IC22/IC34/IC35`) según los slots, interleado y DAC de `Notes.txt`; RZ-1 usa
+`SOUND ROM A/B` con los límites exactos de los `.aup`; TR-505 y TR-626 localizan cada muestra en
+`TR-505_RawRomDump_Decoded.BIN` y `TR-626_Sound_Rom_UnScrambled.bin` por correlación verificada
+contra los WAV de referencia. SP-12, DMX y TR-727 usan los dumps WAV originales/históricos: no hay
+ROM de muestras local decodificable para TR-727 y el formato de las EPROM de SP-12/DMX no está
+resuelto. La calibración DSP continúa `measured=false`: sustituir muestras no equivale a medir
+hardware propio.
 
 Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`), carátula vectorial propia
 (`trDrumsP4Covers.js`, `data:image/svg+xml`, sin assets copiados) y resolución por nombre o índice

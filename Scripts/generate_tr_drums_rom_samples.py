@@ -69,11 +69,17 @@ def rom_values(path: Path, mode: str) -> np.ndarray:
         return (raw - 128.0) / 128.0
     if mode == 'dac6':
         return ((raw.astype(np.uint8) >> 2).astype(np.float64) - 32.0) / 32.0
+    if mode == 'mulaw':
+        u = raw.astype(np.int32)
+        sign = (u & 0x80) >> 3
+        exponent = (u & 0x70) >> 4
+        mantissa = u & 0x0f
+        value = ((mantissa << 1) + 33) << exponent
+        return np.where(sign != 0, value, -value).astype(np.float64) / 32768.0
     raise ValueError(mode)
 
 
-def decode(path: Path, mode: str, offset: int, stride: int, rate: int) -> np.ndarray:
-    vals = rom_values(path, mode)[offset::stride]
+def resample_vals(rate: int, vals: np.ndarray) -> np.ndarray:
     loud = np.where(np.abs(vals) > 0.01)[0]
     if len(loud):
         vals = vals[int(loud[0]):]
@@ -85,6 +91,10 @@ def decode(path: Path, mode: str, offset: int, stride: int, rate: int) -> np.nda
     hi = np.minimum(lo + 1, len(vals) - 1)
     frac = idx - lo
     return (vals[lo] * (1 - frac) + vals[hi] * frac).astype(np.float32)
+
+
+def decode(path: Path, mode: str, offset: int, stride: int, rate: int) -> np.ndarray:
+    return resample_vals(rate, rom_values(path, mode)[offset::stride])
 
 
 def bank_waves(model: int) -> list[dict]:
@@ -210,6 +220,35 @@ def samples_rz1() -> dict[int, np.ndarray]:
     return out
 
 
+def samples_dmx() -> dict[int, np.ndarray]:
+    """EPROM de DMX: µ-law a 24 kHz (kick a 32 kHz); crash/ride son 4 segmentos."""
+    stock = ROMS / 'Stock DMX Sounds EPROM' / 'Stock DMX Sounds EPROM'
+    cymbals = ROMS / 'Standard DMX Cymbals Sound EPROM' / 'Standard DMX Cymbals Sound EPROM'
+
+    def eprom(folder: Path, name: str) -> np.ndarray:
+        return rom_values(folder / f'{name}.BIN', 'mulaw')
+
+    kick = eprom(stock, '21KICK')
+    snare = eprom(stock, 'SNARE6')
+    tom_lo = eprom(stock, 'STOM5')
+    tom_mid = eprom(stock, 'SFLTOM2')
+    hat = eprom(stock, 'HAT1A')
+    shaker = eprom(stock, 'SHAKE6')
+    stick = eprom(stock, 'STIK')
+    crash = np.concatenate([eprom(cymbals, f'CRASH{i}') for i in range(1, 5)])
+    ride = np.concatenate([eprom(cymbals, f'RIDE2A{i}') for i in range(1, 5)])
+    return {
+        0: resample_vals(32000, kick), 1: resample_vals(32000, kick),
+        2: resample_vals(24000, snare), 3: resample_vals(24000, snare),
+        4: resample_vals(24000, tom_lo), 5: resample_vals(24000, tom_mid),
+        6: resample_vals(24000, tom_lo), 7: resample_vals(24000, stick),
+        8: resample_vals(24000, shaker), 9: resample_vals(24000, stick),
+        10: resample_vals(24000, shaker), 11: resample_vals(24000, hat),
+        12: resample_vals(24000, hat), 13: resample_vals(24000, crash),
+        14: resample_vals(24000, ride), 15: resample_vals(24000, tom_lo),
+    }
+
+
 def samples_searched(model: int, path: Path, mode: str, rates: list[int]) -> dict[int, np.ndarray]:
     refs = pads_from_waves(model)
     out: dict[int, np.ndarray] = {}
@@ -231,7 +270,7 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
         samples_searched(2, d505, 'dac8', [26040, 30000, 32000]),
         samples_searched(3, d626, 'dac8', [25000, 24750, 26040]),
         {p: resample(*w) for p, w in pads_from_waves(4).items()},
-        {p: resample(*w) for p, w in pads_from_waves(5).items()},
+        samples_dmx(),
         samples_rz1(),
     ]
     for model, pads in enumerate(all_samples):

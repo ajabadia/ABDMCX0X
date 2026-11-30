@@ -175,10 +175,19 @@ anterior y para los tests de cuantización, pero ya no alimentan `prepare()`. TR
 cuatro ROM (`IC19/IC22/IC34/IC35`) según los slots, interleado y DAC de `Notes.txt`; RZ-1 usa
 `SOUND ROM A/B` con los límites exactos de los `.aup`; TR-505 y TR-626 localizan cada muestra en
 `TR-505_RawRomDump_Decoded.BIN` y `TR-626_Sound_Rom_UnScrambled.bin` por correlación verificada
-contra los WAV de referencia. SP-12, DMX y TR-727 usan los dumps WAV originales/históricos: no hay
-ROM de muestras local decodificable para TR-727 y el formato de las EPROM de SP-12/DMX no está
-resuelto. La calibración DSP continúa `measured=false`: sustituir muestras no equivale a medir
-hardware propio.
+contra los WAV de referencia. **DMX ya usa ROM**: las 15 EPROM de `Stock DMX Sounds EPROM` y
+`Standard DMX Cymbals Sound EPROM` son PCM µ-law (G.711); al decodificarlas, las 8 con preview
+propio dan correlación `1.000` contra ese WAV y los 8 segmentos restantes reconstruyen `CRASH.wav`
+y `RIDE2A.wav` con correlación `>0.999` al concatenarlos en orden. El mapeo de pads conserva el
+manifest de `PENDING/` como oráculo de `rootKey → pad`, pero el audio ya viene de las EPROM.
+SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
+PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 y las tablas de 19 bytes por
+instrumento están localizadas al final de las ROM MS, pero el mapa completo offsets↔pads aún no
+está verificado contra los 32 WAV de referencia; no se promueve a generator sin esa verificación.
+TR-727 sigue con el dump WAV: la ROM local (`___TR-727_OSv_1.0_HN4827128.BIN`, 16 KiB) es de
+sistema operativo, no contiene samples, y la búsqueda por correlación contra los 15 WAV `Orig/`
+no encontró ninguna región de sample fiable. La calibración DSP continúa `measured=false`:
+sustituir muestras por ROM no equivale a medir hardware propio.
 
 Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`), carátula vectorial propia
 (`trDrumsP4Covers.js`, `data:image/svg+xml`, sin assets copiados) y resolución por nombre o índice

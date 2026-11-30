@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-PENDING = ROOT / 'WebUI' / 'public' / 'banks' / 'PENDING'
+BANKS_DIR = ROOT / 'WebUI' / 'public' / 'banks'
 OUT = ROOT.parent / 'ABDShared' / 'Code' / 'SynthEngines' / 'TrDrums' / 'TrDrumsRomSamples.h'
 ROMS = ROOT.parent / '_RESOURCES' / 'roms'
 WAVS = Path(r'C:\Users\ajaba\Downloads\drum machines')
@@ -103,7 +103,10 @@ def decode(path: Path, mode: str, offset: int, stride: int, rate: int) -> np.nda
 
 
 def bank_waves(model: int) -> list[dict]:
-    with zipfile.ZipFile(PENDING / f'{BANKS[model]}.abdbank') as z:
+    bank = BANKS_DIR / f'{BANKS[model]}.abdbank'
+    if not bank.exists():
+        bank = BANKS_DIR / 'PENDING' / f'{BANKS[model]}.abdbank'
+    with zipfile.ZipFile(bank) as z:
         return json.loads(z.read('manifest.json'))['wavePool']
 
 
@@ -117,7 +120,10 @@ def reference(model: int, name: str, uri: str) -> tuple[int, np.ndarray]:
         root.mkdir(parents=True, exist_ok=True)
         path = root / Path(uri).name
         if not path.exists():
-            with zipfile.ZipFile(PENDING / f'{BANKS[model]}.abdbank') as z:
+            bank = BANKS_DIR / f'{BANKS[model]}.abdbank'
+            if not bank.exists():
+                bank = BANKS_DIR / 'PENDING' / f'{BANKS[model]}.abdbank'
+            with zipfile.ZipFile(bank) as z:
                 path.write_bytes(z.read(uri))
     return read_wav(path)
 

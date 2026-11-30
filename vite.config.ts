@@ -95,13 +95,24 @@ export default defineConfig({
           res.setHeader('Content-Type', 'application/json; charset=utf-8');
           res.end(JSON.stringify(buildMidiLearnIndex(midiLearnDir), null, 2));
         });
+        server.middlewares.use('/wasm', (req, res, next) => {
+          const wasmRoot = path.resolve(__dirname, 'WebUI', 'src', 'wasm');
+          const rel = decodeURIComponent((req.url || '/').split('?')[0]).replace(/^\/+/, '');
+          const fp = path.resolve(wasmRoot, rel);
+          if (fp.startsWith(wasmRoot) && fs.existsSync(fp) && fs.statSync(fp).isFile()) {
+            res.setHeader('Content-Type', fp.endsWith('.wasm') ? 'application/wasm' : 'application/javascript; charset=utf-8');
+            fs.createReadStream(fp).pipe(res);
+            return;
+          }
+          next();
+        });
         server.middlewares.use('/assets', (req, res, next) => {
           const rel = decodeURIComponent((req.url || '/').split('?')[0]).replace(/^\/+/, '');
           const primary = path.resolve(sharedAssetsDir, rel);
-          const modelFb = rel.startsWith('models/') ? path.resolve(sharedAssetsRoot, rel) : '';
+          const rootFb = path.resolve(sharedAssetsRoot, rel);
           const candidate = primary.startsWith(sharedAssetsDir) && fs.existsSync(primary) && fs.statSync(primary).isFile()
             ? primary
-            : (modelFb && modelFb.startsWith(sharedAssetsRoot) && fs.existsSync(modelFb) && fs.statSync(modelFb).isFile() ? modelFb : '');
+            : (rootFb.startsWith(sharedAssetsRoot) && fs.existsSync(rootFb) && fs.statSync(rootFb).isFile() ? rootFb : '');
           if (candidate) {
             const ext = path.extname(candidate).toLowerCase();
             const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : ext === '.svg' ? 'image/svg+xml' : 'application/octet-stream';
@@ -117,11 +128,13 @@ export default defineConfig({
         const ENGINE_FACEPLATES = [
           'rompler_faceplate.webp', 'mcs48_faceplate.webp', 'abdmcx0x_faceplate.webp', 'abdjunio601_faceplate.webp', 'juno601_faceplate.webp',
           'abyssmind.webp', 'abyssmind_chassis.webp', 'abyssmind_panel.webp',
+          'akai_s3k_chassis.webp', 'akai_s56_chassis.webp', 'emu_eos_chassis.webp', 'roland_s7xx_chassis.webp',
+          path.join('thumbs', 'abyssmind_thumb.webp'),
           'roland-cm32.webp', 'roland-d50.webp', 'roland-d550.webp', 'roland-jv880.webp', 'roland-u110.webp', 'roland-u220.webp',
         ].map((f) => path.join('engines', f));
         const MODEL_COVERS = [
-          'abyssmind.webp', 'emu-emax2.webp', 'korg-ms2000.webp', 'roland-cm32.webp', 'roland-d50.webp',
-          'roland-d550.webp', 'roland-jv880.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
+          'abyssmind.webp', 'emu-emax2.webp', 'emu-eos.webp', 'korg-ms2000.webp', 'roland-cm32.webp', 'roland-d50.webp',
+          'roland-d550.webp', 'roland-jv880.webp', 'roland-s7xx.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
           'roland-tr808.webp', 'roland-tr909.webp', 'roland-tr707.webp', 'roland-tr727.webp', 'roland-tr606.webp',
           'roland-tr626.webp', 'roland-tr505.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp',
         ].map((f) => path.join('models', f));
@@ -145,18 +158,11 @@ export default defineConfig({
         fs.writeFileSync(distMlIdx, JSON.stringify(buildMidiLearnIndex(midiLearnDir), null, 2));
         const srcWasmDir = path.resolve(__dirname, 'WebUI', 'src', 'wasm');
         if (!fs.existsSync(srcWasmDir)) return;
-        const targets = [
-          path.resolve(__dirname, 'WebUI', 'dist', 'src', 'wasm'),
-          path.resolve(__dirname, 'WebUI', 'dist', 'wasm'),
-        ];
-        for (const dst of targets) {
-          fs.mkdirSync(dst, { recursive: true });
-          for (const entry of fs.readdirSync(srcWasmDir)) {
-            const fullSrc = path.join(srcWasmDir, entry);
-            if (fs.statSync(fullSrc).isFile()) {
-              fs.copyFileSync(fullSrc, path.join(dst, entry));
-            }
-          }
+        const dstWasmDir = path.resolve(__dirname, 'WebUI', 'dist', 'wasm');
+        fs.mkdirSync(dstWasmDir, { recursive: true });
+        for (const entry of fs.readdirSync(srcWasmDir)) {
+          const fullSrc = path.join(srcWasmDir, entry);
+          if (fs.statSync(fullSrc).isFile()) fs.copyFileSync(fullSrc, path.join(dstWasmDir, entry));
         }
       },
     },

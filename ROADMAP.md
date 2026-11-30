@@ -27,7 +27,31 @@
 
 1. **`Undo/Redo (Ctrl+Z / Ctrl+Y)` + `Compare (A/B)` ✅ CUMPLIDO:** `McxHistoryManager.ts` + `McxHistoryWiring.ts` cableados a `McxNavbar` (botones `↶`, `↷`, `A/B` + menú Edición + atajos `Ctrl+Z` / `Ctrl+Y` / `Ctrl+Shift+B`) y sincronización automática con `McxHostBridge` (`10/10` tests entre `8/8` `McxHistoryManager.test.ts` y `2/2` `McxHistoryWiring.test.ts`).
 2. **Autodetección MIDI Learn desde disco ✅ IMPLEMENTADO (Bloque 5):** `McxMidiLearnDiskLibrary.h` (`<WorkingDir>/MidiLearn/` seeding + scan + `matchPortName` + `matchHardwareProfileId`), `McxMidiLearnBridgeHelpers.h`, `PluginEditor` polling Identity Reply + `vite.config.ts` `/midilearn/index.json` + `McxMidiLearnAutoDetect.ts` + selector de perfiles en `McxMidiLearnWiring.ts` (`3/3` Vitest + `McxPhase15LivePerfTests` listo para compilación C++).
-3. **Performance Avanzada en Directo — Bloque 5 ✅ IMPLEMENTADO:** **`3a` Track/Bank Mute cuantizado al compás ✅** (`McxQuantizedMuteState.h` + `McxQuantizedMuteController.ts` + `Q·BAR`), **`3b` Q-Links contextuales ✅** (`McxQLinksModel.ts` + `McxQLinksBar.ts` `MIX|TONE|RACK|PADS|MST` + `AUTO`), **`3c` Megamix cuantizado al compás ✅** (`McxMegamixController.ts` + `McxMegamixModal.ts` `1B|2B|4B` + `BPM: LOCK|PROJ`), **`3d` Capas por pad C++20 RT-safe ✅** (`McxPadLayerSelector.h` + `McxPhase15LivePerfTests` T4) y **16 `motionLanes` C++20 + Tap Tempo / `SYNC: HOST|INT` ✅** (`McxPhase15LivePerfTests` T5–T6) → Siguiente pendiente: **Hardware Externo (`H1–H4`)** / **Chord Mode**.
+3. **Performance Avanzada en Directo — Bloque 5 ✅ IMPLEMENTADO:** **`3a` Track/Bank Mute cuantizado al compás ✅** (`McxQuantizedMuteState.h` + `McxQuantizedMuteController.ts` + `Q·BAR`), **`3b` Q-Links contextuales ✅** (`McxQLinksModel.ts` + `McxQLinksBar.ts` `MIX|TONE|RACK|PADS|MST` + `AUTO`), **`3c` Megamix cuantizado al compás ✅** (`McxMegamixController.ts` + `McxMegamixModal.ts` `1B|2B|4B` + `BPM: LOCK|PROJ`), **`3d` Capas por pad C++20 RT-safe ✅** (`McxPadLayerSelector.h` + `McxPhase15LivePerfTests` T4) y **16 `motionLanes` C++20 + Tap Tempo / `SYNC: HOST|INT` ✅** (`McxPhase15LivePerfTests` T5–T6).
+4. **Unificación Canónica de Modales y Diálogos (`MODAL_STYLE_MATRIX.md` y DRY) ✅ CUMPLIDO:** Estandarización de cabeceras (`[Badge Mono]` + `[Título Sans Bold]` + `[Subtítulo]` + `[Controles]` + `[Botón X]`) y botón universal `.mcx-modal-close-btn` (26×26px, borde sutil, SVG centrado, hover acento) en todas las modales (`McxChordModal`, `McxMegamixModal`, `McxSysExInspectorModal`, etc.).
+5. **Saneamiento Integral de MIDI Learn ✅ CUMPLIDO:** Eliminación de cabecera duplicada, unificación de acciones (`Insignias`, `Importar`, `Exportar`, `Limpiar`), cierre infalible del diálogo, sincronización con `toggleDrawer(-1)` y traducción completa al español (i18n).
+6. **Arquitectura de Envíos (Sends A..D) y Rack de Efectos 19'' ✅ CUMPLIDO:** Mapeo 1:1 estándar `[0, 1, 2, 3]`, auto-conexión/desconexión inteligente de envíos al montar efectos en el rack, popover interactivo al hacer clic en las 4 tarjetas de envío `[data-send-target]` del canal e insignias visuales `ENV A..D` en el armario rack.
+7. **Familia Akai (S950 / S3000 / Z4 / Z8 / MPC4000) y Efectos de Estudio ✅ CUMPLIDO:**
+   - ✅ **Carátulas e imágenes fotorealistas:** Modelos optimizados en WebP (`akai-s950.webp`, `akai-s3000.webp`, `akai-s5000.webp`, `akai-z48.webp`) en `ABDShared/Assets/assets/models/` y `WebUI/public/assets/models/`.
+   - ✅ **Contratos de parámetros y especificaciones CDD:** Completados en `ABDShared/Contracts/` (`akai_s950_parameter_spec.json`, `akai_s3k_parameter_spec.json`, `akai_s5000_parameter_spec.json`, `akai_z48_parameter_spec.json`, `akai_z48_control_contract.json`, `akai_z48_effects_contract.json`).
+   - ✅ **Paneles canónicos WebUI en `ABDShared/Components/SynthEngines/`:**
+     - `AkaiS950`: `AkaiS950EnginePanel.js` + `akaiS950ParamSpecs.js`
+     - `AkaiS3000`: `AkaiS3000EnginePanel.js` + `akaiS3000ParamSpecs.js` (`tests/akaiS3000EnginePanel.test.js` passing)
+     - `AkaiS56`: `AkaiS56EnginePanel.js` + `akaiS56ParamSpecs.js`
+     - `AkaiZ48`: `AkaiZ48EnginePanel.js` + `akaiZ48PanelLayout.js` + `akaiZ48ParamSpecs.js` + `akaiZ48UnifiedBindings.js` (132 parámetros, `tests/akaiZ48EnginePanel.test.js` passing).
+   - ✅ **Registro en Catálogo Multi-Motor:** Registrados en `McxEngineCatalogDefaults.ts` (`akai_s950_synth`, `akai_s3k_synth`, `akai_s56_synth`, `akai_z48_synth`), bindings unificados y DSP C++20 (`AkaiS950SoundEngine`, `AkaiS3KSoundEngine`, `AkaiS56SoundEngine`, `AkaiZ48SoundEngine`).
+8. **Framework Compartido de Frontales Web en `ABDShared` (`WebFrame`) ✅ CUMPLIDO 100% EN ABDMCX0X:**
+   - ✅ Arquitectura base en `ABDShared/Components/WebFrame/`: factoría `createModalDialog`, trío canónico `[Badge] [Título 12px Sans Bold] [Subtítulo 9.5px]`, botón SVG universal `[X]` de 26×26px, arrastre `DialogDragCore` desacoplado y contrato TypeScript en `index.d.ts`.
+   - ✅ Documentación oficial y guía de integración publicada en [`ABDShared/Docs/FRONTEND_FRAMEWORK_GUIDE.md`](../ABDShared/Docs/FRONTEND_FRAMEWORK_GUIDE.md).
+   - ✅ **Migración total de modales en `ABDMCX0X` completada:** [`McxMegamixModal.ts`](WebUI/src/ui/McxMegamixModal.ts), [`McxChordModal.ts`](WebUI/src/ui/McxChordModal.ts), [`McxSysExInspectorModal.ts`](WebUI/src/ui/McxSysExInspectorModal.ts), [`McxSynthModal.ts`](WebUI/src/ui/McxSynthModal.ts), [`McxInstrumentRouteModal.ts`](WebUI/src/ui/McxInstrumentRouteModal.ts), [`McxSoundBankModal.ts`](WebUI/src/ui/McxSoundBankModal.ts), [`McxSavePresetModal.ts`](WebUI/src/ui/McxSavePresetModal.ts), [`McxRenameBankModal.ts`](WebUI/src/ui/McxRenameBankModal.ts), [`McxExportModal.ts`](WebUI/src/ui/McxExportModal.ts), [`McxSettingsModal.ts`](WebUI/src/ui/McxSettingsModal.ts), [`McxSettingsModalView.ts`](WebUI/src/ui/McxSettingsModalView.ts), `McxGlobalDrawer` (convertido a modal flotante `mcx-global-dialog`) y `GrooveShuffleModal` (en `ABDShared`). 100% tokens CSS, 0 `#hex`/`rgba` hardcodeados, todas las reglas de longitud (< 200 TS/JS, < 120 CSS) respetadas y suites de tests en verde (141/141 en ABDMCX0X y 839/839 en ABDShared).
+   - ⏳ **PENDIENTE (Otros proyectos):** Extender la migración paulatina de modales hacia el resto de sintetizadores independientes de la suite (`ABDMS2000`, `ABDEep`, `ABDJX3P`).
+9. **Motor y Panel Minimoog Model D (`MinMgSoundEngine`) ✅ CUMPLIDO:**
+   - ✅ Motor DSP C++20 (`MinMgSoundEngine.cpp/.h`), osciladores analógicos `OscVcoMinMg` con drift/saturación térmica, rango extendido `-36..24` st (`LO..2'`) y test suite `MinMgSoundEngineTests.cpp` al 100%.
+   - ✅ Panel WebUI fiel al flujo hardware del Model D (`MinMgEnginePanel.js`, `minMgControls.js`, `minMgParamSpecs.js`, `minMg-panel.css`) en 5 columnas sin scroll horizontal (`CONTROLLERS`, `OSCILLATOR BANK`, `MIXER`, `MODIFIERS`, `OUTPUT`), con 4 switches basculantes azules `ON/OFF` en Mixer, `GLIDE` en Controllers, `DECAY` en Modifiers, selectores de 6 posiciones (`LO`, `32'`, `16'`, `8'`, `4'`, `2'`), formas de onda SVG y tira inferior `EXTENDIDO` (`pitchBendRange`, `keyTrack`, `filterRelease`, `ampRelease`) (`tests/minMgEnginePanel.test.js` passing 2/2).
+10. **Hardware Externo, Multi-Salida DAW (16×2) y Verificación `pluginval` ✅ VERIFICADO:**
+    - ✅ **Multi-Salida DAW (16×2 Estéreo):** Implementado en `PluginProcessor.cpp` (`createBusesProperties` con Main + Out 2..16 estéreo), `isMcxBusesLayoutSupported` y `copyAuxStemsToBuses` en `McxBusLayoutHelpers.h` (32 canales de audio directos a pistas del DAW sin copia innecesaria ni allocations).
+    - ✅ **Validación Oficial `pluginval` Superada:** Ejecutado en Estricto Nivel 5 (`--strictness-level 5 --skip-gui-tests`) sobre `ABDMCX0X.vst3` con resultado `SUCCESS` (`PLUGINVAL_EXIT=0`), validando layouts de buses dinámicos, audio multirate (44.1k/48k/96k, buffers 64..1024), estados y automatización.
+    - ⏳ **PENDIENTE:** Pipeline de ingesta/decodificación de slices REX2 (`.rx2`) en `ABDNeuModMakr` para mapeo directo a keygroups de rompler.
 
 ---
 
@@ -122,7 +146,7 @@
 - [ ] **Consumo Exclusivo del Formato Propietario en `ABDMCX0X`:** El sintetizador consume únicamente cápsulas y bancos en formato `abd_structured_rompler` (ondas des-horneadas, parámetros multirítmicos de 4 parciales estéreo y drum racks), con validación de integridad SHA256 y bounds de memoria.
 - [ ] **Vitaminado Virtual Analógico (VA) rescatado de `_Deprecados/ABDSharedCode/DspCore`:**
   - [x] Migración a `ABDShared::DspCore` y consumo en `RomplerFilterBank.h` de filtros analógicos para enriquecer los parciales: `DspMoogLadder.h` (Ladder VCF 24dB), `DspJunoVCF.h` + `DspJunoHPF.h` (Roland IR3109 VCF + OTA HPF) y `DspKorgMS20.h` (Sallen-Key ácido).
-  - [ ] Oscilador analógico enriquecido: integrar `OscVcoCa72.h` (ya existente en `ABDShared/Code/SynthCore/OscVcoCa72.h`) como parcial híbrido (muestra + analógico virtual) con modulación PWM y Sync/RingMod.
+  - [ ] Oscilador analógico enriquecido: integrar `OscVcoMinMg.h` (ya existente en `ABDShared/Code/SynthCore/OscVcoMinMg.h`) como parcial híbrido (muestra + analógico virtual) con modulación PWM y Sync/RingMod.
 - [ ] Ajuste de curvas `LutDSP` reales tras medir físicamente **MC-303**, **D-2**, **SC-55** y **Rave-O-Lution 309** con `ABDAudioLab`.
 - [ ] **Comparación Objetiva A/B en Vivo:** Conectar `ABDShared/Code/AudioComparator` (`AudioABComparator.cpp`, `AudioABVerdictEngine.cpp`) para alineación temporal automática y correlación espectral objetiva entre el motor DSP interno y el hardware físico (**Boss DR-5**, **MC-303**).
 - [x] Verificación de registro de `ABDShared/Code/MidiKeyboard` (`host-strip-height.test.js` con entrada `ABDMCX0X`) y `ABDShared/Code/Scope` integrado; *pendiente:* comparación visual A/B en vivo Hardware vs DSP y comprobación final en WebView2 real.
@@ -185,7 +209,13 @@
     - Controles de lectura rápida en mesa vs edición profunda en cajón inferior.
     - [x] **Botón de Colapso del Teclado Virtual (Completado):** `@abdsynths/midi-keyb` configurado con `enableCollapse: true`, listener `onCollapseChange` y estilos CSS `.mcx-keyboard-dock.is-collapsed` reduciendo el dock a 36px y ocultando ruedas/octavas para ganar el 100 % del alto vertical en pantallas compactas o controladores MIDI externos.
   - [ ] **Utilidad de Acordes (Chord Mode / Chord Performer — Anotado para Investigación):**
-    - Apuntado para investigar referencias de mercado (MPC Chord Mode, Launchpad Chord Mode, Reason Scales & Chords) para disparo de acordes diatónicos por pad/tecla, Chord Memory y rasgueo (*strum delay* en ms).
+    - Referencia clave disponible: `D:\desarrollos\ABDSynths\_RESOURCES\m-wave\fm1-chord-main.zip` (sistema completo de acordes para M-Vave FM-1 con voicings, memorización, escalas e inversiones) + referencias de mercado (MPC Chord Mode, Launchpad Chord Mode, Reason Scales & Chords) para disparo de acordes diatónicos/extendidos por pad/tecla, Chord Memory y rasgueo (*strum delay* en ms).
+    - Proyectos hermanos M-Vave FM-1 en `_RESOURCES\m-wave\` anotados para extracción/adaptación técnica:
+      * `fm1-chord-main.zip`: Sistema avanzado de acordes, voicings, tablas de intervalos y rasgueo.
+      * `FM-1-RE-main.zip`: Ingeniería inversa del motor y arquitectura de firmware M-Wave FM-1.
+      * `FM1-Animatek-main.zip`: Envolventes complejas, animaciones reactivas y generadores de modulación/LFO.
+      * `hortator-main.zip`: Generador polirítmico de patrones, ratcheting y arpegiación avanzada.
+      * `InfeKt-FM1-main.zip`: Adaptación de síntesis sustractiva/wavetable estilo Virus para FM-1.
   - **Acento Dinámico Roland (Velocidad > 100):** Comportamiento clásico MC-303/TB-303 con umbral `velocity > 100` que activa dinámicamente apertura de filtro VCF, pegada de ataque VCA y mordida de decay en partes cromáticas y de batería.
   - **2 Filtros en serie (`Filter 1 → Filter 2`)** con bypass individual (0 % CPU), selección en 2 pasos (familia `LPF/HPF/BPF/Notch/Comb/Z-Plane` → modelo DSP concreto de `ABDShared::DspCore`).
   - **EQ Paramétrico ligero + Drive** por parte (`DspMidasEQ` / `CascadeShelfEq` + `DspSaturation`, bypass 0 % CPU en reposo) + Pan + Volumen + Mute/Solo + **4 envíos (`Send A..D`) con nivel independiente y Pre/Post-Fader**.
@@ -202,7 +232,7 @@
   - **Alcance Exclusivo Pistas de Audio:** Solo las pistas con audio local (`routeMode !== 1`) disponen de envíos e inserciones hacia el rack; las pistas MIDI externas (`routeMode === 1`) no participan en la ruta de audio.
   - **Ahorro Inteligente de CPU (0% CPU):** Bypass manual, corte de ruteo huérfano y Auto-Sleep dinámico con detector de cola (*tail decay counter*) tras silencio (`-80 dBFS` / `1e-4` en `McxRackChassis`).
   - **Carátulas y Presets Centralizados en `ABDShared` (Filosofía DRY):** Carátulas específicas (*Space Echo RE-201*, *Zita Reverb*, *Roland BBD Chorus*, *Stereo Delay*, *Tape Saturation*) + *GenericFxFaceplate* centralizadas en `ABDShared/Components/FxFaceplates/` y consumidas universalmente vía `FxFaceplateModal`.
-- [ ] **WebUI Zero-Fork con Drawers deslizantes:** **Undo/Redo (`Ctrl+Z`/`Ctrl+Y`) + Compare (`A/B`)** ✅ (`McxHistoryManager.ts` + `McxHistoryWiring.ts` + `McxNavbar`), `Knob` de `ABDShared`, `@abdsynths/shared/scope` flotante, `EnvelopeCurve.js`, `TrajectoryStick2D` / `PerformanceDeck` ✅, Drawers dedicados (Filtros 1/2, Envolventes, ModMatrix, EQ/Drive, Pad Editor); pendiente búsqueda/favoritos/pre-escucha en Bank Manager. *(Registro en `host-strip-height.test.js` completado.)*
+- [x] **WebUI Zero-Fork con Drawers deslizantes:** **Undo/Redo (`Ctrl+Z`/`Ctrl+Y`) + Compare (`A/B`)** ✅ (`McxHistoryManager.ts` + `McxHistoryWiring.ts` + `McxNavbar`), `Knob` de `ABDShared`, `@abdsynths/shared/scope` flotante, `EnvelopeCurve.js`, `TrajectoryStick2D` / `PerformanceDeck` ✅, Drawers dedicados (Filtros 1/2, Envolventes, ModMatrix, EQ/Drive, Pad Editor) y **Bank Manager Slice 2 ✅** (búsqueda multicampo en vivo, favoritos persistentes con export/import `favorites.json`, selector dinámico de sub-librerías, botón de pre-escucha rápida no destructiva, `autoAudition` y discriminación de carga de ondas PCM vs sintes algorítmicos en `McxEngineKindHelper.ts`). *(Registro en `host-strip-height.test.js` completado).*
 
 ### Bloque 3B — Promoción de Piezas Transversales a `ABDShared` (Filosofía DRY) & Nuke Universal
 - [x] **Promoción de componentes DSP/Core a `ABDShared`:**
@@ -452,7 +482,7 @@
 | **6** | `fs1r_synth` / `Fs1rFormantFmSoundEngine` | `FSVR-main\src\fs1r\chips\ymp706.cpp`, `vop3_core.h`, `tables.h` + `1.885` `.syx` | 8-op FM + Formantes (`893` params en `parameterDescriptions_fs1r.json`); GPL-3 + datos Yamaha |
 | **7** | `s950_synth` / `S950SoundEngine` | `Mz950-main\Plugin\Source\S950\Engine.h`, `Voice.h`, `ConformanceCheck.cpp` | Emulación sampler S900/S950 medida en HW; AGPLv3 |
 | **8** | `ppg_wave_synth` / `PpgWavetableSoundEngine` | `wave-main.zip!.../Source/Dsp/PpgWaveRom.cpp` (0 refs JUCE), `WdvEnvelope.cpp` | Wavetables 8-bit; aislar de JUCE/AGPLv3 y ROM externa |
-| **9** | `minimoog_synth` / `Ca72SoundEngine` | `ca-72-main\crates\ca72\src\voice.rs` + `24` presets TOML | Modelado ngspice CA3046 en Rust → portar a C++20; GPL-3 |
+| **12** | `minimoog_synth` / `MinMgSoundEngine` (**Integrado**) | referencia externa `ca-72-main\crates\ca72\src\voice.rs` (GPL-3, **no portar**) | Reimplementación clean-room en C++20: 3 VCO `OscVcoMinMg`, ladder, 2 contornos, glide, ruedas; sin tablas ni presets copiados |
 | **10** | `sc55_synth` / `Sc55SoundEngine` | `roland\sc55\Nuked-SC55-master.zip!.../src/pcm.cpp`, `mcu.cpp` | Emulación ciclo-exacto GM/GS (fase posterior, requiere ROMs externas) |
 
 - [ ] **ROMs Roland pendientes de revisión (`_RESOURCES\roms\` — oráculos de escucha, clean-room):** apuntado para un tramo posterior:
@@ -463,3 +493,25 @@
 - [ ] **Modelos IA Offline y Utilidades MIDI/UI (Pendiente de Estudio):**
   - `AIModels/` (`basic_pitch_model.onnx`, `DeepFilterNet3_onnx.tar.gz`, `htdemucs_f7e0c4bc.th`): validar arquitectura y licencias para análisis/extracción offline de presets en `ABDNeuModMakr` (nunca DSP RT).
   - Efectos adicionales identificados para futuras rondas: `vop3_fx_block` (clean-room `FSVR`), `fm106_chorus_reverb_fx` (`roland\juno\fm-106-main`), `d50_fx_reference` (`Di-111`), componentes SVG/CSS MIT de `ui_componants-main`, y generadores MIDI (`free-midi-chords`, `midi-arpeggiator`).
+  - **Colección M-Wave FM-1 (`_RESOURCES\m-wave\` — pendiente de revisión/adaptación):**
+    * `fm1-chord-main.zip` (6 MB): Motor de acordes, voicings, detección y rasgueo para Chord Mode.
+    * `FM-1-RE-main.zip` (26 MB): Ingeniería inversa de firmware y arquitectura de síntesis FM-1.
+    * `InfeKt-FM1-main.zip` (9 MB): Motor DSP tipo Virus / wavetable adaptado a FM-1.
+    * `hortator-main.zip` (8.9 MB): Secuenciación modular, lógica polirrítmica y arpegios.
+    * `FM1-Animatek-main.zip` (1.4 MB): Modulación gráfica, macros y animaciones de sonido.
+
+---
+
+### Unificación UI DRY (`UnitKit`, `UnitEngineShell` y `UnitFxShell`)
+
+> Hoja de ruta operativa compartida en [`../ABDShared/Docs/status/MASTER_EXECUTION_PLAYBOOK_UNITKIT.md`](../ABDShared/Docs/status/MASTER_EXECUTION_PLAYBOOK_UNITKIT.md) y progreso transversal en [`../ABDShared/ROADMAP.md`](../ABDShared/ROADMAP.md) (`ADR-008`: `0` overrides en `ABDMCX0X` con skin `'ms2000'` y tallas `xs..lg`; estética hardware icónica preservada en standalone vía `registerUnitOverride`).
+
+- [x] **`T0.0` (Base `ABDShared`):** Núcleo `UnitKit`, `core.css`, exports en `package.json`, `ADR-008` y actualización completa de `ABDShared/Docs/`.
+- [x] **`T0.1` (Bloque 0 — Rescate):** Rescate desde `_Deprecados/ABDSharedAssets` (`CONTROLS_CATALOG_REFERENCE.md`, `ADR-009`, `demo/`, tests puros) y retirada de `ABDSharedAssets` del workspace.
+- [x] **`T0.2` (Bloque 0 — Temas):** Ordenación de temas Dark/Light (`themes-light.css`, 11 pares completos, `themeCatalog.js`, `tokens.test.js` y `themeSystemContract.test.js`).
+- [x] **`T0.3` (Bloque 0 — Skins):** Modularización de `Controls/skins/index.js` (4 módulos `< 200` líneas) y corrección de `var(--white)` / rutas PNG.
+- [x] **`T0.4` (Bloque 0 — `UnitKit` extendido):** `unitKitExtendedControls.js` (faders verticales, `NumberBox`, `Switch`/`EffectLEDButton`), acciones/colapso en tarjetas, `showHeaderBar` y `spec.labelKey` vía `@abdsynths/i18n`.
+- [x] **`T0.5` (Bloque 0 — Carcasa Standalone):** `StandaloneSynthShell` (`Components/UnitKit/unitStandaloneShell.js`) con tema Claro/Oscuro, `FitStage`, `Drawer`, limpieza `pagehide` y hook `viewMode: 'hardware' | 'unified'`. (`2026-11-28`)
+- [x] **`T1.1`–`T1.14` (Bloque 1 — Completo):** Los 17 motores internos + `GenericEnginePanel` (`Mcs48` validado también en `ABDMCS48SE`) unificados sobre `UnitEngineShell` + `UnitKit` (`0` overrides, `'ms2000'`), CSS/helpers legacy eliminados y suites completas + builds en verde. (`2026-11-29`)
+- [x] **`T2.1`–`T2.4` (Bloque 2 — Completo, 28 Faceplates FX):** Todos los faceplates FX unificados sobre `UnitFxShell` + `UnitKit` (`0` overrides, `'ms2000'`), carátulas consolidadas `<= 512px`, fix modal FX (`height: fit-content`) y `fx-faceplates.css` limpiado (`84L`, `0 #hex/rgb/rgba`). (`2026-11-29`)
+- [x] **`T3.1`–`T3.6` (Bloque 3 — Completo, Standalone Flagships):** Unificación sobre `UnitKit` completada en `ABDNeural` (`T3.1`), `ABDMS2000` (`T3.2`), `ABDAxionikVS` (`T3.3`), `ABDCZ101` (`T3.4`), `ABDEep` + `AbyssMindEnginePanel` (`T3.5`) y `ABDJUNiO601` (`T3.6`) conservando identidades físicas, skins y contratos nativos (`2026-11-30`).

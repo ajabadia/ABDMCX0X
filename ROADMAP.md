@@ -455,6 +455,11 @@
 | **9** | `minimoog_synth` / `Ca72SoundEngine` | `ca-72-main\crates\ca72\src\voice.rs` + `24` presets TOML | Modelado ngspice CA3046 en Rust → portar a C++20; GPL-3 |
 | **10** | `sc55_synth` / `Sc55SoundEngine` | `roland\sc55\Nuked-SC55-master.zip!.../src/pcm.cpp`, `mcu.cpp` | Emulación ciclo-exacto GM/GS (fase posterior, requiere ROMs externas) |
 
+- [ ] **ROMs Roland pendientes de revisión (`_RESOURCES\roms\` — oráculos de escucha, clean-room):** apuntado para un tramo posterior:
+  - `Roland GC-8 ROM V1\`
+  - `Roland D-20 ROMS (w-o control)\`
+  - `Roland D50 PCM ROMs\`
+  - Ya revisada como referencia: `Roland TR-626_Sound_Rom\` (zip + `.bin` original y `UnScrambled`, 256 KB c/u); el motor `tr_digital_synth` usa PCM sintetizado propio, sin muestras copiadas al repo (`measured=false`).
 - [ ] **Modelos IA Offline y Utilidades MIDI/UI (Pendiente de Estudio):**
   - `AIModels/` (`basic_pitch_model.onnx`, `DeepFilterNet3_onnx.tar.gz`, `htdemucs_f7e0c4bc.th`): validar arquitectura y licencias para análisis/extracción offline de presets en `ABDNeuModMakr` (nunca DSP RT).
   - Efectos adicionales identificados para futuras rondas: `vop3_fx_block` (clean-room `FSVR`), `fm106_chorus_reverb_fx` (`roland\juno\fm-106-main`), `d50_fx_reference` (`Di-111`), componentes SVG/CSS MIT de `ui_componants-main`, y generadores MIDI (`free-midi-chords`, `midi-arpeggiator`).

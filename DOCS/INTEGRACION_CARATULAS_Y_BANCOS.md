@@ -180,6 +180,9 @@ contra los WAV de referencia. **DMX ya usa ROM**: las 15 EPROM de `Stock DMX Sou
 propio dan correlación `1.000` contra ese WAV y los 8 segmentos restantes reconstruyen `CRASH.wav`
 y `RIDE2A.wav` con correlación `>0.999` al concatenarlos en orden. El mapeo de pads conserva el
 manifest de `PENDING/` como oráculo de `rootKey → pad`, pero el audio ya viene de las EPROM.
+**DX añade Oberheim DX (modelo 7)**: usa `Oberheim DMX Stock DX Sounds EPROM dump` en µ-law para
+kick/snare/tom/rim/cowbell/shaker/hats y WAV del banco para clap/crash/ride; correlaciones
+EPROM↔WAV parciales (0.5–0.75) porque los WAV históricos pasan por EG/VCA, `measured=false`.
 SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
 PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 y las tablas de 19 bytes por
 instrumento están localizadas al final de las ROM MS, pero el mapa completo offsets↔pads aún no

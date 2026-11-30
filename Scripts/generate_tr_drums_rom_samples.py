@@ -22,9 +22,11 @@ OUT = ROOT.parent / 'ABDShared' / 'Code' / 'SynthEngines' / 'TrDrums' / 'TrDrums
 ROMS = ROOT.parent / '_RESOURCES' / 'roms'
 WAVS = Path(r'C:\Users\ajaba\Downloads\drum machines')
 BANKS = ['Roland_TR707_Drums', 'Roland_TR727_Drums', 'Roland_TR505_Drums',
-         'Roland_TR626_Drums', 'Emu_SP12_Drums', 'Oberheim_DMX_Drums', 'Casio_RZ1_Drums']
+         'Roland_TR626_Drums', 'Emu_SP12_Drums', 'Oberheim_DMX_Drums', 'Casio_RZ1_Drums',
+         'Oberheim_DX_Drums']
 SOURCES = [WAVS / 'Roland TR707', None, WAVS / 'Roland TR505', WAVS / 'Roland TR626',
-           WAVS / 'EMU SP-12', WAVS / 'Oberheim DMX', WAVS / 'Casio RZ-1']
+           WAVS / 'EMU SP-12', WAVS / 'Oberheim DMX', WAVS / 'Casio RZ-1',
+           WAVS / 'Oberheim DX']
 NOTES = [36, 35, 38, 40, 41, 45, 48, 37, 56, 39, 54, 42, 46, 49, 51, 44]
 FRAMES = 4096
 TARGET_SR = 44100
@@ -279,6 +281,34 @@ def samples_dmx() -> dict[int, np.ndarray]:
     }
 
 
+def samples_dx() -> dict[int, np.ndarray]:
+    """EPROM de DX: µ-law de la familia DMX; clap/crash/ride desde WAV del banco.
+
+    Los WAV historicos de DX pasan por EG/VCA, por lo que la correlacion con las
+    EPROM es parcial (0.5-0.75) y no byte-identica como en DMX. Los offsets y
+    tasas se eligieron por la mejor correlacion parcial; no es medicion propia.
+    """
+    base = ROMS / 'Oberheim DMX Stock DX Sounds EPROM dump' / 'Oberheim DMX Stock DX Sounds EPROM dump'
+
+    def eprom(name: str, offset: int, rate: int) -> np.ndarray:
+        return decode(base / f'{name}.BIN', 'mulaw', offset, 1, rate)
+
+    refs = pads_from_waves(7)
+    out = {
+        0: eprom('KICK64', 129, 32000), 1: eprom('KICK64', 129, 32000),
+        2: eprom('FATSNARE', 83, 32000), 3: eprom('REGSNAR', 173, 32000),
+        4: eprom('TIMBALE', 2621, 32000), 5: eprom('DXTOM', 8033, 25000),
+        6: eprom('CONGA', 5, 24000), 7: eprom('TAMBRIM', 179, 24000),
+        8: eprom('COWBELL', 0, 32000),
+        10: eprom('DXSHAKE', 5315, 24000),
+        11: eprom('DXHATS', 21, 25000), 12: eprom('DXHATS', 5713, 32000),
+        15: eprom('DXHATS', 5784, 24000),
+    }
+    for pad in (9, 13, 14):
+        out[pad] = resample(*refs[pad])
+    return out
+
+
 def samples_searched(model: int, path: Path, mode: str, rates: list[int]) -> dict[int, np.ndarray]:
     refs = pads_from_waves(model)
     out: dict[int, np.ndarray] = {}
@@ -302,6 +332,7 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
         {p: resample(*w) for p, w in pads_from_waves(4).items()},
         samples_dmx(),
         samples_rz1(),
+        samples_dx(),
     ]
     for model, pads in enumerate(all_samples):
         fallback = max((p for p in pads if len(pads[p]) > 100), default=0)

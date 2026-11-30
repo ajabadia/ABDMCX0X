@@ -70,19 +70,20 @@ int main()
     // T2: siete presets, los tres nuevos con identidad propia.
     {
         TrDigitalSoundEngine e;
-        bool ok = e.getFactoryPresetCount() == 7;
+        bool ok = e.getFactoryPresetCount() == 8;
         ok = ok && std::strcmp(e.getFactoryPresetName(4), "SP-12 Kit") == 0
                && std::strcmp(e.getFactoryPresetName(5), "DMX Kit") == 0
-               && std::strcmp(e.getFactoryPresetName(6), "RZ-1 Kit") == 0;
-        for (int i = 4; i <= 6; ++i) ok = ok && e.loadFactoryPreset(i) && e.isFactoryPresetDrumMode(i);
-        ok = ok && !e.loadFactoryPreset(7);
-        check(ok, "T2: 7 factory kits; P4 names/identity and out-of-range rejection");
+               && std::strcmp(e.getFactoryPresetName(6), "RZ-1 Kit") == 0
+               && std::strcmp(e.getFactoryPresetName(7), "DX Kit") == 0;
+        for (int i = 4; i <= 7; ++i) ok = ok && e.loadFactoryPreset(i) && e.isFactoryPresetDrumMode(i);
+        ok = ok && !e.loadFactoryPreset(8);
+        check(ok, "T2: 8 factory kits; P4 names/identity and out-of-range rejection");
     }
 
     // T3: los tres modelos P4 suenan, son finitos y no usan acento de 707.
     {
         bool ok = true;
-        for (int model = 4; model <= 6; ++model)
+        for (int model = 4; model <= 7; ++model)
         {
             TrDigitalSoundEngine e;
             e.prepare(48000.0, kBlock);
@@ -108,7 +109,7 @@ int main()
         const bool openActive = e.activeVoiceCount() == 1;
         e.noteOn(42, 1.0f);
         check(ok && openActive && e.activeVoiceCount() == 1,
-              "T4: P4 pad tuning persists and closed hat mutes the open hat");
+              "T4: pad tuning persists and mute groups work");
     }
 
     // T5: cero asignaciones en noteOn/renderBlock de los tres modelos P4.

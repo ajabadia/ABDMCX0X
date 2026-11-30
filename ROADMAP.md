@@ -490,6 +490,7 @@
   - `Roland D-20 ROMS (w-o control)\`
   - `Roland D50 PCM ROMs\`
   - Ya revisada como referencia: `Roland TR-626_Sound_Rom\` (zip + `.bin` original y `UnScrambled`, 256 KB c/u); el motor `tr_digital_synth` usa PCM sintetizado propio, sin muestras copiadas al repo (`measured=false`).
+  - Revision REA 2026-11-30: ZIP 405.131 B (sha256 229ca981..., entropia 7,9988) y dos binarios de 262.144 B (f93e8163..., 6ea662e7...; entropia 7,0893). PCM de 8 bits centrado en 0x80 y 30 zonas; el `UnScrambled` es permutacion de direcciones (histograma identico, L1=0). Ghidra 12.1.4 esta disponible, pero el adaptador Windows solo admite PE y raw-6502: no aplica descompilar un ROM de muestras.
 - [ ] **Modelos IA Offline y Utilidades MIDI/UI (Pendiente de Estudio):**
   - `AIModels/` (`basic_pitch_model.onnx`, `DeepFilterNet3_onnx.tar.gz`, `htdemucs_f7e0c4bc.th`): validar arquitectura y licencias para análisis/extracción offline de presets en `ABDNeuModMakr` (nunca DSP RT).
   - Efectos adicionales identificados para futuras rondas: `vop3_fx_block` (clean-room `FSVR`), `fm106_chorus_reverb_fx` (`roland\juno\fm-106-main`), `d50_fx_reference` (`Di-111`), componentes SVG/CSS MIT de `ui_componants-main`, y generadores MIDI (`free-midi-chords`, `midi-arpeggiator`).

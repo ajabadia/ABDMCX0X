@@ -61,13 +61,13 @@ find . -type f \( -name "*.ts" -o -name "*.tsx" -o -name "*.js" -o -name "*.jsx"
 
 ## 3. Resultado
 
-**23 ficheros**: 10 C++ y 13 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
+**22 ficheros**: 10 C++ y 12 web, todos los web dentro de `WebUI/src`. El resto del árbol está por
 debajo del umbral (medido, §3.4) y por tanto no lleva banner.
 
 | Estado | Nº |
 |---|---:|
 | Excepción aceptada (§3.1) | 3 |
-| Deuda con corte definido (§3.2) | 4 |
+| Deuda con corte definido (§3.2) | 3 |
 | Bloqueado por cambios en curso (§3.3) | 16 |
 
 Criterio aplicado: **excepción** sólo si el desborde es ≤ 4 líneas **y** el fichero es una única
@@ -89,26 +89,30 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 | `Source/Plugin/McxNativeMidiRouter.h` | 381 | Clase única no plantillada, ~24 métodos inline (incl. `run()`): mover definiciones a `McxNativeMidiRouter.cpp` | alta del `.cpp` en `CMakeLists.txt` |
 | `Source/Sequencer/McxEngineSequencer.cpp` | 375 | Transporte/reloj (`setSequencerPlaying`, `syncHostTransport`, `processSequencerAndClock`, getters, `seek/return`) → `McxEngineTransport.cpp`; quedan callbacks, init, escenas/song y mute cuantizado | +1 línea en `DspSources.cmake` |
 | `Source/DSP/Core/McxEngineControl.cpp` | 330 | Routing de notas (`emitExternalNoteOn/Off`, `dispatchNoteOn/OffToOutputs`, `trigger*`, `release*`) → `McxEngineNotes.cpp`; quedan configuración global y slots de rack. No contiene CC/PB/AT | +1 línea en `DspSources.cmake` |
-| `WebUI/src/ui/McxStepStrip.ts` | 216 | Handlers `handleModeChange`, `handlePadClick`, `handlePadLabelClick` → `McxStepStripHandlers.ts` | ninguno |
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
 
-Revisado el 2026-11-28: **las 16 siguen con cambios sin commitear**, todas por el mismo lote multi-motor
-(cargadores Akai S56/S950/S3K/Z48, E-mu EOS/Emax, TR-808/909, MinMg, DAW state) y la ola de UI que lo
-acompaña (navbar, modal de acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal). Ninguna
-se puede anotar todavía: el banner obligaría a editar el fichero que su autor está tocando y cualquier
-línea de más revienta el tope exacto. Las cifras son el tamaño del **árbol de trabajo**, no el de HEAD.
+Revisado el 2026-11-30: **el lote multi-motor ya está commiteado en los siete C++/tests** (cargadores Akai
+S56/S950/S3K/Z48, E-mu EOS/Emax, TR-808/909, MinMg, DAW state): `McxOutputAndFx.cpp`,
+`McxPhase8MultiEngineTests.cpp` y `McxPhase10RackChassisTests.cpp` entraron en `6d7b065`, y
+`McxMultiBankManager.cpp`, `PluginProcessor.cpp` y `WasmBridge.cpp` en `c3bb6f1`, ambos del 30-11. Seis de
+los siete coinciden ya con HEAD y su Δ es cero, así que quedan anotables: el banner ya no pisa trabajo
+ajeno. La excepción es `McxEngineRegistry.cpp`, commiteado en `c3bb6f1` y modificado después: es el único
+con diff pendiente (+7/−3), y su fila conserva la cifra de árbol del 28-11 (hoy mide 381, ver §21). Las
+nueve filas web siguen en la medición del 28-11, con la ola de UI que acompaña al lote (navbar, modal de
+acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal), y no se han vuelto a medir en este
+ajuste. Las cifras de `Líneas` son el tamaño del **árbol de trabajo** al medir, no el de HEAD.
 
 | Fichero | Líneas | Líneas en HEAD | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
 |---|---:|---:|---|---|---|
 | `WebUI/src/app/McxAppState.ts` | 552 | 554 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
-| `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | +177/−0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
-| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | +98/−3 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
-| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | +115/−4 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
-| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | +82/−0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
-| `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | +135/−134 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
-| `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | +10/−0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
-| `Source/Wasm/WasmBridge.cpp` | 300 | 300 | +81/−69 | 28-11 00:46 | puente WASM de esos cargadores |
+| `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | 0/0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
+| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | 0/0 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
+| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | +7/−3 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
+| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | 0/0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
+| `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | 0/0 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
+| `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | 0/0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
+| `Source/Wasm/WasmBridge.cpp` | 300 | 300 | 0/0 | 28-11 00:46 | puente WASM de esos cargadores |
 | `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
 | `WebUI/src/styles/mcx-base.css` | 256 | 154 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
 | `WebUI/src/main.ts` | 243 | 219 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
@@ -118,18 +122,21 @@ línea de más revienta el tope exacto. Las cifras son el tamaño del **árbol d
 | `WebUI/src/app/McxSessionHydrator.ts` | 204 | 197 | +12/−5 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
 | `WebUI/src/app/McxSoundBankManager.ts` | 201 | 196 | +10/−5 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
 
-Ocho se tocaron el 28-11 y ocho llevan quietas desde el 26–27, pero «quieta» no es «cerrada»: mientras el
-diff siga sin commitear, anotarlas sería meter mano en trabajo ajeno. La más cerca es
-`McxSongDrawerViews.ts`, donde el cambio es una sustitución de una línea (261 en HEAD y en el árbol).
+En las web, «quieta» no es «cerrada»: mientras el diff siga sin commitear, anotarlas sería meter mano en
+trabajo ajeno. La más cerca es `McxSongDrawerViews.ts`, donde el cambio es una sustitución de una línea
+(261 en HEAD y en el árbol).
 Otras tres —`McxAppState.ts`, `main.ts`, `McxSessionHydrator.ts`— llevan además los imports del corte
 §11 (`McxBankLayoutJson`/`Ops`/`Moves`), así que dependen de dos cambios a la vez y no se estabilizan
-hasta que aterricen el lote multi-motor y ese corte.
+hasta que aterrice ese corte.
 
 Están fijados en `Scripts/line_limits_allowlist.txt` con un tope **exacto**: si alguno crece o encoge, el
-gate falla y obliga a dividir o a cambiar el número de forma explícita. Como el tope se mide sobre el
-árbol, 15 de las 16 entradas no coinciden con HEAD (sólo `McxSongDrawerViews.ts` mide igual), así que un
-checkout limpio falla el gate en esas 15: sólo está verde con este trabajo en curso. Las dos suites
-bloqueadas se dividirán con el patrón `.inc`/`Sections.h` de §3.2 en cuanto se estabilicen.
+gate falla y obliga a dividir o a cambiar el número de forma explícita. Con los siete C++/tests ya en
+HEAD, seis de sus siete entradas miden lo mismo en HEAD y en el árbol, así que un checkout limpio las
+reproduce; la que no coincide es `McxEngineRegistry.cpp`, cuyo tope es el de HEAD (377) y queda por
+debajo del árbol actual, y es el único error que hoy devuelve el gate. Al anotar o dividir los siete
+C++/tests hay que borrar sus entradas del allowlist (§6). Las dos suites —`McxPhase8MultiEngineTests.cpp`
+y `McxPhase10RackChassisTests.cpp`— ya están estables y se dividirán con el patrón `.inc`/`Sections.h` de
+§3.2.
 
 ### 3.4. Rutas con margen estrecho (conformes)
 
@@ -177,7 +184,8 @@ Hecho: `McxBankLayout.ts` (450 → 181 + códec + mutaciones) → §11. Hecho: `
 SysEx, sin CMake) → §15. Hecho: `McxBankLayout.test.ts` (227 → 152 + suites de JSON y puertos, sin
 requisitos) → §17. Hecho: `McxBankRail.ts` (349 → 172 + render y drag, sin requisitos) → §18. Hecho:
 `McxBankInteractions.test.ts` (417 → 164 + 174 + arnés compartido, sin requisitos) → §19. Hecho:
-`mcx-soundbank-modal.css` (246 → 93 + 161, sin requisitos) → §20.
+`mcx-soundbank-modal.css` (246 → 93 + 161, sin requisitos) → §20. Hecho: `McxStepStrip.ts` (216 → 144 +
+handlers, sin requisitos) → §21.
 
 1. C++ con CMake (`McxEngineControl`, `McxEngineSequencer`, `McxNativeMidiRouter`): coordinar con quien
    tenga `DspSources.cmake` / `CMakeLists.txt`.
@@ -685,3 +693,38 @@ su banner `DEUDA` y su fila sale de §3.2; el gate pasa de `24 | 3 | 5 | 16` a `
 `mcx-rompler-bar.css` nace por debajo del límite y no entra en el recuento. Se ajusta el total de §3
 (24 → 23 ficheros, 14 → 13 web). `npm run lint:lines` → `por encima: 23 | excepciones: 3 | deuda anotada: 4 |
 allowlist: 16 | errores: 0`, exit 0. Sin tocar los 16 bloqueados y sin commit.
+
+## 21. Corte ejecutado: `McxStepStrip.ts` (2026-11-30)
+
+Décimo pago de §3.2 y el último que quedaba sin requisitos de build. La clase monta la tira de 16 pads y
+refresca sus estados, pero además atendía los tres gestos que no son pintar: cambio de modo, click de pad
+(selección, mute, solo y grabación TR-REC) y click de etiqueta (siguiente bombo, ciclo de portamento, foco
+de parte). Los tres leen estado privado de la clase —`strip`, `bridge`, `cbs`, `partPorta`, nota de bombo y
+pitch activos— y vuelven a entrar por `refresh()`, así que el corte les pasa un contexto explícito en vez
+de duplicar ese estado.
+
+| Fichero | Líneas | Contenido |
+|---|---:|---|
+| `WebUI/src/ui/McxStepStrip.ts` | 144 | clase `McxStepStrip`: modos del strip, `refresh()` de los 16 pads, `handlerContext()` y los setters de bombo/pitch/portamento/transporte |
+| `WebUI/src/ui/McxStepStripHandlers.ts` | 110 | `McxStepStripHandlerContext` y `handleModeChange()`, `handlePadClick()`, `handlePadLabelClick()` con sus mismos mensajes LCD y llamadas al puente |
+
+El contexto (`handlerContext()`) expone `strip`, `bridge`, `cbs` y `partPorta` tal cual y los dos valores
+mutables por funciones (`getSelectedDrumNote`, `getActivePitch`, `setActiveDrumNote`) más `refresh()`; se
+construye en cada gesto, así que los cierres de `StepButtonStrip` siguen leyendo el estado vivo. Los tres
+cuerpos se movieron literales: comparados los literales de cadena del bloque de HEAD con los del módulo
+nuevo, los 32 de comillas simples y 12 de plantilla son idénticos salvo los dos mensajes melódicos de
+`handleModeChange`, que leen una sola vez `activePitch` (desde `getActivePitch()`) en lugar de dos veces
+`this.activePitch` —mismo valor, sin repintado entre ambas lecturas—. `McxStepStrip.ts` deja de importar
+`DRUM_INSTRUMENTS`, `getDrumInstrument`, `midiToNoteName`, `toggleTrRecStep` y `formatSlotLabel`, que sólo
+usaban los handlers; `McxStepStripHandlers.ts` importa los tipos de `McxStepStrip` con `import type` para
+no crear ciclo en tiempo de ejecución.
+
+Al bajar de 200, la tira pierde su banner `DEUDA` y su fila sale de §3.2; el total de §3 baja de 23 a 22
+ficheros (13 → 12 web) y la deuda de 4 a 3, porque `McxStepStripHandlers.ts` nace por debajo del límite y
+no entra en el recuento. Verificado: `npx tsc --noEmit` exit 0; `npx vitest run
+WebUI/src/ui/McxStepStripSoloAndRename.test.ts` → **4 tests passed**, exit 0 (los mismos casos de la tira
+y el solo que usan los tres gestos). `npm run lint:lines` da `por encima: 22 | excepciones: 3 | deuda
+anotada: 3 | allowlist: 15 | errores: 1`, exit 1: el único error es ajeno a este corte —
+`Source/DSP/Core/McxEngineRegistry.cpp` (bloqueado en §3.3) mide 381 líneas en el árbol frente a las 377
+de HEAD y a ese tope exacto del allowlist, así que el gate falla por ese fichero y no por el corte; no se
+toca su entrada del allowlist. Sin tocar los 16 bloqueados y sin commit.

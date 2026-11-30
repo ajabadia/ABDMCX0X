@@ -57,6 +57,9 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
 
     modal.open(0);
     expect(document.querySelector('#mcx-route-engine')?.hasAttribute('hidden')).toBe(true);
+    const abyssCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="8"]');
+    expect(abyssCard?.querySelector('[data-cover-engine]')?.getAttribute('data-cover-engine')).toBe('abyssmind_synth');
+    expect(abyssCard?.querySelector('img')?.getAttribute('src')).toBe('/assets/models/abyssmind.webp');
     const jvCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="5"]');
     expect(jvCard?.querySelector('[data-cover-engine]')?.getAttribute('data-cover-engine')).toBe('jv880_synth');
     expect(jvCard?.querySelector('img')?.getAttribute('src')).toBe('/assets/models/roland-jv880.webp');
@@ -107,7 +110,7 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
     const mcs = createDefaultPartState(1); mcs.engineTypeIndex = 2; mcs.engineTypeId = 'mcs48_synth';
     expect(resolveTrackCoverAndEngine(mcs).coverUrl).toBe('/assets/engines/mcs48_faceplate.webp');
 
-    const abyss = createDefaultPartState(2); abyss.engineTypeIndex = 5; abyss.engineTypeId = 'abyssmind_synth';
+    const abyss = createDefaultPartState(2); abyss.engineTypeIndex = 8; abyss.engineTypeId = 'abyssmind_synth';
     expect(resolveTrackCoverAndEngine(abyss).coverUrl).toBe('/assets/models/abyssmind.webp');
 
     const la50 = createDefaultPartState(4); la50.engineTypeIndex = 3; la50.engineTypeId = 'la50_synth';

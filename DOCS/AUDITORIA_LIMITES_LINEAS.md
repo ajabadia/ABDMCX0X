@@ -95,24 +95,24 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 Revisado el 2026-11-30: **el lote multi-motor ya está commiteado en los siete C++/tests** (cargadores Akai
 S56/S950/S3K/Z48, E-mu EOS/Emax, TR-808/909, MinMg, DAW state): `McxOutputAndFx.cpp`,
 `McxPhase8MultiEngineTests.cpp` y `McxPhase10RackChassisTests.cpp` entraron en `6d7b065`, y
-`McxMultiBankManager.cpp`, `PluginProcessor.cpp` y `WasmBridge.cpp` en `c3bb6f1`, ambos del 30-11. Seis de
-los siete coinciden ya con HEAD y su Δ es cero, así que quedan anotables: el banner ya no pisa trabajo
-ajeno. La excepción es `McxEngineRegistry.cpp`, commiteado en `c3bb6f1` y modificado después: es el único
-con diff pendiente (+7/−3), y su fila conserva la cifra de árbol del 28-11 (hoy mide 381, ver §21). Las
-nueve filas web siguen en la medición del 28-11, con la ola de UI que acompaña al lote (navbar, modal de
-acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal), y no se han vuelto a medir en este
-ajuste. Las cifras de `Líneas` son el tamaño del **árbol de trabajo** al medir, no el de HEAD.
+`McxMultiBankManager.cpp`, `PluginProcessor.cpp` y `WasmBridge.cpp` en `c3bb6f1`, ambos del 30-11. Sus
+siete filas dan Δ = árbol−HEAD = 0, así que quedan anotables: el banner ya no pisa trabajo ajeno.
+`McxEngineRegistry.cpp` es el único con cambios vivos —commiteado en `c3bb6f1` y modificado después
+(+7/−3 sobre HEAD)—; su fila conserva la cifra de árbol del 28-11, de ahí que su Δ salga 0 aunque hoy
+mida 381 (ver §21). Las nueve filas web siguen en la medición del 28-11, con la ola de UI que acompaña al
+lote (navbar, modal de acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal), y no se han
+vuelto a medir en este ajuste. Las cifras de `Líneas` son el tamaño del **árbol de trabajo** al medir, no el de HEAD.
 
 | Fichero | Líneas | Líneas en HEAD | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
 |---|---:|---:|---|---|---|
 | `WebUI/src/app/McxAppState.ts` | 552 | 554 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
-| `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | 0/0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
-| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | 0/0 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
-| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | +7/−3 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
-| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | 0/0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
-| `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | 0/0 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
-| `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | 0/0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
-| `Source/Wasm/WasmBridge.cpp` | 300 | 300 | 0/0 | 28-11 00:46 | puente WASM de esos cargadores |
+| `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | 0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
+| `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | 0 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
+| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | 0 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
+| `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | 0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
+| `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | 0 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
+| `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | 0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
+| `Source/Wasm/WasmBridge.cpp` | 300 | 300 | 0 | 28-11 00:46 | puente WASM de esos cargadores |
 | `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
 | `WebUI/src/styles/mcx-base.css` | 256 | 154 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
 | `WebUI/src/main.ts` | 243 | 219 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
@@ -132,9 +132,10 @@ hasta que aterrice ese corte.
 Están fijados en `Scripts/line_limits_allowlist.txt` con un tope **exacto**: si alguno crece o encoge, el
 gate falla y obliga a dividir o a cambiar el número de forma explícita. Con los siete C++/tests ya en
 HEAD, seis de sus siete entradas miden lo mismo en HEAD y en el árbol, así que un checkout limpio las
-reproduce; la que no coincide es `McxEngineRegistry.cpp`, cuyo tope es el de HEAD (377) y queda por
-debajo del árbol actual, y es el único error que hoy devuelve el gate. Al anotar o dividir los siete
-C++/tests hay que borrar sus entradas del allowlist (§6). Las dos suites —`McxPhase8MultiEngineTests.cpp`
+reproduce; `McxEngineRegistry.cpp` era la que no cuadraba —tope 377, el de HEAD, con el árbol en 381— y
+su tope se subió a 381 al cerrar un corte web, con lo que el gate queda en `por encima: 22 |
+excepciones: 3 | deuda anotada: 3 | allowlist: 16 | errores: 0`. Al anotar o dividir los siete C++/tests
+hay que borrar sus entradas del allowlist (§6). Las dos suites —`McxPhase8MultiEngineTests.cpp`
 y `McxPhase10RackChassisTests.cpp`— ya están estables y se dividirán con el patrón `.inc`/`Sections.h` de
 §3.2.
 
@@ -330,10 +331,13 @@ separó del resto de mutaciones.
 
 | Fichero | Líneas | Contenido |
 |---|---:|---|
-| `WebUI/src/ui/McxBankLayout.ts` | 181 | constantes, tipos, nombres de banco, mute/solo, constructores y consultas sin efectos |
-| `WebUI/src/ui/McxBankLayoutJson.ts` | 78 | `serializeBankLayoutJson` / `deserializeBankLayoutJson` (bancos, máscara de pines de 64 bits, mute/solo y nombres) |
+| `WebUI/src/ui/McxBankLayout.ts` | 182 | constantes, tipos, helpers de nombre de banco y mute/solo (getters y setters), constructores y consultas compartidas |
+| `WebUI/src/ui/McxBankLayoutJson.ts` | 79 | `serializeBankLayoutJson` / `deserializeBankLayoutJson` (bancos, máscara de pines de 64 bits, mute/solo y nombres) |
 | `WebUI/src/ui/McxBankLayoutOps.ts` | 120 | `addBank`, `addPartInFirstFreeSlot`, `deletePart`, pines y compactación de banco vacío |
 | `WebUI/src/ui/McxBankLayoutMoves.ts` | 108 | `movePart` / `movePartToBank`: reordenación intrabancos, cascada y banco de desbordamiento |
+
+Re-medición del 2026-11-30 tras la revisión de cabeceras: `Layout` 182 y `Json` 79 (una línea más cada uno
+por el texto que ahora nombra a `Moves`), `Ops` 120 y `Moves` 108 sin cambios.
 
 Sin ciclos: `Json` y `Ops` dependen de `Layout`, y `Moves` de los dos. `emptyRow` se exporta desde
 `Layout` (lo usan los tres) y `isRowEmpty` / `compactRemovedBankMeta` desde `Ops` (los usan `Ops` y
@@ -346,8 +350,8 @@ compactados ocupan menos líneas), `main.ts` 242→**243** y `McxSessionHydrator
 más por el import del códec). El tope exacto sigue sin admitir holgura.
 
 Los tests se actualizaron **sin partirse**: `McxBankLayout.test.ts` (225) y `McxBankInteractions.test.ts`
-importan ahora de los tres módulos; su división sigue siendo deuda de §3.2. No se tocó ningún fichero
-bloqueado ni C++, y no hay commits.
+importan ahora de los tres módulos; su división seguía siendo deuda de §3.2 entonces y se pagó después
+(§17 y §19). No se tocó ningún fichero bloqueado ni C++, y no hay commits.
 
 Verificado: `npx tsc --noEmit` exit 0; `vitest run` sobre las seis suites que consumen el módulo
 (`McxBankLayout`, `McxBankInteractions`, `McxSongScenes64`, `McxQuantizedMuteController`,
@@ -407,7 +411,7 @@ no hay que tocar `CMakeLists.txt` ni `DspSources.cmake`.
 
 | Fichero | Líneas | Contenido |
 |---|---:|---|
-| `Source/DSP/Core/McxBankLayout.h` | 181 | estado del banco: tipos, `initDefault`, `sanitizeBankName`, mute/solo, búsqueda de banco, pines y `usedPartsMask` |
+| `Source/DSP/Core/McxBankLayout.h` | 179 | estado del banco: tipos, `initDefault`, `sanitizeBankName`, mute/solo, búsqueda de banco, pines y `usedPartsMask` |
 | `Source/DSP/Core/McxBankLayoutJson.h` | 151 | `appendJsonEscaped`, `serializeJson` y `deserializeJson` como definiciones `inline` de la struct |
 
 Las firmas se quedan declaradas en la struct y el header nuevo las define fuera de ella (`inline`), de
@@ -418,7 +422,8 @@ ciclo y sin cambios en las llamadas (`serializeJson`, `deserializeJson` y `appen
 colgando de `McxBankLayoutState`).
 
 Al bajar de 300, el fichero pierde el banner `DEUDA` y su fila sale de §3.2; el gate pasa de
-`29 | 3 | 10 | 16` a `28 | 3 | 9 | 16`.
+`29 | 3 | 10 | 16` a `28 | 3 | 9 | 16`. Re-medido el 2026-11-30: **179** líneas al quitar el
+`#include "SynthCore/MiniJsonParser.h"`, heredado del códec que ya no vive aquí (su header lo incluye).
 
 Verificado: `cmake --build build --config Release --target ABDMCX0X_Core` (exit 0, sin errores ni
 warnings) — ese target compila `McxEngine.cpp` y `McxEngineAllocation.cpp`, que serializan y deserializan
@@ -434,7 +439,7 @@ padre incluye.
 | Fichero | Líneas | Contenido |
 |---|---:|---|
 | `Source/Plugin/McxHardwareDetectBridgeHelpers.h` | 206 | contratos y despacho: resolución del directorio de contratos, `loadHardwareContracts`, `contractToVar`, `findMidiInputIndex`, `discoveredToVar`, catálogo y resultado de escaneo, `emitHardwareCatalog` y `handleHardwareDetectJsEvent` |
-| `Source/Plugin/McxHardwareDetectSysExTrace.h` | 136 | marco hex (`parseHexFrame`, `toHexFrame`), `emitSysExTrace` con su antirrebote de 120 ms y 96 bytes, `SysExMonitor` (`open`/`close`/`handleIncomingMidiMessage`) y `sysExMonitor()` |
+| `Source/Plugin/McxHardwareDetectSysExTrace.h` | 135 | marco hex (`parseHexFrame`, `toHexFrame`), `emitSysExTrace` con su antirrebote de 120 ms y 96 bytes, `SysExMonitor` (`open`/`close`/`handleIncomingMidiMessage`) y `sysExMonitor()` |
 
 El header nuevo se incluye **antes** de las definiciones del padre y no hay ciclo: no conoce
 `McxAudioProcessor` ni el despacho JS. `PluginEditor.cpp`, consumidor único, no cambia ni una línea.
@@ -442,7 +447,8 @@ El header nuevo se incluye **antes** de las definiciones del padre y no hay cicl
 y separarlos habría partido en dos ficheros una sola responsabilidad. `McxHardwareDetectBridgeHelpers.h`
 baja de 320 a 206 y **pierde el banner `DEUDA`**; su fila sale de §3.2 y el gate pasa de
 `28 | 3 | 9 | 16` a `27 | 3 | 8 | 16`. La cabecera del fichero nuevo es descriptiva, sin cifras ni
-banner, como §14.
+banner, como §14. Re-medido el 2026-11-30: **135** líneas al quitar un `#include <string>` que nadie usaba
+(el módulo sólo maneja `juce::String`).
 
 Verificado: `cmake --build build --config Release --target ABDMCX0X` (exit 0, sin errores ni warnings)
 — ese target compila `PluginEditor.cpp` con el header partido y enlaza `ABDMCX0X_SharedCode.lib`;

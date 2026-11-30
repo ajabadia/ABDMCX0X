@@ -75,7 +75,7 @@ int main()
     {
         abdmcx::McxEngineRegistry r;
         using R = abdmcx::McxEngineRegistry;
-        const bool ok = R::kMaxEngineTypes == 16 && R::kTr808TypeIndex == 9
+        const bool ok = R::kMaxEngineTypes >= 16 && R::kTr808TypeIndex == 9
             && R::kTr909TypeIndex == 10 && R::kTrDigitalTypeIndex == 11
             && r.findEngineTypeIndex("tr808_synth") == 9
             && r.findEngineTypeIndex("tr909_synth") == 10

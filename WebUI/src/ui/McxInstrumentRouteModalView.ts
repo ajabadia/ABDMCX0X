@@ -81,7 +81,7 @@ export function buildRouteModalHtml(
   const engIdx = ps.engineTypeIndex ?? (isExt ? 1 : 0);
   const curEngine = catalog.find((e) => e.index === engIdx);
   const supportsBoth = Boolean(curEngine && curEngine.supportsDrumMode !== false && curEngine.supportsChromaticMode !== false);
-  const internalEngines = catalog.filter((e) => Boolean(e.typeId) && e.typeId !== 'external_midi' && e.typeId !== 'abyssmind_synth');
+  const internalEngines = catalog.filter((e) => Boolean(e.typeId) && e.typeId !== 'external_midi');
   const inPortIdx = ps.midiInPortIndex ?? 0, outPortIdx = ps.midiPortIndex ?? 0;
   const trLabel = isDrum ? t('mcx.routeTrFixed') : (ps.followTranspose !== false ? t('mcx.routeTrOn') : t('mcx.routeTrOff'));
   const activeSound = ps.name || `${t('mcx.routeTrackName')} ${partIdx + 1}`;

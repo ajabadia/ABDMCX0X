@@ -7,6 +7,7 @@
 
 export const ALGORITHMIC_ENGINE_TYPES = new Set<string>([
   'tb303_synth',
+  'abyssmind_synth',
   'external_midi',
   'tr808_synth',
   'tr909_synth',

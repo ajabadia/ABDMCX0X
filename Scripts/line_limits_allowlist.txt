@@ -11,7 +11,7 @@
 WebUI/src/app/McxAppState.ts	552
 Source/Core/McxMultiBankManager.cpp	432
 Tests/McxPhase8MultiEngineTests.cpp	393
-Source/DSP/Core/McxEngineRegistry.cpp	377
+Source/DSP/Core/McxEngineRegistry.cpp	381
 Source/DSP/FX/McxOutputAndFx.cpp	365
 Source/Plugin/PluginProcessor.cpp	327
 Tests/McxPhase10RackChassisTests.cpp	307

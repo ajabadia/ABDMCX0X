@@ -19,6 +19,7 @@
 #include "SynthEngines/TrDrums/Tr909SoundEngine.h"
 #include "SynthEngines/TrDrums/TrDigitalSoundEngine.h"
 #include "SynthEngines/MinMg/MinMgSoundEngine.h"
+#include "SynthEngines/AbyssMind/AbyssMindSoundEngine.h"
 
 #include <array>
 #include <cstddef>
@@ -87,7 +88,7 @@ public:
     static constexpr int kJv880TypeIndex = 5;
     static constexpr int kTb303TypeIndex = 6;
     static constexpr int kEmaxTypeIndex = 7;
-    // Slot 8 is reserved in the UI catalog for abyssmind_synth (not yet in C++).
+    static constexpr int kAbyssMindTypeIndex = 8;
     static constexpr int kTr808TypeIndex = 9;
     static constexpr int kTr909TypeIndex = 10;
     static constexpr int kTrDigitalTypeIndex = 11;
@@ -160,6 +161,8 @@ public:
     [[nodiscard]] const abd::synth::akai_z48::AkaiZ48SoundEngine& akaiZ48(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) noexcept;
     [[nodiscard]] const abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -191,6 +194,7 @@ private:
     std::vector<abd::synth::akai_s3k::AkaiS3KSoundEngine> akaiS3kEngines_;
     std::vector<abd::synth::akai_z48::AkaiZ48SoundEngine> akaiZ48Engines_;
     std::vector<abd::synth::roland_s7xx::RolandS7xxSoundEngine> rolandS7xxEngines_;
+    std::vector<abd::engines::AbyssMindSoundEngine> abyssMindEngines_;
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
 };

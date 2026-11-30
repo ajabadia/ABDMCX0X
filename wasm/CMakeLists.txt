@@ -34,6 +34,7 @@ endif()
 
 # Single-Source Anti-Drift: DspSources.cmake is shared identically with native builds
 include("${CMAKE_CURRENT_LIST_DIR}/../DspSources.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/../DspSourcesP4.cmake")
 
 list(TRANSFORM MCX_CORE_DSP_SOURCES PREPEND "../")
 
@@ -52,6 +53,7 @@ target_link_libraries(mcx0x_dsp PRIVATE
     ABDShared::SynthEngines
     ABDShared::StructuredRompler
     ABDShared::Mcs48Synth
+    ABDShared::AbyssMindSynth
     ABDShared::LinearArithmetic
     ABDShared::Tb303Synth
     ABDShared::EmaxSynth

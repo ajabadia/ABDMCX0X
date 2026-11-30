@@ -116,6 +116,7 @@ target_link_libraries(ABDMCX0X_Core PUBLIC
     ABDShared::SynthEngines
     ABDShared::StructuredRompler
     ABDShared::Mcs48Synth
+    ABDShared::AbyssMindSynth
     ABDShared::LinearArithmetic
     ABDShared::Tb303Synth
     ABDShared::EmaxSynth
@@ -169,6 +170,9 @@ add_test(NAME McxPhase6CoreInfraTests COMMAND McxPhase6CoreInfraTests)
 
 add_executable(McxPhase7SequencerTests Tests/McxPhase7SequencerTests.cpp)
 target_link_libraries(McxPhase7SequencerTests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(McxPhase7SequencerTests PRIVATE /STACK:4194304)
+endif()
 add_test(NAME McxPhase7SequencerTests COMMAND McxPhase7SequencerTests)
 
 add_executable(McxPhase8MultiEngineTests Tests/McxPhase8MultiEngineTests.cpp)
@@ -229,6 +233,13 @@ add_test(NAME TrDrumsSoundEngineTests COMMAND TrDrumsSoundEngineTests)
 add_executable(MinMgSoundEngineTests Tests/MinMgSoundEngineTests.cpp)
 target_link_libraries(MinMgSoundEngineTests PRIVATE ABDMCX0X_Core)
 add_test(NAME MinMgSoundEngineTests COMMAND MinMgSoundEngineTests)
+
+add_executable(AbyssMindSoundEngineTests Tests/AbyssMindSoundEngineTests.cpp)
+target_link_libraries(AbyssMindSoundEngineTests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(AbyssMindSoundEngineTests PRIVATE /STACK:4194304)
+endif()
+add_test(NAME AbyssMindSoundEngineTests COMMAND AbyssMindSoundEngineTests)
 
 add_executable(McxAudioRenderDemo Tests/McxAudioRenderDemo.cpp)
 target_link_libraries(McxAudioRenderDemo PRIVATE ABDMCX0X_Core)

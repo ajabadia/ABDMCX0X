@@ -1,7 +1,8 @@
 /**
  * ABDMCX0X -- McxBankLayout.ts
- * Pure 8x8 visual bank layout model: stable DSP partId 0..63, constants, types and read-only queries.
- * JSON codec: McxBankLayoutJson.ts. Mutations: McxBankLayoutOps.ts.
+ * Pure 8x8 visual bank layout model: state shape, stable DSP partId 0..63, constants, bank-name and
+ * mute/solo helpers (getters and setters) plus the read-only queries shared by every other module.
+ * JSON codec: McxBankLayoutJson.ts. Bank/part mutations: McxBankLayoutOps.ts. Moves: McxBankLayoutMoves.ts.
  */
 
 export const MAX_BANKS = 8;
@@ -34,7 +35,7 @@ export interface MovePartResult {
   createdBankIdx?: number | null;
 }
 
-/** Empty slot row; shared with McxBankLayoutJson.ts and McxBankLayoutOps.ts. */
+/** Empty slot row; shared with McxBankLayoutJson.ts, McxBankLayoutOps.ts and McxBankLayoutMoves.ts. */
 export const emptyRow = (): Array<number | null> => Array<number | null>(SLOTS_PER_BANK).fill(null);
 const emptyBankNames = (): string[] => Array<string>(MAX_BANKS).fill('');
 

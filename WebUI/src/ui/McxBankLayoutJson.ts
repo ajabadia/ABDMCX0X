@@ -1,7 +1,8 @@
 /**
  * ABDMCX0X -- McxBankLayoutJson.ts
  * JSON codec for McxBankLayoutData: banks, 64-bit pin mask, mute/solo masks and bank names.
- * Read-only model lives in McxBankLayout.ts; mutations in McxBankLayoutOps.ts.
+ * Model and helpers live in McxBankLayout.ts; bank/part mutations in McxBankLayoutOps.ts and moves in
+ * McxBankLayoutMoves.ts.
  */
 
 import {

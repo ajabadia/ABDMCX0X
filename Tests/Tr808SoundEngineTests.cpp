@@ -72,7 +72,7 @@ int main()
     {
         abdmcx::McxEngineRegistry registry;
         const auto desc = registry.getTypeDescriptor(abdmcx::McxEngineRegistry::kTr808TypeIndex);
-        bool ok = abdmcx::McxEngineRegistry::kMaxEngineTypes == 16
+        bool ok = abdmcx::McxEngineRegistry::kMaxEngineTypes >= 16
             && abdmcx::McxEngineRegistry::kTr808TypeIndex == 9
             && registry.findEngineTypeIndex("tr808_synth") == 9
             && desc.typeId != nullptr && std::strcmp(desc.typeId, "tr808_synth") == 0

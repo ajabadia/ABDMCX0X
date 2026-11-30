@@ -75,7 +75,8 @@ McxEngineRegistry::McxEngineRegistry() noexcept
       akaiS950Engines_(static_cast<std::size_t>(kNumParts)),
       akaiS3kEngines_(static_cast<std::size_t>(kNumParts)),
       akaiZ48Engines_(static_cast<std::size_t>(kNumParts)),
-      rolandS7xxEngines_(static_cast<std::size_t>(kNumParts))
+      rolandS7xxEngines_(static_cast<std::size_t>(kNumParts)),
+      abyssMindEngines_(static_cast<std::size_t>(kNumParts))
 {
     std::array<abd::engines::ISoundEngine*, kNumParts> romplerPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> extPtrs {};
@@ -87,7 +88,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     std::array<abd::engines::ISoundEngine*, kNumParts> emaxPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> eosPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> tr808Ptrs {}, tr909Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> trDigitalPtrs {}, minmgPtrs {}, akaiS56Ptrs {}, akaiS950Ptrs {}, akaiS3kPtrs {}, akaiZ48Ptrs {}, rolandS7xxPtrs {};
+    std::array<abd::engines::ISoundEngine*, kNumParts> trDigitalPtrs {}, minmgPtrs {}, akaiS56Ptrs {}, akaiS950Ptrs {}, akaiS3kPtrs {}, akaiZ48Ptrs {}, rolandS7xxPtrs {}, abyssMindPtrs {};
     for (int i = 0; i < kNumParts; ++i)
     {
         const auto idx = static_cast<std::size_t>(i);
@@ -135,6 +136,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
         auto& rs7 = rolandS7xxEngines_[idx];
         rs7.attachWavePool(&wavePool_);
         rolandS7xxPtrs[idx] = &rs7;
+        abyssMindPtrs[idx] = &abyssMindEngines_[idx];
     }
     registerEngineType(romplerEngines_[0].getDescriptor(), romplerPtrs.data(), kNumParts);
     registerEngineType(externalMidiEngines_[0].getDescriptor(), extPtrs.data(), kNumParts);
@@ -144,7 +146,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     registerEngineType(jv880Engines_[0].getDescriptor(), jv880Ptrs.data(), kNumParts);
     registerEngineType(tb303Engines_[0].getDescriptor(), tb303Ptrs.data(), kNumParts);
     registerEngineType(emaxEngines_[0].getDescriptor(), emaxPtrs.data(), kNumParts);
-    // Explicit slot: index 8 stays reserved for the UI's abyssmind_synth entry.
+    registerEngineType(abyssMindEngines_[0].getDescriptor(), abyssMindPtrs.data(), kNumParts, kAbyssMindTypeIndex);
     registerEngineType(tr808Engines_[0].getDescriptor(), tr808Ptrs.data(), kNumParts, kTr808TypeIndex);
     registerEngineType(tr909Engines_[0].getDescriptor(), tr909Ptrs.data(), kNumParts, kTr909TypeIndex);
     registerEngineType(trDigitalEngines_[0].getDescriptor(), trDigitalPtrs.data(), kNumParts, kTrDigitalTypeIndex);
@@ -372,6 +374,8 @@ const abd::synth::akai_z48::AkaiZ48SoundEngine& McxEngineRegistry::akaiZ48(int p
 abd::synth::roland_s7xx::RolandS7xxSoundEngine& McxEngineRegistry::rolandS7xx(int partIdx) noexcept { return rolandS7xxEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
 
 const abd::synth::roland_s7xx::RolandS7xxSoundEngine& McxEngineRegistry::rolandS7xx(int partIdx) const noexcept { return rolandS7xxEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
+abd::engines::AbyssMindSoundEngine& McxEngineRegistry::abyssMind(int partIdx) noexcept { return abyssMindEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
+const abd::engines::AbyssMindSoundEngine& McxEngineRegistry::abyssMind(int partIdx) const noexcept { return abyssMindEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
 std::size_t McxEngineRegistry::collectUnusedWaves() noexcept { return wavePool_.collectGarbage(&romplerPool_); }
 
 } // namespace abdmcx

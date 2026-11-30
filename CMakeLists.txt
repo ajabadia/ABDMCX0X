@@ -101,6 +101,7 @@ if(DEFINED ABDSHARED_CODE_DIR)
 endif()
 
 include("${CMAKE_CURRENT_SOURCE_DIR}/DspSources.cmake")
+include("${CMAKE_CURRENT_SOURCE_DIR}/DspSourcesP4.cmake")
 
 # ==============================================================================
 # 3. Headless C++20 Core Library & Verification Targets
@@ -216,6 +217,10 @@ add_test(NAME McxPhase15LivePerfTests COMMAND McxPhase15LivePerfTests)
 add_executable(Tr808SoundEngineTests Tests/Tr808SoundEngineTests.cpp)
 target_link_libraries(Tr808SoundEngineTests PRIVATE ABDMCX0X_Core)
 add_test(NAME Tr808SoundEngineTests COMMAND Tr808SoundEngineTests)
+
+add_executable(TrDrumsP4Tests Tests/TrDrumsP4Tests.cpp)
+target_link_libraries(TrDrumsP4Tests PRIVATE ABDMCX0X_Core)
+add_test(NAME TrDrumsP4Tests COMMAND TrDrumsP4Tests)
 
 add_executable(TrDrumsSoundEngineTests Tests/TrDrumsSoundEngineTests.cpp)
 target_link_libraries(TrDrumsSoundEngineTests PRIVATE ABDMCX0X_Core)

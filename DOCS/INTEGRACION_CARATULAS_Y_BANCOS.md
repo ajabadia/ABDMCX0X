@@ -151,11 +151,34 @@ Queda pendiente el banco, no el motor:
 
 | Pieza | Estado real | Acción pendiente |
 | :--- | :--- | :--- |
-| `Scripts/drum_maps/roland_tr626.json` | Existe sólo en el árbol de trabajo (`??`), con 30 asignaciones y `id: roland_tr626_drums` | Versionar el mapa curado si se decide mantener el kit como banco |
-| `WebUI/public/banks/PENDING/Roland_TR626_Drums.abdbank` | Existe sólo en local, dentro de `PENDING/`; no ha pasado el gate de promoción | `normalize_abdbanks.py --check --scope pending` y `add_bank_covers.py --check --scope pending`, y sólo después promoverlo a banco activo |
+| `Scripts/drum_maps/roland_tr626.json` | Mapa curado con 30 asignaciones y `id: roland_tr626_drums` | Versionado en este corte; es metadata propia (nombres y notas GM), sin PCM de ROM |
+| `WebUI/public/banks/PENDING/Roland_TR626_Drums.abdbank` | Sigue en `PENDING/`; pasó los gates `normalize_abdbanks.py --check --scope pending` (0/500 desviaciones) y `add_bank_covers.py --check --scope pending` (el banco sí tiene carátula) | **No se promueve ni se versiona**: contiene WAV extraídos de la ROM y promoverlo copiaría bytes del oráculo al repo, lo que prohíbe el clean-room. Queda como oráculo local |
 | Copia en `WebUI/public/assets/models/roland-tr626.webp` | Sin versionar; duplicado de la de `ABDShared` | No hace falta para el build; borrarla o versionarla con el mismo SHA para evitar divergencia |
 
 La ROM `roms\Roland TR-626_Sound_Rom` sigue siendo oráculo de escucha offline: el PCM del motor
 es propio y no se importa su tabla; cualquier correspondencia queda como observación externa, sin
-coeficientes ni muestras copiadas al repo (`measured=false` hasta captura propia). No se ha
-promovido ningún banco ni versionado el mapa en este corte, para no mezclarlo con EOS/EIII y S2000.
+coeficientes ni muestras copiadas al repo (`measured=false` hasta captura propia). El mapa curado
+sí se versiona; el banco con PCM de ROM se queda en `PENDING/` y no se promueve. Con esto TR-626
+queda cerrada en motor, carátula, catálogo, mapa y gate de banco, sin romper el clean-room.
+
+---
+
+## 9. Primer corte de P4: SP-12 / DMX / RZ-1
+
+El motor `tr_digital_synth` pasa de 4 a 7 kits. Los modelos `4`, `5` y `6` son SP-12, DMX y RZ-1;
+usan PCM **sintetizado** en `TrP4PcmGenerators.cpp` y una ley de cuantización de 12 bits propia
+(`quantizeP4TwelveBit`): redondeo a 0.5 LSB sobre 2^11 pasos por lado con dither triangular
+determinista. `DspCz101Filter.h` sólo sirve como referencia conceptual; no se toma su escala ni su
+truncamiento como medición. Todo queda declarado `measured=false`: no hay coeficientes, curvas,
+tablas ni muestras de las ROM `SP12`, `DMX` o `RZ-1` dentro del repositorio.
+
+Cada modelo tiene 16 pads, specs propios (`trDrumsP4Specs.js`), carátula vectorial propia
+(`trDrumsP4Covers.js`, `data:image/svg+xml`, sin assets copiados) y resolución por nombre o índice
+de preset en el panel y en el host (`resolveTrDigitalCover`). El catálogo del host expone los
+presets `SP-12 Sampled Kit`, `DMX Punch Kit` y `RZ-1 Digital Kit` bajo el mismo índice de motor
+`11`. `DspSourcesP4.cmake` registra el nuevo `.cpp` sin tocar la lista general, y
+`TrDrumsP4Tests.cpp` cubre la ley, la identidad de los 7 presets, el audio, el mute group, la
+afinación, el JSON y cero asignaciones en `renderBlock`.
+
+SP-1200 queda fuera de este corte: se solapa con P2 y se abordará en el siguiente tramo junto con
+Proteus y Vintage Keys.

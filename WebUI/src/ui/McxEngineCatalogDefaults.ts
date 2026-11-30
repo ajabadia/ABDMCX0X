@@ -20,7 +20,7 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 8, typeId: 'abyssmind_synth', displayName: 'AbyssMind Analog Synthesizer', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },
   { index: 9, typeId: 'tr808_synth', displayName: 'Roland TR-808 Rhythm Composer', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
   { index: 10, typeId: 'tr909_synth', displayName: 'Roland TR-909 Rhythm Composer', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
-  { index: 11, typeId: 'tr_digital_synth', displayName: 'Roland TR-Digital (707/727/505/626)', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 11, typeId: 'tr_digital_synth', displayName: 'ABD TR Digital (707/727/505/626 + P4 SP-12/DMX/RZ-1)', supportsDrumMode: true, supportsChromaticMode: false, supportsBankArchives: false, maxRecommendedInstances: 16 },
   { index: 12, typeId: 'minimoog_synth', displayName: 'ABD MinMg Model D Analog Mono', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
   { index: 13, typeId: 'akai_s56_synth', displayName: 'Akai S5000/S6000 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
   { index: 14, typeId: 'akai_s950_synth', displayName: 'Akai S900/S950 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
@@ -106,7 +106,7 @@ export function getFallbackPresetsForEngine(engineTypeIndex: number): Array<{ in
     return ['909 Classic Dance Kit', '909 Punchy Techno Kit'].map((name, index) => ({ index, name }));
   }
   if (engineTypeIndex === 11) {
-    return ['TR-707 Rhythm Kit', 'TR-727 Latin Percussion', 'TR-505 Compact Kit', 'TR-626 Tuned Kit'].map((name, index) => ({ index, name }));
+    return ['TR-707 Rhythm Kit', 'TR-727 Latin Percussion', 'TR-505 Compact Kit', 'TR-626 Tuned Kit', 'SP-12 Sampled Kit', 'DMX Punch Kit', 'RZ-1 Digital Kit'].map((name, index) => ({ index, name }));
   }
   if (engineTypeIndex === 12) {
     return ['Classic Lead', 'Fat Sub Bass', 'Plucked Staccato', 'Cosmic Noise FX'].map((name, index) => ({ index, name }));

@@ -10,6 +10,7 @@ import {
   buildDefaultRomplerFlatState,
   extractRomplerPatchMeta,
   flattenRomplerStateJson,
+  resolveTrDigitalP4Cover,
 } from '@abdsynths/shared/components/synth-engines';
 
 export { buildDefaultRomplerFlatState, extractRomplerPatchMeta, flattenRomplerStateJson };
@@ -37,6 +38,8 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
 };
 
 export function resolveTrDigitalCover(name?: string, presetIndex?: number): string {
+  const p4 = resolveTrDigitalP4Cover(name, presetIndex);
+  if (p4) return p4;
   const n = name || '';
   if (presetIndex === 1 || n.includes('727')) return '/assets/models/roland-tr727.webp';
   if (presetIndex === 2 || n.includes('505')) return '/assets/models/roland-tr505.webp';

@@ -192,17 +192,24 @@ pads GM mapeados en el banco fuente; el pad 16 queda cubierto por el fallback de
 calibración de hardware (`measured=false`).
 SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
 PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 (MS high, nibble bajo primero y
-alto después de cada par; `raw-2048`). Las tablas de metadatos de 19 bytes están al final de MS2
-(19 entradas) y MS4 (5 entradas): `ff fd 00 00`, 6 bytes de tres punteros little-endian, 8 bytes de
-nombre en orden inverso y un byte de índice. Los nombres decodificados son Bass 1/2, ESnare 1/2,
-Snare 1/2, Rim, Cowbell, Tom 1..4, E Tom 1..4, HiHat 1..3, Claps 1/2, Ride 1/2 y Crash 4 (24 de
-32 sonidos); los reparos de grupo por familia concuerdan con la documentación de ROM (MS1: snare
-eléctrico/rim/cowbell/tom, MS2: bajo/electro-tom/hat/clap, MS3: ride/snare, MS4: crash). Probadas
-las tres tasas 26,04/27,5/30 kHz, los tres punteros como inicio, ambos órdenes de nibble y MS/LS
-intercambiados, la correlación máxima de cualquier región ROM contra los 32 WAV de referencia es
-~0,7 (polaridad corregida), insuficiente para afirmar que proceden del mismo juego de ROM. Por eso
-no se promueve ningún offset al generador y el banco auditado `Emu_SP12_Drums.abdbank` sigue siendo
-la fuente; el mapa ROM↔pads queda pendiente hasta disponer de WAV exportados desde estas EPROM.
+alto después de cada par; `raw-2048`). Sus sumas de 16 bits coinciden con las publicadas
+(MS1 `E918`, MS2 `E4F6`, MS3 `91FD`, MS4 `0850`, LS12 `D48C`, LS34 `CCC7`), así que son los volcados
+de fábrica. Las tablas de metadatos de 19 bytes están al final de MS2 (19 entradas) y MS4
+(5 entradas): `ff fd 00 00`, 6 bytes de parámetros, 8 bytes de nombre en orden inverso y un byte de
+índice. El campo de bytes 6-7 en big-endian es el inicio de la muestra dentro del espacio de 64K del
+par MS/LS; los nombres decodificados son Bass 1/2, ESnare 1/2, Snare 1/2, Rim, Cowbell, Tom 1..4,
+E Tom 1..4, HiHat 1..3, Claps 1/2, Ride 1/2 y Crash 4. Esos 24 instrumentos comparten 11 regiones
+físicas (8 en MS1+MS2 y 3 en MS3+MS4): las variantes de una familia parten del mismo punto y se
+diferencian por la palabra de pitch de los bytes 8-9. Los espectros de cada región confirman la
+familia (bajo ~61 Hz, cowbell ~444 Hz, hats ~10,2 kHz, ride/crash en agudos), y los finales naturales
+por caída de energía dan 0,12–1,19 s, coherentes con el instrumento.
+`Scripts/export_sp12_rom_samples.py` exporta esas 11 regiones a 27,5 kHz en
+`_RESOURCES/roms/sp12_exports/` con `sp12_rom_map.csv` (índice, nombre, región, inicio, fin y bytes
+de pitch). No se remuestrea según el pitch porque su escala no está verificada; las variantes de una
+familia comparten WAV. La búsqueda exhaustiva de los 32 WAV de referencia en toda la ROM (ambos
+órdenes de nibble y polaridades) da una correlación máxima de ~0,73, así que esos WAV no proceden de
+estas EPROM. No se promueve ningún offset al generador: `Emu_SP12_Drums.abdbank` sigue siendo la
+fuente y `measured=false` permanece.
 TR-727 usa una recreación desde los 15 WAV `Orig/` del ZIP histórico (`Roland TR727.zip`),
 mapeados 1:1 a los 16 pads (Short Whistle duplicado en 12/13) y remuestreados a 44,1 kHz sin
 cuantizar a 8/6 bits para no añadir ruido de DAC. La ROM local

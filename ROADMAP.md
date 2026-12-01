@@ -495,7 +495,7 @@
   - [ ] **TR Digital — continuación (`tr_digital_synth`, 10 kits, 2026-11-30):** DX/DR-550MKII/DR-660 añadidos; quedan pendientes:
     - Smoke test visual en vivo en Standalone/VST3: cargar 10 presets, nombres, faceplates, pads, mute groups (DX/Boss).
     - SP-12: verificar mapa offsets↔pads de las 8 EPROM (`SP12LS/MS`) contra 32 WAV de referencia; pasar a ROM sólo con verificación.
-    - TR-505: revisar `Snare` pad2 (corr ~0.446) y `Conga Hi` pad4 (~0.020); corregir offset/remuestreo o mantener fallback WAV documentado.
+    - [x] TR-505: correlación FFT verificada; pads 0/2/4/5/6/7/8/9 desde ROM (0.77–0.95; pad2 0.873, pad4 0.945); hats/crash/ride siguen con WAV por EG/VCA, documentado.
     - Sync `ABDNeuModMakr/vendor/@abdsynths/shared/Components/SynthEngines/TrDrums/` con los cambios de panel/covers/specs.
     - Más cajas desde `PENDING/` (una a una): candidatas ROM Linn LM-1/Linndrum/9000, Alesis HR16/SR16, Drumtraks, Simmons SDS5/7, Drumulator (caveat u-law no oficial); WAV TR-808/909, RX5, etc. Priorizar las que tengan ROM local y 16/16 pads GM.
 - [ ] **Modelos IA Offline y Utilidades MIDI/UI (Pendiente de Estudio):**

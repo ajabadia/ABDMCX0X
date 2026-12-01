@@ -174,7 +174,9 @@ tras el cambio de regla usan PCM original/decodificado desde ROM o dumps WAV, ge
 anterior y para los tests de cuantización, pero ya no alimentan `prepare()`. TR-707 decodifica sus
 cuatro ROM (`IC19/IC22/IC34/IC35`) según los slots, interleado y DAC de `Notes.txt`; RZ-1 usa
 `SOUND ROM A/B` con los límites exactos de los `.aup`; TR-505 y TR-626 localizan cada muestra en
-`TR-505_RawRomDump_Decoded.BIN` y `TR-626_Sound_Rom_UnScrambled.bin` por correlación verificada
+`TR-505_RawRomDump_Decoded.BIN` y `TR-626_Sound_Rom_UnScrambled.bin` por correlación FFT verificada
+(TR-505: pads 0/2/4/5/6/7/8/9 con 0.77–0.95 desde ROM; hats/crash/ride siguen con WAV por EG/VCA;
+TR-626: 0–8 desde ROM con 0.77–0.97, el resto con WAV), sin `scipy`
 contra los WAV de referencia. **DMX ya usa ROM**: las 15 EPROM de `Stock DMX Sounds EPROM` y
 `Standard DMX Cymbals Sound EPROM` son PCM µ-law (G.711); al decodificarlas, las 8 con preview
 propio dan correlación `1.000` contra ese WAV y los 8 segmentos restantes reconstruyen `CRASH.wav`

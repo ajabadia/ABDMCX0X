@@ -131,35 +131,43 @@ def reference(model: int, name: str, uri: str) -> tuple[int, np.ndarray]:
 def find_region(wav: tuple[int, np.ndarray], path: Path, mode: str,
                 rates: list[int]) -> tuple[float, int, int, np.ndarray]:
     sr, w = wav
-    loud = np.where(np.abs(w) > 0.02)[0]
-    start = int(loud[0]) if len(loud) else 0
     vals = rom_values(path, mode)
-    n = 256
-    target = w[start:start + n].astype(np.float64)
+    n = len(vals)
+    cs = np.concatenate(([0.0], np.cumsum(vals * vals)))
     best = (0.0, 0, rates[0], np.zeros(16, dtype=np.float32))
-    for rate in rates:
-        idx = (start + np.arange(n)) * rate / sr
-        lo = idx.astype(int)
-        hi = np.minimum(lo + 1, len(vals) - 1)
-        frac = idx - lo
-        span = int(lo[-1]) + 2
-        if span >= len(vals):
+    for thr in (0.01, 0.02, 0.05):
+        loud = np.where(np.abs(w) > thr)[0]
+        start = int(loud[0]) if len(loud) else 0
+        seg = w[start:start + 4096].astype(np.float64)
+        if len(seg) < 512:
             continue
-        win = np.lib.stride_tricks.sliding_window_view(vals, span)
-        seq = win[:, lo] * (1 - frac) + win[:, hi] * frac
-        dots = seq @ target
-        norms = np.linalg.norm(seq, axis=1) * (np.linalg.norm(target) + 1e-12)
-        corr = np.divide(dots, norms, out=np.zeros_like(dots), where=norms != 0)
-        k = int(np.argmax(corr))
-        a = decode(path, mode, k, 1, rate)
-        b = resample(sr, w)[int(start * TARGET_SR / sr):]
-        m = min(len(a), len(b))
-        verify = float(np.dot(a[:m], b[:m]) /
-                       (np.linalg.norm(a[:m]) * np.linalg.norm(b[:m]) + 1e-12))
-        if abs(verify) > abs(best[0]):
-            best = (verify, k, rate, a if verify >= 0 else -a)
+        seg = seg / (np.max(np.abs(seg)) + 1e-12)
+        for rate in rates:
+            span = max(256, int(len(seg) * rate / sr))
+            if span >= n:
+                continue
+            xp = np.linspace(0, len(seg) - 1, span)
+            target = np.interp(xp, np.arange(len(seg)), seg)
+            tnorm = float(np.linalg.norm(target)) + 1e-12
+            fft_size = 1 << (int(np.ceil(np.log2(n + span))))
+            conv = np.fft.irfft(np.fft.rfft(vals, fft_size) *
+                                np.fft.rfft(target[::-1], fft_size), fft_size)
+            corr = conv[span - 1:span - 1 + n - span + 1]
+            norms = np.sqrt(np.maximum(cs[span:] - cs[:-span], 0.0))
+            scores = np.divide(corr, norms * tnorm, out=np.zeros_like(corr), where=norms > 1e-9)
+            k = int(np.argmax(np.abs(scores)))
+            sign = 1.0 if scores[k] >= 0 else -1.0
+            a = decode(path, mode, k, 1, rate)
+            b = resample(sr, w)[int(start * TARGET_SR / sr):]
+            m = min(len(a), len(b))
+            verify = float(np.dot(a[:m], b[:m]) /
+                           (np.linalg.norm(a[:m]) * np.linalg.norm(b[:m]) + 1e-12))
+            if abs(verify) > abs(best[0]):
+                if verify < 0.0:
+                    verify = -verify
+                    a = -a
+                best = (verify, k, rate, a)
     return best
-
 
 def pads_from_waves(model: int) -> dict[int, tuple[int, np.ndarray]]:
     out: dict[int, tuple[int, np.ndarray]] = {}
@@ -333,7 +341,7 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
     all_samples = [
         samples707(),
         samples_tr727(),
-        samples_searched(2, d505, 'dac8', [26040, 30000, 32000]),
+        samples_searched(2, d505, 'dac8', [25000, 26040, 30000, 31400, 31800, 32000]),
         samples_searched(3, d626, 'dac8', [25000, 24750, 26040]),
         {p: resample(*w) for p, w in pads_from_waves(4).items()},
         samples_dmx(),

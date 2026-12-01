@@ -40,8 +40,9 @@ tmp/
 temp/
 .playwright-mcp/
 
-# Large user-imported soundbanks (AKAI / E-MU / Yamaha / Roland ISO)
-Banks/UserImports/
+# Soundbanks and large binary imports
+Banks/
+WebUI/public/banks/
 *.sf2
 *.iso
 

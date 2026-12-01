@@ -191,9 +191,18 @@ vía `pads_from_waves()`, remuestreados a 44,1 kHz, misma vía que TR-727. DR-55
 pads GM mapeados en el banco fuente; el pad 16 queda cubierto por el fallback del generador. Sin
 calibración de hardware (`measured=false`).
 SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
-PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 y las tablas de 19 bytes por
-instrumento están localizadas al final de las ROM MS, pero el mapa completo offsets↔pads aún no
-está verificado contra los 32 WAV de referencia; no se promueve a generator sin esa verificación.
+PCM lineal de 12 bits sin signo a 27,5 kHz con interleave MS/LS 2:1 (MS high, nibble bajo primero y
+alto después de cada par; `raw-2048`). Las tablas de metadatos de 19 bytes están al final de MS2
+(19 entradas) y MS4 (5 entradas): `ff fd 00 00`, 6 bytes de tres punteros little-endian, 8 bytes de
+nombre en orden inverso y un byte de índice. Los nombres decodificados son Bass 1/2, ESnare 1/2,
+Snare 1/2, Rim, Cowbell, Tom 1..4, E Tom 1..4, HiHat 1..3, Claps 1/2, Ride 1/2 y Crash 4 (24 de
+32 sonidos); los reparos de grupo por familia concuerdan con la documentación de ROM (MS1: snare
+eléctrico/rim/cowbell/tom, MS2: bajo/electro-tom/hat/clap, MS3: ride/snare, MS4: crash). Probadas
+las tres tasas 26,04/27,5/30 kHz, los tres punteros como inicio, ambos órdenes de nibble y MS/LS
+intercambiados, la correlación máxima de cualquier región ROM contra los 32 WAV de referencia es
+~0,7 (polaridad corregida), insuficiente para afirmar que proceden del mismo juego de ROM. Por eso
+no se promueve ningún offset al generador y el banco auditado `Emu_SP12_Drums.abdbank` sigue siendo
+la fuente; el mapa ROM↔pads queda pendiente hasta disponer de WAV exportados desde estas EPROM.
 TR-727 usa una recreación desde los 15 WAV `Orig/` del ZIP histórico (`Roland TR727.zip`),
 mapeados 1:1 a los 16 pads (Short Whistle duplicado en 12/13) y remuestreados a 44,1 kHz sin
 cuantizar a 8/6 bits para no añadir ruido de DAC. La ROM local

@@ -70,15 +70,21 @@ int main()
 
     // T1: registry capacity and the reserved type index 9.
     {
+        using R = abdmcx::McxEngineRegistry;
         abdmcx::McxEngineRegistry registry;
-        const auto desc = registry.getTypeDescriptor(abdmcx::McxEngineRegistry::kTr808TypeIndex);
-        bool ok = abdmcx::McxEngineRegistry::kMaxEngineTypes >= 16
-            && abdmcx::McxEngineRegistry::kTr808TypeIndex == 9
+        const auto desc = registry.getTypeDescriptor(R::kTr808TypeIndex);
+        // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
+        // array AND must really be registered, so lowering capacity cannot pass silently.
+        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
+            && registry.getTypeCount() >= kDeclaredEngineTypes
+            && registry.getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
+            && R::kTr808TypeIndex == 9
             && registry.findEngineTypeIndex("tr808_synth") == 9
             && desc.typeId != nullptr && std::strcmp(desc.typeId, "tr808_synth") == 0
             && desc.supportsDrumMode && !desc.supportsBankArchives
             && &registry.tr808(63) == registry.getInstanceForPart(9, 63);
-        check(ok, "T1: 16 type slots; TR-808 registered at index 9 with 64 instances");
+        check(ok, "T1: capacity holds every declared catalog slot; TR-808 at index 9 with 64 instances");
     }
 
     // T2: GM 36 Bass Drum produces finite, audible stereo audio.

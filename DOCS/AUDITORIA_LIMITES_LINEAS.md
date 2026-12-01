@@ -836,16 +836,21 @@ que es justo lo que habría cazado el escenario de capacidad 16.
 (3,53 s y 4,62 s en la corrida de §22.1). Los dos ficheros siguen por debajo de 300 y ninguno está en el
 allowlist, así que el gate no cambia por este apartado.
 
+El mismo patrón se aplicó el 2026-12-01 a los dos T1 restantes que tocaban la capacidad:
+`Tests/MinMgSoundEngineTests.cpp` conservaba el literal `kMaxEngineTypes >= 16` (pasa con 32, pero ya no
+afirmaba nada) y `Tests/AbyssMindSoundEngineTests.cpp` **no comprobaba la capacidad en absoluto**. Los dos
+derivan ahora `kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1`, exigen `kMaxEngineTypes` y
+`getTypeCount()` ≥ ese valor y que el descriptor del slot 18 exista, así que bajar la capacidad a 16 vuelve
+a fallar en los cuatro T1. Resultado: `MinMgSoundEngineTests` **9/9** y `AbyssMindSoundEngineTests` **8/8**,
+exit 0; siguen por debajo de 300 (210 y 297) y sin entrada en el allowlist.
+
 ### 22.4 Deuda que queda anotada
 
-- `Tests/MinMgSoundEngineTests.cpp:88` conserva `kMaxEngineTypes >= 16`: pasa (32 ≥ 16), pero ya no afirma
-  nada y no se ha tocado por quedar fuera del encargo.
-- `ROADMAP.md:367` y `:471`, y `DOCS/PLAN_DESARROLLO_MOTORES_TR808_TR909.md:20` y `:170`, siguen citando
-  `kMaxEngineTypes = 12` / `16` como estado actual.
-- Gate de límites medido en esta sesión, sin relación con lo anterior: `por encima: 56 | excepciones: 3 |
-  deuda anotada: 3 | allowlist: 15 | errores: 35`, exit 1. Los 35 errores son ajenos a este apartado
-  (`WebUI/abdbank/` vendorizado, `Source/Core/McxLibraryService.cpp` 325 y `WebUI/src/main.ts` 251 frente
-  al tope 243 del allowlist; la fila de §3.3 explica el Δ = +2 de ese fichero).
+- Gate de límites, re-medido al cerrar este apartado (2026-12-01): `por encima: 23 | excepciones: 3 |
+  deuda anotada: 4 | allowlist: 16 | errores: 0`, exit 0. Los 35 errores de la medición anterior tenían
+  tres causas, ninguna de este apartado: `WebUI/abdbank/` es una copia vendorizada que el gate ya excluye
+  (§1), `Source/Core/McxLibraryService.cpp` lleva banner `DEUDA` con fila en §3.2, y `WebUI/src/main.ts`
+  tiene su tope de allowlist fijado en 251 (§3.3).
 
 ### 22.5 Archivos modificados y estado
 

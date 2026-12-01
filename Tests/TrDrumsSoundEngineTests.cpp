@@ -75,7 +75,13 @@ int main()
     {
         abdmcx::McxEngineRegistry r;
         using R = abdmcx::McxEngineRegistry;
-        const bool ok = R::kMaxEngineTypes >= 16 && R::kTr808TypeIndex == 9
+        // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
+        // array AND must really be registered, so lowering capacity cannot pass silently.
+        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
+            && r.getTypeCount() >= kDeclaredEngineTypes
+            && r.getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
+            && R::kTr808TypeIndex == 9
             && R::kTr909TypeIndex == 10 && R::kTrDigitalTypeIndex == 11
             && r.findEngineTypeIndex("tr808_synth") == 9
             && r.findEngineTypeIndex("tr909_synth") == 10
@@ -86,7 +92,7 @@ int main()
             && r.getTypeDescriptor(11).supportsDrumMode
             && &r.tr909(63) == r.getInstanceForPart(10, 63)
             && &r.trDigital(63) == r.getInstanceForPart(11, 63);
-        check(ok, "T1: 16 slots; 808/909/Digital at 9/10/11 with 64 instances each");
+        check(ok, "T1: capacity holds every declared catalog slot; 808/909/Digital at 9/10/11 with 64 instances each");
     }
 
     // T2: TR-808 and TR-909 bass drums are audible and finite.

@@ -739,3 +739,116 @@ anotada: 3 | allowlist: 15 | errores: 1`, exit 1: el único error es ajeno a est
 `Source/DSP/Core/McxEngineRegistry.cpp` (bloqueado en §3.3) mide 381 líneas en el árbol frente a las 377
 de HEAD y a ese tope exacto del allowlist, así que el gate falla por ese fichero y no por el corte; no se
 toca su entrada del allowlist. Sin tocar los 16 bloqueados y sin commit.
+
+## 22. Estado de CTest y del registro de motores (2026-12-01)
+
+Apartado de **medición**, escrito al cerrar la reparación de los T1 de `Tr808SoundEngineTests` y
+`TrDrumsSoundEngineTests`. No se ha tocado §16, ni `Source/`, ni `CMakeLists.txt`; no se ha ejecutado
+`git add`, `commit` ni `push`. HEAD al medir: `0e6f1d1` (*tools(sp12): exporta las 11 regiones originales
+de ROM a WAV y documenta el mapa*).
+
+### 22.1 CTest ejecutado hoy
+
+```bash
+ctest --test-dir build_headless_clean -C Release -R "^(McxPhase5Tests|McxPhase6CoreInfraTests|McxPhase7SequencerTests|McxPhase9SongScenesTests|McxPhase12SixtyFourPartsTests|Tr808SoundEngineTests|TrDrumsSoundEngineTests)$" --output-on-failure
+```
+
+**7/7 Passed, exit 0, 249,98 s.** Los binarios de `build_headless_clean/Release` estaban regenerados
+después del último cambio de fuente (los dos TR, a las 11:45 del mismo día; Phase7, a las 09:55).
+
+| Suite | Test # | Resultado | Tiempo |
+|---|---:|---|---:|
+| `McxPhase5Tests` | 6 | Passed | 17,55 s |
+| `McxPhase6CoreInfraTests` | 7 | Passed | 58,84 s |
+| `McxPhase7SequencerTests` | 8 | Passed | 73,98 s |
+| `McxPhase9SongScenesTests` | 10 | Passed | 42,54 s |
+| `McxPhase12SixtyFourPartsTests` | 14 | Passed | 48,90 s |
+| `Tr808SoundEngineTests` | 18 | Passed | 3,53 s |
+| `TrDrumsSoundEngineTests` | 20 | Passed | 4,62 s |
+
+El resto de la suite (22 tests sobre esta misma build limpia) ya había pasado el mismo día; este apartado
+sólo refresca las cinco fases y los dos TR del encargo, no repite la corrida completa.
+
+### 22.2 Phase7: el 0xC00000FD de T5 no se reproduce en esta máquina
+
+El binario del build de plugin (`build/Release/McxPhase7SequencerTests.exe`, compilado el 30-11 a las
+15:19, anterior al árbol actual) da `12 passed, 0 failed`, exit 0. Las cinco copias disponibles
+—`build_headless_clean` Release y Debug, `build` Release y Debug, `build_headless` Release— dieron 12/12
+con exit 0, más cinco ejecuciones consecutivas del Release nuevo, y la suite completa de hoy lo contó como
+test #8 en verde.
+
+Por tanto **no hay desbordamiento de pila que anotar en la columna de resultados**, y tampoco un commit
+culpable que se pueda nombrar: sin frames no hay función que señalar y atribuirlo a un commit concreto
+sería una conjetura. Lo que sí queda descartado por inspección:
+
+- **Recursión:** ningún `.cpp` de `Source/Sequencer/` ni de `Source/DSP/Core/McxEngine*.cpp` es
+autorrecursivo ni forma ciclo. La cadena de T5 (`setPartSwing50to75` → `stepSingleTick` →
+`releasePartActiveNotes` / `swapDirtyBuffers` / `processBlock`, en
+`Source/Sequencer/McxPatternSequencerPlayback.cpp`) y los ganchos de `McxEngineSequencer.cpp`
+(`seqOnNoteOn/Off/Motion/BarBoundary`, `applySceneStateNow`, `setSequencerPlaying`) no vuelven a entrar
+en sí mismos; `releasePartNoteOff` (`Source/DSP/Core/McxEngineControl.cpp:183`) termina en
+`dispatchNoteOffToOutputs`.
+- **Frame gigante:** `sizeof(McxEngine)` ≈ 220 KB (224 824 B en Release, 226 584 B en Debug), medido con
+una sonda CMake temporal ya borrada. Cabe con holgura en el `/STACK:4194304` que `CMakeLists.txt:174`
+reserva a este target; las piezas mayores de la cadena son `McxMidiOutQueue<1024>` (41 088 B) y
+`PartPattern` (36 100 B), no un array desbocado.
+
+Para cerrarlo hace falta un volcado **con frames** de la corrida que falla:
+`procdump -ma -e 1 -x . McxPhase7SequencerTests.exe` o `LocalDumps`. En este equipo no hay `cdb.exe`
+(Windows Kits Debuggers no lo trae), así que la pila no se puede capturar aquí. Si aparece un `.dmp`, se
+anotará en este apartado el módulo+offset de la función repetida y su llamante.
+
+### 22.3 Los T1 de TR: capacidad 32 frente a la aserción de 16
+
+El cambio de capacidad tiene fichero, línea y commit:
+
+| Qué | Dónde | Commit |
+|---|---|---|
+| `kMaxEngineTypes` 12 → 32 | `Source/DSP/Core/McxEngineRegistry.h:82` (línea 71 en el commit) | `c3bb6f1` — *Cablear el motor EOS en el host MCX0X (ficheros de deuda pinneada)*, 2026-11-30 00:23 |
+
+Ese commit subió la capacidad porque el catálogo ya no cabía en 16: registra 19 motores y los tres últimos
+van con índice explícito —`kAkaiZ48TypeIndex = 16`, `kEosTypeIndex = 17`, `kRolandS7xxTypeIndex = 18`—,
+y `McxEngineRegistry::registerEngineType()` rechaza **sin avisar** cualquier
+`requestedIndex >= kMaxEngineTypes` (`Source/DSP/Core/McxEngineRegistry.cpp:256`). Con 16, las tres
+llamadas de `McxEngineRegistry.cpp:158-160` devuelven `-1`: el Z48, el EOS y el S7xx desaparecen del
+registro, `getTypeDescriptor(17/18)` devuelve `{}` y las ramas de `Source/Core/McxMultiBankManager.cpp:182`
+y `:215` quedan muertas. **Revertir la capacidad a 16 es la opción incorrecta**, aunque deje los tests en
+verde.
+
+La aserción tampoco era la causa de un rojo, y conviene dejarlo escrito porque el diagnóstico contrario
+circula: en HEAD los dos T1 afirman `kMaxEngineTypes >= 16` (`Tests/Tr808SoundEngineTests.cpp:75` y
+`Tests/TrDrumsSoundEngineTests.cpp:78`) y 32 lo cumple, así que **los T1 no fallaban por 32 frente a 16**.
+Lo que había era una aserción desfasada desde `f8e4880` (8 → 12) y `c3bb6f1` (12 → 32), e incapaz de
+detectar el fallo peligroso: con capacidad 16 habría seguido en verde mientras el registro perdía tres
+motores en silencio.
+
+Corrección aplicada en el árbol de trabajo, **sin commitear**: la aserción se deriva del catálogo en vez
+de un literal, `constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1`, y añade la prueba de que
+el último slot declarado existe de verdad (`getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr`),
+que es justo lo que habría cazado el escenario de capacidad 16.
+
+| Fichero | Líneas | Qué afirma ahora | Resultado |
+|---|---:|---|---|
+| `Tests/Tr808SoundEngineTests.cpp` | 210 | la capacidad cubre el catálogo, el slot 18 está registrado, TR-808 en 9 con 64 instancias | 8/8, exit 0 |
+| `Tests/TrDrumsSoundEngineTests.cpp` | 255 | ídem y 808/909/digital en 9/10/11 | 10/10, exit 0 |
+
+`ctest -R "^(Tr808SoundEngineTests|TrDrumsSoundEngineTests)$" -C Release` → **2/2 Passed**, exit 0
+(3,53 s y 4,62 s en la corrida de §22.1). Los dos ficheros siguen por debajo de 300 y ninguno está en el
+allowlist, así que el gate no cambia por este apartado.
+
+### 22.4 Deuda que queda anotada
+
+- `Tests/MinMgSoundEngineTests.cpp:88` conserva `kMaxEngineTypes >= 16`: pasa (32 ≥ 16), pero ya no afirma
+  nada y no se ha tocado por quedar fuera del encargo.
+- `ROADMAP.md:367` y `:471`, y `DOCS/PLAN_DESARROLLO_MOTORES_TR808_TR909.md:20` y `:170`, siguen citando
+  `kMaxEngineTypes = 12` / `16` como estado actual.
+- Gate de límites medido en esta sesión, sin relación con lo anterior: `por encima: 56 | excepciones: 3 |
+  deuda anotada: 3 | allowlist: 15 | errores: 35`, exit 1. Los 35 errores son ajenos a este apartado
+  (`WebUI/abdbank/` vendorizado, `Source/Core/McxLibraryService.cpp` 325 y `WebUI/src/main.ts` 251 frente
+  al tope 243 del allowlist; la fila de §3.3 explica el Δ = +2 de ese fichero).
+
+### 22.5 Archivos modificados y estado
+
+`git status`: `M Tests/Tr808SoundEngineTests.cpp`, `M Tests/TrDrumsSoundEngineTests.cpp` (`+18/−6` entre
+los dos) y `?? build_headless_clean/`. Sin `git add`, sin `commit` y sin `push`; §16 y el resto del
+documento quedan intactos.

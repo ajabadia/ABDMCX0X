@@ -92,48 +92,53 @@ interacción, sección CSS delimitada) es **deuda**, por poco que se gane.
 
 ### 3.3. Bloqueadas (cambios en curso; no se han tocado)
 
-Revisado el 2026-11-30: **el lote multi-motor ya está commiteado en los siete C++/tests** (cargadores Akai
+Revisado el 2026-11-30 y re-medido el 2026-12-01: **el lote multi-motor ya está commiteado en los siete C++/tests** (cargadores Akai
 S56/S950/S3K/Z48, E-mu EOS/Emax, TR-808/909, MinMg, DAW state): `McxOutputAndFx.cpp`,
 `McxPhase8MultiEngineTests.cpp` y `McxPhase10RackChassisTests.cpp` entraron en `6d7b065`, y
 `McxMultiBankManager.cpp`, `PluginProcessor.cpp` y `WasmBridge.cpp` en `c3bb6f1`, ambos del 30-11. Sus
 siete filas dan Δ = árbol−HEAD = 0, así que quedan anotables: el banner ya no pisa trabajo ajeno.
-`McxEngineRegistry.cpp` es el único con cambios vivos —commiteado en `c3bb6f1` y modificado después
-(+7/−3 sobre HEAD)—; su fila conserva la cifra de árbol del 28-11, de ahí que su Δ salga 0 aunque hoy
-mida 381 (ver §21). Las nueve filas web siguen en la medición del 28-11, con la ola de UI que acompaña al
-lote (navbar, modal de acordes, inspector SysEx, MIDI learn de `ABDShared`, tokens de modal), y no se han
-vuelto a medir en este ajuste. Las cifras de `Líneas` son el tamaño del **árbol de trabajo** al medir, no el de HEAD.
+`McxEngineRegistry.cpp` era el último con cambios vivos —commiteado en `c3bb6f1` y ampliado después con
+el slot AbyssMind—, y entró a HEAD en `6efb4e4` (377 → 381, +7/−3), así que su fila se remide a 381 y su
+Δ = 0 ya no es la cifra heredada del 28-11 sino el valor real del árbol frente a HEAD.
+Las nueve filas web se han vuelto a medir con el mismo criterio que las siete C++/tests —`wc -l` en el
+árbol frente a `git show HEAD:<ruta> | wc -l`—: **ocho dan Δ = 0**, porque la ola de UI que acompaña al
+lote (navbar, modal de acordes, tokens de modal) ya está en HEAD, y **`main.ts` da Δ = +2** (251 en el
+árbol frente a 249 en HEAD, `+4/−2`): un diff sin commitear que añade los imports de `chord-modal.css` y
+`control-sequencer-modal.css` y el cableado de `onOpenSysExInspector` y `onOpenMidiLearn`. Las cifras de
+`Líneas` son el tamaño del **árbol de trabajo**, y la columna `Líneas en HEAD` repite la medición en HEAD
+para que `Δ árbol−HEAD` sea siempre una resta de dos mediciones y no una cifra heredada.
 
 | Fichero | Líneas | Líneas en HEAD | Δ árbol−HEAD | Último cambio | Qué lleva en curso |
 |---|---:|---:|---|---|---|
-| `WebUI/src/app/McxAppState.ts` | 552 | 554 | +11/−13 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
+| `WebUI/src/app/McxAppState.ts` | 552 | 552 | 0 | 28-11 13:20 | refs de navbar, modal de acordes e inspector SysEx, retirada del bank drawer; además imports de §11 |
 | `Source/Core/McxMultiBankManager.cpp` | 432 | 432 | 0 | 28-11 00:46 | cargadores Akai S56/S950/S3K/Z48 (255 → 432) |
 | `Tests/McxPhase8MultiEngineTests.cpp` | 393 | 393 | 0 | 28-11 09:22 | fixtures E-mu EOS y bancos de los motores nuevos |
-| `Source/DSP/Core/McxEngineRegistry.cpp` | 377 | 377 | 0 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
+| `Source/DSP/Core/McxEngineRegistry.cpp` | 381 | 381 | 0 | 28-11 00:04 | un vector de motores por familia (EOS, EMax, TR-808/909, digital, MinMg) |
 | `Source/DSP/FX/McxOutputAndFx.cpp` | 365 | 365 | 0 | 26-11 13:30 | perfiles de reverb Akai (`setAkaiReverbUnit`) |
 | `Source/Plugin/PluginProcessor.cpp` | 327 | 327 | 0 | 28-11 00:46 | helpers de bus/DAW state y los mismos cargadores Akai |
 | `Tests/McxPhase10RackChassisTests.cpp` | 307 | 307 | 0 | 27-11 14:46 | ids de rack 84–92 (Z48, EB16) y `Count == 31` |
 | `Source/Wasm/WasmBridge.cpp` | 300 | 300 | 0 | 28-11 00:46 | puente WASM de esos cargadores |
-| `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | 261 | +1/−1 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
-| `WebUI/src/styles/mcx-base.css` | 256 | 154 | +104/−2 | 27-11 10:45 | tokens `--modal-*` |
-| `WebUI/src/main.ts` | 243 | 219 | +35/−11 | 28-11 13:19 | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11 |
-| `WebUI/src/ui/McxSongDrawer.ts` | 238 | 218 | +25/−5 | 26-11 00:46 | cierre con Esc y `setLcdLine2` |
-| `WebUI/src/styles/mcx-bottom-drawers.css` | 229 | 119 | +156/−46 | 27-11 09:26 | rediseño de `dialog.mcx-tone-dialog` |
-| `WebUI/src/app/McxMidiLearnWiring.ts` | 206 | 168 | +58/−20 | 27-11 10:47 | drag de diálogos de `ABDShared` y params de Perf XY |
-| `WebUI/src/app/McxSessionHydrator.ts` | 204 | 197 | +12/−5 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
-| `WebUI/src/app/McxSoundBankManager.ts` | 201 | 196 | +10/−5 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
+| `WebUI/src/ui/McxSongDrawerViews.ts` | 261 | 261 | 0 | 26-11 00:46 | botón de cierre del drawer de canción (una línea por otra) |
+| `WebUI/src/styles/mcx-base.css` | 256 | 256 | 0 | 27-11 10:45 | tokens `--modal-*` |
+| `WebUI/src/main.ts` | 251 | 249 | +2 | 01-12 18:52 (árbol, sin commit) | wiring de navbar/acordes y CSS de `ABDShared`; además imports de §11; el diff vivo añade inspector SysEx, MIDI learn y 2 CSS de modal |
+| `WebUI/src/ui/McxSongDrawer.ts` | 238 | 238 | 0 | 26-11 00:46 | cierre con Esc y `setLcdLine2` |
+| `WebUI/src/styles/mcx-bottom-drawers.css` | 229 | 229 | 0 | 27-11 09:26 | rediseño de `dialog.mcx-tone-dialog` |
+| `WebUI/src/app/McxMidiLearnWiring.ts` | 206 | 206 | 0 | 27-11 10:47 | drag de diálogos de `ABDShared` y params de Perf XY |
+| `WebUI/src/app/McxSessionHydrator.ts` | 204 | 204 | 0 | 28-11 13:19 | `userPresetsStore` al guardar presets; además imports de §11 |
+| `WebUI/src/app/McxSoundBankManager.ts` | 201 | 201 | 0 | 27-11 12:44 | `bankProfile`, `compatibleEngines` y estado de catálogo |
 
-En las web, «quieta» no es «cerrada»: mientras el diff siga sin commitear, anotarlas sería meter mano en
-trabajo ajeno. La más cerca es `McxSongDrawerViews.ts`, donde el cambio es una sustitución de una línea
-(261 en HEAD y en el árbol).
-Otras tres —`McxAppState.ts`, `main.ts`, `McxSessionHydrator.ts`— llevan además los imports del corte
-§11 (`McxBankLayoutJson`/`Ops`/`Moves`), así que dependen de dos cambios a la vez y no se estabilizan
-hasta que aterrice ese corte.
+Ocho de las nueve filas web están en HEAD y sin diff —para ellas `git diff --numstat HEAD` sale vacío—, así
+que no hay trabajo ajeno que anotar: la ola de UI (navbar, modal de acordes, tokens de modal) está
+commiteada, igual que los imports del corte §11 (`McxBankLayoutJson`/`Ops`/`Moves`) de `McxAppState.ts`,
+`main.ts` y `McxSessionHydrator.ts`. La única fila viva es la de `main.ts`: su Δ = +2 es el diff sin
+commitear descrito arriba, y además sus 251 líneas superan el tope 243 de su entrada del allowlist, que es
+lo que el gate marca.
 
 Están fijados en `Scripts/line_limits_allowlist.txt` con un tope **exacto**: si alguno crece o encoge, el
 gate falla y obliga a dividir o a cambiar el número de forma explícita. Con los siete C++/tests ya en
-HEAD, seis de sus siete entradas miden lo mismo en HEAD y en el árbol, así que un checkout limpio las
-reproduce; `McxEngineRegistry.cpp` era la que no cuadraba —tope 377, el de HEAD, con el árbol en 381— y
-su tope se subió a 381 al cerrar un corte web, con lo que el gate queda en `por encima: 22 |
+HEAD y sin diff, las siete entradas miden lo mismo en HEAD y en el árbol, así que un checkout limpio las
+reproduce; `McxEngineRegistry.cpp` era la que no cuadraba —tope 377 con el árbol en 381— y su tope ya es
+381, el mismo número que hoy dan HEAD y el árbol, con lo que el gate queda en `por encima: 22 |
 excepciones: 3 | deuda anotada: 3 | allowlist: 16 | errores: 0`. Al anotar o dividir los siete C++/tests
 hay que borrar sus entradas del allowlist (§6). Las dos suites —`McxPhase8MultiEngineTests.cpp`
 y `McxPhase10RackChassisTests.cpp`— ya están estables y se dividirán con el patrón `.inc`/`Sections.h` de

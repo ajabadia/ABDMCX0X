@@ -1,3 +1,6 @@
+// LÍMITE < 300 superado (2026-12-01). DEUDA: extraer la escritura/persistencia (savePartPresetJson,
+// saveMultiPresetJson, saveBankFile, engineBankSubfolder) a McxLibrarySave.cpp; +1 línea en DspSources.cmake.
+// Ver DOCS/AUDITORIA_LIMITES_LINEAS.md
 #include "McxLibraryService.h"
 
 #include <algorithm>
@@ -246,6 +249,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "tb303_synth") return "TB303";
     if (engineKind == "mcs48_synth") return "MCS48";
     if (engineKind == "minmg_synth") return "MinMg";
+    if (engineKind == "mikrovius_synth") return "MikroVius";
     return {};
 }
 
@@ -255,6 +259,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (hdr.size() >= 6 && hdr[0] == 0xF0)
     {
         if (hdr[1] == 0x00 && hdr[2] == 0x20 && hdr[3] == 0x32 && hdr[4] == 0x20) return "abyssmind_synth";
+        if (hdr[1] == 0x00 && hdr[2] == 0x20 && hdr[3] == 0x33 && hdr[4] == 0x01) return "mikrovius_synth";
         if (hdr[1] == 0x41)
         {
             if (hdr[3] == 0x14) return "la50_synth";
@@ -275,6 +280,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (parent == "tb303") return "tb303_synth";
     if (parent == "mcs48") return "mcs48_synth";
     if (parent == "minmg") return "minmg_synth";
+    if (parent == "mikrovius" || parent == "virus") return "mikrovius_synth";
     return "sysex_generic";
 }
 

@@ -6,6 +6,7 @@
 build/
 build-*/
 build_headless/
+build_headless_clean/
 build_tests/
 out/
 wasm/build/

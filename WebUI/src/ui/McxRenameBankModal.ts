@@ -37,16 +37,13 @@ export function openRenameBankModal(opts: McxRenameBankModalOptions): HTMLDialog
     badge: `${t('mcx.bankLabel')} ${letter}`,
     title: t('mcx.bankRenameModalTitle'),
     className: 'mcx-rename-bank-dialog',
-    modal: true,
+    size: 'sm',
+    mode: 'modal',
+    closedby: 'any',
     closeLabel: t('mcx.close'),
   });
 
   shell.dialog.style.setProperty('--bank-color', BANK_COLOR_VARS[opts.bankIdx] ?? BANK_COLOR_VARS[0]);
-  shell.dialog.setAttribute('closedby', 'any');
-  shell.dialog.setAttribute('aria-labelledby', 'mcx-rename-bank-title');
-  shell.dialog.removeAttribute('role');
-  shell.dialog.removeAttribute('aria-modal');
-  shell.titleEl.id = 'mcx-rename-bank-title';
 
   shell.body.innerHTML = `
     <form method="dialog" class="mcx-rename-modal-form" style="display:flex; flex-direction:column; gap:10px;">
@@ -62,10 +59,10 @@ export function openRenameBankModal(opts: McxRenameBankModalOptions): HTMLDialog
         <div class="mcx-rename-modal-chips">${chipsHtml}</div>
       </div>
       <div class="mcx-rename-modal-foot" style="display:flex; justify-content:space-between; align-items:center; margin-top:8px;">
-        <button type="submit" value="clear" formnovalidate class="mcx-rename-modal-btn is-ghost">${esc(t('mcx.bankRenameClear'))}</button>
+        <button type="submit" value="clear" formnovalidate class="abd-kit-btn mcx-rename-modal-btn is-ghost">${esc(t('mcx.bankRenameClear'))}</button>
         <div class="mcx-rename-modal-foot-right" style="display:flex; gap:8px;">
-          <button type="submit" value="cancel" formnovalidate class="mcx-rename-modal-btn">${esc(t('mcx.cancel'))}</button>
-          <button type="submit" value="save" class="mcx-rename-modal-btn is-primary">${esc(t('mcx.save'))}</button>
+          <button type="submit" value="cancel" formnovalidate class="abd-kit-btn mcx-rename-modal-btn">${esc(t('mcx.cancel'))}</button>
+          <button type="submit" value="save" class="abd-kit-btn is-primary mcx-rename-modal-btn is-primary">${esc(t('mcx.save'))}</button>
         </div>
       </div>
     </form>`;

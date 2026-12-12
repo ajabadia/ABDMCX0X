@@ -87,6 +87,7 @@ void McxRackChassis::reset() noexcept
         s.neuronFilter.reset(); s.neuronFreq.reset(); s.neuronTime.reset(); s.neuronSlicer.reset();
         s.golanaReverb.reset(); s.iterumDelay.reset(); s.re201Wdf.reset(); s.kr106Chorus.reset();
         s.akaiReverb.reset(); s.akaiChorus.reset(); s.akaiDelay.reset(); s.akaiS2000Delay.reset();
+        s.virusSat.reset();
         s.neuronFreq.setEnabled(true); s.neuronTime.setEnabled(true);
         s.tailSamplesRemaining = 0; s.smoothBypassGain = s.smoothDuckGain = 1.0f;
         s.toneStateL = s.toneStateR = 0.0f;
@@ -236,7 +237,12 @@ void McxRackChassis::processSlot(int slotIdx, const float* inL, const float* inR
     else if (st.engineType == McxRackEngineType::AkaiDerivedChorus) d.akaiChorus.process(srcL, srcR, outL, outR, n);
     else if (st.engineType == McxRackEngineType::AkaiDerivedDelay) d.akaiDelay.process(srcL, srcR, outL, outR, n);
     else if (st.engineType == McxRackEngineType::AkaiS2000Delay) d.akaiS2000Delay.process(srcL, srcR, outL, outR, n);
-    else { std::memcpy(outL, srcL, sizeof(float) * n); std::memcpy(outR, srcR, sizeof(float) * n); }
+    else if (st.engineType == McxRackEngineType::VirusSaturation) {
+        const int mIdx = std::clamp(static_cast<int>(std::lround(st.p1 * 11.0f)), 0, 11);
+        const auto mode = static_cast<abd::dsp::DspVirusSaturation::Mode>(mIdx);
+        const float drv = 0.5f + st.p2 * 3.5f, lvl = 0.25f + st.p3 * 1.25f;
+        for (int i = 0; i < n; ++i) { outL[i] = abd::dsp::DspVirusSaturation::processModeSample(srcL[i] * drv, mode, drv, d.virusSat, false) * lvl; outR[i] = abd::dsp::DspVirusSaturation::processModeSample(srcR[i] * drv, mode, drv, d.virusSat, true) * lvl; }
+    } else { std::memcpy(outL, srcL, sizeof(float) * n); std::memcpy(outR, srcR, sizeof(float) * n); }
 
     const float wet = st.dryWetMix, dry = 1.0f - wet;
     float pOut = 0.0f;

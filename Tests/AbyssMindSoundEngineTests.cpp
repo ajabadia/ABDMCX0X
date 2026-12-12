@@ -1,5 +1,6 @@
 #include "DSP/Core/McxEngineRegistry.h"
 #include "Core/McxLibraryService.h"
+#include "AbyssMindFxAndSeqTests.h"
 
 #include <array>
 #include <cmath>
@@ -47,7 +48,13 @@ int main()
         auto registry = std::make_unique<abdmcx::McxEngineRegistry>();
         using R = abdmcx::McxEngineRegistry;
         const auto desc = registry->getTypeDescriptor(R::kAbyssMindTypeIndex);
-        const bool ok = R::kAbyssMindTypeIndex == 8
+        // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
+        // array AND must really be registered, so lowering capacity cannot pass silently.
+        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
+            && registry->getTypeCount() >= kDeclaredEngineTypes
+            && registry->getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
+            && R::kAbyssMindTypeIndex == 8
             && R::kTr808TypeIndex == 9
             && R::kMinMgTypeIndex == 12
             && registry->findEngineTypeIndex("abyssmind_synth") == 8
@@ -285,7 +292,7 @@ int main()
         check(s1 && s2 && s3 && s4 && sClamp && foundDm && foundD50 && foundCm && foundJv && clampedInside && noRootEscape,
               "T8: McxLibraryService saves, scans recursively and classifies SysEx banks for all engines safely");
     }
-
+    abdmcx::test::runAbyssMindFxAndSeqTests(check);
     std::printf("AbyssMind Tests: %d passed, %d failed\n", gPassed, gFailed);
     return gFailed == 0 ? 0 : 1;
 }

@@ -29,6 +29,7 @@ const stateOf = () => ({
   partsState: [{ name: 'Bass', kind: 'chromatic' }], focusedPart: 0,
   refs: { stepStrip: { syncFromSequence: vi.fn() } }, setLcdLine2: vi.fn(),
 }) as unknown as McxAppState;
+const flushMicrotasks = async () => { await Promise.resolve(); await Promise.resolve(); };
 
 describe('Storage fallback', () => {
   it('saves, lists and loads through the injected Storage', async () => {
@@ -69,44 +70,90 @@ describe('native JUCE adapter', () => {
 });
 
 describe('apply and UI bar', () => {
-  it('applies a payload to part, host pattern and editors', () => {
+  it('applies a payload via modal.loadSequence when available and falls back when absent', () => {
     const state = stateOf();
-    const bridge = { setPartPattern: vi.fn() } as unknown as McxHostBridge;
-    const modal = { setBars: vi.fn(), setMode: vi.fn(), setNotes: vi.fn() };
-    applySequencePayload(payload(), 0, state, bridge, modal);
-    expect((state.partsState[0] as any).sequence.notes).toHaveLength(1);
-    expect(bridge.setPartPattern).toHaveBeenCalledWith(0, expect.objectContaining({ ppq: 96 }));
+    const bridge = { setPartPattern: vi.fn(), setSequencerBars: vi.fn() } as unknown as McxHostBridge;
+    const withMotion = { ...payload(), bars: 4, motion: { cutoff: [{ tick: 0, value: 0.5 }] } };
+    const fullModal = { loadSequence: vi.fn(), setBars: vi.fn(), setMode: vi.fn(), setNotes: vi.fn() };
+    applySequencePayload(withMotion, 0, state, bridge, fullModal);
+    expect(fullModal.loadSequence).toHaveBeenCalledWith(expect.objectContaining({
+      bars: 4, ppq: 96, motion: { cutoff: [{ tick: 0, value: 0.5 }] },
+    }));
+    expect(fullModal.setNotes).not.toHaveBeenCalled();
+    expect(bridge.setPartPattern).toHaveBeenCalledWith(0, expect.objectContaining({ bars: 4 }));
+    expect((bridge as any).setSequencerBars).toHaveBeenCalledWith(4);
     expect(state.refs.stepStrip?.syncFromSequence).toHaveBeenCalled();
-    expect(modal.setNotes).toHaveBeenCalled();
+
+    const fallbackModal = { setBars: vi.fn(), setMode: vi.fn(), setNotes: vi.fn() };
+    applySequencePayload(withMotion, 0, state, bridge, fallbackModal);
+    expect(fallbackModal.setBars).toHaveBeenCalledWith(4);
+    expect(fallbackModal.setMode).toHaveBeenCalledWith('chromatic');
+    expect(fallbackModal.setNotes).toHaveBeenCalled();
   });
 
-  it('mounts SEQ LIB into the Piano Roll and loads/saves from it', async () => {
+  it('mounts into mode-bar with Piano Roll styles, i18n, open refresh, custom name save and error handling', async () => {
     const el = document.createElement('div');
-    const head = document.createElement('header');
-    head.className = 'abd-pianoroll-head'; el.appendChild(head);
+    const modeBar = document.createElement('div');
+    modeBar.className = 'abd-pianoroll-mode-bar';
+    el.appendChild(modeBar);
     const state = stateOf();
     const bridge = { isNative: false, sendCommand: vi.fn(), setPartPattern: vi.fn() } as unknown as McxHostBridge;
     const storage = memoryStorage();
-    await new McxSequenceLibrary(createSequenceFs(bridgeOf(false), storage)).save(payload());
-    const modal = {
-      el, getSequence: () => ({ bars: 1, ppq: 96, mode: 'chromatic', notes: payload().notes }),
-      setBars: vi.fn(), setMode: vi.fn(), setNotes: vi.fn(),
+    const modal: any = {
+      el, locale: 'es',
+      getSequence: () => ({ bars: 2, ppq: 96, mode: 'chromatic', notes: payload().notes, motion: { cutoff: [{ tick: 0, value: 0.6 }] } }),
+      loadSequence: vi.fn(),
+      render: () => { el.innerHTML = '<div class="abd-pianoroll-mode-bar"></div>'; },
+      setLocale: (loc: string) => { modal.locale = loc; modal.render(); },
+      open: () => {},
     };
-    const handle = mountPianoRollSequenceBar(modal as any, bridge, state, storage);
-    await handle.refresh();
-    expect(handle.bar.textContent).toContain('SEQ LIB:');
-    expect(handle.sel.options).toHaveLength(1);
-    await handle.load();
-    expect(bridge.setPartPattern).toHaveBeenCalled();
-    expect(modal.setNotes).toHaveBeenCalled();
+    const handle = mountPianoRollSequenceBar(modal, bridge, state, storage);
+    await flushMicrotasks();
+
+    expect(el.querySelector('.abd-pianoroll-mode-bar .abd-seq-lib-bar')).toBe(handle.bar);
+    expect(handle.sel.classList.contains('abd-pr-select')).toBe(true);
+    expect(handle.bar.querySelectorAll('button.abd-pr-btn')).toHaveLength(2);
+    expect(handle.bar.textContent).toContain('PATRONES:');
+    expect(handle.bar.textContent).toContain('— Sin patrones —');
+    expect((handle.bar.querySelectorAll('button.abd-pr-btn')[0] as HTMLButtonElement).disabled).toBe(true);
+
+    // Save with custom name -> auto-selected in dropdown and preserved in Storage
+    handle.nameInput.value = 'Acid Line';
     await handle.save();
-    expect(handle.sel.options).toHaveLength(2);
-    (modal as any).setLocale = (loc: string) => {
-      el.innerHTML = `<header class="abd-pianoroll-head" data-loc="${loc}"></header>`;
-    };
-    const modal2: any = { ...modal };
-    const handle2 = mountPianoRollSequenceBar(modal2, bridge, state, storage);
-    modal2.setLocale('en');
-    expect(el.querySelector('.abd-seq-lib-bar')).toBe(handle2.bar);
+    expect(handle.sel.options).toHaveLength(1);
+    expect(handle.sel.value).toBe('Sequences/acid-line.abdseq');
+    expect(handle.sel.options[0].textContent).toBe('Acid Line · 120 BPM');
+    expect(handle.nameInput.value).toBe('');
+    expect(handle.statusEl.classList.contains('is-error')).toBe(false);
+
+    // Load calls modal.loadSequence with motion intact
+    await handle.load();
+    expect(modal.loadSequence).toHaveBeenCalledWith(expect.objectContaining({
+      bars: 2, motion: { cutoff: [{ tick: 0, value: 0.6 }] },
+    }));
+
+    // render() and setLocale('en') preserve the bar inside .abd-pianoroll-mode-bar and switch language
+    modal.render();
+    expect(el.querySelector('.abd-pianoroll-mode-bar .abd-seq-lib-bar')).toBe(handle.bar);
+    modal.setLocale('en');
+    expect(el.querySelector('.abd-pianoroll-mode-bar .abd-seq-lib-bar')).toBe(handle.bar);
+    expect(handle.bar.textContent).toContain('PATTERNS:');
+    expect(handle.bar.querySelectorAll('button.abd-pr-btn')[0].textContent).toBe('Load');
+
+    // open() refreshes catalog populated outside the bar
+    await new McxSequenceLibrary(createSequenceFs(bridgeOf(false), storage)).save(payload('Lead Melody'));
+    modal.open();
+    await vi.waitFor(() => expect(handle.sel.options).toHaveLength(2));
+
+    // Native write failure shows inline error without throwing
+    nativeSequenceEvents.listeners.clear();
+    const failBridge = bridgeOf(true, (n) => {
+      if (n.type === 'saveSequenceFile') nativeSequenceEvents.emit({ type: 'sequenceSaved', ok: false, slug: n.slug });
+      else if (n.type === 'listSequences') nativeSequenceEvents.emit({ type: 'sequenceList', catalogJson: '[]' });
+    });
+    const failHandle = mountPianoRollSequenceBar({ el: document.createElement('div'), locale: 'es', getSequence: modal.getSequence }, failBridge, state);
+    await failHandle.save();
+    expect(failHandle.statusEl.classList.contains('is-error')).toBe(true);
+    expect(failHandle.statusEl.textContent).toBe('Error al guardar');
   });
 });

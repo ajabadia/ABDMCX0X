@@ -13,6 +13,7 @@ import { ENGINE_DEFAULT_COVERS, buildInitialEngineFlatState, getEngineFactoryPre
 import { McxPartBankAdapter } from './McxPartBankAdapter';
 import { applyRemotePartStateSync } from './McxPartBankWaveOps';
 import { ensureEngineWaveDependencies, soundBankRegistry } from '../app/McxSoundBankManager';
+import { hydratePartArpAndChordFromPreset } from '../app/McxPresetPerfHydrator';
 
 export interface McxPartEngineBridgeOptions {
   partIndex: number; hostBridge: McxHostBridge; getPartState: () => McxPartUiState;
@@ -54,7 +55,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     const ps = this.opts.getPartState(), engIdx = ps.engineTypeIndex ?? ((ps.routeMode ?? 0) === 1 ? 1 : 0), catalog = this.opts.getCatalog();
     const f = catalog.find((e) => e.index === engIdx) ?? (ps.engineTypeId ? catalog.find((e) => e.typeId === ps.engineTypeId) : undefined);
     const tid = f?.typeId || ps.engineTypeId || 'structured_rompler';
-    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' ? 'sysex' : 'presets'));
+    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' || tid === 'mikrovius_synth' ? 'sysex' : 'presets'));
     if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances, libraryMode };
     return { typeId: tid, displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16, libraryMode };
   }
@@ -139,9 +140,11 @@ export class McxPartEngineBridge implements EnginePanelBridge {
   public setPresetName(name: string): void { this.savePreset(name); }
   public setEngineStateJson(stateJson: string): void {
     this.opts.hostBridge.setPartEngineStateJson?.(this.opts.partIndex, stateJson);
+    this.opts.getPartState().engineStateJson = stateJson;
     let presetName: string | undefined;
     try { presetName = JSON.parse(stateJson)?.presetName; } catch { /* ignore */ }
     if (presetName) { this.opts.getPartState().name = presetName; this.opts.hostBridge.setPartPresetName(this.opts.partIndex, presetName); }
+    hydratePartArpAndChordFromPreset(this.opts.partIndex, stateJson, this.opts.hostBridge, this.opts.appState);
     this.applyRemoteState(this.getDescriptor().typeId, stateJson, presetName);
   }
   public ensureWaveBankLoaded(bankIdOrName: string) { return this.bankAdapter.ensureWaveBankLoaded(bankIdOrName); }
@@ -187,7 +190,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     if (this.presetEngineId && this.presetEngineId !== curType) this.remotePresetName = '';
     const res = applyRemotePartStateSync(this.opts.getPartState(), this.getDescriptor().typeId, engineTypeId, stateJson, presetName, coverUrl);
     this.presetEngineId = curType; if (res.resolvedPresetName !== undefined) this.remotePresetName = res.resolvedPresetName;
-    if (stateJson && res.flatState) { this.lastStateJson = stateJson; this.flatState = res.flatState; this.hasRemoteState = true; }
+    if (stateJson && res.flatState) { this.lastStateJson = stateJson; this.opts.getPartState().engineStateJson = stateJson; this.flatState = res.flatState; this.hasRemoteState = true; }
     if (res.metadataChanged) this.opts.onHostStateChanged?.(); this.emitState();
   }
   private emitState(): void { this.listeners.forEach((fn) => fn(this.getState())); }

@@ -32,7 +32,6 @@ export class McxNavbar {
   private cb: McxNavbarCallbacks;
   private navBar: ReturnType<typeof createSynthNavBar> | null = null;
   private centerMountEl: HTMLElement;
-  private isCompact = typeof window !== 'undefined' ? window.innerWidth < 1380 : false;
   private audioStatus: { state: 'idle' | 'loading' | 'ready' | 'error'; detail?: string } = { state: 'idle' };
   private historyStatus: HistoryStatus = { canUndo: false, canRedo: false, undoCount: 0, redoCount: 0, compareMode: 'A', hasBaseline: false };
 
@@ -42,13 +41,6 @@ export class McxNavbar {
     this.centerMountEl = document.createElement('div');
     this.centerMountEl.id = 'mcx-transport-mount';
     this.centerMountEl.className = 'mcx-navbar-transport';
-    window.addEventListener('resize', () => {
-      const nextCompact = window.innerWidth < 1380;
-      if (nextCompact !== this.isCompact) {
-        this.isCompact = nextCompact;
-        (this.navBar as any)?.setMenus?.(buildMcxNavbarMenus(this.isCompact));
-      }
-    });
     this.mount();
   }
 
@@ -58,15 +50,15 @@ export class McxNavbar {
     const slot = document.createElement('div');
     slot.className = 'mcx-nav-group';
     slot.innerHTML = `
-      <span class="mcx-nav-hist-group">
+      <span class="mcx-nav-hist-group" data-nav-pin="true">
         <button type="button" class="mcx-nav-hist-btn" id="mcx-btn-undo" title="${t('mcx.undo')} (Ctrl+Z)" aria-label="${t('mcx.undo')}" disabled>↶</button>
         <button type="button" class="mcx-nav-hist-btn" id="mcx-btn-redo" title="${t('mcx.redo')} (Ctrl+Y)" aria-label="${t('mcx.redo')}" disabled>↷</button>
         <button type="button" class="mcx-nav-hist-btn" id="mcx-btn-compare" title="${t('mcx.compareAB')} (Ctrl+Shift+B)" aria-label="${t('mcx.compareAB')}">A</button>
       </span>
-      <button type="button" class="mcx-nav-perf-btn" id="mcx-btn-perf" title="${t('mcx.perfDeck')} (Ctrl+K)" aria-label="${t('mcx.perfDeck')}">PERF</button>
-      <button type="button" class="mcx-nav-hist-btn" id="mcx-btn-scope" title="${t('mcx.scopeToggle')} (Ctrl+P)" aria-label="${t('mcx.scopeToggle')}">∿</button>
-      <span class="mcx-nav-voices" id="mcx-nav-voices" title="${t('mcx.voicesActive')}" aria-label="${t('mcx.voicesActive')}">0/64 V</span>
-      <button type="button" class="mcx-btn mcx-btn--audio" id="btn-audio" aria-label="${t('mcx.audioToggle')}"><span class="mcx-audio-led"></span><span class="mcx-audio-lbl">AUDIO</span></button>
+      <button type="button" class="mcx-nav-perf-btn" id="mcx-btn-perf" data-nav-priority="3" title="${t('mcx.perfDeck')} (Ctrl+K)" aria-label="${t('mcx.perfDeck')}">PERF</button>
+      <button type="button" class="mcx-nav-hist-btn" id="mcx-btn-scope" data-nav-priority="2" title="${t('mcx.scopeToggle')} (Ctrl+P)" aria-label="${t('mcx.scopeToggle')}">∿</button>
+      <span class="mcx-nav-voices" id="mcx-nav-voices" data-nav-priority="1" title="${t('mcx.voicesActive')}" aria-label="${t('mcx.voicesActive')}">0/64 V</span>
+      <button type="button" class="mcx-btn mcx-btn--audio" id="btn-audio" data-nav-pin="true" aria-label="${t('mcx.audioToggle')}"><span class="mcx-audio-led"></span><span class="mcx-audio-lbl">AUDIO</span></button>
     `;
     slot.querySelector('#mcx-btn-perf')?.addEventListener('click', () => this.cb.onOpenPerformance?.());
     slot.querySelector('#mcx-btn-scope')?.addEventListener('click', () => this.cb.onToggleProbe?.());
@@ -118,7 +110,8 @@ export class McxNavbar {
       locale: getLocale(),
       brand: { title: '', subtitle: '' },
       brandPosition: 'right',
-      menus: buildMcxNavbarMenus(this.isCompact),
+      menus: buildMcxNavbarMenus(),
+      compactMenuBreakpoint: 1380,
       centerSlot: this.centerMountEl,
       rightSlot: this.createRightSlot(),
       enableGlobalShortcuts: false,

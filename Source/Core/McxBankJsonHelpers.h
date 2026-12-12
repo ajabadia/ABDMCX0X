@@ -90,7 +90,14 @@ inline void appendPartJson(std::ostringstream& ss, const McxEngine& engine, int 
     ss << "      \"index\": " << pIdx << ",\n";
     ss << "      \"enabled\": " << (p.enabled ? "true" : "false") << ",\n";
     ss << "      \"presetName\": \"" << escapeStr(pName ? pName : "") << "\",\n";
-    ss << "      \"engineTypeIndex\": " << engine.getPartEngineTypeIndex(pIdx) << ",\n";
+    const int engIdx = engine.getPartEngineTypeIndex(pIdx);
+    ss << "      \"engineTypeIndex\": " << engIdx << ",\n";
+    if (engIdx != McxEngineRegistry::kRomplerTypeIndex && engIdx != McxEngineRegistry::kExternalMidiTypeIndex)
+    {
+        const std::string engState = engine.serializePartEngineStateJson(pIdx);
+        if (!engState.empty())
+            ss << "      \"engineStateJson\": \"" << escapeStr(engState.c_str()) << "\",\n";
+    }
     ss << "      \"midiChannel\": " << static_cast<int>(p.midiChannel) << ",\n";
     ss << "      \"midiPortIndex\": " << static_cast<int>(p.midiPortIndex) << ",\n";
     ss << "      \"midiInPortIndex\": " << static_cast<int>(p.midiInPortIndex) << ",\n";
@@ -135,6 +142,9 @@ inline void parsePartJson(McxEngine& engine, int pIdx, const std::string& partCh
     const std::string partHeader = (ptStart != std::string::npos) ? partChunk.substr(0, ptStart) : partChunk;
     const int engIdx = findInt(partHeader, "engineTypeIndex", engine.getPartEngineTypeIndex(pIdx));
     if (engIdx != engine.getPartEngineTypeIndex(pIdx)) (void)engine.selectPartEngineType(pIdx, engIdx);
+    const std::string engState = findString(partHeader, "engineStateJson", "");
+    if (!engState.empty())
+        (void)engine.deserializePartEngineStateJson(pIdx, engState);
 
     auto& p = engine.part(static_cast<std::size_t>(pIdx));
     p.enabled = findBool(partHeader, "enabled", pIdx < 16);

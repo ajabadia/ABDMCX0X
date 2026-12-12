@@ -5,7 +5,14 @@
  */
 
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { encodeDeepMindSingleSyx, createAbyssMindBrowserBridge, clearImportedAbyssMindBanks } from '@abdsynths/shared/components/synthEngines/index.js';
+import {
+  encodeDeepMindSingleSyx,
+  createAbyssMindBrowserBridge,
+  clearImportedAbyssMindBanks,
+  encodeMikroViusSingleSyx,
+  createMikroViusBrowserBridge,
+  clearImportedMikroViusBanks,
+} from '@abdsynths/shared/components/synthEngines/index.js';
 import { arrayBufferToBase64, routeNativeBridgeEvent } from '../bridge/McxHostBridgeHelpers';
 import {
   bindNativeSysexBankHydrator,
@@ -23,6 +30,7 @@ describe('McxNativeSysexBankHydrator', () => {
   beforeEach(() => {
     resetHydratedSysexBanksForTest();
     clearImportedAbyssMindBanks?.();
+    clearImportedMikroViusBanks?.();
   });
 
   it('requests readBankFile once per supported SysEx itemType=3 catalog entry in native mode', () => {
@@ -76,6 +84,35 @@ describe('McxNativeSysexBankHydrator', () => {
     expect(presets.some((p) => p.name.includes('Nordic Pad'))).toBe(true);
     expect(saveSpy).not.toHaveBeenCalled();
 
+    unsub();
+  });
+
+  it('hydrates bankFileData into MikroVius store for mikrovius_synth', async () => {
+    const onUpdated = vi.fn();
+    const unsub = bindNativeSysexBankHydrator(onUpdated);
+    const bytes = encodeMikroViusSingleSyx('VirusLead', { cutoff1: 92 });
+    const buf = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
+    const b64 = arrayBufferToBase64(buf);
+
+    routeNativeBridgeEvent({
+      type: 'bankFileData',
+      ok: true,
+      itemId: 'bank_virus',
+      engineKind: 'mikrovius_synth',
+      name: 'Virus_Bank',
+      filePath: 'D:/Audio/Banks/MikroVius/Virus_Bank.syx',
+      dataBase64: b64,
+    }, { dispatchTelemetry: () => {} });
+
+    expect(onUpdated).toHaveBeenCalledTimes(1);
+    const browser = createMikroViusBrowserBridge({
+      getDescriptor: () => ({ typeId: 'mikrovius_synth', displayName: 'ABDMikroVius VA' }),
+    });
+    const sources = await browser.listBrowserSources();
+    const hydrated = sources.find((s) => s.label.includes('Virus_Bank'));
+    expect(hydrated).toBeTruthy();
+    const presets = await browser.listBrowserItems(hydrated!.id);
+    expect(presets.some((p) => p.name.includes('VirusLead'))).toBe(true);
     unsub();
   });
 });

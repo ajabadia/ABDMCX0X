@@ -17,7 +17,7 @@ El análisis de viabilidad realizado sobre el repositorio de archivo de ReBirth 
 | **Integración `ISoundEngine`** | **Apto** | Encaja perfectamente como motores rítmicos (`supportsDrumMode() == true`) registrados en `McxEngineRegistry`. |
 | **Archivos `.rbm` y código ReBirth** | **Descartado (No portar)** | ReBirth RB-338 y sus assets son © Reason Studios (Propellerhead). El código C++ original se descarta por completo para evitar riesgos de propiedad intelectual. Muestras PCM no se usarán. |
 | **WASM y VST3** | **Apto** | Mismo pipeline y patrón de compilación que `tb303_synth` y `mcs48_synth`. |
-| **Índices en el Catálogo** | **Apto** | Se asignan `tr808_synth` (índice 9) y `tr909_synth` (índice 10) dentro de `kMaxEngineTypes = 12`, preservando la compatibilidad con proyectos existentes. |
+| **Índices en el Catálogo** | **Apto** | Se asignan `tr808_synth` (índice 9) y `tr909_synth` (índice 10) dentro de `kMaxEngineTypes = 12`, preservando la compatibilidad con proyectos existentes. **Cifra histórica:** hoy `kMaxEngineTypes = 32` (`Source/DSP/Core/McxEngineRegistry.h`) y los índices 9 y 10 no han cambiado. |
 
 ---
 
@@ -167,7 +167,7 @@ REQUISITOS TÉCNICOS:
    - Auto-sleep: renderBlock retorna false cuando todas las voces caen por debajo de -96 dB.
    - Soportar notas MIDI GM estándar: 36 (Bass Drum, Pad 0) y 38 (Snare Drum, Pad 1).
 4. Integración en ABDMCX0X:
-   - Registrar Tr808SoundEngine en Source/DSP/Core/McxEngineRegistry.h/.cpp en el índice 9 (kTr808TypeIndex = 9, respetando kMaxEngineTypes = 12).
+   - Registrar Tr808SoundEngine en Source/DSP/Core/McxEngineRegistry.h/.cpp en el índice 9 (kTr808TypeIndex = 9, respetando kMaxEngineTypes; el valor de entonces era 12, hoy es 32).
    - Añadir fuentes a DspSources.cmake y nuevo target de test CTest en CMakeLists.txt.
 5. Verificación:
    - Compilar en Release: cmake --build build_headless --config Release -- /m

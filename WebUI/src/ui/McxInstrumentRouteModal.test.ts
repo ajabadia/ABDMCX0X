@@ -157,29 +157,39 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
     expect(document.querySelector('.mcx-track-cover-modal')).toBeNull();
   });
 
-  it('disables unsupported macro and mix cells in syncToneDrawerDom for mcs48_synth and EXT MIDI', () => {
+  it('disables unsupported mix cells and syncs Performance summary/offsets in syncToneDrawerDom', () => {
     const el = document.createElement('div');
-    const keys = ['cutoffOffset', 'resonanceOffset', 'vibratoOffset', 'envDecayOffset', 'envAttackOffset', 'partPan', 'reverbSend', 'chorusSend', 'delaySend'];
-    el.innerHTML = keys.map((p) => `<div class="synth-knob-cell" data-param="${p}"></div>`).join('');
+    const keys = ['pitchCoarse', 'pitchFine', 'eqLowGain', 'driveAmount', 'partPan', 'reverbSend', 'chorusSend', 'delaySend'];
+    el.innerHTML = keys.map((p) => `<div class="synth-knob-cell" data-param="${p}"></div>`).join('')
+      + '<span id="mcx-midifx-perf-summary"></span><span id="mcx-midifx-offset-pill"></span><button id="mcx-btn-reset-offsets"></button>';
     const cat = [
       { index: 0, typeId: 'structured_rompler', displayName: 'Structured Rompler' },
       { index: 2, typeId: 'mcs48_synth', displayName: 'MCS-48 Chiptune' },
     ] as never;
     const mcs = createDefaultPartState(1); mcs.engineTypeIndex = 2; mcs.engineTypeId = 'mcs48_synth';
     syncToneDrawerDom(el, 1, mcs, cat);
-    expect(el.querySelector('[data-param="cutoffOffset"]')?.classList.contains('is-disabled')).toBe(true);
-    expect(el.querySelector('[data-param="resonanceOffset"]')?.getAttribute('aria-disabled')).toBe('true');
-    expect(el.querySelector('[data-param="vibratoOffset"]')?.classList.contains('is-disabled')).toBe(true);
-    expect(el.querySelector('[data-param="envDecayOffset"]')?.classList.contains('is-disabled')).toBe(true);
-    expect(el.querySelector('[data-param="envAttackOffset"]')?.classList.contains('is-disabled')).toBe(false);
+    expect(el.querySelector('[data-param="pitchCoarse"]')?.classList.contains('is-disabled')).toBe(true);
+    expect(el.querySelector('[data-param="pitchCoarse"]')?.getAttribute('aria-disabled')).toBe('true');
+    expect(el.querySelector('[data-param="pitchFine"]')?.classList.contains('is-disabled')).toBe(false);
+    expect(el.querySelector('#mcx-midifx-perf-summary')?.textContent).toBe('MCS-48 Chiptune · 10 macros + XY');
+    expect(el.querySelector('#mcx-midifx-offset-pill')?.classList.contains('is-active')).toBe(false);
+    expect((el.querySelector('#mcx-btn-reset-offsets') as HTMLButtonElement).disabled).toBe(true);
+
     const rom = createDefaultPartState(0); rom.engineTypeIndex = 0; rom.engineTypeId = 'structured_rompler';
+    rom.cutoffOffset = 0.25;
     syncToneDrawerDom(el, 0, rom, cat);
-    expect(el.querySelector('[data-param="cutoffOffset"]')?.classList.contains('is-disabled')).toBe(false);
-    expect(el.querySelector('[data-param="cutoffOffset"]')?.getAttribute('aria-disabled')).toBe('false');
-    const ext = createDefaultPartState(2); ext.routeMode = 1; ext.engineTypeId = 'external_midi';
+    expect(el.querySelector('[data-param="pitchCoarse"]')?.classList.contains('is-disabled')).toBe(false);
+    expect(el.querySelector('[data-param="pitchCoarse"]')?.getAttribute('aria-disabled')).toBe('false');
+    expect(el.querySelector('#mcx-midifx-perf-summary')?.textContent).toBe('Structured Rompler · 10 macros + XY');
+    expect(el.querySelector('#mcx-midifx-offset-pill')?.textContent).toContain('1 ');
+    expect(el.querySelector('#mcx-midifx-offset-pill')?.classList.contains('is-active')).toBe(true);
+    expect((el.querySelector('#mcx-btn-reset-offsets') as HTMLButtonElement).disabled).toBe(false);
+
+    const ext = createDefaultPartState(2); ext.routeMode = 1; ext.engineTypeIndex = 1; ext.engineTypeId = 'external_midi';
     syncToneDrawerDom(el, 2, ext, cat);
-    for (const p of ['partPan', 'reverbSend', 'chorusSend', 'delaySend']) {
+    for (const p of ['pitchCoarse', 'eqLowGain', 'driveAmount', 'partPan', 'reverbSend', 'chorusSend', 'delaySend']) {
       expect(el.querySelector(`[data-param="${p}"]`)?.classList.contains('is-disabled')).toBe(true);
     }
+    expect(el.querySelector('#mcx-midifx-perf-summary')?.textContent).toContain('MIDI CC / XY');
   });
 });

@@ -190,7 +190,7 @@ cargan desde WAV de `PENDING/Boss_DR550_MK2_Drums.abdbank` y `PENDING/boss_dr_66
 vía `pads_from_waves()`, remuestreados a 44,1 kHz, misma vía que TR-727. DR-550MKII tiene 15/16
 pads GM mapeados en el banco fuente; el pad 16 queda cubierto por el fallback del generador. Sin
 calibración de hardware (`measured=false`).
-SP-12 mantiene el dump WAV: las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`) se desempaquetan como
+SP-12 ya alimenta el generador desde los WAV exportados de las seis ROM (`SP12MS1..4` + `SP12LS12/LS34`), que se desempaquetan como
 PCM lineal de 12 bits a 27,5 kHz con interleave MS/LS 2:1 (MS high, nibble bajo primero y alto
 después de cada par; silencio `0x800`, convertido a con signo restando 2048). Sus sumas de 16 bits
 coinciden con las publicadas (MS1 `E918`, MS2 `E4F6`, MS3 `91FD`, MS4 `0850`, LS12 `D48C`,
@@ -212,8 +212,12 @@ semitono. Los registros de fábrica confirman pasos enteros (Tom 1..4: +12/+9/+5
 `sp12_rom_map.csv` con índice, nombre, familia, región, inicio, longitud, pitch, semitonos, ratio,
 canal y metadatos. La búsqueda exhaustiva de los 32 WAV de referencia en toda la ROM (ambos órdenes
 de nibble y polaridades) da una correlación máxima de ~0,73, así que esos WAV no proceden de estas
-EPROM. No se promueve ningún offset al generador: `Emu_SP12_Drums.abdbank` sigue siendo la fuente y
-`measured=false` permanece.
+EPROM. `generate_tr_drums_rom_samples.py` toma 16 de los 24 instrumentos (uno por familia, sin
+duplicados de tono: kick 0, snare 2, clap 19, rim 6, toms 11/10/8, cowbell 7, e_tom 12, e_snare 5,
+tom 9, hats 18/16/17, crash 23 y ride 21) y genera el modelo 4 del header; las 16 regiones son
+bit-exactas frente a esos WAV. La correspondencia con los pads es curada, no un layout de hardware
+medido, y `Emu_SP12_Drums.abdbank` deja de ser la fuente del preset. La calibración DSP continúa
+`measured=false`.
 TR-727 usa una recreación desde los 15 WAV `Orig/` del ZIP histórico (`Roland TR727.zip`),
 mapeados 1:1 a los 16 pads (Short Whistle duplicado en 12/13) y remuestreados a 44,1 kHz sin
 cuantizar a 8/6 bits para no añadir ruido de DAC. La ROM local

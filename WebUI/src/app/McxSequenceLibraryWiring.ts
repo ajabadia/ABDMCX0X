@@ -3,13 +3,20 @@ import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { nativeSequenceEvents } from '../bridge/McxHostBridgeHelpers';
 import type { McxAppState } from './McxAppState';
 import {
-  createStorageSequenceFs, McxSequenceLibrary,
+  createStorageSequenceFs, McxSequenceLibrary, sanitizeMotion,
   type AbdSeqPayload, type PartKind, type SequenceEntry, type SequenceFsAdapter,
 } from './McxSequenceLibrary';
+import {
+  createSequenceBarDom, flashBarStatus, getSeqBarI18n, renderBarOptions, setBarLocale,
+} from './McxSequenceLibraryBar';
 
 type StorageLike = Pick<Storage, 'length' | 'key' | 'getItem' | 'setItem' | 'removeItem'>;
 type SequenceModal = {
   el?: HTMLElement | null;
+  locale?: string;
+  open?: () => void;
+  render?: () => void;
+  loadSequence?: (seq: any) => void;
   getSequence?: () => any;
   setBars?: (bars: number) => void;
   setNotes?: (notes: any[]) => void;
@@ -75,18 +82,25 @@ export function createSequenceFs(bridge: McxHostBridge, storage?: StorageLike): 
 export function applySequencePayload(payload: AbdSeqPayload, partIdx: number, state: McxAppState,
   bridge: McxHostBridge, modal?: SequenceModal): void {
   const mode: 'chromatic' | 'drum' = payload.partKind === 'drum' ? 'drum' : 'chromatic';
-  const seq = { bars: payload.bars, ppq: payload.ppq, mode, notes: payload.notes.map((n) => ({ ...n })), motion: {} };
+  const motion: Record<string, { tick: number; value: number }[]> = {};
+  if (payload.motion) {
+    for (const [k, pts] of Object.entries(payload.motion)) motion[k] = pts.map((p) => ({ ...p }));
+  }
+  const seq = { bars: payload.bars, ppq: payload.ppq, mode, notes: payload.notes.map((n) => ({ ...n })), motion };
   const ps = state.partsState[partIdx];
   if (ps) ps.sequence = seq as any;
   bridge.setPartPattern(partIdx, seq);
+  (bridge as any).setSequencerBars?.(seq.bars);
   state.refs.stepStrip?.syncFromSequence(partIdx, seq);
-  modal?.setBars?.(seq.bars); modal?.setMode?.(seq.mode); modal?.setNotes?.(seq.notes);
+  if (typeof modal?.loadSequence === 'function') modal.loadSequence(seq);
+  else { modal?.setBars?.(seq.bars); modal?.setMode?.(seq.mode); modal?.setNotes?.(seq.notes); }
   state.setLcdLine2(`P${String(partIdx + 1).padStart(2, '0')} SEQ LOAD: ${seq.notes.length} NOTAS`);
 }
 
 export function sequenceToPayload(seq: any, name = 'Sequence', bpm = 120): AbdSeqPayload | null {
   const notes = Array.isArray(seq?.notes) ? seq.notes : [];
   const kind: PartKind = seq?.mode === 'drum' ? 'drum' : 'chromatic';
+  const motion = sanitizeMotion(seq?.motion);
   return {
     formatId: 'abdseq', version: 1, name: String(name || 'Sequence').slice(0, 64),
     bpm: Math.max(40, Math.min(240, Math.round(Number(bpm) || 120))), partKind: kind,
@@ -96,56 +110,79 @@ export function sequenceToPayload(seq: any, name = 'Sequence', bpm = 120): AbdSe
       midiNote: Math.round(Number(n.midiNote) || 0), startTick: Math.max(0, Math.round(Number(n.startTick) || 0)),
       durationTicks: Math.max(1, Math.round(Number(n.durationTicks) || 1)), velocity: Math.max(1, Math.min(127, Math.round(Number(n.velocity) || 100))),
     })),
+    ...(motion ? { motion } : {}),
     savedAt: new Date().toISOString(),
   };
 }
 
-/** Mounts `SEQ LIB: <select> [Load] [Save]` into the Piano Roll header. */
+/** Mounts the integrated pattern library bar into the Piano Roll top mode bar. */
 export function mountPianoRollSequenceBar(modal: SequenceModal, bridge: McxHostBridge,
   state: McxAppState, storage?: StorageLike) {
   const lib = new McxSequenceLibrary(createSequenceFs(bridge, storage));
-  const bar = document.createElement('div');
-  bar.className = 'abd-seq-lib-bar';
-  const caption = document.createElement('span');
-  caption.textContent = 'SEQ LIB:';
-  const sel = document.createElement('select');
-  sel.id = 'abd-seq-lib-sel';
-  sel.setAttribute('aria-label', 'Sequence library');
-  const button = (label: string, onClick: () => void): HTMLButtonElement => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.textContent = label; b.addEventListener('click', onClick);
-    return b;
+  const ui = createSequenceBarDom(modal.locale, () => { void load(); }, () => { void save(); });
+  const { bar, sel, nameInput, statusEl } = ui;
+  const attach = (): void => {
+    const host = modal.el?.querySelector?.('.abd-pianoroll-mode-bar')
+      ?? modal.el?.querySelector?.('.abd-pianoroll-head') ?? modal.el;
+    if (host && bar.parentElement !== host) host.appendChild?.(bar);
   };
-  bar.append(caption, sel, button('Load', () => { void load(); }), button('Save', () => { void save(); }));
-  const attach = (): void => { (modal.el?.querySelector?.('.abd-pianoroll-head') ?? modal.el)?.appendChild?.(bar); };
   attach();
+  let entries: SequenceEntry[] = [];
+  const refresh = async (selectFile?: string): Promise<void> => {
+    try {
+      entries = await lib.refresh();
+      renderBarOptions(ui, entries, selectFile ?? sel.value);
+    } catch {
+      renderBarOptions(ui, entries, selectFile ?? sel.value);
+    }
+  };
+  if (typeof modal.render === 'function') {
+    const origRender = modal.render.bind(modal);
+    modal.render = () => { origRender(); attach(); };
+  }
   if (typeof modal.setLocale === 'function') {
     const origSetLocale = modal.setLocale.bind(modal);
-    modal.setLocale = (loc: string) => { origSetLocale(loc); attach(); };
+    modal.setLocale = (loc: string) => {
+      origSetLocale(loc); setBarLocale(ui, loc); renderBarOptions(ui, entries, sel.value); attach();
+    };
   }
-
-  let entries: SequenceEntry[] = [];
-  const refresh = async (): Promise<void> => {
-    entries = await lib.refresh();
-    sel.replaceChildren(...entries.map((e) => {
-      const opt = document.createElement('option');
-      opt.value = e.file; opt.textContent = `${e.name} · ${e.bpm}`;
-      return opt;
-    }));
-  };
+  if (typeof modal.open === 'function') {
+    const origOpen = modal.open.bind(modal);
+    modal.open = () => { origOpen(); void refresh(); };
+  }
   const load = async (): Promise<void> => {
-    const payload = await lib.load(sel.value);
-    if (payload) applySequencePayload(payload, state.focusedPart, state, bridge, modal);
+    if (!sel.value) return;
+    const t = getSeqBarI18n(ui.locale);
+    try {
+      const payload = await lib.load(sel.value);
+      if (!payload) { flashBarStatus(ui, t.errLoad, true); state.setLcdLine2('SEQ LOAD ERROR'); return; }
+      applySequencePayload(payload, state.focusedPart, state, bridge, modal);
+      flashBarStatus(ui, t.loaded(payload.notes.length));
+    } catch {
+      flashBarStatus(ui, t.errLoad, true); state.setLcdLine2('SEQ LOAD ERROR');
+    }
   };
   const save = async (): Promise<void> => {
-    const seq = modal.getSequence?.() ?? state.partsState[state.focusedPart].sequence;
-    const payload = sequenceToPayload(seq, state.partsState[state.focusedPart].name || 'Sequence',
-      state.globalSettings?.standaloneBpm ?? 120);
-    if (!payload) return;
-    const res = await lib.save(payload);
-    await refresh();
-    state.setLcdLine2(res.ok ? `SEQ SAVED: ${res.file ?? ''}` : `SEQ SAVE ERROR: ${res.errors.join(',')}`);
+    const t = getSeqBarI18n(ui.locale);
+    try {
+      const seq = modal.getSequence?.() ?? state.partsState[state.focusedPart]?.sequence;
+      const chosenName = nameInput.value.trim() || state.partsState[state.focusedPart]?.name || 'Pattern';
+      const payload = sequenceToPayload(seq, chosenName, state.globalSettings?.standaloneBpm ?? 120);
+      if (!payload) return;
+      const res = await lib.save(payload);
+      if (!res.ok) {
+        flashBarStatus(ui, t.errSave, true);
+        state.setLcdLine2(`SEQ SAVE ERROR: ${res.errors.join(',')}`);
+        return;
+      }
+      nameInput.value = '';
+      await refresh(res.file);
+      flashBarStatus(ui, t.saved(payload.name));
+      state.setLcdLine2(`SEQ SAVED: ${res.file ?? ''}`);
+    } catch {
+      flashBarStatus(ui, t.errSave, true); state.setLcdLine2('SEQ SAVE ERROR');
+    }
   };
   void refresh();
-  return { bar, sel, lib, entries: () => entries, refresh, load, save };
+  return { bar, sel, lib, entries: () => entries, refresh, load, save, nameInput, statusEl };
 }

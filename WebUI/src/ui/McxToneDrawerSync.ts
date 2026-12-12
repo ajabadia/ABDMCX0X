@@ -6,7 +6,7 @@
 
 import { getEngineDrawerCapabilities } from '@abdsynths/shared/components/synth-engines';
 import type { McxEngineDescriptorDto, McxHostBridge, McxParamKey } from '../bridge/McxHostBridge';
-import { t } from '../i18n/mcxI18n';
+import { getLocale, t } from '../i18n/mcxI18n';
 import { getShortEngineBadge } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxMixerConsole';
 import { buildMixTabHtml } from './McxToneTabMix';
@@ -17,7 +17,6 @@ const PRE_KEYS = ['sendAPre', 'sendBPre', 'sendCPre', 'sendDPre'] as const;
 const SEND_KEYS: McxParamKey[] = ['reverbSend', 'chorusSend', 'delaySend', 'auxSend'];
 const OFFSET_KEYS: McxParamKey[] = ['cutoffOffset', 'resonanceOffset', 'envAttackOffset', 'envDecayOffset', 'envSustainOffset', 'envReleaseOffset', 'vibratoOffset'];
 const SEG_KEYS = ['portaMode', 'driveType'] as const;
-const MACRO_CAP_KEYS: McxParamKey[] = ['cutoffOffset', 'resonanceOffset', 'envAttackOffset', 'envDecayOffset', 'envReleaseOffset', 'vibratoOffset'];
 const MIX_CAP_MAP: ReadonlyArray<[McxParamKey, string]> = [
   ['pitchCoarse', 'pitchCoarse'], ['pitchFine', 'pitchFine'], ['eqLowGain', 'eq'], ['eqMidGain', 'eq'],
   ['eqHighGain', 'eq'], ['driveAmount', 'drive'], ['reverbSend', 'sends'], ['chorusSend', 'sends'],
@@ -31,33 +30,16 @@ export function resetPartSemanticOffsets(bridge: McxHostBridge, partIdx: number,
   }
 }
 
+export function buildToneDrawerActionsHtml(): string {
+  return `<button type="button" class="abd-kit-btn mcx-drawer-route-pill" id="mcx-drawer-route-pill" data-act="open-route" title="${t('mcx.drawerRoutingTitle')}">${t('mcx.drawerRoutingBtn')}</button><button type="button" class="abd-kit-btn mcx-drawer-route-pill" id="mcx-drawer-synth-pill" data-act="open-synth" title="${t('mcx.drawerEditSynthTitle')}">${t('mcx.drawerEditSynthBtn')}</button><span class="mcx-drawer-mute-badge is-hidden" id="mcx-drawer-mute-badge">${t('mcx.mute')}</span>`;
+}
+
+export function buildToneDrawerSubbarHtml(): string {
+  return `<div class="abd-kit-tablist" role="tablist" focusgroup="tablist nomemory" aria-label="${t('mcx.drawerDefaultTitle')}"><button type="button" role="tab" class="abd-kit-tab" id="mcx-tab-mix" data-drawer-tab="mix" aria-selected="true" tabindex="0" focusgroupstart>${t('mcx.drawerTabMixLabel')}</button><button type="button" role="tab" class="abd-kit-tab" id="mcx-tab-midifx" data-drawer-tab="midifx" aria-selected="false" tabindex="-1">${t('mcx.drawerTabMidiFxLabel')}</button></div>`;
+}
+
 export function buildToneDrawerShellHtml(): string {
-  return `
-    <div class="mcx-drawer-head">
-      <div class="mcx-drawer-title-row">
-        <span class="mcx-drawer-title-accent" id="mcx-drawer-part-badge">P01</span>
-        <span class="mcx-drawer-part-name" id="mcx-drawer-part-name">Part 01</span>
-        <button type="button" class="mcx-drawer-route-pill" id="mcx-drawer-route-pill" data-act="open-route" title="${t('mcx.drawerRoutingTitle')}">${t('mcx.drawerRoutingBtn')}</button>
-        <button type="button" class="mcx-drawer-route-pill" id="mcx-drawer-synth-pill" data-act="open-synth" title="${t('mcx.drawerEditSynthTitle')}">${t('mcx.drawerEditSynthBtn')}</button>
-        <span class="mcx-drawer-mute-badge is-hidden" id="mcx-drawer-mute-badge">${t('mcx.mute')}</span>
-      </div>
-      <div class="mcx-drawer-tablist" role="tablist" focusgroup="tablist nomemory" aria-label="${t('mcx.drawerDefaultTitle')}">
-        <button type="button" role="tab" class="mcx-drawer-tab" id="mcx-tab-mix" data-drawer-tab="mix" aria-selected="true" tabindex="0" focusgroupstart>${t('mcx.drawerTabMixLabel')}</button>
-        <button type="button" role="tab" class="mcx-drawer-tab" id="mcx-tab-midifx" data-drawer-tab="midifx" aria-selected="false" tabindex="-1">${t('mcx.drawerTabMidiFxLabel')}</button>
-      </div>
-      <button type="button" class="mcx-drawer-close-btn" data-act="close" title="${t('mcx.closeDrawer')}" aria-label="${t('mcx.closeDrawer')}"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1.5L8.5 8.5M8.5 1.5L1.5 8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-    </div>
-    <div class="mcx-drawer-body">
-      <div class="mcx-tab-panels">
-        <div class="mcx-tab-panel" role="tabpanel" data-tab-panel="mix" aria-labelledby="mcx-tab-mix" tabindex="0">
-          <div class="mcx-tab-pane-inner">${buildMixTabHtml()}</div>
-        </div>
-        <div class="mcx-tab-panel" role="tabpanel" data-tab-panel="midifx" aria-labelledby="mcx-tab-midifx" hidden="until-found">
-          <div class="mcx-tab-pane-inner">${buildMidiFxTabHtml()}</div>
-        </div>
-      </div>
-    </div>
-  `;
+  return `<div class="mcx-tab-panels"><div class="mcx-tab-panel" role="tabpanel" data-tab-panel="mix" aria-labelledby="mcx-tab-mix" tabindex="0"><div class="mcx-tab-pane-inner">${buildMixTabHtml()}</div></div><div class="mcx-tab-panel" role="tabpanel" data-tab-panel="midifx" aria-labelledby="mcx-tab-midifx" hidden="until-found"><div class="mcx-tab-pane-inner">${buildMidiFxTabHtml()}</div></div></div>`;
 }
 
 export function bindDrawerSendButtons(
@@ -115,22 +97,29 @@ export function syncToneDrawerDom(
   const isDrum = ps.kind === 'drum_map', routeMode = ps.routeMode ?? 0;
   const engIdx = ps.engineTypeIndex ?? (routeMode === 1 ? 1 : 0);
   const badge = getShortEngineBadge(ps, catalog);
-  const partName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (ps.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (isDrum ? 'Drum Kit' : `Sound P${partIdx + 1}`)))))));
+  const partName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (ps.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (ps.engineTypeId === 'mikrovius_synth' ? 'Init Virus' : (isDrum ? 'Drum Kit' : `Sound P${partIdx + 1}`))))))));
 
   const setText = (sel: string, txt: string) => { const n = el.querySelector(sel); if (n) n.textContent = txt; };
   setText('#mcx-drawer-part-badge', `P${String(partIdx + 1).padStart(2, '0')}`);
   setText('#mcx-drawer-part-name', partName);
   const rPill = el.querySelector<HTMLElement>('#mcx-drawer-route-pill');
-  if (rPill) { rPill.textContent = `${badge.routeTag} · CH ${String(ps.midiChannel || 1).padStart(2, '0')}`; rPill.className = `mcx-drawer-route-pill is-${badge.variant}`; }
+  if (rPill) {
+    rPill.textContent = `${badge.routeTag} · ${t('mcx.drawerRoutingBtn')} ↗`;
+    rPill.className = `abd-kit-btn mcx-drawer-route-pill is-${badge.variant}`;
+  }
+  const desc = catalog.find((e) => e.index === engIdx);
+  const engineLabel = desc?.displayName || (routeMode === 1 ? 'External MIDI / Null Slot' : 'ABD Structured Rompler');
+  setText('#mcx-drawer-engine-lbl', engineLabel);
+
+  const isExternal = routeMode === 1 || engIdx === 1 || ps.engineTypeId === 'external_midi';
   const sPill = el.querySelector<HTMLElement>('#mcx-drawer-synth-pill');
-  if (sPill) { sPill.textContent = `${badge.engineTag} · ${t('mcx.drawerEditSynthBtn')}`; sPill.className = `mcx-drawer-route-pill is-${badge.variant}`; }
+  if (sPill) {
+    sPill.textContent = `${badge.engineTag} · ${t('mcx.drawerEditSynthBtn')} ↗`;
+    sPill.className = `abd-kit-btn mcx-drawer-route-pill is-${badge.variant}${!isExternal ? ' is-accent' : ''}`;
+  }
   el.querySelector('#mcx-drawer-mute-badge')?.classList.toggle('is-hidden', !ps.mute);
   el.querySelectorAll<HTMLElement>('[data-learnable]').forEach((c) => { c.dataset.part = String(partIdx); });
 
-  const desc = catalog.find((e) => e.index === engIdx);
-  setText('#mcx-drawer-engine-lbl', desc?.displayName || (routeMode === 1 ? 'External MIDI / Null Slot' : 'ABD Structured Rompler'));
-
-  const isExternal = routeMode === 1 || engIdx === 1 || ps.engineTypeId === 'external_midi';
   const typeId = desc?.typeId || ps.engineTypeId || (isExternal ? 'external_midi' : 'structured_rompler');
   const caps = getEngineDrawerCapabilities(typeId, routeMode === 1) as unknown as Record<string, boolean>;
   const disReason = routeMode === 1 ? t('mcx.knobExtInactive') : t('mcx.knobUnsupported');
@@ -140,7 +129,6 @@ export function syncToneDrawerDom(
     if (cell) { cell.classList.toggle('is-disabled', !ok); cell.setAttribute('aria-disabled', ok ? 'false' : 'true'); cell.title = ok ? '' : disReason; }
     if (!ok) { const vEl = el.querySelector<HTMLElement>(`#val-${param}`); if (vEl) vEl.textContent = 'N/A'; }
   };
-  for (const k of MACRO_CAP_KEYS) syncCap(k, Boolean(caps[k]));
   for (const [param, capKey] of MIX_CAP_MAP) syncCap(param, Boolean(caps[capKey]));
   [['.mcx-card-pitch', caps.pitchCoarse || caps.pitchFine], ['.mcx-card-eq', caps.eq], ['.mcx-card-drive', caps.drive], ['.mcx-card-sends', caps.sends]]
     .forEach(([sel, ok]) => el.querySelector(sel as string)?.classList.toggle('is-disabled', !ok));
@@ -172,8 +160,19 @@ export function syncToneDrawerDom(
   if (arpBtn) {
     const arpOn = Boolean(ps.arpEnabled); arpBtn.classList.toggle('is-active', arpOn); arpBtn.textContent = arpOn ? t('mcx.midiArpOn') : t('mcx.midiArpOff');
   }
+  const lockPerfBtn = el.querySelector<HTMLButtonElement>('#mcx-btn-lock-part-perf');
+  if (lockPerfBtn) { const locked = Boolean(ps.lockPartPerf); lockPerfBtn.classList.toggle('is-active', locked); lockPerfBtn.setAttribute('aria-pressed', String(locked)); }
   const seq = ps.sequence, sw = Math.round((ps.patternSwing ?? 0.5) * 100);
-  setText('#mcx-midifx-seq-summary', `${seq?.bars ?? 1} bar · ${seq?.notes?.length ?? 0} notes · Swing ${sw}%`);
+  const bars = seq?.bars ?? 1, notes = seq?.notes?.length ?? 0;
+  const isEs = getLocale() === 'es';
+  const barLbl = isEs ? (bars === 1 ? 'compás' : 'compases') : (bars === 1 ? 'bar' : 'bars');
+  const noteLbl = isEs ? (notes === 1 ? 'nota' : 'notas') : (notes === 1 ? 'note' : 'notes');
+  setText('#mcx-midifx-seq-summary', `${bars} ${barLbl} · ${notes} ${noteLbl} · Swing ${sw}%`);
+  setText('#mcx-midifx-perf-summary', isExternal ? `${engineLabel} · MIDI CC / XY` : `${engineLabel} · 10 macros + XY`);
+  const activeOffsets = OFFSET_KEYS.filter((k) => Math.abs(Number((ps as unknown as Record<string, unknown>)[k] ?? 0)) >= 0.01).length;
+  const offPill = el.querySelector<HTMLElement>('#mcx-midifx-offset-pill');
+  if (offPill) { offPill.textContent = activeOffsets ? `${activeOffsets} ${t('mcx.midiPerfOffsetsActive')}` : t('mcx.midiPerfOffsetsZero'); offPill.classList.toggle('is-active', activeOffsets > 0); }
+  const rstBtn = el.querySelector<HTMLButtonElement>('#mcx-btn-reset-offsets'); if (rstBtn) rstBtn.disabled = activeOffsets === 0;
 
   for (const k of SEG_KEYS) {
     const v = k === 'portaMode' ? (!ps.portaEnabled ? 0 : (ps.portaLegatoOnly ? 2 : 1)) : ((ps as any)[k] ?? 0);

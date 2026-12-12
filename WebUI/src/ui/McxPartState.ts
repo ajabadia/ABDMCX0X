@@ -9,7 +9,7 @@ export interface McxPartUiState {
   enabled?: boolean;
   kind: 'chromatic' | 'drum_map'; midiChannel: number; mute: boolean; solo: boolean;
   followTranspose?: boolean; name?: string; categoryId?: number; thumbnailUri?: string;
-  engineTypeIndex?: number; engineTypeId?: string; factoryPresetIndex?: number; arpEnabled?: boolean;
+  engineTypeIndex?: number; engineTypeId?: string; factoryPresetIndex?: number; engineStateJson?: string; arpEnabled?: boolean;
   arpMotif?: number; arpRate?: string; arpOctaves?: number; arpGate?: number; arpLatch?: number;
   cutoffOffset?: number; resonanceOffset?: number; envAttackOffset?: number; envDecayOffset?: number;
   envSustainOffset?: number; envReleaseOffset?: number; vibratoOffset?: number;
@@ -19,7 +19,7 @@ export interface McxPartUiState {
   hardwareProfileId?: string; hardwareDeviceName?: string; hardwareVerified?: boolean;
   patternSwing?: number; vectorX?: number; vectorY?: number;
   partLevel?: number; partPan?: number; reverbSend?: number; chorusSend?: number; delaySend?: number; auxSend?: number;
-  sendAPre?: boolean; sendBPre?: boolean; sendCPre?: boolean; sendDPre?: boolean; insertSlot?: number;
+  sendAPre?: boolean; sendBPre?: boolean; sendCPre?: boolean; sendDPre?: boolean; insertSlot?: number; lockPartFx?: boolean; lockPartPerf?: boolean;
   filterCutoff?: number; filterResonance?: number; filterModel?: number; filterMode?: number;
   filter2Enabled?: boolean; filter2Model?: number; filter2Mode?: number; filter2Cutoff?: number; filter2Resonance?: number;
   pitchCoarse?: number; pitchFine?: number; structureMode?: number; dacCharacter?: number; driveType?: number;
@@ -28,6 +28,11 @@ export interface McxPartUiState {
   lfo1Shape?: number; lfo1Sync?: boolean; lfo1Trigger?: number; lfo1Rate?: number; lfo1Delay?: number; lfo1Depth?: number; lfo1Target?: number;
   lfo2Shape?: number; lfo2Sync?: boolean; lfo2Trigger?: number; lfo2Rate?: number; lfo2Delay?: number; lfo2Depth?: number; lfo2Target?: number;
   sliceMap?: Record<number, string>; coverUrl?: string;
+  drumKitPads?: Array<{ note: number; name: string; choke?: number }>;
+  wavePeaksByNote?: Record<number, number[]>;
+  primaryWavePeaks?: number[];
+  defaultSequence?: { bars: number; ppq: number; sourceBpm?: number; mode?: 'drum' | 'chromatic'; notes: Array<{ midiNote: number; startTick: number; durationTicks: number; velocity: number }> };
+  pendingAutoLoadDefaultSeq?: boolean;
   soundBankId?: string; soundBankName?: string; soundBankSlotIndex?: number;
   soundBankItemIndex?: number; soundBankKind?: 'tone' | 'drum_kit';
   sequence?: { bars: number; ppq: number; mode?: 'chromatic' | 'drum'; notes: Array<{ midiNote: number; startTick: number; durationTicks: number; velocity: number }>; motion?: Record<string, any[]> };
@@ -51,7 +56,7 @@ export function createDefaultPartState(i: number): McxPartUiState {
     hardwareProfileId: '', hardwareDeviceName: '', hardwareVerified: false,
     patternSwing: 0.50, vectorX: 0, vectorY: 0, partLevel: 0.85, partPan: 0,
     reverbSend: 0.28, chorusSend: 0.20, delaySend: 0.0, auxSend: 0.0,
-    sendAPre: false, sendBPre: false, sendCPre: false, sendDPre: false,
+    sendAPre: false, sendBPre: false, sendCPre: false, sendDPre: false, lockPartFx: false, lockPartPerf: false,
     filterCutoff: 0.72, filterResonance: 0.18, filterModel: 0, filterMode: 0,
     filter2Enabled: false, filter2Model: 0, filter2Mode: 1, filter2Cutoff: 0.85, filter2Resonance: 0.10,
     pitchCoarse: 0, pitchFine: 0, structureMode: 0, dacCharacter: 0, driveType: 0,

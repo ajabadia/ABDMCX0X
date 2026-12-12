@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { createAbdbankVitePlugin } from './Scripts/viteAbdbankPlugin';
+import { createSharedBanksPlugin } from '../ABDShared/Assets/banks/serveSharedBanksPlugin.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -138,7 +138,7 @@ export default defineConfig({
           'roland-d550.webp', 'roland-jv880.webp', 'roland-s7xx.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
           'roland-tr808.webp', 'roland-tr909.webp', 'roland-tr707.webp', 'roland-tr727.webp', 'roland-tr606.webp',
           'roland-tr626.webp', 'roland-tr505.webp', 'emu-sp12.webp', 'oberheim-dmx.webp', 'oberheim-dx.webp', 'casio-rz1.webp',
-          'boss-dr550-mkii.webp', 'boss-dr660.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp',
+          'boss-dr550-mkii.webp', 'boss-dr660.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp', 'mikrovius.webp',
         ].map((f) => path.join('models', f));
         for (const rel of [
           'bender.png', path.join('backgrounds', 'bg_tile512.webp'), path.join('backgrounds', 'bg_neutral.webp'), ...FX_MODELS, ...ENGINE_FACEPLATES, ...MODEL_COVERS,
@@ -168,7 +168,7 @@ export default defineConfig({
         }
       },
     },
-    createAbdbankVitePlugin(__dirname),
+    createSharedBanksPlugin('mikrovius', path.resolve(__dirname, 'WebUI', 'dist')),
   ],
   build: {
     outDir: path.resolve(__dirname, 'WebUI', 'dist'),
@@ -182,16 +182,6 @@ export default defineConfig({
       },
     },
   },
-  server: {
-    port: 5330,
-    strictPort: true,
-    fs: {
-      allow: ['..', '../..', sharedRoot],
-    },
-  },
-  resolve: {
-    alias: {
-      '@': path.resolve(__dirname, 'WebUI', 'src'),
-    },
-  },
+  server: { port: 5330, strictPort: true, fs: { allow: ['..', '../..', sharedRoot] } },
+  resolve: { alias: { '@': path.resolve(__dirname, 'WebUI', 'src'), '@abdsynths/bank-manager-workspace': path.resolve(__dirname, '..', 'ABDBankManager', 'packages', 'workspace', 'src', 'index.js') } },
 });

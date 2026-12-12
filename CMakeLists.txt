@@ -128,6 +128,7 @@ target_link_libraries(ABDMCX0X_Core PUBLIC
     ABDShared::AkaiZ48Synth
     ABDShared::AkaiZ48Curves
     ABDShared::RolandS7xxSynth
+    ABDShared::MikroViusSynth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects
@@ -170,9 +171,6 @@ add_test(NAME McxPhase6CoreInfraTests COMMAND McxPhase6CoreInfraTests)
 
 add_executable(McxPhase7SequencerTests Tests/McxPhase7SequencerTests.cpp)
 target_link_libraries(McxPhase7SequencerTests PRIVATE ABDMCX0X_Core)
-if(MSVC)
-    target_link_options(McxPhase7SequencerTests PRIVATE /STACK:4194304)
-endif()
 add_test(NAME McxPhase7SequencerTests COMMAND McxPhase7SequencerTests)
 
 add_executable(McxPhase8MultiEngineTests Tests/McxPhase8MultiEngineTests.cpp)
@@ -234,6 +232,13 @@ add_executable(MinMgSoundEngineTests Tests/MinMgSoundEngineTests.cpp)
 target_link_libraries(MinMgSoundEngineTests PRIVATE ABDMCX0X_Core)
 add_test(NAME MinMgSoundEngineTests COMMAND MinMgSoundEngineTests)
 
+add_executable(MikroViusSoundEngineTests Tests/MikroViusSoundEngineTests.cpp)
+target_link_libraries(MikroViusSoundEngineTests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(MikroViusSoundEngineTests PRIVATE /STACK:4194304)
+endif()
+add_test(NAME MikroViusSoundEngineTests COMMAND MikroViusSoundEngineTests)
+
 add_executable(AbyssMindSoundEngineTests Tests/AbyssMindSoundEngineTests.cpp)
 target_link_libraries(AbyssMindSoundEngineTests PRIVATE ABDMCX0X_Core)
 if(MSVC)
@@ -248,6 +253,54 @@ add_executable(McxSc55BankRenderDemo Tests/McxSc55BankRenderDemo.cpp)
 target_link_libraries(McxSc55BankRenderDemo PRIVATE ABDMCX0X_Core)
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/sc55_quick_test.abdbank")
     add_test(NAME McxSc55BankRenderDemo COMMAND McxSc55BankRenderDemo "${CMAKE_CURRENT_SOURCE_DIR}/sc55_quick_test.abdbank")
+endif()
+
+# ==============================================================================
+# 3b. WebUI embebida en BinaryData (T7.2b / S11.6)
+# ------------------------------------------------------------------------------
+# Release no lee el arbol del repositorio: index.html, assets/, wasm/,
+# midilearn/ y abdbank/ (~16 MB) viajan en el binario y el provider los sirve
+# desde originalFilenames[]. `banks/` queda FUERA a proposito: son los bancos
+# de usuario (8,1 GB en el arbol de desarrollo) y se sirven del payload que
+# acompana al ejecutable, igual que en Debug.
+# ==============================================================================
+set(MCX_EMBEDDED_WEBUI 0)
+if(NOT MCX_HEADLESS_ONLY)
+    if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/WebUI/dist/index.html")
+        file(GLOB_RECURSE MCX_WEBUI_ASSETS LIST_DIRECTORIES FALSE "WebUI/dist/*")
+        list(FILTER MCX_WEBUI_ASSETS EXCLUDE REGEX "/WebUI/dist/banks/")
+        list(LENGTH MCX_WEBUI_ASSETS MCX_WEBUI_ASSET_COUNT)
+        if(MCX_WEBUI_ASSET_COUNT GREATER 0)
+            juce_add_binary_data(ABDMCX0X_WebUI
+                HEADER_NAME "McxWebUIAssets.h"
+                NAMESPACE "McxWebUIAssets"
+                SOURCES ${MCX_WEBUI_ASSETS}
+            )
+
+            # juceaide escribe solo el basename en originalFilenames[], asi que
+            # `index.html` (raiz) y `abdbank/index.html` son indistinguibles y ganaba
+            # el primero del catalogo (la app de bancos). Se genera la tabla de rutas
+            # relativas a WebUI/dist en el MISMO orden que MCX_WEBUI_ASSETS.
+            set(MCX_WEBUI_PATHS_DIR "${CMAKE_CURRENT_BINARY_DIR}/mcx_webui_paths")
+            file(MAKE_DIRECTORY "${MCX_WEBUI_PATHS_DIR}")
+            set(MCX_WEBUI_PATHS_H "// Generado por CMake: rutas relativas a WebUI/dist en el mismo orden\n// que McxWebUIAssets::namedResourceList y originalFilenames.\n#pragma once\n\nnamespace McxWebUIAssetPaths\n{\n    inline const char* const paths[] =\n    {\n")
+            foreach(MCX_WEBUI_ASSET IN LISTS MCX_WEBUI_ASSETS)
+                file(RELATIVE_PATH MCX_WEBUI_ASSET_REL
+                     "${CMAKE_CURRENT_SOURCE_DIR}/WebUI/dist" "${MCX_WEBUI_ASSET}")
+                file(TO_CMAKE_PATH "${MCX_WEBUI_ASSET_REL}" MCX_WEBUI_ASSET_REL)
+                string(APPEND MCX_WEBUI_PATHS_H "        \"${MCX_WEBUI_ASSET_REL}\",\n")
+            endforeach()
+            string(APPEND MCX_WEBUI_PATHS_H "    };\n}\n")
+            file(WRITE "${MCX_WEBUI_PATHS_DIR}/McxWebUIAssetPaths.h" "${MCX_WEBUI_PATHS_H}")
+            target_include_directories(ABDMCX0X_WebUI INTERFACE "${MCX_WEBUI_PATHS_DIR}")
+            set(MCX_EMBEDDED_WEBUI 1)
+            message(STATUS "MCX WebUI: ${MCX_WEBUI_ASSET_COUNT} ficheros de WebUI/dist embebidos (banks/ excluido)")
+        endif()
+    else()
+        message(WARNING
+            "WebUI/dist/index.html no existe: la UI no se embebe y Release solo "
+            "podria servirla del payload. Genera el bundle antes de configurar.")
+    endif()
 endif()
 
 # ==============================================================================
@@ -278,6 +331,7 @@ if(NOT MCX_HEADLESS_ONLY AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Source/Plugin/P
         ABDSHARED_CONTRACTS_DIR="${CMAKE_CURRENT_SOURCE_DIR}/../ABDShared/Contracts"
         MCX_MIDILEARN_DIR="${CMAKE_CURRENT_SOURCE_DIR}/MidiLearn"
         ABDMCX0X_PROJECT_DIR="${CMAKE_CURRENT_SOURCE_DIR}"
+        MCX_EMBEDDED_WEBUI=${MCX_EMBEDDED_WEBUI}
         JUCE_WEB_BROWSER=1
         JUCE_USE_CURL=0
         JUCE_VST3_CAN_REPLACE_VST2=0
@@ -291,4 +345,7 @@ if(NOT MCX_HEADLESS_ONLY AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Source/Plugin/P
         juce::juce_audio_processors
         juce::juce_gui_extra
     )
+    if(TARGET ABDMCX0X_WebUI)
+        target_link_libraries(ABDMCX0X PRIVATE ABDMCX0X_WebUI)
+    endif()
 endif()

@@ -65,6 +65,7 @@ target_link_libraries(mcx0x_dsp PRIVATE
     ABDShared::AkaiZ48Synth
     ABDShared::AkaiZ48Curves
     ABDShared::RolandS7xxSynth
+    ABDShared::MikroViusSynth
     ABDShared::SynthCore 
     ABDShared::DspCore 
     ABDShared::DspEffects

@@ -35,6 +35,7 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   akai_s3k_synth: '/assets/models/akai-s3000.webp',
   akai_z48_synth: '/assets/models/akai-z48.webp',
   roland_s7xx_synth: '/assets/models/roland-s7xx.webp',
+  mikrovius_synth: '/assets/models/mikrovius.webp',
 };
 
 export function resolveTrDigitalCover(name?: string, presetIndex?: number): string {

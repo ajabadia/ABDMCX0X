@@ -23,7 +23,7 @@ McxAudioProcessorEditor::McxAudioProcessorEditor(McxAudioProcessor& p)
         std::move(listeners),
         "ms2000",
         abd::webview2::JuceWebView2Component::NativeFunctions{},
-        editor_webview::getPidIsolatedWebView2Folder(),
+        abd::webview2::webView2UserDataFolder("ABDMCX0X"),
         editor_webview::resolveInitialUrl()
     );
 

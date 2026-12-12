@@ -33,7 +33,9 @@ export class McxExportModal {
       badge: 'EXPORT',
       title: isEs ? 'EXPORTAR MIDI / AUDIO WAV' : 'EXPORT MIDI / WAV AUDIO',
       className: 'mcx-export-dialog',
-      modal: true,
+      size: 'md',
+      mode: 'modal',
+      closedby: 'any',
       closeLabel: isEs ? 'Cerrar' : 'Close',
     });
 
@@ -49,7 +51,7 @@ export class McxExportModal {
   public close(): void { this.shell.close(); }
   public setStatus(msg: string): void {
     this.statusMsg = msg;
-    const s = this.shell.body.querySelector('#mcx-exp-status');
+    const s = this.shell.footer.querySelector('#mcx-exp-status');
     if (s) s.textContent = msg;
   }
 
@@ -83,7 +85,7 @@ export class McxExportModal {
             <option value="pattern_all" selected>${isEs ? 'Patrón Activo (Multipista)' : 'Active Pattern (Multi-Track)'}</option>
             <option value="song">${isEs ? 'Canción Completa (Song Unroll)' : 'Full Song Arrangement'}</option>
           </select>
-          <button type="button" class="mcx-export-btn is-accent" id="mcx-exp-midi-btn">${isEs ? 'Exportar .mid' : 'Export .mid'}</button>
+          <button type="button" class="abd-kit-btn is-primary mcx-export-btn is-accent" id="mcx-exp-midi-btn">${isEs ? 'Exportar .mid' : 'Export .mid'}</button>
           <span class="mcx-export-drag-pill" id="mcx-exp-midi-drag" draggable="true" title="${isEs ? 'Arrastra hacia tu DAW' : 'Drag into your DAW'}">${SVG_DRAG} DRAG TO DAW</span>
         </div>
       </section>
@@ -101,10 +103,10 @@ export class McxExportModal {
         </div>
         <div class="mcx-export-row">
           <label class="mcx-export-check"><input type="checkbox" id="mcx-exp-use-song"/> ${isEs ? 'Seguir Arrangement Song Mode' : 'Render Song Arrangement'}</label>
-          <button type="button" class="mcx-export-btn is-accent" id="mcx-exp-wav-btn">${isEs ? 'Renderizar .wav' : 'Bounce .wav'}</button>
+          <button type="button" class="abd-kit-btn is-primary mcx-export-btn is-accent" id="mcx-exp-wav-btn">${isEs ? 'Renderizar .wav' : 'Bounce .wav'}</button>
         </div>
-      </section>
-      <footer class="mcx-export-foot"><span id="mcx-exp-status">${this.statusMsg || (isEs ? 'Listo para exportar' : 'Ready to export')}</span></footer>`;
+      </section>`;
+    this.shell.setFooter(`<span class="mcx-export-foot" id="mcx-exp-status">${this.statusMsg || (isEs ? 'Listo para exportar' : 'Ready to export')}</span>`);
 
     this.shell.body.querySelector('#mcx-exp-midi-btn')?.addEventListener('click', () => {
       const { bytes, filename } = this.buildMidiBytes();

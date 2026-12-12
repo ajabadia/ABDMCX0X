@@ -58,4 +58,21 @@ describe('McxChordModal (Chord Performer & Memory)', () => {
     modal.close();
     expect(modal.isOpen()).toBe(false);
   });
+
+  it('switches to Chord / PolyChord tab, toggles POLY CHORD ON, and expands notes via shared ChordModal', () => {
+    const bridge = makeBridge();
+    const state = new McxAppState(bridge);
+    const modal = new McxChordModal({ bridge, state });
+    modal.open(0);
+
+    const polyTabBtn = document.querySelector<HTMLElement>('[data-mcx-chord-tab="poly"]');
+    polyTabBtn?.click();
+    expect(document.querySelector<HTMLElement>('.mcx-chord-poly-host')?.hasAttribute('hidden')).toBe(false);
+
+    document.querySelector<HTMLElement>('[data-chord-tab="poly"]')?.click();
+    document.querySelector<HTMLElement>('[data-act="toggle-poly"]')?.click();
+    expect(modal.expandNoteOn(0, 60)).toEqual([60, 64, 67]);
+    expect(modal.expandNoteOff(0, 60)).toEqual([60, 64, 67]);
+    modal.destroy();
+  });
 });

@@ -2,12 +2,13 @@
 # -*- coding: utf-8 -*-
 """Genera TrDrumsRomSamples.h desde ROMs originales o dumps WAV historicos.
 
-Fuentes: ROMs de _RESOURCES\\roms (TR-707/505/626, RZ-1) y WAVs de referencia
-de PENDING/ y Downloads\\drum machines (TR-727, SP-12, DMX y verificacion).
+Fuentes: ROMs de _RESOURCES\\roms (TR-707/505/626, RZ-1, SP-12) y WAVs de
+referencia de PENDING/ y Downloads\\drum machines (TR-727, DMX y verificacion).
 El resultado se resamplea a 44,1 kHz y se versiona como PCM introcesado.
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import struct
@@ -20,12 +21,13 @@ ROOT = Path(__file__).resolve().parent.parent
 BANKS_DIR = ROOT / 'WebUI' / 'public' / 'banks'
 OUT = ROOT.parent / 'ABDShared' / 'Code' / 'SynthEngines' / 'TrDrums' / 'TrDrumsRomSamples.h'
 ROMS = ROOT.parent / '_RESOURCES' / 'roms'
+SP12_EXPORTS = ROMS / 'sp12_exports'
 WAVS = Path(r'C:\Users\ajaba\Downloads\drum machines')
 BANKS = ['Roland_TR707_Drums', 'Roland_TR727_Drums', 'Roland_TR505_Drums',
          'Roland_TR626_Drums', 'Emu_SP12_Drums', 'Oberheim_DMX_Drums', 'Casio_RZ1_Drums',
          'Oberheim_DX_Drums', 'Boss_DR550_MK2_Drums', 'boss_dr_660_Library']
 SOURCES = [WAVS / 'Roland TR707', None, WAVS / 'Roland TR505', WAVS / 'Roland TR626',
-           WAVS / 'EMU SP-12', WAVS / 'Oberheim DMX', WAVS / 'Casio RZ-1',
+           None, WAVS / 'Oberheim DMX', WAVS / 'Casio RZ-1',
            WAVS / 'Oberheim DX', None, None]
 NOTES = [36, 35, 38, 40, 41, 45, 48, 37, 56, 39, 54, 42, 46, 49, 51, 44]
 FRAMES = 4096
@@ -266,6 +268,29 @@ def samples_rz1() -> dict[int, np.ndarray]:
     return out
 
 
+def samples_sp12() -> dict[int, np.ndarray]:
+    """16 pads desde los 24 instrumentos verificados de las EPROM del SP-12.
+
+    Seleccion curada: una instancia por familia y sin duplicados de tono. No es
+    un layout de hardware medido; la calibracion DSP sigue `measured=false`.
+    """
+    with (SP12_EXPORTS / 'sp12_rom_map.csv').open(newline='', encoding='utf-8') as f:
+        rows = {int(r['idx']): r for r in csv.DictReader(f)}
+    # kick, snare, clap, rim, low/mid/high tom, cowbell, e_tom, e_snare,
+    # tom 2, closed/open/pedal hat, crash, ride
+    pad_to_idx = (0, 2, 19, 6, 11, 10, 8, 7, 12, 5, 9, 18, 16, 23, 21, 17)
+    if len({rows[i]['family'] for i in pad_to_idx}) != 11:
+        raise ValueError('SP-12: la seleccion no cubre las 11 familias')
+    out: dict[int, np.ndarray] = {}
+    for pad, idx in enumerate(pad_to_idx):
+        path = SP12_EXPORTS / rows[idx]['instrument_wav']
+        sr, wav = read_wav(path)
+        if sr != 27500:
+            raise ValueError(f'SP-12 {path.name}: sample rate {sr} != 27500')
+        out[pad] = resample(sr, wav)
+    return out
+
+
 def samples_dmx() -> dict[int, np.ndarray]:
     """EPROM de DMX: µ-law a 24 kHz (kick a 32 kHz); crash/ride son 4 segmentos."""
     stock = ROMS / 'Stock DMX Sounds EPROM' / 'Stock DMX Sounds EPROM'
@@ -343,7 +368,7 @@ def pick_samples() -> list[dict[int, np.ndarray]]:
         samples_tr727(),
         samples_searched(2, d505, 'dac8', [25000, 26040, 30000, 31400, 31800, 32000]),
         samples_searched(3, d626, 'dac8', [25000, 24750, 26040]),
-        {p: resample(*w) for p, w in pads_from_waves(4).items()},
+        samples_sp12(),
         samples_dmx(),
         samples_rz1(),
         samples_dx(),

@@ -108,6 +108,12 @@ export function importProjectJson(state: McxAppState, bridge: McxHostBridge, raw
       const src = dto.parts[i];
       if (src) {
         Object.assign(state.partsState[i], src);
+        if (typeof src.engineTypeIndex === 'number' || typeof src.engineTypeId === 'string') {
+          bridge.selectPartEngineType?.(i, src.engineTypeIndex ?? 0, src.engineTypeId);
+        }
+        if (typeof src.engineStateJson === 'string' && src.engineStateJson.length > 0) {
+          bridge.setPartEngineStateJson?.(i, src.engineStateJson);
+        }
         restorePartHardwareRouting(bridge, i, src);
         if (src.sequence) {
           bridge.setPartPattern(i, src.sequence);

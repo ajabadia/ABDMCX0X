@@ -119,7 +119,7 @@ inline bool handleSequenceJsEvent(McxAudioProcessor& proc,
         payload->setProperty("type", "sequenceLoaded");
         payload->setProperty("ok", ok);
         payload->setProperty("slug", juce::String(slug));
-        payload->setProperty("content", juce::String(content.c_str()));
+        payload->setProperty("content", juce::String::fromUTF8(content.data(), static_cast<int>(content.size())));
         web->emitEventIfBrowserIsVisible("onNativeTelemetry", juce::var(payload.get()));
     }
     return true;

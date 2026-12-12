@@ -57,6 +57,25 @@ describe('validation', () => {
     expect(parseSequenceJson('{').errors).toEqual(['invalid-json']);
     expect(parseSequenceJson(JSON.stringify(payload())).ok).toBe(true);
   });
+
+  it('preserves motion lanes and normalizes legacy EXPORTAR payloads', () => {
+    const withMotion = payload({ motion: { cutoff: [{ tick: 0, value: 0.4 }, { tick: 48, value: 0.9 }] } });
+    const parsedMotion = validateSequencePayload(withMotion);
+    expect(parsedMotion.ok).toBe(true);
+    expect(parsedMotion.payload?.motion).toEqual({ cutoff: [{ tick: 0, value: 0.4 }, { tick: 48, value: 0.9 }] });
+
+    const legacyExport = {
+      format: 'abd-sequence', version: 1, name: 'Exported Drum', bars: 2, ppq: 96, mode: 'drum',
+      notes: [{ midiNote: 36, startTick: 0, durationTicks: 24, velocity: 120 }],
+      motion: { resonance: [{ tick: 24, value: 0.7 }] },
+    };
+    const parsedLegacy = validateSequencePayload(legacyExport);
+    expect(parsedLegacy.ok).toBe(true);
+    expect(parsedLegacy.payload).toMatchObject({
+      formatId: 'abdseq', name: 'Exported Drum', bpm: 120, partKind: 'drum', bars: 2,
+      motion: { resonance: [{ tick: 24, value: 0.7 }] },
+    });
+  });
 });
 
 describe('filtering and sorting', () => {

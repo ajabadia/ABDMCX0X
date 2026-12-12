@@ -85,7 +85,13 @@ int main()
     {
         abdmcx::McxEngineRegistry r;
         using R = abdmcx::McxEngineRegistry;
-        const bool ok = R::kMaxEngineTypes >= 16 && R::kMinMgTypeIndex == 12
+        // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
+        // array AND must really be registered, so lowering capacity cannot pass silently.
+        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
+            && r.getTypeCount() >= kDeclaredEngineTypes
+            && r.getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
+            && R::kMinMgTypeIndex == 12
             && r.findEngineTypeIndex("minimoog_synth") == 12
             && std::string(r.getTypeDescriptor(12).typeId) == "minimoog_synth"
             && !r.getTypeDescriptor(12).supportsDrumMode

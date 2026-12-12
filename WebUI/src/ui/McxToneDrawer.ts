@@ -6,13 +6,17 @@
  */
 
 import type { McxEngineDescriptorDto, McxHostBridge, McxPartEngineStateDto, McxPartPresetsDto, McxParamKey } from '../bridge/McxHostBridge';
+import { t } from '../i18n/mcxI18n';
 import { DEFAULT_ENGINE_CATALOG, mergeEngineCatalog } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxMixerConsole';
 import type { McxDrawerTabId } from './McxToneDrawerViews';
-import { bindDrawerSendButtons, buildToneDrawerShellHtml, resetPartSemanticOffsets, syncInsertSelectOptions, syncToneDrawerDom, updateDrawerSendLabels, updateDrawerSendTelemetry } from './McxToneDrawerSync';
-import { bindDrawerFxPickers, syncInsertButtonUi, syncSendTargetButtons } from './McxToneDrawerFxPicker';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
+import {
+  bindDrawerSendButtons, buildToneDrawerActionsHtml, buildToneDrawerShellHtml, buildToneDrawerSubbarHtml,
+  resetPartSemanticOffsets, syncInsertSelectOptions, syncToneDrawerDom, updateDrawerSendLabels, updateDrawerSendTelemetry,
+} from './McxToneDrawerSync';
+import { bindDrawerFxPickers, syncInsertButtonUi, syncLockPartFxButton, syncSendTargetButtons } from './McxToneDrawerFxPicker';
 import { McxToneDrawerKnobsManager } from './McxToneDrawerKnobs';
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
 
 export interface McxToneDrawerOptions {
   hostEl: HTMLElement; bridge: McxHostBridge; getPartState: (idx: number) => McxPartUiState; setLcdLine2: (text: string) => void;
@@ -22,43 +26,42 @@ export interface McxToneDrawerOptions {
   onToggleMute?: (idx: number) => void; onToggleSolo?: (idx: number) => void; onRouteModeChange?: (idx: number, mode: number) => void;
   onOpenSynth?: (idx: number) => void; onOpenRouteModal?: (idx: number) => void; onOpenPianoRoll?: (idx: number) => void;
   onOpenGroove?: (idx: number) => void; onOpenArp?: (idx: number) => void; onOpenPads?: (idx: number) => void;
-  onOpenChords?: (idx: number) => void; onPartChanged?: (idx: number) => void;
+  onOpenChords?: (idx: number) => void; onOpenPerformance?: (idx: number) => void; onOpenSysExInspector?: (idx: number) => void; onOpenMidiLearn?: () => void; onPartChanged?: (idx: number) => void;
 }
 
 const TAB_ORDER: McxDrawerTabId[] = ['mix', 'midifx'];
-const mapSectionToTab = (s?: string): McxDrawerTabId | null => !s ? null : (['midifx', 'arp', 'scale', 'seq-links', 'offsets'].includes(s) ? 'midifx' : 'mix');
+const mapSectionToTab = (s?: string): McxDrawerTabId | null => !s ? null : (['midifx', 'arp', 'scale', 'seq-links', 'offsets', 'performance'].includes(s) ? 'midifx' : 'mix');
 
 export class McxToneDrawer {
+  private readonly shell: ModalDialogInstance;
   private el: HTMLDialogElement; private currentPart = 0; private opened = false; private activeTab: McxDrawerTabId = 'mix';
   private catalog: McxEngineDescriptorDto[] = [...DEFAULT_ENGINE_CATALOG]; private bridge: McxHostBridge;
   private getPartState: (idx: number) => McxPartUiState; private setLcdLine2: (text: string) => void;
   private opts: McxToneDrawerOptions; private knobsMgr = new McxToneDrawerKnobsManager();
   private lastSendLabels?: { sendA: string; sendB: string; sendC: string; sendD: string };
-  private onEscKey = (ev: KeyboardEvent): void => { if (ev.key === 'Escape' && this.opened) this.close(); };
 
   constructor(opts: McxToneDrawerOptions) {
     this.opts = opts; this.bridge = opts.bridge; this.getPartState = opts.getPartState; this.setLcdLine2 = opts.setLcdLine2;
-    this.el = document.createElement('dialog'); this.el.className = 'mcx-part-dialog mcx-tone-dialog';
-    this.el.id = 'mcx-tone-drawer'; this.el.setAttribute('aria-label', 'Consola de Canal de Pista');
-    this.el.addEventListener('mousedown', () => bringToFront(this.el));
-    this.bindShellClicksOnce(); this.el.innerHTML = buildToneDrawerShellHtml();
-    const handle = this.el.querySelector<HTMLElement>('.mcx-drawer-head');
-    if (handle) attachDialogDrag(this.el, handle);
-    document.body.appendChild(this.el); this.bindDomChildren();
+    this.shell = createModalDialog({
+      id: 'mcx-tone-drawer', className: 'mcx-part-dialog mcx-tone-dialog', badge: 'P01', title: 'Part 01',
+      size: 'lg', mode: 'modeless', closeLabel: t('mcx.closeDrawer'),
+      actions: buildToneDrawerActionsHtml(), subbar: buildToneDrawerSubbarHtml(), content: buildToneDrawerShellHtml(),
+      onClose: () => { if (!this.opened) return; this.opened = false; this.el.classList.remove('is-open'); this.highlightSection(); this.opts.onClose?.(); },
+    });
+    this.el = this.shell.dialog; this.shell.badgeEl.id = 'mcx-drawer-part-badge'; this.shell.titleEl.id = 'mcx-drawer-part-name';
+    this.el.setAttribute('aria-label', t('mcx.drawerDefaultTitle'));
+    this.bindShellClicksOnce(); this.bindDomChildren();
   }
-
   public setEngineCatalog(engines: McxEngineDescriptorDto[]): void { if (engines.length > 0) this.catalog = mergeEngineCatalog(engines); if (this.opened) this.syncPart(this.currentPart, this.getPartState(this.currentPart)); }
   public setPartPresets(_dto: McxPartPresetsDto): void {}
   public applyPartEngineState(_dto: McxPartEngineStateDto): void {}
   public setLocale(_locale: 'en' | 'es'): void {
-    const prevTab = this.activeTab;
-    this.knobsMgr.destroy();
-    this.el.innerHTML = buildToneDrawerShellHtml();
-    const handle = this.el.querySelector<HTMLElement>('.mcx-drawer-head');
-    if (handle) attachDialogDrag(this.el, handle);
-    this.bindDomChildren();
-    this.setActiveTab(prevTab);
-    this.syncPart(this.currentPart, this.getPartState(this.currentPart));
+    const prevTab = this.activeTab; this.knobsMgr.destroy();
+    this.el.setAttribute('aria-label', t('mcx.drawerDefaultTitle')); this.shell.closeBtn.setAttribute('aria-label', t('mcx.closeDrawer')); this.shell.closeBtn.title = t('mcx.closeDrawer');
+    const muteBadge = this.shell.actionsWrap.querySelector('#mcx-drawer-mute-badge');
+    if (muteBadge) muteBadge.textContent = t('mcx.mute');
+    this.shell.setSubbar(buildToneDrawerSubbarHtml()); this.shell.setContent(buildToneDrawerShellHtml());
+    this.bindDomChildren(); this.setActiveTab(prevTab); this.syncPart(this.currentPart, this.getPartState(this.currentPart));
     if (this.lastSendLabels) updateDrawerSendLabels(this.el, this.lastSendLabels);
   }
 
@@ -79,20 +82,15 @@ export class McxToneDrawer {
 
   public open(partIdx: number, focusSection?: string): void {
     this.currentPart = partIdx; this.opened = true;
-    if (!this.el.open) { if (typeof this.el.show === 'function') this.el.show(); else this.el.setAttribute('open', ''); }
-    bringToFront(this.el);
+    this.shell.open();
     this.el.classList.add('is-open');
-    window.addEventListener('keydown', this.onEscKey);
     this.syncPart(partIdx, this.getPartState(partIdx)); this.highlightSection(focusSection);
     this.opts.onOpen?.(partIdx);
     this.setLcdLine2(`TRACK MIXER [P${String(partIdx + 1).padStart(2, '0')}]${focusSection ? ` -> ${focusSection.toUpperCase()}` : ''}`);
   }
   public close(): void {
     if (!this.opened) return;
-    this.opened = false;
-    if (this.el.open) { if (typeof this.el.close === 'function') this.el.close(); else this.el.removeAttribute('open'); }
-    this.el.classList.remove('is-open'); window.removeEventListener('keydown', this.onEscKey);
-    this.highlightSection(); this.opts.onClose?.();
+    this.shell.close();
   }
   public toggle(partIdx: number, focusSection?: string): void { if (this.opened && this.currentPart === partIdx && !focusSection) this.close(); else this.open(partIdx, focusSection); }
   public highlightSection(sec?: string): void {
@@ -118,7 +116,7 @@ export class McxToneDrawer {
     this.knobsMgr.syncValues(ps);
     const slots = this.opts.getRackSlots?.();
     syncInsertSelectOptions(this.el, slots, ps.insertSlot ?? -1);
-    syncInsertButtonUi(this.el, ps.insertSlot ?? -1, slots);
+    syncInsertButtonUi(this.el, ps.insertSlot ?? -1, slots); syncLockPartFxButton(this.el, Boolean(ps.lockPartFx));
     syncSendTargetButtons(this.el, this.opts.getSendTargets?.(), slots, this.knobsMgr);
   }
   public updateInsertOptions(rackSlots?: any[]): void {
@@ -132,13 +130,16 @@ export class McxToneDrawer {
     const p = this.currentPart, tag = `P${String(p + 1).padStart(2, '0')}`;
     if (act === 'close') { this.close(); return; }
     const openActs: Record<string, ((id: number) => void) | undefined> = {
-      'open-synth': this.opts.onOpenSynth, 'open-route': this.opts.onOpenRouteModal, 'open-seq': this.opts.onOpenPianoRoll,
-      'open-groove': this.opts.onOpenGroove, 'open-arp': this.opts.onOpenArp, 'open-pads': this.opts.onOpenPads, 'open-chords': this.opts.onOpenChords,
+      'open-synth': this.opts.onOpenSynth, 'open-route': this.opts.onOpenRouteModal, 'open-seq': this.opts.onOpenPianoRoll, 'open-groove': this.opts.onOpenGroove,
+      'open-arp': this.opts.onOpenArp, 'open-pads': this.opts.onOpenPads, 'open-chords': this.opts.onOpenChords, 'open-performance': this.opts.onOpenPerformance,
+      'open-sysex': this.opts.onOpenSysExInspector, 'open-midi-learn': () => this.opts.onOpenMidiLearn?.(),
     };
     if (openActs[act]) { openActs[act]?.(p); return; }
     if (act === 'drawer-arp') {
       ps.arpEnabled = !ps.arpEnabled; this.bridge.setParam(p, 'arpEnabled', ps.arpEnabled ? 1 : 0);
       this.syncPart(p, ps); this.setLcdLine2(`${tag} ARP: ${ps.arpEnabled ? 'ON' : 'OFF'}`);
+    } else if (act === 'drawer-lock-perf') {
+      ps.lockPartPerf = !ps.lockPartPerf; this.syncPart(p, ps); this.setLcdLine2(`${tag} LOCK ARP/CHORD: ${ps.lockPartPerf ? 'ON' : 'OFF'}`);
     } else if (act === 'reset-offsets') {
       resetPartSemanticOffsets(this.bridge, p, ps); this.syncPart(p, ps); this.setLcdLine2(`${tag} MACROS RESET 0%`);
     } else if (act === 'drawer-ch-dec' || act === 'drawer-ch-inc') {
@@ -173,7 +174,7 @@ export class McxToneDrawer {
   }
 
   private bindDomChildren(): void {
-    this.el.querySelector<HTMLElement>('.mcx-drawer-tablist')?.addEventListener('keydown', (ev) => {
+    this.shell.subbar.querySelector<HTMLElement>('.abd-kit-tablist')?.addEventListener('keydown', (ev) => {
       const idx = TAB_ORDER.indexOf(this.activeTab);
       const next = ev.key === 'ArrowRight' ? (idx + 1) % 2 : ev.key === 'ArrowLeft' ? (idx + 1) % 2 : ev.key === 'Home' ? 0 : ev.key === 'End' ? 1 : -1;
       if (next >= 0) { ev.preventDefault(); this.setActiveTab(TAB_ORDER[next], true); }
@@ -194,5 +195,5 @@ export class McxToneDrawer {
     });
   }
 
-  public destroy(): void { window.removeEventListener('keydown', this.onEscKey); this.knobsMgr.destroy(); this.el.remove(); }
+  public destroy(): void { this.knobsMgr.destroy(); this.shell.destroy(); }
 }

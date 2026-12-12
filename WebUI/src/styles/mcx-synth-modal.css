@@ -1,31 +1,13 @@
 /* ABDMCX0X -- Synth / Plugin Modal (<dialog> Top Layer, 100% ABDShared tokens) */
 
 dialog.mcx-synth-dialog {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  z-index: var(--z-modal, 9999);
-  padding: 0;
   width: min(980px, 95vw);
   max-height: 90vh;
-  overflow: hidden;
-  box-sizing: border-box;
-  border: 1px solid var(--color-panel-border-strong);
-  border-radius: var(--radius-lg);
-  background: var(--color-bg-base);
-  color: var(--color-text-main);
-  box-shadow: var(--shadow-elevation-3, 0 20px 52px color-mix(in srgb, var(--color-panel-border-strong) 80%, transparent));
 }
-
-dialog.mcx-synth-dialog[open] {
-  display: flex;
-  flex-direction: column;
-}
-
-dialog.mcx-synth-dialog::backdrop {
-  background: transparent;
-  backdrop-filter: none;
-  pointer-events: none;
+dialog.mcx-synth-dialog.is-dragging,
+dialog.mcx-synth-dialog[style*="left"] {
+  inset: auto;
+  margin: 0;
 }
 
 .mcx-synth-shell {

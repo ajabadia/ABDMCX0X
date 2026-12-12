@@ -3,9 +3,10 @@
 export type PartKind = 'chromatic' | 'drum';
 export type SequenceSort = 'date' | 'bpm' | 'name';
 export interface AbdSeqNote { midiNote: number; startTick: number; durationTicks: number; velocity: number }
+export interface AbdSeqMotionPoint { tick: number; value: number }
 export interface AbdSeqPayload {
   formatId: 'abdseq'; version: 1; name: string; bpm: number; partKind: PartKind;
-  bars: number; ppq: number; notes: AbdSeqNote[]; savedAt?: string;
+  bars: number; ppq: number; notes: AbdSeqNote[]; motion?: Record<string, AbdSeqMotionPoint[]>; savedAt?: string;
 }
 export interface SequenceEntry {
   file: string; slug: string; name: string; bpm: number; partKind: PartKind;
@@ -41,14 +42,34 @@ export function uniqueSequenceSlug(name: string, existing: readonly string[]): s
   return base;
 }
 
+export function sanitizeMotion(rawMotion: unknown): Record<string, AbdSeqMotionPoint[]> | undefined {
+  if (!isObj(rawMotion)) return undefined;
+  const out: Record<string, AbdSeqMotionPoint[]> = {};
+  for (const [lane, list] of Object.entries(rawMotion)) {
+    if (!Array.isArray(list)) continue;
+    const pts = list.filter((p): p is { tick: number; value: number } =>
+      isObj(p) && typeof p.tick === 'number' && Number.isFinite(p.tick) && p.tick >= 0
+      && typeof p.value === 'number' && Number.isFinite(p.value))
+      .map((p) => ({ tick: Math.round(p.tick), value: p.value }));
+    if (pts.length) out[lane] = pts;
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
 /** Strict validation with normalized payload; all errors are returned, none thrown. */
 export function validateSequencePayload(raw: unknown): ValidationResult {
   const errors: string[] = [];
   if (!isObj(raw)) return { ok: false, errors: ['payload-not-object'] };
-  if (raw.formatId !== 'abdseq') errors.push('bad-formatId'); if (raw.version !== 1) errors.push('bad-version');
-  const name = text(raw.name).trim();
-  if (!name || name.length > 64) errors.push('bad-name'); if (!inRange(raw.bpm, 40, 240)) errors.push('bad-bpm');
-  if (raw.partKind !== 'chromatic' && raw.partKind !== 'drum') errors.push('bad-partKind');
+  const isLegacyExport = raw.format === 'abd-sequence' && raw.formatId === undefined;
+  const formatId = isLegacyExport ? 'abdseq' : raw.formatId;
+  const rawKind = isLegacyExport && raw.partKind === undefined
+    ? (raw.mode === 'drum' ? 'drum' : 'chromatic') : raw.partKind;
+  const rawBpm = isLegacyExport && typeof raw.bpm !== 'number' ? 120 : raw.bpm;
+  const rawName = isLegacyExport && !text(raw.name).trim() ? 'Pattern' : raw.name;
+  if (formatId !== 'abdseq') errors.push('bad-formatId'); if (raw.version !== 1) errors.push('bad-version');
+  const name = text(rawName).trim();
+  if (!name || name.length > 64) errors.push('bad-name'); if (!inRange(rawBpm, 40, 240)) errors.push('bad-bpm');
+  if (rawKind !== 'chromatic' && rawKind !== 'drum') errors.push('bad-partKind');
   if (!isInt(raw.bars, 1, 32)) errors.push('bad-bars'); if (raw.ppq !== 96 && raw.ppq !== 480) errors.push('bad-ppq');
   if (!Array.isArray(raw.notes) || raw.notes.length > 4096) errors.push('bad-notes');
   const notes: AbdSeqNote[] = [];
@@ -61,11 +82,13 @@ export function validateSequencePayload(raw: unknown): ValidationResult {
     });
   }
   if (errors.length) return { ok: false, errors };
+  const motion = sanitizeMotion(raw.motion);
   return {
     ok: true, errors,
     payload: {
-      formatId: 'abdseq', version: 1, name, bpm: raw.bpm as number, partKind: raw.partKind as PartKind,
+      formatId: 'abdseq', version: 1, name, bpm: rawBpm as number, partKind: rawKind as PartKind,
       bars: raw.bars as number, ppq: raw.ppq as 96 | 480, notes,
+      ...(motion ? { motion } : {}),
       ...(typeof raw.savedAt === 'string' ? { savedAt: raw.savedAt } : {}),
     },
   };

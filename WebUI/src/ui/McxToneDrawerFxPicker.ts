@@ -24,6 +24,13 @@ function resolveSlotCover(slot: any): string {
 
 const SEND_KEYS = ['reverbSend', 'chorusSend', 'delaySend', 'auxSend'] as const;
 
+export function syncLockPartFxButton(el: HTMLElement, locked: boolean): void {
+  const btn = el.querySelector<HTMLButtonElement>('#mcx-btn-lock-part-fx');
+  if (!btn) return;
+  const on = Boolean(locked);
+  btn.classList.toggle('is-active', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+
 export function syncInsertButtonUi(el: HTMLElement, curSlot: number, rackSlots?: any[]): void {
   const btn = el.querySelector<HTMLButtonElement>('#mcx-btn-track-insert');
   const badgeEl = el.querySelector<HTMLElement>('#mcx-insert-badge');
@@ -162,22 +169,25 @@ export function bindDrawerFxPickers(el: HTMLElement, opts: McxDrawerFxPickerOpti
     syncInsertButtonUi(el, -1, opts.getRackSlots?.() ?? []); opts.setLcdLine2?.(`P${String(p + 1).padStart(2, '0')} INSERT: OFF`);
     opts.onPartUpdated?.(p, ps);
   });
+  el.querySelector<HTMLButtonElement>('#mcx-btn-lock-part-fx')?.addEventListener('click', (ev) => {
+    ev.stopPropagation();
+    const p = opts.getPartIdx(), ps = opts.getPartState(p); ps.lockPartFx = !ps.lockPartFx;
+    syncLockPartFxButton(el, Boolean(ps.lockPartFx)); opts.setLcdLine2?.(`P${String(p + 1).padStart(2, '0')} LOCK FX: ${ps.lockPartFx ? 'ON' : 'OFF'}`);
+    opts.onPartUpdated?.(p, ps);
+  });
 
   el.querySelectorAll<HTMLElement>('[data-send-target]').forEach((card) => {
     card.addEventListener('click', (ev) => {
       ev.stopPropagation();
       const bus = parseInt(card.dataset.sendTarget ?? '-1', 10);
       if (bus < 0 || bus >= 4) return;
-      const slots = opts.getRackSlots?.() ?? [];
-      const tgts = opts.getSendTargets?.() ?? [0, 1, 2, 3];
-      const curSlot = tgts[bus] ?? -1;
-      const busLetter = String.fromCharCode(65 + bus);
+      const slots = opts.getRackSlots?.() ?? [], tgts = opts.getSendTargets?.() ?? [0, 1, 2, 3];
+      const curSlot = tgts[bus] ?? -1, busLetter = String.fromCharCode(65 + bus);
       openRackSlotPickerPopover({
         anchorEl: card, title: `RUTEAR ENVÍO ${busLetter} (BUS ${bus + 1})`,
         curSlot, rackSlots: slots,
         onSelect: (slot) => {
-          opts.bridge.setSendSlotTarget(bus, slot);
-          opts.onSetSendTarget?.(bus, slot);
+          opts.bridge.setSendSlotTarget(bus, slot); opts.onSetSendTarget?.(bus, slot);
           syncSendTargetButtons(el, opts.getSendTargets?.(), slots, opts.knobsMgr);
           opts.setLcdLine2?.(`ENVÍO ${busLetter}: ${slot >= 0 ? `BAHÍA ${slot + 1}` : 'DESCONECTADO (OFF)'}`);
         },

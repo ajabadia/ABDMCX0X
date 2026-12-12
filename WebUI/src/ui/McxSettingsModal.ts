@@ -33,7 +33,9 @@ export class McxSettingsModal {
       badge: t('mcx.settingsBadge') || 'CONFIG',
       title: t('mcx.settingsTitle') || 'GLOBAL SYNTH SETTINGS',
       className: 'mcx-settings-dialog',
-      modal: true,
+      size: 'md',
+      mode: 'modal',
+      closedby: 'any',
       closeLabel: t('mcx.close'),
     });
 

@@ -10,6 +10,7 @@ import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import type { McxAppState } from './McxAppState';
 import { fetchAbdbankManifestSlice } from './McxAbdbankManifestStream';
 import { parseAbdbankArchive, type McxWavePoolItem } from './McxAbdbankParser';
+import { applyDefaultSequenceToPart, preparePartBankLoad } from './McxSlicedLoopSync';
 
 export interface McxSoundBankEntry {
   id: string; name: string; filename: string; slotIndex: number;
@@ -24,12 +25,8 @@ class SoundBankRegistry {
 
   public registerBank(entry: McxSoundBankEntry): void {
     const existing = this.banks.get(entry.id);
-    if (existing) Object.assign(existing, entry);
-    else this.banks.set(entry.id, entry);
-    entry.items.forEach((it) => {
-      const idx = this.allItems.findIndex((x) => x.id === it.id);
-      if (idx >= 0) this.allItems[idx] = it; else this.allItems.push(it);
-    });
+    if (existing) Object.assign(existing, entry); else this.banks.set(entry.id, entry);
+    entry.items.forEach((it) => { const idx = this.allItems.findIndex((x) => x.id === it.id); if (idx >= 0) this.allItems[idx] = it; else this.allItems.push(it); });
   }
 
   public registerBanksFromIndex(entries: Array<{ id?: string; name: string; filename: string; author?: string; description?: string; sizeBytes?: number; coverUrl?: string; bankProfile?: EngineBankProfile; compatibleEngines?: string[] }>): void {
@@ -149,17 +146,18 @@ export function loadInstrumentIntoPart(bridge: McxHostBridge, state: McxAppState
     ps.coverUrl = item.thumbnailUrl || soundBankRegistry.getBankById(item.bankId || '')?.coverUrl || undefined;
     ps.kind = isDrum ? 'drum_map' : 'chromatic'; ps.followTranspose = !isDrum; ps.factoryPresetIndex = undefined;
   }
+  preparePartBankLoad(partIdx, item, isDrum, state);
   bridge.setParam(partIdx, 'partKind', isDrum ? 1 : 0);
   if (bridge.isNative && typeof item.bankSlotIndex !== 'number') bridge.loadCatalogItem(partIdx, item.id, item.filePath ?? '');
   else bridge.loadBankItemOnDemand(partIdx, item.bankSlotIndex ?? 0, (item.bankSlotKind as 'tone' | 'drum_kit') || (isDrum ? 'drum_kit' : 'tone'), item.bankItemIndex ?? 0, 0);
   bridge.setPartPresetName(partIdx, item.name); bridge.requestPartEngineState(partIdx);
-  if (state) { state.notifyPartMetadataChanged(partIdx); state.setLcdLine2(`P${String(partIdx + 1).padStart(2, '0')}: [${item.sublibrary || 'Bank'}] > ${item.name}`); }
+  if (!state) return;
+  if (isDrum && item.defaultSequence?.notes?.length) { if (ps) ps.pendingAutoLoadDefaultSeq = false; applyDefaultSequenceToPart(partIdx, item.defaultSequence, state, bridge); }
+  else state.setLcdLine2(`P${String(partIdx + 1).padStart(2, '0')}: [${item.sublibrary || 'Bank'}] > ${item.name}`);
+  state.notifyPartMetadataChanged(partIdx);
 }
 
-export async function assignWaveIntoPart(
-  bridge: McxHostBridge, state: McxAppState | undefined, partIdx: number,
-  bankIdOrName: string, waveIndex: number, targetKind: 'partial_wave' | 'drum_wave', targetIndex: number
-): Promise<boolean> {
+export async function assignWaveIntoPart(bridge: McxHostBridge, state: McxAppState | undefined, partIdx: number, bankIdOrName: string, waveIndex: number, targetKind: 'partial_wave' | 'drum_wave', targetIndex: number): Promise<boolean> {
   const bank = await ensureBankLoaded(bankIdOrName, bridge, state);
   if (!bank?.isLoaded) return false;
   const isDrum = targetKind === 'drum_wave', ps = state?.partsState[partIdx];
@@ -170,7 +168,6 @@ export async function assignWaveIntoPart(
   state?.notifyPartMetadataChanged(partIdx);
   return true;
 }
-
 export async function loadBankIntoPart(bridge: McxHostBridge, state: McxAppState, partIdx: number, bank: McxSoundBankEntry, itemIndex = 0): Promise<void> {
   const loaded = await ensureBankLoaded(bank.id, bridge, state);
   if (!loaded?.isLoaded) return;

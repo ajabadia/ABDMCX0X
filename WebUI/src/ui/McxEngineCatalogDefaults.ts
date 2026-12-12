@@ -4,7 +4,11 @@
  * Strict line limit: < 200 lines.
  */
 
-import { JV880_FACTORY_NAMES } from '@abdsynths/shared/components/synth-engines';
+import {
+  JV880_FACTORY_NAMES,
+  getEngineFactoryPresets,
+  getEngineMetadata,
+} from '@abdsynths/shared/components/synth-engines';
 import type { McxEngineDescriptorDto } from '../bridge/McxHostBridge';
 import type { McxPartUiState } from './McxMixerConsole';
 
@@ -28,15 +32,8 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 16, typeId: 'akai_z48_synth', displayName: 'Akai Z4/Z8 / MPC4000 Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 64 },
   { index: 17, typeId: 'eos_synth', displayName: 'E-mu EOS / E4-E5 Player', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 18, typeId: 'roland_s7xx_synth', displayName: 'Roland S-7xx / S-5xx Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
+  { index: 19, typeId: 'mikrovius_synth', displayName: 'ABDMikroVius VA', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
 ];
-
-const ENGINE_TAG_BY_TYPE: Record<string, string> = {
-  mcs48_synth: 'M48', la50_synth: 'LA50', cm32_synth: 'CM32', jv880_synth: 'JV88',
-  tb303_synth: '303', emax_synth: 'EMAX', abyssmind_synth: 'ABYS', tr808_synth: '808', tr909_synth: '909',
-  tr_digital_synth: 'TRD', minimoog_synth: 'MMG', akai_s56_synth: 'S56',
-  akai_s950_synth: 'S95', akai_s3k_synth: 'S3K', akai_z48_synth: 'Z48',
-  eos_synth: 'EOS', roland_s7xx_synth: 'S7XX',
-};
 
 export function mergeEngineCatalog(incoming: McxEngineDescriptorDto[]): McxEngineDescriptorDto[] {
   const merged = [...DEFAULT_ENGINE_CATALOG];
@@ -73,6 +70,11 @@ export const DEFAULT_ROMPLER_PRESETS: ReadonlyArray<{ index: number; name: strin
 ];
 
 export function getFallbackPresetsForEngine(engineTypeIndex: number): Array<{ index: number; name: string }> {
+  const desc = DEFAULT_ENGINE_CATALOG.find((e) => e.index === engineTypeIndex);
+  if (desc?.typeId) {
+    const sharedPresets = getEngineFactoryPresets(desc.typeId);
+    if (sharedPresets.length > 0) return sharedPresets.map((name, index) => ({ index, name }));
+  }
   if (engineTypeIndex === 0) return DEFAULT_ROMPLER_PRESETS.map((p) => ({ index: p.index, name: p.name }));
   if (engineTypeIndex === 2) return ['Classic Square (MonoVoice)', 'Enhanced Wave (EnhancedVoice)', 'Tight Chiptune Lead'].map((name, index) => ({ index, name }));
   if (engineTypeIndex === 3) {
@@ -165,7 +167,7 @@ export function getShortEngineBadge(
   const typeId = desc?.typeId || ps.engineTypeId || 'structured_rompler';
   const engineTag = typeId === 'structured_rompler'
     ? (isDrum ? 'DRM' : 'ROM')
-    : (ENGINE_TAG_BY_TYPE[typeId] ?? typeId.slice(0, 3).toUpperCase());
+    : (getEngineMetadata(typeId).shortBadge || typeId.slice(0, 3).toUpperCase());
 
   if (routeMode === 2) {
     return {

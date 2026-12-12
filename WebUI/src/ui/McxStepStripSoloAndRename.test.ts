@@ -131,7 +131,7 @@ describe('Phase 13 step strip, solo hierarchy and bank rename', () => {
     const dlgA = document.querySelector<HTMLDialogElement>('dialog.mcx-rename-bank-dialog')!;
     expect(dlgA).not.toBeNull();
     expect(dlgA.getAttribute('closedby')).toBe('any');
-    expect(dlgA.getAttribute('aria-labelledby')).toBe('mcx-rename-bank-title');
+    expect(dlgA.getAttribute('aria-labelledby')).toBe('mcx-rename-bank-dialog-title');
     expect(dlgA.getAttribute('role')).toBeNull();
     expect(dlgA.getAttribute('aria-modal')).toBeNull();
 

@@ -108,11 +108,24 @@ export function parseAbdbankArchive(
       const inferred = classifyBankCategory(`${kit.category || ''} ${kName}`);
       const catId = typeof kit.categoryId === 'number' && kit.categoryId >= 0 && kit.categoryId <= 31
         ? kit.categoryId : (inferred.paramId === 9 ? 9 : 8);
+      const sliceMap: Record<number, string> = {};
+      if (Array.isArray(kit.slots)) {
+        for (const sl of kit.slots) {
+          const note = Number(sl?.midiNote);
+          if (Number.isFinite(note) && note >= 0 && note <= 127 && typeof sl?.name === 'string' && sl.name.trim()) {
+            sliceMap[Math.round(note)] = sl.name.trim();
+          }
+        }
+      }
+      const rawSeq = kit.defaultSequence;
+      const defaultSequence = rawSeq && Array.isArray(rawSeq.notes) && rawSeq.notes.length > 0 ? rawSeq : undefined;
       items.push({
         id: `bank_${bankId}_kit_${kit.id || kIdx}`, name: kName, sublibrary: bankName, subBank,
         categoryName: String(kit.category || getBankCategoryLabel(catId)), categoryId: catId,
         engineKind: 'rompler_drum_map', itemType: 1, bankId, bankSlotIndex, bankSlotKind: 'drum_kit',
         bankItemIndex: kIdx, thumbnailUrl: pickObjCover(kit, images) || bankCover,
+        ...(Object.keys(sliceMap).length > 0 ? { sliceMap } : {}),
+        ...(defaultSequence ? { defaultSequence } : {}),
       });
     });
   }

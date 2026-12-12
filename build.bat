@@ -47,6 +47,7 @@ if !ERRORLEVEL! neq 0 goto error_exit
 
 REM [4/5] Optional full JUCE 9 Standalone + VST3 build (pass 'full' or set BUILD_JUCE=1)
 if /I "%1"=="full" set BUILD_JUCE=1
+if /I "%1"=="dry" set BUILD_DRY=1
 if defined BUILD_JUCE (
     if exist "node_modules\.bin\vite.cmd" (
         echo [4a/5] Building offline WebUI bundle ^(WebUI\dist^)...
@@ -60,6 +61,22 @@ if defined BUILD_JUCE (
     if !ERRORLEVEL! neq 0 goto error_exit
 ) else (
     echo [4/5] JUCE VST3/Standalone skipped ^(run 'build.bat full' to compile plugin targets^).
+)
+
+REM [4c/5] Optional JUCE-free dry/ PluginWrapper build (pass 'dry' / 'full' or set BUILD_DRY=1)
+if defined BUILD_DRY (
+    echo [4c/5] Configuring ^& building dry/ PluginWrapper ^(CLAP, VST3, VST2, Standalone^)...
+    taskkill /F /IM ABDMCX0X.exe >nul 2>nul
+    if not defined BUILD_JUCE if exist "node_modules\.bin\vite.cmd" (
+        call node_modules\.bin\vite.cmd build
+        if !ERRORLEVEL! neq 0 goto error_exit
+    )
+    cmake -S dry -B build-dry -A x64
+    if !ERRORLEVEL! neq 0 goto error_exit
+    cmake --build build-dry --config Release --target ABDMCX0X_CLAP ABDMCX0X_VST3 ABDMCX0X_VST2 ABDMCX0X_Standalone --parallel 8
+    if !ERRORLEVEL! neq 0 goto error_exit
+) else (
+    echo [4c/5] dry/ PluginWrapper build skipped ^(run 'build.bat dry' or set BUILD_DRY=1^).
 )
 
 REM [5/5] Compile WebAssembly DSP module and deploy to WebUI

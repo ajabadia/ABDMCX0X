@@ -1,6 +1,6 @@
 /**
  * ABDMCX0X -- McxToneDrawerKnobs.ts
- * Manages the canonical collection of 17 rotary Knobs mounted in McxToneDrawer (Mix + MIDI FX tabs).
+ * Manages the canonical collection of 12 rotary Knobs mounted in McxToneDrawer (Mix tab).
  * Aligned with ABDAxionikVS: size 38px, bipolar center ticks, zero-allocation updates.
  * Strict line limit: < 200 lines.
  */
@@ -13,7 +13,6 @@ export interface KnobDef {
   param: McxParamKey; min: number; max: number; def: number; bipolar: boolean; fmt: (v: number) => string;
 }
 
-const fmtPctOffset = (v: number) => (Math.abs(v) < 0.01 ? '0%' : `${v > 0 ? '+' : ''}${Math.round(v * 100)}%`);
 const fmtPct = (v: number) => `${Math.round(v * 100)}%`;
 const fmtDb = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(1)} dB`;
 
@@ -31,13 +30,6 @@ export const KNOB_DEFS: KnobDef[] = [
   { param: 'auxSend', min: 0, max: 1, def: 0, bipolar: false, fmt: fmtPct },
   { param: 'partPan', min: -1, max: 1, def: 0, bipolar: true, fmt: (v) => (Math.abs(v) < 0.03 ? 'C' : v < 0 ? `L${Math.round(-v * 64)}` : `R${Math.round(v * 63)}`) },
   { param: 'partLevel', min: 0, max: 1, def: 0.85, bipolar: false, fmt: fmtPct },
-  // MIDI / Macro Tab (Non-destructive semantic offsets)
-  { param: 'cutoffOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
-  { param: 'resonanceOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
-  { param: 'envAttackOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
-  { param: 'envDecayOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
-  { param: 'envReleaseOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
-  { param: 'vibratoOffset', min: -1, max: 1, def: 0, bipolar: true, fmt: fmtPctOffset },
 ];
 
 export interface KnobItem {

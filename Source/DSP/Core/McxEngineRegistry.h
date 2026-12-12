@@ -19,6 +19,7 @@
 #include "SynthEngines/TrDrums/Tr909SoundEngine.h"
 #include "SynthEngines/TrDrums/TrDigitalSoundEngine.h"
 #include "SynthEngines/MinMg/MinMgSoundEngine.h"
+#include "SynthEngines/MikroVius/MikroViusSoundEngine.h"
 #include "SynthEngines/AbyssMind/AbyssMindSoundEngine.h"
 
 #include <array>
@@ -99,6 +100,7 @@ public:
     static constexpr int kAkaiZ48TypeIndex = 16;
     static constexpr int kRolandS7xxTypeIndex = 18;
     static constexpr int kEosTypeIndex = 17;
+    static constexpr int kMikroViusTypeIndex = 19;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;
@@ -163,6 +165,8 @@ public:
     [[nodiscard]] const abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) noexcept;
     [[nodiscard]] const abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -195,6 +199,7 @@ private:
     std::vector<abd::synth::akai_z48::AkaiZ48SoundEngine> akaiZ48Engines_;
     std::vector<abd::synth::roland_s7xx::RolandS7xxSoundEngine> rolandS7xxEngines_;
     std::vector<abd::engines::AbyssMindSoundEngine> abyssMindEngines_;
+    std::vector<abd::engines::MikroViusSoundEngine> mikroViusEngines_;
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
 };

@@ -29,7 +29,10 @@ LIMITS = {"cpp": 300, "web": 200}
 
 # Mismas exclusiones que DOCS/AUDITORIA_LIMITES_LINEAS.md (seccion 1).
 SKIP_DIRS = {".git", ".codebase-memory", ".freebuff", "node_modules", "__pycache__"}
-SKIP_PATHS = ("WebUI/public/banks", "WebUI/dist")  # solo en esa ruta, no en cualquier punto
+# Solo en esa ruta, no en cualquier punto. `WebUI/abdbank` es una copia vendorizada de una app de
+# terceros (dexie, jszip, file-saver y su src/): no es codigo escrito a mano aqui, no esta rastreada por
+# git (.gitignore:22) y sus 33 ficheros sobre el limite no son deuda de este repo.
+SKIP_PATHS = ("WebUI/public/banks", "WebUI/dist", "WebUI/abdbank")
 SKIP_ROOT_PREFIXES = ("build",)  # build/, build_headless/, build_* de la raiz
 
 BANNER_WINDOW = 10  # el banner debe estar entre las primeras N lineas

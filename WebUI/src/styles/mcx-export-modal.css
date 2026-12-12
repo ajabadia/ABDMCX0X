@@ -1,17 +1,6 @@
 /* ABDMCX0X -- mcx-export-modal.css (100% tokenized, < 90 lines) */
-dialog.mcx-export-dialog {
-  position: fixed; inset: 0; margin: auto; z-index: var(--z-modal, 10000); padding: 0;
-  width: min(520px, 94vw); background: var(--color-panel-bg); color: var(--color-text-main);
-  border: 1px solid var(--color-panel-border-strong); border-radius: var(--radius-lg, 8px);
-  box-shadow: var(--shadow-elevation-3, 0 18px 48px var(--color-panel-border-dim));
-}
-dialog.mcx-export-dialog::backdrop { background: color-mix(in srgb, var(--color-bg-base) 55%, transparent); }
+dialog.mcx-export-dialog { width: min(520px, 94vw); }
 .mcx-export-card { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; font-family: var(--font-sans); }
-.mcx-export-head {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  border-bottom: 1px solid var(--color-panel-border-dim); padding-bottom: 8px; cursor: grab; user-select: none;
-}
-.mcx-export-title-wrap { display: flex; align-items: center; gap: 8px; }
 .mcx-export-section {
   display: flex; flex-direction: column; gap: 8px; padding: 10px;
   border: 1px solid var(--color-panel-border-dim); border-radius: var(--radius-md, 6px);

@@ -6,7 +6,7 @@
 
 import { THEME_FAMILIES } from './ThemeManager';
 
-export function buildMcxNavbarMenus(compact = false) {
+export function buildMcxNavbarMenus() {
   const fileItems = [
     { id: 90, label: 'New Project', labelEs: 'Nuevo Proyecto', action: 'newProject', shortcut: 'Ctrl+N' },
     {
@@ -22,12 +22,16 @@ export function buildMcxNavbarMenus(compact = false) {
     { id: 92, label: 'Open Project (.mcxprj)...', labelEs: 'Abrir Proyecto (.mcxprj)...', action: 'openProject', shortcut: 'Ctrl+O' },
     { id: 93, label: 'Save Project (.mcxprj)', labelEs: 'Guardar Proyecto (.mcxprj)', action: 'saveProject', shortcut: 'Ctrl+S' },
     { id: 94, label: 'Save Project As...', labelEs: 'Guardar Proyecto Como...', action: 'saveProjectAs', shortcut: 'Ctrl+Shift+S' },
-    { separator: true },
-    { id: 95, label: 'Save Part Preset...', labelEs: 'Guardar Preset de Parte...', action: 'savePartPreset' },
-    { id: 96, label: 'Save Multi Preset...', labelEs: 'Guardar Preset Multi...', action: 'saveMultiPreset' },
+    {
+      id: 950, label: 'Save Preset...', labelEs: 'Guardar Preset...', submenu: [
+        { id: 95, label: 'Save Part Preset...', labelEs: 'Guardar Preset de Parte...', action: 'savePartPreset' },
+        { id: 96, label: 'Save Multi Preset...', labelEs: 'Guardar Preset Multi...', action: 'saveMultiPreset' },
+      ],
+    },
     { separator: true },
     { id: 106, label: 'Export MIDI / WAV Audio...', labelEs: 'Exportar MIDI / Audio WAV...', action: 'openExport', shortcut: 'Ctrl+E' },
     { id: 100, label: 'Configure Working Folder...', labelEs: 'Configurar Directorio de Trabajo...', action: 'configureFolder' },
+    { id: 101, label: 'Unified Bank Manager...', labelEs: 'Gestor de Bancos (Workspace)...', action: 'openBankManager' },
     { separator: true },
     { id: 102, label: 'Factory Preset Reset', labelEs: 'Restablecer Fábrica', action: 'factoryReset' },
   ];
@@ -85,21 +89,6 @@ export function buildMcxNavbarMenus(compact = false) {
     { separator: true },
     { id: 902, label: 'About ABDMCX0X...', labelEs: 'Acerca de ABDMCX0X...', action: 'about', shortcut: 'F1' },
   ];
-
-  if (compact) {
-    return [
-      {
-        name: '☰ MENU', nameEs: '☰ MENÚ',
-        items: [
-          { label: 'File', labelEs: 'Archivo', submenu: fileItems },
-          { label: 'Edit', labelEs: 'Edición', submenu: editItems },
-          { label: 'Tools', labelEs: 'Herramientas', submenu: toolsItems },
-          { separator: true },
-          { label: 'Help', labelEs: 'Ayuda', submenu: helpItems },
-        ],
-      },
-    ];
-  }
 
   return [
     { name: 'File', nameEs: 'Archivo', items: fileItems },

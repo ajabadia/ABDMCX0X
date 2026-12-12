@@ -1,24 +1,9 @@
 /* ABDMCX0X -- Instrument & Route Modal (<dialog> Top Layer, 100% ABDShared tokens) */
 
-dialog.mcx-route-dialog {
-  position: fixed; inset: 0; margin: auto; z-index: var(--z-modal, 9999);
-  padding: 0; width: min(960px, 95vw); max-width: 1020px; max-height: 88vh; overflow: hidden; box-sizing: border-box;
-  border: 1px solid var(--color-panel-border-strong); border-radius: var(--radius-lg);
-  background: var(--color-bg-base); color: var(--color-text-main);
-  box-shadow: var(--shadow-elevation-3, 0 18px 48px color-mix(in srgb, var(--color-panel-border-strong) 80%, transparent));
-}
-dialog.mcx-route-dialog[open] { display: flex; flex-direction: column; }
-dialog.mcx-route-dialog::backdrop { background: transparent; pointer-events: none; }
+dialog.mcx-route-dialog { width: min(960px, 95vw); max-width: 1020px; max-height: 88vh; }
+dialog.mcx-route-dialog.is-dragging, dialog.mcx-route-dialog[style*="left"] { inset: auto; margin: 0; }
 
 .mcx-route-shell { display: flex; flex-direction: column; min-height: 0; width: 100%; }
-.mcx-route-head {
-  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
-  padding: var(--space-3) var(--space-4); background: var(--color-panel-surface);
-  border-bottom: 1px solid var(--color-panel-border-dim);
-  cursor: grab; touch-action: none; -webkit-user-select: none; user-select: none;
-}
-.mcx-route-head:active { cursor: grabbing; }
-.mcx-route-head-left { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
 .mcx-route-part-badge {
   font-family: var(--font-mono); font-weight: 900; font-size: var(--text-sm);
   color: var(--color-accent); background: var(--color-accent-dim); border: 1px solid var(--color-accent);
@@ -29,13 +14,6 @@ dialog.mcx-route-dialog::backdrop { background: transparent; pointer-events: non
   border: 1px solid var(--color-border-subtle); font-size: var(--text-xs); font-weight: 600;
   color: var(--color-text-main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.mcx-route-close {
-  appearance: none; width: 28px; height: 28px; border-radius: var(--radius-sm);
-  border: 1px solid var(--color-panel-border); background: var(--color-panel-bg);
-  color: var(--color-text-muted); font-size: var(--text-sm); font-weight: 800; cursor: pointer;
-  display: inline-flex; align-items: center; justify-content: center;
-}
-.mcx-route-close:hover { border-color: var(--color-accent); color: var(--color-accent); }
 
 .mcx-route-body { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); overflow-y: auto; }
 .mcx-route-section { display: flex; flex-direction: column; gap: 6px; }

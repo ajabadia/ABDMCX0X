@@ -12,6 +12,7 @@ import { McxSynthModal } from '../ui/McxSynthModal';
 import { McxSysExInspectorModal } from '../ui/McxSysExInspectorModal';
 import type { ThemeManager } from '../ui/ThemeManager';
 import type { McxAppState } from './McxAppState';
+import { syncPartFromRomplerEngineState } from './McxSlicedLoopSync';
 
 export function mountMultiEngineUi(
   bridge: McxHostBridge,
@@ -77,6 +78,7 @@ export function mountMultiEngineUi(
   });
 
   bridge.onPartEngineState((dto) => {
+    syncPartFromRomplerEngineState(dto.part, dto, state, bridge);
     synthModal.applyPartEngineState(dto);
     state.refs.toneDrawer?.applyPartEngineState(dto);
     if (dto.part === state.focusedPart) state.syncFocusedKeyboardPlayableNotes?.();

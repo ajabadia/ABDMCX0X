@@ -20,6 +20,8 @@ import '@abdsynths/shared/styles/components/piano-roll.css';
 import '@abdsynths/shared/styles/components/groove-shuffle.css';
 import '@abdsynths/shared/styles/components/midi-learn.css';
 import '@abdsynths/shared/styles/components/modal-dialog.css';
+import '@abdsynths/shared/styles/components/chord-modal.css';
+import '@abdsynths/shared/styles/components/control-sequencer-modal.css';
 import './styles/mcx0x.css';
 
 import { McxHostBridge } from './bridge/McxHostBridge';
@@ -40,6 +42,7 @@ import { bootstrapSoundBanks } from './app/McxSoundBankBootstrap';
 import { mountMultiEngineUi } from './app/McxMultiEngineWiring'; import { mountSongAndScenesUi } from './app/McxSongWiring';
 import { mountRackAndMasterUi } from './app/McxRackAndMasterWiring';
 import { McxExportModal } from './ui/McxExportModal'; import { McxQLinksBar } from './ui/McxQLinksBar';
+import { openMcxUnifiedBankModal } from './app/McxBankModalMigrate';
 import { mountMidiLearnWiring } from './app/McxMidiLearnWiring';
 import { mountHistoryWiring } from './app/McxHistoryWiring';
 import { applyStarterTemplate, openProjectFromFilePicker, resetToEmptyProject, saveProjectToFile } from './app/McxProjectManager';
@@ -109,6 +112,7 @@ function initApp(): void {
     onOpenSynth: () => state.refs.synthModal?.open(state.focusedPart),
     onOpenSysExInspector: () => state.refs.sysexInspector?.open(state.focusedPart),
     onOpenToneDrawer: () => state.refs.toneDrawer?.toggle(state.focusedPart),
+    onOpenBankManager: () => { void openMcxUnifiedBankModal({ partIndex: state.focusedPart ?? 0, hostBridge: bridge, appState: state, getPartState: () => state.partsState[state.focusedPart ?? 0], getPartPresets: () => undefined }); },
   }) : null;
   state.refs.navbar = navbar;
   const dropZone = byId('mcx-workspace') || document.body;
@@ -136,8 +140,8 @@ function initApp(): void {
       onOpenRouteModal: (idx) => state.refs.routeModal?.open(idx), onOpenPianoRoll: (idx) => panelCbs.onOpenPianoRollForPart?.(idx),
       onOpenGroove: (idx) => modals.grooveModal.open(idx), onOpenSynth: (idx) => state.refs.synthModal?.open(idx),
       onOpenArp: (idx) => midiModals.arpModal.toggle(idx), onOpenPads: (idx) => midiModals.padModal.toggle(idx),
-      onOpenChords: (idx) => midiModals.chordModal.toggle(idx),
-      onPartChanged: () => state.notifyPartMetadataChanged(state.focusedPart),
+      onOpenChords: (idx) => midiModals.chordModal.toggle(idx), onOpenPerformance: (idx) => { if (state.focusedPart !== idx) state.focusPart(idx); state.refs.performanceModal?.open(); },
+      onOpenSysExInspector: (idx) => state.refs.sysexInspector?.open(idx), onOpenMidiLearn: () => state.refs.onOpenMidiLearn?.(), onPartChanged: () => state.notifyPartMetadataChanged(state.focusedPart),
     });
   }
 

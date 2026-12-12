@@ -26,7 +26,7 @@ export const GLOBAL_LFO2_DESTS = [
   { id: 5, label: 'ALL PARTS', title: 'Modulación simultánea a 16 partes' },
 ];
 
-const DEFAULT_DRUM_MAP: Record<number, string> = {
+export const DEFAULT_DRUM_MAP: Record<number, string> = {
   35: 'Kick 2', 36: 'Kick 1', 37: 'Rimshot', 38: 'Snare 1',
   39: 'Clap', 40: 'Snare 2', 41: 'Low Tom', 42: 'Closed HH',
   43: 'Mid Tom', 44: 'Pedal HH', 45: 'Hi Tom', 46: 'Open HH',
@@ -108,6 +108,7 @@ export function syncPianoRollPart(modal: PianoRollModal | null | undefined, ps: 
     modal.setPlayableRange(ps.categoryId === 2 ? { min: 24, max: 60 } : { min: 36, max: 84 });
   }
   modal.setAutomationTargets(PIANO_ROLL_TARGETS);
+  (modal as any).setWavePeaks?.({ byNote: ps.wavePeaksByNote || {}, fallback: ps.primaryWavePeaks || null });
   if (ps.sequence) modal.loadSequence(ps.sequence);
   else modal.setNotes([]);
 }

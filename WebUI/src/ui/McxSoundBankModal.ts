@@ -29,6 +29,9 @@ export class McxSoundBankModal {
       badge: 'P01',
       title: 'SELECCIONAR BANCO DE SONIDO PCM (.abdbank)',
       subtitle: 'Librerias instaladas',
+      size: 'md',
+      mode: 'modal',
+      closedby: 'any',
       className: 'mcx-soundbank-dialog',
       closeLabel: t('mcx.close'),
     });
@@ -114,19 +117,8 @@ export class McxSoundBankModal {
       </div>
     `;
 
-    this.shell.body.innerHTML = `
-      <div class="mcx-soundbank-grid">
-        ${cardsHtml}
-      </div>
-      <footer class="mcx-soundbank-foot">
-        <button type="button" class="mcx-btn mcx-btn--secondary" data-act="load-file">
-          Cargar archivo .abdbank externo...
-        </button>
-        <button type="button" class="mcx-btn mcx-btn--primary" data-act="close">
-          Listo
-        </button>
-      </footer>
-    `;
+    this.shell.body.innerHTML = `<div class="mcx-soundbank-grid">${cardsHtml}</div>`;
+    this.shell.setFooter(`<button type="button" class="abd-kit-btn" data-act="load-file">Cargar archivo .abdbank externo...</button><button type="button" class="abd-kit-btn is-primary" data-act="close">Listo</button>`);
   }
 
   public destroy(): void { this.shell.destroy(); }

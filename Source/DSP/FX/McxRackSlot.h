@@ -47,7 +47,8 @@ enum class McxRackEngineType : int
     AkaiDerivedChorus = 91,
     AkaiDerivedDelay = 92,
     // Dominio L7A1045 de la S2000: quinto motor derivado, sin medicion propia.
-    AkaiS2000Delay = 93
+    AkaiS2000Delay = 93,
+    VirusSaturation = 94
 };
 
 struct McxRackSlotTelemetry
@@ -128,6 +129,7 @@ struct McxRackSlotState
         case McxRackEngineType::AkaiDerivedChorus:   return "Akai Derived Chorus";
         case McxRackEngineType::AkaiDerivedDelay:    return "Akai Derived Delay";
         case McxRackEngineType::AkaiS2000Delay:      return "Akai S2000 L7A1045 Delay";
+        case McxRackEngineType::VirusSaturation:     return "Access Virus 12-Mode Saturation";
         case McxRackEngineType::Bypass:
         default:                                   return "Bypass / Empty";
     }
@@ -171,6 +173,7 @@ struct McxRackSlotState
         case McxRackEngineType::AkaiDerivedChorus:   return "akai_eb16_mod";
         case McxRackEngineType::AkaiDerivedDelay:    return "akai_eb16_delay";
         case McxRackEngineType::AkaiS2000Delay:      return "akai_s2000_delay";
+        case McxRackEngineType::VirusSaturation:     return "virus_saturation";
         case McxRackEngineType::Bypass:
         default:                                   return "";
     }
@@ -220,6 +223,7 @@ struct McxRackSlotState
         case 91: return McxRackEngineType::AkaiDerivedChorus;
         case 92: return McxRackEngineType::AkaiDerivedDelay;
         case 93: return McxRackEngineType::AkaiS2000Delay;
+        case 94: return McxRackEngineType::VirusSaturation;
         case 53: return McxRackEngineType::ZitaReverb;
         case 39: return McxRackEngineType::SpaceEcho;
         case 36: return McxRackEngineType::BbdChorus;

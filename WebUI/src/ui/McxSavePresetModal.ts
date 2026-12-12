@@ -44,30 +44,35 @@ export class McxSavePresetModal {
       id: 'mcx-save-preset-dialog',
       badge,
       title,
+      size: 'sm',
+      mode: 'modal',
+      closedby: 'closerequest',
       className: 'mcx-settings-dialog mcx-save-modal',
       closeLabel: t('mcx.close'),
-      modal: true,
+      footer: `<button type="button" class="abd-kit-btn" data-act="close">${t('mcx.cancel')}</button>
+        <button type="submit" form="mcx-save-preset-form" class="abd-kit-btn is-primary" data-act="confirm">${t('mcx.save')}</button>`,
+      onClose: () => { this.shell?.destroy(); this.shell = null; },
     });
 
     this.shell.body.innerHTML = `
-      <div class="mcx-settings-body">
+      <form id="mcx-save-preset-form" method="dialog" class="mcx-settings-body">
         <div class="mcx-field-row">
-          <label class="mcx-field-label">${t('mcx.saveName')}</label>
-          <input type="text" class="mcx-input-text" id="save-name" value="${defName}" maxlength="64" />
+          <label class="mcx-field-label" for="save-name">${t('mcx.saveName')}</label>
+          <input type="text" class="mcx-input-text" id="save-name" value="${defName}" maxlength="64" autofocus />
         </div>
         <div class="mcx-field-row">
-          <label class="mcx-field-label">${t('mcx.saveSublib')}</label>
+          <label class="mcx-field-label" for="save-sublib">${t('mcx.saveSublib')}</label>
           <input type="text" class="mcx-input-text" id="save-sublib" list="sublib-list" value="${sublibs[0]}" />
           <datalist id="sublib-list">${sublibs.map((s) => `<option value="${s}">`).join('')}</datalist>
         </div>
         <div class="mcx-field-row">
-          <label class="mcx-field-label">${t('mcx.saveCategory')}</label>
+          <label class="mcx-field-label" for="save-cat">${t('mcx.saveCategory')}</label>
           <select class="mcx-select" id="save-cat">
             ${CATEGORY_32_PALETTE.map((c) => `<option value="${c.slot}"${c.slot === defCat ? ' selected' : ''}>${c.slot}: ${getBankCategoryLabel(c.slot)}</option>`).join('')}
           </select>
         </div>
         <div class="mcx-field-row">
-          <label class="mcx-field-label">${t('mcx.saveAuthor')}</label>
+          <label class="mcx-field-label" for="save-author">${t('mcx.saveAuthor')}</label>
           <input type="text" class="mcx-input-text" id="save-author" value="User" maxlength="48" />
         </div>
         <div class="mcx-field-row">
@@ -77,15 +82,12 @@ export class McxSavePresetModal {
             <span>${t('mcx.saveBundleHint')}</span>
           </label>
         </div>
-      </div>
-      <div class="mcx-settings-footer">
-        <button type="button" class="btn btn-outline" data-act="close">${t('mcx.cancel')}</button>
-        <button type="button" class="btn btn-primary" data-act="confirm">${t('mcx.save')}</button>
-      </div>
+      </form>
     `;
 
-    this.shell.body.querySelectorAll('[data-act="close"]').forEach((btn) => btn.addEventListener('click', () => this.close()));
-    this.shell.body.querySelector('[data-act="confirm"]')?.addEventListener('click', () => {
+    this.shell.footer.querySelector('[data-act="close"]')?.addEventListener('click', () => this.close());
+    this.shell.body.querySelector<HTMLFormElement>('#mcx-save-preset-form')?.addEventListener('submit', (ev) => {
+      ev.preventDefault();
       const name = (this.shell?.dialog?.querySelector('#save-name') as HTMLInputElement)?.value.trim() || 'Preset';
       const sublib = (this.shell?.dialog?.querySelector('#save-sublib') as HTMLInputElement)?.value.trim() || 'User';
       const catId = parseInt((this.shell?.dialog?.querySelector('#save-cat') as HTMLSelectElement)?.value || '0', 10);
@@ -109,7 +111,9 @@ export class McxSavePresetModal {
 
   public close(): void {
     if (!this.shell) return;
-    this.shell.destroy();
+    const sh = this.shell;
     this.shell = null;
+    sh.close();
+    sh.destroy();
   }
 }

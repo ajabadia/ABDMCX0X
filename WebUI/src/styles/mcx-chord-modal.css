@@ -4,34 +4,7 @@
  */
 
 dialog.mcx-chord-dialog {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  z-index: var(--z-modal, 9999);
-  padding: 0;
-  border: 1px solid var(--color-panel-border-strong, var(--color-border));
-  border-radius: var(--radius-lg, 8px);
-  background: var(--color-panel-surface, var(--color-surface));
-  color: var(--color-text-main);
-  box-shadow: var(--shadow-elevation-3, 0 20px 52px rgba(0, 0, 0, 0.5));
   width: min(720px, 95vw);
-  max-height: 90vh;
-  overflow: hidden;
-  box-sizing: border-box;
-}
-
-dialog.mcx-chord-dialog[open] {
-  display: flex;
-  flex-direction: column;
-}
-
-dialog.mcx-chord-dialog:not([open]) {
-  display: none;
-}
-
-dialog.mcx-chord-dialog::backdrop {
-  background: transparent;
-  pointer-events: none;
 }
 
 dialog.mcx-chord-dialog.is-dragging,
@@ -40,35 +13,28 @@ dialog.mcx-chord-dialog[style*="left"] {
   margin: 0;
 }
 
-.mcx-chord-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: var(--space-2, 8px) var(--space-3, 12px);
-  background: var(--color-panel-header-bg, var(--color-surface-dim));
-  border-bottom: 1px solid var(--color-panel-border-dim, var(--color-border));
-  cursor: grab;
-  touch-action: none;
-  user-select: none;
+.mcx-chord-poly-host .abd-chord-head {
+  padding: var(--space-1, 4px) 0 var(--space-2, 8px);
+  background: transparent;
+  cursor: default;
 }
 
-.mcx-chord-head:active,
-dialog.mcx-chord-dialog.is-dragging .mcx-chord-head {
-  cursor: grabbing;
+.mcx-chord-poly-host .abd-chord-close {
+  display: none;
 }
 
-.mcx-chord-title-wrap {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2, 8px);
+.mcx-chord-poly-host .abd-chord-body {
+  padding: var(--space-2, 8px) 0 0;
 }
 
-.mcx-chord-body {
-  padding: var(--space-3, 12px);
+.mcx-chord-pads-view {
   display: flex;
   flex-direction: column;
   gap: var(--space-3, 12px);
-  overflow-y: auto;
+}
+
+.mcx-chord-pads-view[hidden] {
+  display: none;
 }
 
 .mcx-chord-controls-row {

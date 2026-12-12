@@ -19,6 +19,8 @@ export interface McxCatalogItem {
   id: string; name: string; sublibrary?: string; subBank?: string; categoryName?: string; categoryId?: number;
   engineKind?: string; itemType?: number; filePath?: string; thumbnailUrl?: string; isFavorite?: boolean;
   factoryPresetIndex?: number; bankId?: string; bankSlotIndex?: number; bankSlotKind?: string; bankItemIndex?: number; snapshot?: Record<string, any>;
+  sliceMap?: Record<number, string>;
+  defaultSequence?: { bars: number; ppq: number; sourceBpm?: number; mode?: 'drum' | 'chromatic'; notes: Array<{ midiNote: number; startTick: number; durationTicks: number; velocity: number }> };
 }
 
 export interface McxBankDrawerCallbacks {

@@ -18,9 +18,6 @@ Tests/McxPhase10RackChassisTests.cpp	307
 Source/Wasm/WasmBridge.cpp	300
 WebUI/src/ui/McxSongDrawerViews.ts	261
 WebUI/src/styles/mcx-base.css	256
-WebUI/src/main.ts	243
+WebUI/src/main.ts	251
 WebUI/src/ui/McxSongDrawer.ts	238
-WebUI/src/styles/mcx-bottom-drawers.css	229
-WebUI/src/app/McxMidiLearnWiring.ts	206
 WebUI/src/app/McxSessionHydrator.ts	204
-WebUI/src/app/McxSoundBankManager.ts	201

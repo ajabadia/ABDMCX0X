@@ -78,12 +78,13 @@ export function mountKeyboardDock(bridge: McxHostBridge, state: McxAppState): vo
     onTransposeChange: (st: number, cap: any) => state.refs.liveTranspose?.handleKeyboardTranspose(st, cap),
     onTransposeNotice: (msg: string) => state.setLcdLine2(msg),
     onNoteOn: (note: number, vel: number) => {
-      bridge.noteOn(state.focusedPart, note, Math.max(0.05, Math.min(1, vel > 1 ? vel / 127 : vel)));
+      const v = Math.max(0.05, Math.min(1, vel > 1 ? vel / 127 : vel));
+      (state.refs.chordModal?.expandNoteOn(state.focusedPart, note) ?? [note]).forEach((n) => bridge.noteOn(state.focusedPart, n, v));
       if (state.refs.padModal?.isOpen()) state.refs.padModal.highlightNote(note, true);
       if (state.refs.pianoRollModal?.isRecording?.()) state.refs.pianoRollModal.recordNoteOn(note, Math.round(vel > 1 ? vel : vel * 127));
     },
     onNoteOff: (note: number) => {
-      bridge.noteOff(state.focusedPart, note);
+      (state.refs.chordModal?.expandNoteOff(state.focusedPart, note) ?? [note]).forEach((n) => bridge.noteOff(state.focusedPart, n));
       if (state.refs.padModal?.isOpen()) state.refs.padModal.highlightNote(note, false);
       if (state.refs.pianoRollModal?.isRecording?.()) state.refs.pianoRollModal.recordNoteOff(note);
     },

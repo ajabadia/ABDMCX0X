@@ -22,12 +22,12 @@ const sendKnobCell = (p: string, bus: number, preKey: string, lbl: string, initi
     </div>
     <div class="synth-knob-mount" id="knob-${p}"></div>
     <span class="synth-knob-num" id="val-${p}">${initialNum}</span>
-    <div class="mcx-send-info-badge is-empty" data-send-target="${bus}" title="Efecto asignado en el Rack (Bus ${String.fromCharCode(65 + bus)})">
+    <div class="mcx-send-info-badge is-empty" data-send-target="${bus}" title="${t('mcx.mixSendTargetTitle')} (Bus ${String.fromCharCode(65 + bus)})">
       <div class="mcx-send-thumb-box">
         <img class="mcx-send-thumb-img" data-send-thumb="${bus}" src="" alt="" style="display:none;" />
         <span class="mcx-send-thumb-fallback" data-send-fallback="${bus}">OFF</span>
       </div>
-      <span class="mcx-send-target-name" data-send-name="${bus}">SIN EFECTO</span>
+      <span class="mcx-send-target-name" data-send-name="${bus}">${t('mcx.mixNoEffect')}</span>
     </div>
   </div>`;
 
@@ -91,7 +91,7 @@ export function buildMixTabHtml(): string {
           <div class="mcx-insert-fx-row">
             <span class="mcx-insert-label">${t('mcx.mixInsertDirect')}</span>
             <div class="mcx-insert-control-box">
-              <button type="button" class="mcx-insert-target-btn is-empty" id="mcx-btn-track-insert" title="Elegir efecto de rack para inserción directa">
+              <button type="button" class="mcx-insert-target-btn is-empty" id="mcx-btn-track-insert" title="${t('mcx.mixInsertPickTitle')}">
                 <div class="mcx-insert-thumb-box">
                   <img class="mcx-insert-thumb-img" id="mcx-insert-thumb" src="" alt="" style="display:none;" />
                   <span class="mcx-insert-thumb-fallback" id="mcx-insert-fallback">OFF</span>
@@ -99,7 +99,8 @@ export function buildMixTabHtml(): string {
                 <span class="mcx-insert-badge" id="mcx-insert-badge">INS</span>
                 <span class="mcx-insert-name" id="mcx-insert-name">${t('mcx.mixNoInsert')}</span>
               </button>
-              <button type="button" class="mcx-insert-clear-btn" id="mcx-btn-clear-insert" title="Quitar inserción" hidden>&times;</button>
+              <button type="button" class="mcx-insert-clear-btn" id="mcx-btn-clear-insert" title="${t('mcx.mixInsertClearTitle')}" hidden>&times;</button>
+              <button type="button" class="abd-kit-btn" id="mcx-btn-lock-part-fx" aria-pressed="false" title="${t('mcx.mixLockFxTitle')}">LOCK FX</button>
             </div>
           </div>
         </div>
@@ -120,11 +121,10 @@ export function buildMixTabHtml(): string {
                 <button type="button" class="mcx-stepper-btn" data-act="drawer-ch-inc" title="${t('mcx.mixNextCh')}"><svg width="8" height="8" viewBox="0 0 10 10" aria-hidden="true"><path d="M3 1.5L7 5l-4 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               </div>
             </div>
-            <button type="button" class="mcx-drawer-tr-btn is-active" data-act="drawer-tr" title="${t('mcx.mixFollowTrTitle')}">TR</button>
           </div>
-          <div class="mcx-drawer-stem-row" style="display:flex;align-items:center;justify-content:space-between;gap:6px;padding:3px 0 5px;font-size:10px;">
-            <span style="font-weight:700;color:var(--color-text-secondary);font-size:9px;letter-spacing:0.04em;">DAW STEM:</span>
-            <button type="button" class="mcx-stem-dest-btn" data-act="drawer-stem" id="drawer-stem-val" title="Encaminamiento a bus estéreo en DAW (MAIN L/R o AUX STEM 02..16)" style="font-size:9px;font-weight:700;padding:2px 6px;border-radius:3px;border:1px solid var(--color-border-subtle);background:var(--color-control-bg);color:var(--color-accent);cursor:pointer;font-family:inherit;">MAIN L/R</button>
+          <div class="mcx-drawer-stem-row">
+            <span class="mcx-drawer-stem-lbl">DAW STEM:</span>
+            <button type="button" class="mcx-stem-dest-btn" data-act="drawer-stem" id="drawer-stem-val" title="${t('mcx.mixStemTitle')}">MAIN L/R</button>
           </div>
           <div class="mcx-channel-body">
             <div class="mcx-drawer-ms-group">

@@ -7,7 +7,7 @@
 import {
   MIDI_SOURCE_TYPES, attachMidiLearnUI, createMidiLearnDrawerContent, createMidiLearnStore,
 } from '@abdsynths/shared/components/midiLearn.js';
-import { attachDialogDrag, bringToFront } from '@abdsynths/shared/diagnostic-probe';
+import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxHostBridge, McxMidiDevicesDto, McxParamKey } from '../bridge/McxHostBridge';
 import { webMidiService } from '../midi/McxWebMidiService';
 import type { McxAppState } from './McxAppState';
@@ -46,7 +46,7 @@ const LEARNABLE_PARAMS: LearnParamDef[] = [
 ];
 
 export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) {
-  let dialogEl: HTMLDialogElement | null = null;
+  let shell: ModalDialogInstance | null = null;
   const nrpnState = new Map<string, { msb: number; lsb: number }>();
   const byIdx = new Map(LEARNABLE_PARAMS.map((p) => [p.index, p]));
   const byKey = new Map<string, LearnParamDef>(LEARNABLE_PARAMS.map((p) => [p.key, p]));
@@ -79,9 +79,9 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     bridge,
     onApplied: (prof, reason) => {
       state.setLcdLine2(`MIDI LEARN: ${prof.displayName} (${reason})`);
-      if (dialogEl?.open) openDrawer(-1);
+      if (shell?.isOpen()) openDrawer(-1);
     },
-    onCatalogChanged: () => { if (dialogEl?.open) openDrawer(-1); },
+    onCatalogChanged: () => { if (shell?.isOpen()) openDrawer(-1); },
   });
   bridge.onMidiLearnProfiles((json) => detector.setCatalogJson(json));
   bridge.onMidiLearnAutoDetect((ev) => detector.handleNativeAutoDetect(ev));
@@ -100,46 +100,25 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     host.appendChild(bar);
   };
 
-  const closeDrawer = () => {
-    if (dialogEl) {
-      if (typeof dialogEl.close === 'function' && dialogEl.open) {
-        try { dialogEl.close(); } catch { dialogEl.removeAttribute('open'); }
-      }
-      dialogEl.removeAttribute('open');
-    }
-  };
+  const closeDrawer = () => { shell?.close(); };
   const toggleDrawer = (focusParamIndex = -1) => {
-    if (dialogEl?.hasAttribute('open') || dialogEl?.open) closeDrawer(); else openDrawer(focusParamIndex);
+    if (shell?.isOpen()) closeDrawer(); else openDrawer(focusParamIndex);
   };
 
   const openDrawer = (focusParamIndex = -1) => {
-    if (!dialogEl) {
-      dialogEl = document.createElement('dialog');
-      dialogEl.className = 'mcx-midilearn-dialog';
-      dialogEl.setAttribute('aria-label', 'MIDI Learn Matrix');
-      dialogEl.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { ev.preventDefault(); closeDrawer(); } });
-      dialogEl.addEventListener('cancel', (ev) => { ev.preventDefault(); closeDrawer(); });
-      dialogEl.addEventListener('click', (ev) => {
-        if ((ev.target as HTMLElement).closest('.mcx-modal-close-btn, [data-act="close"], #btn-ml-close')) {
-          ev.preventDefault(); ev.stopPropagation(); closeDrawer();
-        }
+    if (!shell) {
+      shell = createModalDialog({
+        className: 'mcx-midilearn-dialog', badge: 'MIDI LEARN',
+        title: 'MATRIZ MIDI LEARN & CC / NRPN', subtitle: 'Mapeo N:M & Auto-Detección',
+        size: 'lg', mode: 'modeless', closeLabel: 'Cerrar (Esc)',
+        subbar: '<div class="mcx-midilearn-actions">'
+          + '<button type="button" class="abd-kit-btn" id="mcx-ml-btn-badges" title="Mostrar insignias en panel">Insignias</button>'
+          + '<button type="button" class="abd-kit-btn" id="mcx-ml-btn-imp" title="Importar mapa JSON">Importar</button>'
+          + '<button type="button" class="abd-kit-btn" id="mcx-ml-btn-exp" title="Exportar mapa JSON">Exportar</button>'
+          + '<button type="button" class="abd-kit-btn" id="mcx-ml-btn-clr" title="Limpiar todas las asignaciones">Limpiar</button>'
+          + '</div>',
       });
-      document.body.appendChild(dialogEl);
     }
-    dialogEl.innerHTML = '';
-    const head = document.createElement('div');
-    head.className = 'mcx-midilearn-head'; head.setAttribute('data-drag-handle', '');
-    head.innerHTML = '<div class="mcx-midilearn-title-wrap"><span class="mcx-midilearn-badge">MIDI LEARN</span><h2 class="mcx-midilearn-title">MATRIZ MIDI LEARN &amp; CC / NRPN</h2><span class="mcx-midilearn-sub">Mapeo N:M &amp; Auto-Detección</span></div>'
-      + '<div class="mcx-midilearn-actions">'
-      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-badges" title="Mostrar insignias en panel">Insignias</button>'
-      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-imp" title="Importar mapa JSON">Importar</button>'
-      + '<button type="button" class="btn btn-xs btn-outline" id="mcx-ml-btn-exp" title="Exportar mapa JSON">Exportar</button>'
-      + '<button type="button" class="btn btn-xs btn-outline btn-danger" id="mcx-ml-btn-clr" title="Limpiar todas las asignaciones">Limpiar</button>'
-      + '<button type="button" class="mcx-modal-close-btn" data-act="close" aria-label="Cerrar (Esc)"><svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>'
-      + '</div>';
-    attachDialogDrag(dialogEl, head);
-    dialogEl.appendChild(head);
-
     const body = document.createElement('div');
     body.className = 'mcx-midilearn-body';
     if (detector.getProfiles().length === 0) void detector.refreshProfiles();
@@ -149,19 +128,17 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     });
     content.querySelector('.drawer-header')?.remove();
     body.appendChild(content);
-    dialogEl.appendChild(body);
+    shell.setContent(body);
 
-    const closeBtn = head.querySelector<HTMLButtonElement>('.mcx-modal-close-btn');
-    if (closeBtn) {
-      closeBtn.onclick = (e) => { e.preventDefault(); e.stopPropagation(); closeDrawer(); };
-    }
-    head.querySelector('#mcx-ml-btn-badges')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-overlay-toggle')?.click());
-    head.querySelector('#mcx-ml-btn-imp')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-import')?.click());
-    head.querySelector('#mcx-ml-btn-exp')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-export')?.click());
-    head.querySelector('#mcx-ml-btn-clr')?.addEventListener('click', () => content.querySelector<HTMLButtonElement>('#btn-ml-clear-all')?.click());
-
-    if (!dialogEl.open) { if (typeof dialogEl.show === 'function') dialogEl.show(); else dialogEl.setAttribute('open', ''); }
-    bringToFront(dialogEl);
+    const bindSub = (id: string, target: string) => {
+      const btn = shell?.subbar.querySelector<HTMLButtonElement>(id);
+      if (btn) btn.onclick = () => content.querySelector<HTMLButtonElement>(target)?.click();
+    };
+    bindSub('#mcx-ml-btn-badges', '#btn-ml-overlay-toggle');
+    bindSub('#mcx-ml-btn-imp', '#btn-ml-import');
+    bindSub('#mcx-ml-btn-exp', '#btn-ml-export');
+    bindSub('#mcx-ml-btn-clr', '#btn-ml-clear-all');
+    shell.open();
   };
 
   const ui = attachMidiLearnUI({
@@ -201,6 +178,6 @@ export function mountMidiLearnWiring(bridge: McxHostBridge, state: McxAppState) 
     store, detector, openDrawer, closeDrawer, toggleDrawer,
     onMidiDevices: (dto: McxMidiDevicesDto) => detector.handleMidiDevices(dto),
     refreshUi: () => ui.refresh(),
-    destroy: () => { unsubMidi(); ui.destroy(); dialogEl?.remove(); },
+    destroy: () => { unsubMidi(); ui.destroy(); shell?.destroy(); shell = null; },
   };
 }

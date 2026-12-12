@@ -199,7 +199,7 @@ int main()
         e.prepare(44100.0);
         const auto d0 = e.getRegisteredEngineDescriptor(0), d1 = e.getRegisteredEngineDescriptor(1), d2 = e.getRegisteredEngineDescriptor(2);
         const auto d3 = e.getRegisteredEngineDescriptor(3), d4 = e.getRegisteredEngineDescriptor(4), d5 = e.getRegisteredEngineDescriptor(5), d6 = e.getRegisteredEngineDescriptor(6);
-        check(e.getRegisteredEngineTypeCount() == 20 && mockType == 19 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
+        check(e.getRegisteredEngineTypeCount() == 21 && mockType == 20 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
                   d0.supportsBankArchives && std::string(d1.typeId) == "external_midi" && std::string(d2.typeId) == "mcs48_synth" &&
                   std::string(d3.typeId) == "la50_synth" && std::string(d4.typeId) == "cm32_synth" && std::string(d5.typeId) == "jv880_synth" &&
                   std::string(d6.typeId) == "tb303_synth" && std::string(e.getRegisteredEngineDescriptor(7).typeId) == "emax_synth" &&
@@ -211,6 +211,7 @@ int main()
                    std::string(e.getRegisteredEngineDescriptor(16).typeId) == "akai_z48_synth" &&
                     std::string(e.getRegisteredEngineDescriptor(17).typeId) == "eos_synth" &&
                     std::string(e.getRegisteredEngineDescriptor(18).typeId) == "roland_s7xx_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(19).typeId) == "mikrovius_synth" &&
                    !(*mocks)[0].renderBlock(nullptr, nullptr, 0),
               "T1: McxEngineRegistry registers all engines, including EOS, Akai Z4/Z8 and Roland S-7xx, plus MockAnalogVa");
 

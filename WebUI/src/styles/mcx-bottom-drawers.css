@@ -1,31 +1,12 @@
 /* ABDMCX0X -- Bottom Drawers & Part Modeless Dialog (100% tokenized, 0 #hex) */
 
 dialog.mcx-tone-dialog {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  z-index: var(--z-modal, 9999);
-  padding: 0;
-  width: min(840px, 95vw);
-  max-height: 88vh;
-  box-sizing: border-box;
-  background: var(--color-bg-base);
-  border: 1px solid var(--color-panel-border-strong);
-  border-radius: var(--radius-lg, 8px);
-  box-shadow: var(--shadow-elevation-3, 0 20px 52px rgba(0, 0, 0, 0.5));
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  color: var(--color-text-main);
+  width: min(860px, 96vw);
+  max-height: 90vh;
 }
 
-dialog.mcx-tone-dialog:not([open]) {
-  display: none;
-}
-
-dialog.mcx-tone-dialog::backdrop {
-  background: transparent;
-  pointer-events: none;
+dialog.mcx-tone-dialog .abd-modal-body {
+  padding: var(--space-3);
 }
 
 dialog.mcx-tone-dialog.is-dragging,
@@ -110,24 +91,6 @@ dialog.mcx-tone-dialog.is-dragging .mcx-drawer-head {
   line-height: 1.2;
 }
 
-.mcx-drawer-route-pill {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  font-weight: 800;
-  padding: 2px 8px;
-  border-radius: var(--radius-xs);
-  border: 1px solid var(--color-panel-border);
-  background: var(--color-panel-surface-elevated);
-  color: var(--color-text-main);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-
-.mcx-drawer-route-pill:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
-}
-
 .mcx-drawer-mute-badge {
   font-family: var(--font-mono);
   font-size: 9px;
@@ -140,39 +103,6 @@ dialog.mcx-tone-dialog.is-dragging .mcx-drawer-head {
 
 .mcx-drawer-mute-badge.is-hidden {
   display: none;
-}
-
-.mcx-drawer-tablist {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  background: var(--color-panel-bg);
-  padding: 2px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--color-panel-border-dim);
-}
-
-.mcx-drawer-tab {
-  appearance: none;
-  border: none;
-  background: transparent;
-  color: var(--color-text-dim);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 800;
-  padding: 3px 10px;
-  border-radius: var(--radius-xs);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-
-.mcx-drawer-tab:hover {
-  color: var(--color-text-main);
-}
-
-.mcx-drawer-tab[aria-selected="true"] {
-  background: var(--color-accent);
-  color: var(--color-bg-base);
 }
 
 .mcx-drawer-close-btn {
@@ -202,28 +132,4 @@ dialog.mcx-tone-dialog.is-dragging .mcx-drawer-head {
   padding: var(--space-3);
   display: flex;
   flex-direction: column;
-}
-
-.mcx-tab-panels {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.mcx-tab-panel {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.mcx-tab-panel[hidden] {
-  display: none !important;
-}
-
-.mcx-tab-pane-inner {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
 }

@@ -5,6 +5,7 @@
 
 #include <cmath>
 #include <cstdio>
+#include <memory>
 #include <vector>
 
 using namespace abdmcx;
@@ -61,7 +62,9 @@ int main()
 
     // T1: Idle sequencer emits 0 audio and 0 MIDI
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         McxMidiOutQueue<1024> q;
         e.setOutboundMidiQueue(&q);
         e.prepare(44100.0);
@@ -74,7 +77,9 @@ int main()
 
     // T2: Internal PPQ pattern playback renders audio and releases cleanly after durationTicks
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         e.prepare(44100.0);
         e.part(0).reverbSend = 0.0f;
         e.part(0).chorusSend = 0.0f;
@@ -94,7 +99,9 @@ int main()
 
     // T3: ExternalMidi track emits 0x90/0x80 with sampleOffset and 0 internal voices
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         McxMidiOutQueue<1024> q;
         e.setOutboundMidiQueue(&q);
         e.prepare(44100.0);
@@ -125,7 +132,9 @@ int main()
 
     // T4: Sample-accurate MIDI Clock 0xFA / 0xF8 (24 PPQ -> 48..49/s at 120 BPM) / 0xFC
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         McxMidiOutQueue<1024> q;
         e.setOutboundMidiQueue(&q);
         e.prepare(44100.0);
@@ -178,7 +187,10 @@ int main()
     // T5: GrooveShuffleEngine real swing delays even 16th steps while downbeat stays intact
     {
         auto measureStep1 = [](float swing50to75, int& outDownbeat, int& outStep1) {
-            McxEngine e;
+            // McxEngine ocupa ~221 KB: en pila el marco de esta lambda pasa de 300 KB y
+            // agota una pila de 384 KB sin ninguna recursion. Se mantiene en heap.
+            auto engineOwner = std::make_unique<McxEngine>();
+            McxEngine& e = *engineOwner;
             McxMidiOutQueue<1024> q;
             e.setOutboundMidiQueue(&q);
             e.prepare(44100.0);
@@ -207,7 +219,9 @@ int main()
 
     // T6: Hot lock-free double-buffer pattern swap releases ringing notes cleanly
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         McxMidiOutQueue<1024> q;
         e.setOutboundMidiQueue(&q);
         e.prepare(44100.0);
@@ -233,7 +247,9 @@ int main()
 
     // T7: Parameter motion lane playback updates Filter Cutoff
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         e.prepare(44100.0);
         McxPatternSequencer::PartPattern pat {};
         pat.motionLanes[0].paramId = 0; // Cutoff
@@ -252,7 +268,9 @@ int main()
 
     // T8: DAW host transport sync starts at 140 BPM and stops with 0xFC
     {
-        McxEngine e;
+        // McxEngine ocupa ~221 KB: en pila cada bloque se acerca al limite de 1 MiB por marco.
+        auto engineOwner = std::make_unique<McxEngine>();
+        McxEngine& e = *engineOwner;
         McxMidiOutQueue<1024> q;
         e.setOutboundMidiQueue(&q);
         e.prepare(44100.0);

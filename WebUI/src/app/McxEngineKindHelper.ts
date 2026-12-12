@@ -5,6 +5,8 @@
  * Strictly < 100 lines. 0 #hex colors.
  */
 
+import { isRegisteredAlgorithmicEngine } from '@abdsynths/shared/components/synth-engines';
+
 export const ALGORITHMIC_ENGINE_TYPES = new Set<string>([
   'tb303_synth',
   'abyssmind_synth',
@@ -17,7 +19,8 @@ export const ALGORITHMIC_ENGINE_TYPES = new Set<string>([
 
 export function isAlgorithmicEngine(engineTypeId?: string): boolean {
   if (!engineTypeId) return false;
-  return ALGORITHMIC_ENGINE_TYPES.has(engineTypeId.toLowerCase());
+  return isRegisteredAlgorithmicEngine(engineTypeId)
+    || ALGORITHMIC_ENGINE_TYPES.has(engineTypeId.toLowerCase());
 }
 
 export function requiresPcmWavePool(engineTypeId?: string, engineKind?: string): boolean {

@@ -9,15 +9,15 @@
 # entrada. Ver DOCS/AUDITORIA_LIMITES_LINEAS.md seccion 2.
 
 WebUI/src/app/McxAppState.ts	552
-Source/Core/McxMultiBankManager.cpp	432
-Tests/McxPhase8MultiEngineTests.cpp	393
-Source/DSP/Core/McxEngineRegistry.cpp	381
+Source/Core/McxMultiBankManager.cpp	491
+Tests/MikroViusSoundEngineTests.cpp	538
+Tests/McxPhase8MultiEngineTests.cpp	433
+Source/DSP/Core/McxEngineRegistry.cpp	403
 Source/DSP/FX/McxOutputAndFx.cpp	365
-Source/Plugin/PluginProcessor.cpp	327
+Source/Plugin/PluginProcessor.cpp	335
 Tests/McxPhase10RackChassisTests.cpp	307
-Source/Wasm/WasmBridge.cpp	300
+Source/Wasm/WasmBridge.cpp	307
 WebUI/src/ui/McxSongDrawerViews.ts	261
 WebUI/src/styles/mcx-base.css	256
-WebUI/src/main.ts	251
 WebUI/src/ui/McxSongDrawer.ts	238
 WebUI/src/app/McxSessionHydrator.ts	204

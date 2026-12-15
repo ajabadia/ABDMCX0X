@@ -55,7 +55,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     const ps = this.opts.getPartState(), engIdx = ps.engineTypeIndex ?? ((ps.routeMode ?? 0) === 1 ? 1 : 0), catalog = this.opts.getCatalog();
     const f = catalog.find((e) => e.index === engIdx) ?? (ps.engineTypeId ? catalog.find((e) => e.typeId === ps.engineTypeId) : undefined);
     const tid = f?.typeId || ps.engineTypeId || 'structured_rompler';
-    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' || tid === 'mikrovius_synth' ? 'sysex' : 'presets'));
+    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' || tid === 'emulator1_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' || tid === 'mikrovius_synth' ? 'sysex' : 'presets'));
     if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances, libraryMode };
     return { typeId: tid, displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16, libraryMode };
   }

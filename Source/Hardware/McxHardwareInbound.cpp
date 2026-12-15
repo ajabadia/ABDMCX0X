@@ -68,6 +68,14 @@ void applyDirectRolandDt1(McxEngine& eng, int partIdx, std::uint8_t model, const
         else if (addr[3] == 0x4B) { std::snprintf(key, sizeof(key), "p%d.resonance", pn); (void)eng.setPartEngineParamByKey(partIdx, key, std::clamp(static_cast<float>(v) / 130.0f, 0.0f, 0.98f)); }
         else if (addr[3] == 0x5C) { std::snprintf(key, sizeof(key), "p%d.level", pn); (void)eng.setPartEngineParamByKey(partIdx, key, static_cast<float>(v) / 127.0f); }
     }
+    else if (model == 0x42 && addr[0] == 0x40 && (addr[1] & 0xF0) == 0x10)
+    {
+        if (addr[2] == 0x20) (void)eng.setPartEngineParamByKey(partIdx, "tvf.cutoff", 20.0f * std::pow(1000.0f, static_cast<float>(v) / 127.0f));
+        else if (addr[2] == 0x21) (void)eng.setPartEngineParamByKey(partIdx, "tvf.resonance", std::clamp(static_cast<float>(v) / 130.0f, 0.0f, 0.98f));
+        else if (addr[2] == 0x23) (void)eng.setPartEngineParamByKey(partIdx, "tva.attack", 0.5f + std::pow(static_cast<float>(v) / 127.0f, 2.0f) * 2500.0f);
+        else if (addr[2] == 0x24) (void)eng.setPartEngineParamByKey(partIdx, "tva.decay", 10.0f + (static_cast<float>(v) / 127.0f) * 4000.0f);
+        else if (addr[2] == 0x26) (void)eng.setPartEngineParamByKey(partIdx, "tva.release", 10.0f + (static_cast<float>(v) / 127.0f) * 5000.0f);
+    }
 }
 
 } // namespace
@@ -93,9 +101,9 @@ void McxHardwareBridge::applyInternalSemanticParam(std::uint8_t partIdx, std::ui
     else if (roleHash == kModulationWheel) p.semanticOffsets.vibratoDepth = n;
     else if (roleHash == kVectorJoystickX) { p.vectorX = std::clamp(n * 2.0f - 1.0f, -1.0f, 1.0f); (void)engine_.setPartEngineParamByKey(partIdx, "vector.x", p.vectorX); }
     else if (roleHash == kVectorJoystickY) { p.vectorY = std::clamp(n * 2.0f - 1.0f, -1.0f, 1.0f); (void)engine_.setPartEngineParamByKey(partIdx, "vector.y", p.vectorY); }
-    else if (roleHash == kLfo1Rate) { (void)engine_.setPartEngineParamByKey(partIdx, "lfo1.rate", 0.05f * std::pow(800.0f, n)); (void)engine_.setPartEngineParamByKey(partIdx, "u.lfo0.rate", n * 100.0f); (void)engine_.setPartEngineParamByKey(partIdx, "lfoRate", n); }
-    else if (roleHash == kPortamentoGlideTime) { (void)engine_.setPartEngineParamByKey(partIdx, "porta.timeMs", n * 5000.0f); (void)engine_.setPartEngineParamByKey(partIdx, "portaTime", n * 100.0f); }
-    else if (roleHash == kPortamentoSwitch) { const float sw = n >= 0.5f ? 1.0f : 0.0f; (void)engine_.setPartEngineParamByKey(partIdx, "porta.enabled", sw); (void)engine_.setPartEngineParamByKey(partIdx, "portaSwitch", sw); }
+    else if (roleHash == kLfo1Rate) { (void)engine_.setPartEngineParamByKey(partIdx, "lfo1.rate", 0.05f * std::pow(800.0f, n)); (void)engine_.setPartEngineParamByKey(partIdx, "u.lfo0.rate", n * 100.0f); (void)engine_.setPartEngineParamByKey(partIdx, "lfoRate", n); (void)engine_.setPartEngineParamByKey(partIdx, "lfo.rate", 0.05f * std::pow(400.0f, n)); }
+    else if (roleHash == kPortamentoGlideTime) { (void)engine_.setPartEngineParamByKey(partIdx, "porta.timeMs", n * 5000.0f); (void)engine_.setPartEngineParamByKey(partIdx, "portaTime", n * 100.0f); (void)engine_.setPartEngineParamByKey(partIdx, "voice.portaTime", n * 5000.0f); }
+    else if (roleHash == kPortamentoSwitch) { const float sw = n >= 0.5f ? 1.0f : 0.0f; (void)engine_.setPartEngineParamByKey(partIdx, "porta.enabled", sw); (void)engine_.setPartEngineParamByKey(partIdx, "portaSwitch", sw); (void)engine_.setPartEngineParamByKey(partIdx, "voice.portaOn", sw); }
     else if (roleHash == kOsc1Waveform) { (void)engine_.setPartEngineParamByKey(partIdx, "wave", n >= 0.5f ? 1.0f : 0.0f); (void)engine_.setPartEngineParamByKey(partIdx, "voice", std::round(n * 99.0f)); }
     else if (roleHash == kOsc1CoarseTune) (void)engine_.setPartEngineParamByKey(partIdx, "coarse", std::round((n - 0.5f) * 48.0f));
     else if (roleHash == kOsc1FineTune) { (void)engine_.setPartEngineParamByKey(partIdx, "fine", (n - 0.5f) * 200.0f); (void)engine_.setPartEngineParamByKey(partIdx, "voiceTune", n); }
@@ -124,14 +132,15 @@ void McxHardwareBridge::applyInternalDrumParam(std::uint8_t partIdx, std::uint8_
     if (partIdx >= McxEngine::kNumParts || slotIdx >= 128) return;
     auto& slot = engine_.part(partIdx).drumSlots[slotIdx];
     const float n = std::clamp(normalizedVal, 0.0f, 1.0f);
-    const char* sub = nullptr; float engVal = n;
-    if (roleHash == kDrumKeyPitch) { engVal = (rawMidiByte >= 0) ? (static_cast<float>(rawMidiByte - 64) * 0.5f) : ((n - 0.5f) * 24.0f); slot.pitchKeyTrack = engVal; sub = "pitchKeyTrack"; }
+    const char* sub = nullptr; const char* alt = nullptr; float engVal = n;
+    if (roleHash == kDrumKeyPitch) { engVal = (rawMidiByte >= 0) ? (static_cast<float>(rawMidiByte - 64) * 0.5f) : ((n - 0.5f) * 24.0f); slot.pitchKeyTrack = engVal; sub = "pitchKeyTrack"; alt = "pitch"; }
     else if (roleHash == kDrumKeyLevel) { slot.level = n; sub = "level"; }
     else if (roleHash == kDrumKeyPan) { engVal = (rawMidiByte >= 0) ? (static_cast<float>(rawMidiByte - 64) / 64.0f) : std::clamp((n - 0.5f) * 2.0f, -1.0f, 1.0f); slot.pan = engVal; sub = "pan"; }
-    else if (roleHash == kDrumKeyReverbSend) { slot.reverbSend = n; sub = "reverbSend"; }
-    else if (roleHash == kDrumKeyChorusSend) { slot.chorusSend = n; sub = "chorusSend"; }
+    else if (roleHash == kDrumKeyReverbSend) { slot.reverbSend = n; sub = "reverbSend"; alt = "reverb"; }
+    else if (roleHash == kDrumKeyChorusSend) { slot.chorusSend = n; sub = "chorusSend"; alt = "chorus"; }
     else if (roleHash == kDrumKeyDelaySend) { slot.delaySend = n; sub = "delaySend"; }
     if (sub) { char key[36]; std::snprintf(key, sizeof(key), "drum.%u.%s", static_cast<unsigned>(slotIdx), sub); (void)engine_.setPartEngineParamByKey(partIdx, key, engVal); }
+    if (alt) { char key[36]; std::snprintf(key, sizeof(key), "drum.%u.%s", static_cast<unsigned>(slotIdx), alt); (void)engine_.setPartEngineParamByKey(partIdx, key, engVal); }
 }
 
 bool McxHardwareBridge::processInboundCc(std::uint8_t ch1to16, std::uint8_t cc, std::uint8_t val, int midiInPortIdx) noexcept

@@ -59,7 +59,12 @@ function buildDynamicBanksIndex(banksDir: string) {
   const entries: Array<Record<string, unknown>> = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, 'utf8')) : [];
   const known = new Set(entries.map((e) => String(e.filename || '').toLowerCase()));
   if (!fs.existsSync(banksDir)) return entries;
-  for (const fn of fs.readdirSync(banksDir).filter((f) => f.toLowerCase().endsWith('.abdbank')).sort()) {
+  const listBanks = (dir: string, rel: string): string[] => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+    const r = rel ? `${rel}/${d.name}` : d.name;
+    if (d.isDirectory()) return d.name === 'PENDING' ? [] : listBanks(path.join(dir, d.name), r);
+    return d.name.toLowerCase().endsWith('.abdbank') ? [r] : [];
+  }).sort();
+  for (const fn of listBanks(banksDir, '')) {
     if (!known.has(fn.toLowerCase())) entries.push(readAbdbankMeta(path.join(banksDir, fn), fn));
   }
   return entries.map((e) => {
@@ -138,7 +143,7 @@ export default defineConfig({
           'roland-d550.webp', 'roland-jv880.webp', 'roland-s7xx.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
           'roland-tr808.webp', 'roland-tr909.webp', 'roland-tr707.webp', 'roland-tr727.webp', 'roland-tr606.webp',
           'roland-tr626.webp', 'roland-tr505.webp', 'emu-sp12.webp', 'oberheim-dmx.webp', 'oberheim-dx.webp', 'casio-rz1.webp',
-          'boss-dr550-mkii.webp', 'boss-dr660.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp', 'mikrovius.webp',
+          'boss-dr550-mkii.webp', 'boss-dr660.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp', 'mikrovius.webp', 'roland-mc303.webp',
         ].map((f) => path.join('models', f));
         for (const rel of [
           'bender.png', path.join('backgrounds', 'bg_tile512.webp'), path.join('backgrounds', 'bg_neutral.webp'), ...FX_MODELS, ...ENGINE_FACEPLATES, ...MODEL_COVERS,

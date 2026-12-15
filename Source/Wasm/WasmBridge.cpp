@@ -11,6 +11,7 @@
 #include "SynthEngines/AkaiS3K/AkaiS3KBankLoader.h"
 #include "SynthEngines/AkaiZ48/AkaiZ48BankLoader.h"
 #include "SynthEngines/Eos/EmuEosBankLoader.h"
+#include "SynthEngines/Emulator1/Emulator1BankLoader.h"
 
 #include <algorithm>
 #include <cmath>
@@ -94,6 +95,12 @@ public:
         const auto* bank = bankManager_.getBank(slot);
         if (bank == nullptr)
             return 0;
+
+        if (abd::emulator1::Emulator1BankLoader::hasBlock(*bank)) {
+            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+            (void)engine_.selectPartEngineById(part, "emulator1_synth");
+            return bankManager_.loadEmulator1ProgramToPart(slot, engine_, part) ? 1 : 0;
+        }
 
         if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) {
             const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);

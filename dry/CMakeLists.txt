@@ -105,6 +105,7 @@ target_link_libraries(abdmcx0x_engine PUBLIC
     ABDShared::Tb303Synth
     ABDShared::EmaxSynth
     ABDShared::EosSynth
+    ABDShared::Emulator1Synth
     ABDShared::AkaiS56Synth
     ABDShared::AkaiS950Synth
     ABDShared::AkaiS3KSynth
@@ -113,6 +114,7 @@ target_link_libraries(abdmcx0x_engine PUBLIC
     ABDShared::AkaiZ48Curves
     ABDShared::RolandS7xxSynth
     ABDShared::MikroViusSynth
+    ABDShared::Mc303Synth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects

@@ -5,6 +5,7 @@
 
 import {
   EMAX_FACTORY_PRESETS,
+  EMULATOR1_FACTORY_PRESETS,
   EOS_FACTORY_PRESETS,
   TB303_FACTORY_PRESETS,
   buildDefaultRomplerFlatState,
@@ -26,6 +27,7 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   tb303_synth: '/assets/models/roland-tb303.webp',
   emax_synth: '/assets/models/emu-emax2.webp',
   eos_synth: '/assets/models/emu-eos.webp',
+  emulator1_synth: '/assets/models/emu-emulator1.webp',
   tr808_synth: '/assets/models/roland-tr808.webp',
   tr909_synth: '/assets/models/roland-tr909.webp',
   tr_digital_synth: '/assets/models/roland-tr707.webp',
@@ -36,6 +38,7 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   akai_z48_synth: '/assets/models/akai-z48.webp',
   roland_s7xx_synth: '/assets/models/roland-s7xx.webp',
   mikrovius_synth: '/assets/models/mikrovius.webp',
+  mc303_synth: '/assets/models/roland-mc303.webp',
 };
 
 export function resolveTrDigitalCover(name?: string, presetIndex?: number): string {
@@ -73,11 +76,15 @@ export function getEngineFactoryPresetSnapshot(typeId: string, presetIndex: numb
     const p = EOS_FACTORY_PRESETS[presetIndex] ?? EOS_FACTORY_PRESETS[0];
     return p ? extractNumericMap(p) : null;
   }
+  if (typeId === 'emulator1_synth') {
+    const p = EMULATOR1_FACTORY_PRESETS[presetIndex] ?? EMULATOR1_FACTORY_PRESETS[0];
+    return p ? extractNumericMap(p) : null;
+  }
   return null;
 }
 
 export function buildInitialEngineFlatState(typeId: string, partState: Record<string, any> = {}): Record<string, number> {
-  if (typeId === 'tb303_synth' || typeId === 'emax_synth') {
+  if (typeId === 'tb303_synth' || typeId === 'emax_synth' || typeId === 'eos_synth' || typeId === 'emulator1_synth') {
     return getEngineFactoryPresetSnapshot(typeId, partState.factoryPresetIndex ?? 0) ?? {};
   }
   return buildDefaultRomplerFlatState(partState);

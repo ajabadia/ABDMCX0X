@@ -68,6 +68,8 @@ public:
     bool loadAkaiZ48ProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
     /** Aplica el bloque `eos` (E5P1 decodificado) del banco a una parte. */
     bool loadEosProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
+    /** Aplica el bloque `emulator1` del banco a una parte. */
+    bool loadEmulator1ProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const;
     bool assignWaveToPart(int bankSlot, int waveIndex, bool isDrumSlot, int targetIndex, McxEngine& engine, int partIdx) const;
 
     void clear() noexcept;

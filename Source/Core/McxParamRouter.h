@@ -33,28 +33,22 @@ inline void applyWebPartParam(McxEngine& engine, int partIdx, int paramId, float
     switch (paramId)
     {
     case 0: // Filter Cutoff (Hz from normalized 0..1)
-        setAllPartialsEngineParam(se, {"p1.cutoffHz", "p2.cutoffHz", "p3.cutoffHz", "p4.cutoffHz"},
-            20.0f * std::pow(1000.0f, std::clamp(value, 0.0f, 1.0f)));
+        { const float hz = 20.0f * std::pow(1000.0f, std::clamp(value, 0.0f, 1.0f)); setAllPartialsEngineParam(se, {"p1.cutoffHz", "p2.cutoffHz", "p3.cutoffHz", "p4.cutoffHz"}, hz); if (se) (void)se->setParamByKey("tvf.cutoff", hz); }
         break;
     case 1: // Filter Resonance (0..1)
-        setAllPartialsEngineParam(se, {"p1.resonance", "p2.resonance", "p3.resonance", "p4.resonance"},
-            std::clamp(value, 0.0f, 0.98f));
+        { const float res = std::clamp(value, 0.0f, 0.98f); setAllPartialsEngineParam(se, {"p1.resonance", "p2.resonance", "p3.resonance", "p4.resonance"}, res); if (se) (void)se->setParamByKey("tvf.resonance", res); }
         break;
     case 2: // Amp Attack ms (0..1)
-        setAllPartialsEngineParam(se, {"p1.amp.t1Ms", "p2.amp.t1Ms", "p3.amp.t1Ms", "p4.amp.t1Ms"},
-            0.5f + (value * value * 2500.0f));
+        { const float ms = 0.5f + (value * value * 2500.0f); setAllPartialsEngineParam(se, {"p1.amp.t1Ms", "p2.amp.t1Ms", "p3.amp.t1Ms", "p4.amp.t1Ms"}, ms); if (se) (void)se->setParamByKey("tva.attack", ms); }
         break;
     case 3: // Amp Decay ms (0..1)
-        setAllPartialsEngineParam(se, {"p1.amp.t2Ms", "p2.amp.t2Ms", "p3.amp.t2Ms", "p4.amp.t2Ms"},
-            10.0f + (value * 4000.0f));
+        { const float ms = 10.0f + (value * 4000.0f); setAllPartialsEngineParam(se, {"p1.amp.t2Ms", "p2.amp.t2Ms", "p3.amp.t2Ms", "p4.amp.t2Ms"}, ms); if (se) (void)se->setParamByKey("tva.decay", ms); }
         break;
     case 4: // Amp Sustain Level (0..1)
-        setAllPartialsEngineParam(se, {"p1.amp.l3", "p2.amp.l3", "p3.amp.l3", "p4.amp.l3"},
-            std::clamp(value, 0.0f, 1.0f));
+        { const float sus = std::clamp(value, 0.0f, 1.0f); setAllPartialsEngineParam(se, {"p1.amp.l3", "p2.amp.l3", "p3.amp.l3", "p4.amp.l3"}, sus); if (se) (void)se->setParamByKey("tva.sustain", sus); }
         break;
     case 5: // Amp Release ms (0..1)
-        setAllPartialsEngineParam(se, {"p1.amp.t4Ms", "p2.amp.t4Ms", "p3.amp.t4Ms", "p4.amp.t4Ms"},
-            10.0f + (value * 5000.0f));
+        { const float ms = 10.0f + (value * 5000.0f); setAllPartialsEngineParam(se, {"p1.amp.t4Ms", "p2.amp.t4Ms", "p3.amp.t4Ms", "p4.amp.t4Ms"}, ms); if (se) (void)se->setParamByKey("tva.release", ms); }
         break;
     case 6: // Part Level (0..1)
         p.level = std::clamp(value, 0.0f, 1.0f);
@@ -211,21 +205,21 @@ inline void applyWebPartParam(McxEngine& engine, int partIdx, int paramId, float
     case 55:
         if (se != nullptr) {
             const float on = (value >= 0.5f) ? 1.0f : 0.0f;
-            (void)se->setParamByKey("porta.enabled", on); (void)se->setParamByKey("portaSwitch", on);
+            (void)se->setParamByKey("porta.enabled", on); (void)se->setParamByKey("portaSwitch", on); (void)se->setParamByKey("voice.portaOn", on);
             if (on < 0.5f) (void)se->setParamByKey("glide", 0.0f);
         }
         break;
     case 56:
         if (se != nullptr) {
             const float ms = std::clamp(value, 0.0f, 5000.0f);
-            (void)se->setParamByKey("porta.timeMs", ms); (void)se->setParamByKey("portaTime", std::clamp(ms * 0.05f, 0.0f, 100.0f));
+            (void)se->setParamByKey("porta.timeMs", ms); (void)se->setParamByKey("portaTime", std::clamp(ms * 0.05f, 0.0f, 100.0f)); (void)se->setParamByKey("voice.portaTime", ms);
             (void)se->setParamByKey("glide", std::clamp(ms, 0.0f, 2000.0f)); (void)se->setParamByKey("slide", std::clamp(ms, 2.0f, 360.0f));
         }
         break;
     case 57:
         if (se != nullptr) {
             const float leg = (value >= 0.5f) ? 1.0f : 0.0f;
-            (void)se->setParamByKey("porta.legato", leg); (void)se->setParamByKey("portaMode", leg);
+            (void)se->setParamByKey("porta.legato", leg); (void)se->setParamByKey("portaMode", leg); (void)se->setParamByKey("voice.legato", leg);
         }
         break;
     case 58: // Part Arp / Sequencer Enable (0/1)

@@ -10,6 +10,7 @@
 #include "SynthEngines/AkaiS3K/AkaiS3KBankLoader.h"
 #include "SynthEngines/AkaiZ48/AkaiZ48BankLoader.h"
 #include "SynthEngines/Eos/EmuEosBankLoader.h"
+#include "SynthEngines/Emulator1/Emulator1BankLoader.h"
 #include "SynthEngines/AkaiS950/AkaiS950ProgramLoader.h"
 
 #include <algorithm>
@@ -202,6 +203,13 @@ bool McxAudioProcessor::loadBankFromMemory(const std::uint8_t* data, std::size_t
         markEngineStateDirty(part);
         markSessionStateDirty();
         return true;
+    }
+    if (abd::emulator1::Emulator1BankLoader::hasBlock(*bank)) {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, "emulator1_synth");
+        const bool ok = multiBankManager_.loadEmulator1ProgramToPart(slot, engine_, part);
+        if (ok) { markEngineStateDirty(part); markSessionStateDirty(); }
+        return ok;
     }
     if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) {
         const int part = std::clamp(engine_.getFocusedPart(), 0, McxEngine::kNumParts - 1);

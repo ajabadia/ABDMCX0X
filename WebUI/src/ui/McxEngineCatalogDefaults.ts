@@ -33,6 +33,8 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 17, typeId: 'eos_synth', displayName: 'E-mu EOS / E4-E5 Player', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 18, typeId: 'roland_s7xx_synth', displayName: 'Roland S-7xx / S-5xx Sampler', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 19, typeId: 'mikrovius_synth', displayName: 'ABDMikroVius VA', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
+  { index: 20, typeId: 'mc303_synth', displayName: 'ABDRMC-303', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
+  { index: 21, typeId: 'emulator1_synth', displayName: 'E-mu Emulator I (1981)', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
 ];
 
 export function mergeEngineCatalog(incoming: McxEngineDescriptorDto[]): McxEngineDescriptorDto[] {

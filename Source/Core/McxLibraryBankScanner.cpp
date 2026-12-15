@@ -1,5 +1,6 @@
 #include "McxLibraryService.h"
 #include "McxMultiBankManager.h"
+#include "SynthEngines/Emulator1/Emulator1BankLoader.h"
 #include "SynthEngines/StructuredRompler/RomplerBankIndex.h"
 
 #include <cctype>
@@ -97,7 +98,9 @@ void McxLibraryService::scanBanksFolder(const std::filesystem::path& root)
         std::string lowerParent = parentName;
         for (char& ch : lowerParent) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
         const std::string bankEngineKind = (lowerParent == "emax") ? "emax_synth"
-            : (lowerParent == "eos" ? "eos_synth" : "structured_rompler");
+            : (lowerParent == "eos" ? "eos_synth"
+            : ((lowerParent == "emulator1" || lowerParent == "emulator_i" || (indexed && abd::emulator1::Emulator1BankLoader::hasBlock(index)))
+                ? "emulator1_synth" : "structured_rompler"));
 
         McxCatalogItem bankItem {};
         bankItem.filePath = filePath;

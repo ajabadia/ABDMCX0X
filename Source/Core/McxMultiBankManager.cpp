@@ -4,6 +4,7 @@
 #include "SynthEngines/AkaiS3K/AkaiS3KBankLoader.h"
 #include "SynthEngines/AkaiZ48/AkaiZ48BankLoader.h"
 #include "SynthEngines/Eos/EmuEosBankLoader.h"
+#include "SynthEngines/Emulator1/Emulator1BankLoader.h"
 
 #include <algorithm>
 #include <utility>
@@ -212,6 +213,38 @@ bool McxMultiBankManager::loadToneToPart(int bankSlot, int toneIndex, McxEngine&
         return true;
     }
 
+    if (engine.getPartEngineTypeIndex(clampedPart) == McxEngineRegistry::kEmulator1TypeIndex)
+    {
+        if (abd::emulator1::Emulator1BankLoader::hasBlock(*bank))
+            return loadEmulator1ProgramToPart(bankSlot, engine, clampedPart);
+
+        const auto* tone = bank->getTone(toneIndex);
+        if (tone == nullptr || tone->partialWaveIds[0].empty())
+            return false;
+        const auto handle = bank->acquireWaveOnDemand(tone->partialWaveIds[0], engine.wavePool());
+        if (handle == abd::rompler::kInvalidWaveHandle)
+            return false;
+
+        auto& emu1 = engine.engineRegistry().emulator1(clampedPart);
+        emu1.releaseActiveWaves();
+        abd::emulator1::Emulator1SoundEngine::ZoneFields fields {};
+        if (const auto* wave = engine.wavePool().get(handle))
+        {
+            fields.rootKey = wave->rootKey;
+            fields.loop = wave->isLooping;
+            fields.loopStart = wave->loopStart;
+            fields.loopEnd = wave->loopEnd;
+        }
+        if (!emu1.applyZone(0, fields, handle))
+            return false;
+        emu1.adoptWaveHandles({ handle });
+        emu1.setCurrentPresetName(tone->name);
+        part.isDrumKit = false; part.kind = McxPartKind::Chromatic; part.followGlobalTranspose = true;
+        part.bankSource.set(bankSlot, toneIndex, McxBankSourceBinding::Tone, bank->getBankId(), tone->id);
+        (void)engine.collectUnusedWaves();
+        return true;
+    }
+
     if (engine.getPartEngineTypeIndex(clampedPart) == McxEngineRegistry::kRolandS7xxTypeIndex)
     {
         const auto* tone = bank->getTone(toneIndex);
@@ -360,6 +393,32 @@ bool McxMultiBankManager::loadEosProgramToPart(int bankSlot, McxEngine& engine, 
     const auto* tone = bank->getTone(0);
     if (tone != nullptr)
         eos.setCurrentPresetName(tone->name);
+    auto& part = engine.part(clampedPart);
+    part.isDrumKit = false; part.kind = McxPartKind::Chromatic; part.followGlobalTranspose = true;
+    part.bankSource.set(bankSlot, 0, McxBankSourceBinding::Tone,
+                        bank->getBankId(), tone != nullptr ? tone->id : "");
+    (void)engine.collectUnusedWaves();
+    return true;
+}
+
+bool McxMultiBankManager::loadEmulator1ProgramToPart(int bankSlot, McxEngine& engine, int partIdx) const
+{
+    const auto* bank = getBank(bankSlot);
+    if (bank == nullptr || !bank->isValid())
+        return false;
+
+    const int clampedPart = std::clamp(partIdx, 0, McxEngine::kNumParts - 1);
+    auto& emu1 = engine.engineRegistry().emulator1(clampedPart);
+    emu1.releaseActiveWaves();
+
+    abd::emulator1::Emulator1LoadReport report {};
+    const bool ok = abd::emulator1::Emulator1BankLoader::load(*bank, engine.wavePool(), emu1, &report);
+    if (!ok)
+        return false;
+
+    const auto* tone = bank->getTone(0);
+    if (tone != nullptr && std::string_view(emu1.getCurrentPresetName()).empty())
+        emu1.setCurrentPresetName(tone->name);
     auto& part = engine.part(clampedPart);
     part.isDrumKit = false; part.kind = McxPartKind::Chromatic; part.followGlobalTranspose = true;
     part.bankSource.set(bankSlot, 0, McxBankSourceBinding::Tone,

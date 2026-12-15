@@ -246,6 +246,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "ms2000_synth") return "MS2000";
     if (engineKind == "emax_synth") return "Emax";
     if (engineKind == "eos_synth") return "Eos";
+    if (engineKind == "emulator1_synth") return "Emulator1";
     if (engineKind == "tb303_synth") return "TB303";
     if (engineKind == "mcs48_synth") return "MCS48";
     if (engineKind == "minmg_synth") return "MinMg";

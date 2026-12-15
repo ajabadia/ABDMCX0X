@@ -90,7 +90,7 @@ export class McxPartBankAdapter {
         const drumKitCount = insts.filter((it) => it.bankSlotKind === 'drum_kit' || Boolean(it.engineKind?.includes('drum'))).length;
         sources.push({
           id: `abdbank:${b.id}`, label: b.name,
-          kind: desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth' ? 'sampler' : 'abdbank',
+          kind: desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth' || desc.typeId === 'emulator1_synth' ? 'sampler' : 'abdbank',
           count: insts.length, toneCount: insts.length - drumKitCount, drumKitCount, waveCount: b.waves?.length ?? 0,
           coverUrl: b.coverUrl, isLoaded: Boolean(b.isLoaded), description: b.description,
           author: b.author, filename: b.filename, sizeBytes: b.sizeBytes,
@@ -123,7 +123,7 @@ export class McxPartBankAdapter {
       return bank ? bank.items.filter((it) => it.itemType === 1).map((it) => this.mapCatalogItem(it, sourceId, bank.coverUrl)) : [];
     }
     const all = [...this.getFactoryItems()];
-    if (desc.supportsBankArchives && (desc.typeId === 'structured_rompler' || desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth')) {
+    if (desc.supportsBankArchives && (desc.typeId === 'structured_rompler' || desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth' || desc.typeId === 'emulator1_synth')) {
       const compatBanks = soundBankRegistry.getBanks().filter((b) => !Array.isArray(b.compatibleEngines) || b.compatibleEngines.includes(desc.typeId));
       await Promise.all(compatBanks.map((b) => ensureBankCatalogParsed(b.id)));
       compatBanks.forEach((b) => {

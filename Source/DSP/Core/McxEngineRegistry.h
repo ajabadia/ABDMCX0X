@@ -9,6 +9,7 @@
 #include "SynthEngines/RolandS7xx/RolandS7xxSoundEngine.h"
 #include "SynthEngines/Emax/EmaxSoundEngine.h"
 #include "SynthEngines/Eos/EmuEosSoundEngine.h"
+#include "SynthEngines/Emulator1/Emulator1SoundEngine.h"
 #include "SynthEngines/LinearArithmetic/La50SoundEngine.h"
 #include "SynthEngines/Mcs48/Mcs48SoundEngine.h"
 #include "SynthEngines/StructuredRompler/RomplerVoicePool.h"
@@ -20,6 +21,7 @@
 #include "SynthEngines/TrDrums/TrDigitalSoundEngine.h"
 #include "SynthEngines/MinMg/MinMgSoundEngine.h"
 #include "SynthEngines/MikroVius/MikroViusSoundEngine.h"
+#include "SynthEngines/Mc303/Mc303SoundEngine.h"
 #include "SynthEngines/AbyssMind/AbyssMindSoundEngine.h"
 
 #include <array>
@@ -101,6 +103,8 @@ public:
     static constexpr int kRolandS7xxTypeIndex = 18;
     static constexpr int kEosTypeIndex = 17;
     static constexpr int kMikroViusTypeIndex = 19;
+    static constexpr int kMc303TypeIndex = 20;
+    static constexpr int kEmulator1TypeIndex = 21;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;
@@ -167,6 +171,10 @@ public:
     [[nodiscard]] const abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) noexcept;
     [[nodiscard]] const abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) const noexcept;
+    [[nodiscard]] abd::synth::mc303::Mc303SoundEngine& mc303(int partIdx) noexcept;
+    [[nodiscard]] const abd::synth::mc303::Mc303SoundEngine& mc303(int partIdx) const noexcept;
+    [[nodiscard]] abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) noexcept;
+    [[nodiscard]] const abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -200,6 +208,8 @@ private:
     std::vector<abd::synth::roland_s7xx::RolandS7xxSoundEngine> rolandS7xxEngines_;
     std::vector<abd::engines::AbyssMindSoundEngine> abyssMindEngines_;
     std::vector<abd::engines::MikroViusSoundEngine> mikroViusEngines_;
+    std::vector<abd::synth::mc303::Mc303SoundEngine> mc303Engines_;
+    std::vector<abd::emulator1::Emulator1SoundEngine> emulator1Engines_;
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
 };

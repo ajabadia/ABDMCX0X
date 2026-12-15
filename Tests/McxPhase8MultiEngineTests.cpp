@@ -154,6 +154,23 @@ std::vector<std::uint8_t> makeEosArchive(const std::string& bankName, double fre
     appendZipEntry(z, "waves/e5p1.wav", wav.data(), wav.size());
     return z;
 }
+std::vector<std::uint8_t> makeEmulator1Archive(const std::string& bankName, double freqHz)
+{
+    const std::string man =
+        R"({"schemaVersion":"1.1.0","formatId":"abd_structured_rompler","bankName":")" + bankName +
+        R"(","author":"ABDSynths","wavePool":)"
+        R"([{"id":"w_0000","name":"e1_wave","assetUriLeft":"waves/e1.wav","sourceKind":"pcm_zone","playMode":"forward","rootKey":60,"loopStartFrame":0,"loopEndFrame":512}],)"
+        R"("tones":[{"id":"t0","name":"E1 Import","structureMode":"parallel","partials":[{"slot":1,"enabled":true,"sourceKind":"pcm_zone","waveId":"w_0000","cutoffHz":16000}]}],)"
+        R"("drumKits":[],"emulator1":{"engineTypeId":"emulator1_synth","schemaVersion":2,"measuredHardware":false,"tolerance":"sin medir",)"
+        R"("presetName":"E1 Import","banks":{"lower":{"soundType":0,"naturalRelease":false,"keysPerZone":25},"upper":{"soundType":0,"naturalRelease":false,"keysPerZone":25}},"stateJson":"{\"mixLevelDb\":-6}","zones":)"
+        R"([{"index":0,"waveId":"w_0000","lowKey":36,"highKey":84,"lowVel":1,"highVel":127,"rootKey":60,"half":0,"baseMidi":60,"flags1":0,)"
+        R"("coarseTune":0,"fineTuneCents":0,"volumeDb":0,"pan50":0,"loop":true,"loopRelease":false,"loopStart":0,"loopLength":511,"loopEnd":511,"introFrames":0,"tailFrames":512,"endFrame":1024,"pitchTable":[]}]}})";
+    const auto wav = makeSineWav(1024, freqHz);
+    std::vector<std::uint8_t> z;
+    appendZipEntry(z, "manifest.json", reinterpret_cast<const std::uint8_t*>(man.data()), man.size());
+    appendZipEntry(z, "waves/e1.wav", wav.data(), wav.size());
+    return z;
+}
 std::vector<std::uint8_t> makeE3Archive(const std::string& bankName, double f0, double f1)
 {
     const std::string man =
@@ -199,7 +216,7 @@ int main()
         e.prepare(44100.0);
         const auto d0 = e.getRegisteredEngineDescriptor(0), d1 = e.getRegisteredEngineDescriptor(1), d2 = e.getRegisteredEngineDescriptor(2);
         const auto d3 = e.getRegisteredEngineDescriptor(3), d4 = e.getRegisteredEngineDescriptor(4), d5 = e.getRegisteredEngineDescriptor(5), d6 = e.getRegisteredEngineDescriptor(6);
-        check(e.getRegisteredEngineTypeCount() == 21 && mockType == 20 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
+        check(e.getRegisteredEngineTypeCount() == 23 && mockType == 22 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
                   d0.supportsBankArchives && std::string(d1.typeId) == "external_midi" && std::string(d2.typeId) == "mcs48_synth" &&
                   std::string(d3.typeId) == "la50_synth" && std::string(d4.typeId) == "cm32_synth" && std::string(d5.typeId) == "jv880_synth" &&
                   std::string(d6.typeId) == "tb303_synth" && std::string(e.getRegisteredEngineDescriptor(7).typeId) == "emax_synth" &&
@@ -212,6 +229,9 @@ int main()
                     std::string(e.getRegisteredEngineDescriptor(17).typeId) == "eos_synth" &&
                     std::string(e.getRegisteredEngineDescriptor(18).typeId) == "roland_s7xx_synth" &&
                     std::string(e.getRegisteredEngineDescriptor(19).typeId) == "mikrovius_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(20).typeId) == "mc303_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(21).typeId) == "emulator1_synth" &&
+                    e.getRegisteredEngineDescriptor(21).supportsBankArchives &&
                    !(*mocks)[0].renderBlock(nullptr, nullptr, 0),
               "T1: McxEngineRegistry registers all engines, including EOS, Akai Z4/Z8 and Roland S-7xx, plus MockAnalogVa");
 
@@ -388,6 +408,25 @@ int main()
         const float rms = rmsRender(e, 256);
         check(selected && loaded && nameOk && paramOk && rms > 0.0005f,
               "T15: EOS loads decoded EIII/e3b velocity layers from .abdbank into part 17 and renders audio");
+        e.allNotesOff();
+    }
+    // T16: Emulator I (.abdbank con bloque emulator1) -> parte 21 -> audio.
+    {
+        McxEngine e;
+        e.prepare(44100.0);
+        McxMultiBankManager bm;
+        const auto arch = makeEmulator1Archive("E1 Bank", 293.66);
+        const int slot = bm.mountBankFromMemory(arch.data(), arch.size(), "bank_e1", true, &e.wavePool());
+        const bool selected = e.selectPartEngineById(0, "emulator1_synth");
+        const bool loaded = slot >= 0 && bm.loadEmulator1ProgramToPart(slot, e, 0);
+        const bool nameOk = loaded && std::string(e.getPartCurrentPresetName(0)) == "E1 Import";
+        float e1Level = 0.0f;
+        const bool paramOk = loaded && e.getPartEngineParamByKey(0, "mixLevelDb", e1Level)
+                             && std::fabs(e1Level + 6.0f) < 0.01f;
+        e.triggerPartNoteOn(0, 60, 0.9f);
+        const float rms = rmsRender(e, 256);
+        check(selected && loaded && nameOk && paramOk && rms > 0.0005f,
+              "T16: Emulator I loads emulator1 v2 block from .abdbank into slot 21 and renders audio");
         e.allNotesOff();
     }
     std::printf("\n=== Results: %d passed, %d failed ===\n", gPassed, gFailed); return (gFailed == 0) ? 0 : 1;

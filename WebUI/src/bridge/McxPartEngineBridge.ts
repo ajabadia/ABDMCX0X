@@ -15,10 +15,14 @@ import { applyRemotePartStateSync } from './McxPartBankWaveOps';
 import { ensureEngineWaveDependencies, soundBankRegistry } from '../app/McxSoundBankManager';
 import { hydratePartArpAndChordFromPreset } from '../app/McxPresetPerfHydrator';
 
+import { saveBankSequenceToDisk } from '../app/McxBankSeqActions';
+import type { McxBankSequenceEntry } from '../app/McxAbdbankParser';
+
 export interface McxPartEngineBridgeOptions {
   partIndex: number; hostBridge: McxHostBridge; getPartState: () => McxPartUiState;
   getCatalog: () => McxEngineDescriptorDto[]; getPartPresets: () => McxPartPresetsDto | undefined;
   appState?: McxAppState; onRequestBank?: () => void; onHostStateChanged?: () => void;
+  onLoadBankSequence?: (seq: McxBankSequenceEntry) => void;
 }
 
 export class McxPartEngineBridge implements EnginePanelBridge {
@@ -40,12 +44,10 @@ export class McxPartEngineBridge implements EnginePanelBridge {
       getPartState: opts.getPartState, getPartPresets: opts.getPartPresets,
       getDescriptor: () => this.getDescriptor(), appState: opts.appState, onHostStateChanged: opts.onHostStateChanged,
     });
-    opts.hostBridge.onNoteEvent?.((p, note, isNoteOn, vel) => {
+    opts.hostBridge.onNoteEvent?.((p, note, isNoteOn) => {
       if (p !== this.opts.partIndex) return;
-      if (isNoteOn) {
-        this.flatState['activeNote'] = note; this.flatState['gate'] = 1;
-        this.flatState['sounding'] = 1; this.flatState['frequency'] = 440.0 * Math.pow(2.0, (note - 69) / 12.0);
-      } else this.flatState['gate'] = 0;
+      if (isNoteOn) { this.flatState['activeNote'] = note; this.flatState['gate'] = 1; this.flatState['sounding'] = 1; this.flatState['frequency'] = 440.0 * Math.pow(2.0, (note - 69) / 12.0); }
+      else this.flatState['gate'] = 0;
       this.emitState();
     });
     ensureEngineWaveDependencies(this.getDescriptor().typeId, opts.hostBridge, opts.appState);
@@ -55,19 +57,18 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     const ps = this.opts.getPartState(), engIdx = ps.engineTypeIndex ?? ((ps.routeMode ?? 0) === 1 ? 1 : 0), catalog = this.opts.getCatalog();
     const f = catalog.find((e) => e.index === engIdx) ?? (ps.engineTypeId ? catalog.find((e) => e.typeId === ps.engineTypeId) : undefined);
     const tid = f?.typeId || ps.engineTypeId || 'structured_rompler';
-    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' || tid === 'emulator1_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' || tid === 'mikrovius_synth' ? 'sysex' : 'presets'));
+    const libraryMode = tid === 'structured_rompler' ? 'abdbank' : (tid === 'emax_synth' || tid === 'eos_synth' || tid === 'emulator1_synth' ? 'sampler' : (tid === 'la50_synth' || tid === 'cm32_synth' || tid === 'jv880_synth' || tid === 'abyssmind_synth' || tid === 'mikrovius_synth' || tid === 'pro800_synth' ? 'sysex' : 'presets'));
     if (f) return { typeId: f.typeId, displayName: f.displayName, supportsDrumMode: f.supportsDrumMode, supportsBankArchives: f.supportsBankArchives, maxRecommendedInstances: f.maxRecommendedInstances, libraryMode };
     return { typeId: tid, displayName: 'ABD Structured Rompler', supportsDrumMode: true, supportsBankArchives: true, maxRecommendedInstances: 16, libraryMode };
   }
-
   public setParam(key: string, value: number): void {
     this.flatState[key] = value; this.opts.hostBridge.setEngineParam(this.opts.partIndex, key, value);
     if (key === 'mode.drum') { const ps = this.opts.getPartState(); ps.kind = value >= 0.5 ? 'drum_map' : 'chromatic'; ps.followTranspose = ps.kind !== 'drum_map'; this.opts.onHostStateChanged?.(); }
   }
   public setMatrixRow(rowIndex: number, row: Record<string, unknown>): void {
-    const p = `matrix.row.${rowIndex}`, t = row.target === 'latch_write' ? 1 : 0;
+    const p = `matrix.row.${rowIndex}`;
     this.setParam(`${p}.enabled`, row.enabled ? 1 : 0); this.setParam(`${p}.note`, Number(row.note ?? 48));
-    this.setParam(`${p}.target`, t); this.setParam(`${p}.value`, Number(row.value ?? 1));
+    this.setParam(`${p}.target`, row.target === 'latch_write' ? 1 : 0); this.setParam(`${p}.value`, Number(row.value ?? 1));
   }
 
   public getParam(key: string): number {
@@ -108,9 +109,7 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     this.opts.hostBridge.loadFactoryPreset(this.opts.partIndex, index);
     ps.factoryPresetIndex = index; ps.coverUrl = undefined; ps.soundBankId = undefined;
     if (names[index]) { ps.name = names[index]; this.remotePresetName = names[index]; this.presetEngineId = tid; }
-    if (tid === 'tr_digital_synth') {
-      ps.coverUrl = resolveTrDigitalCover(names[index], index);
-    }
+    if (tid === 'tr_digital_synth') ps.coverUrl = resolveTrDigitalCover(names[index], index);
     if (tid === 'structured_rompler') {
       const isDrum = index >= 16;
       ps.kind = isDrum ? 'drum_map' : 'chromatic'; ps.followTranspose = !isDrum; this.flatState['mode.drum'] = isDrum ? 1 : 0;
@@ -154,6 +153,9 @@ export class McxPartEngineBridge implements EnginePanelBridge {
     if (tid !== 'structured_rompler') return ps.coverUrl || ENGINE_DEFAULT_COVERS[tid];
     return ps.coverUrl || (ps.soundBankId ? soundBankRegistry.getBankById(ps.soundBankId)?.coverUrl : undefined);
   }
+  public getBankSequences(): McxBankSequenceEntry[] { const id = this.opts.getPartState().soundBankId; return id ? (soundBankRegistry.getBankById(id)?.sequences ?? []) : []; }
+  public loadBankSequence(seq: McxBankSequenceEntry): void { this.opts.onLoadBankSequence?.(seq); }
+  public saveBankSequenceMidi(seq: McxBankSequenceEntry): void { saveBankSequenceToDisk(seq, this.opts.hostBridge); }
   public getStateJson(): string { return this.lastStateJson; }
   public getPatchMeta(): EnginePatchMeta { return this.bankAdapter.getPatchMeta(this.lastStateJson, this.getPresetName(), this.opts.getPartState().kind === 'drum_map'); }
   public listBrowserSources() { return this.bankAdapter.listBrowserSources(); }

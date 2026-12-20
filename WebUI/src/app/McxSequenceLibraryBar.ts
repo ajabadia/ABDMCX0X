@@ -4,19 +4,19 @@ import type { SequenceEntry } from './McxSequenceLibrary';
 export type SeqBarLocale = 'es' | 'en';
 
 export interface SeqBarI18n {
-  label: string; empty: string; load: string; save: string; namePlaceholder: string; ariaSelect: string;
+  label: string; empty: string; load: string; save: string; imp: string; namePlaceholder: string; ariaSelect: string;
   saved: (name: string) => string; loaded: (count: number) => string; errSave: string; errLoad: string;
 }
 
 const I18N: Record<SeqBarLocale, SeqBarI18n> = {
   es: {
-    label: 'PATRONES:', empty: '— Sin patrones —', load: 'Cargar', save: 'Guardar',
+    label: 'PATRONES:', empty: '— Sin patrones —', load: 'Cargar', save: 'Guardar', imp: 'Import .mid',
     namePlaceholder: 'Nombre...', ariaSelect: 'Biblioteca de patrones',
     saved: (n) => `Guardado: ${n}`, loaded: (c) => `Cargado (${c} notas)`,
     errSave: 'Error al guardar', errLoad: 'Error al cargar',
   },
   en: {
-    label: 'PATTERNS:', empty: '— No patterns —', load: 'Load', save: 'Save',
+    label: 'PATTERNS:', empty: '— No patterns —', load: 'Load', save: 'Save', imp: 'Import .mid',
     namePlaceholder: 'Name...', ariaSelect: 'Pattern library',
     saved: (n) => `Saved: ${n}`, loaded: (c) => `Loaded (${c} notes)`,
     errSave: 'Save error', errLoad: 'Load error',
@@ -30,6 +30,8 @@ export interface SequenceBarDom {
   loadBtn: HTMLButtonElement;
   nameInput: HTMLInputElement;
   saveBtn: HTMLButtonElement;
+  importBtn: HTMLButtonElement;
+  importInput: HTMLInputElement;
   statusEl: HTMLSpanElement;
   locale: SeqBarLocale;
   timer?: ReturnType<typeof setTimeout>;
@@ -48,6 +50,7 @@ export function setBarLocale(ui: SequenceBarDom, loc?: string): SeqBarI18n {
   ui.loadBtn.textContent = t.load;
   ui.nameInput.placeholder = t.namePlaceholder;
   ui.saveBtn.textContent = t.save;
+  ui.importBtn.textContent = t.imp;
   return t;
 }
 
@@ -83,7 +86,7 @@ export function flashBarStatus(ui: SequenceBarDom, msg: string, isError = false)
   }, 3500);
 }
 
-export function createSequenceBarDom(initialLocale: string | undefined, onLoad: () => void, onSave: () => void): SequenceBarDom {
+export function createSequenceBarDom(initialLocale: string | undefined, onLoad: () => void, onSave: () => void, onImportFile?: (file: File) => void): SequenceBarDom {
   const bar = document.createElement('div'); bar.className = 'abd-seq-lib-bar';
   const caption = document.createElement('span'); caption.className = 'abd-seq-lib-label';
   const sel = document.createElement('select'); sel.id = 'abd-seq-lib-sel'; sel.className = 'abd-pr-select abd-seq-lib-select';
@@ -97,10 +100,19 @@ export function createSequenceBarDom(initialLocale: string | undefined, onLoad: 
   });
   const saveBtn = document.createElement('button'); saveBtn.type = 'button'; saveBtn.className = 'abd-pr-btn';
   saveBtn.addEventListener('click', onSave);
+  const importInput = document.createElement('input');
+  importInput.type = 'file'; importInput.accept = '.mid,.midi,.abdseq'; importInput.hidden = true;
+  const importBtn = document.createElement('button'); importBtn.type = 'button'; importBtn.className = 'abd-pr-btn';
+  importBtn.addEventListener('click', () => importInput.click());
+  importInput.addEventListener('change', () => {
+    const f = importInput.files?.[0];
+    importInput.value = '';
+    if (f) onImportFile?.(f);
+  });
   const statusEl = document.createElement('span'); statusEl.className = 'abd-seq-lib-status';
   statusEl.setAttribute('aria-live', 'polite');
-  bar.append(caption, sel, loadBtn, nameInput, saveBtn, statusEl);
-  const ui: SequenceBarDom = { bar, caption, sel, loadBtn, nameInput, saveBtn, statusEl, locale: resolveSeqLocale(initialLocale) };
+  bar.append(caption, sel, loadBtn, nameInput, saveBtn, importBtn, importInput, statusEl);
+  const ui: SequenceBarDom = { bar, caption, sel, loadBtn, nameInput, saveBtn, importBtn, importInput, statusEl, locale: resolveSeqLocale(initialLocale) };
   setBarLocale(ui, ui.locale);
   renderBarOptions(ui, []);
   return ui;

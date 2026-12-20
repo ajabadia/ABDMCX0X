@@ -65,7 +65,7 @@ export function createMidiModals(bridge: McxHostBridge, state: McxAppState) {
       const velNorm = vel > 1 ? Math.max(0.05, Math.min(1, vel / 127)) : Math.max(0.05, Math.min(1, vel));
       const velMidi = vel > 1 ? Math.max(1, Math.min(127, Math.round(vel))) : Math.max(1, Math.min(127, Math.round(vel * 127)));
       void bridge.enableAudio();
-      bridge.noteOn(partIdx, note, velNorm);
+      if (state.refs.midiFx) state.refs.midiFx.noteOn(partIdx, note, velNorm); else bridge.noteOn(partIdx, note, velNorm);
       if (Array.isArray(meta?.notes)) {
         chordEvents.push({ notes: meta.notes, velocity: velMidi });
         if (chordEvents.length > 16) chordEvents.shift();
@@ -78,7 +78,7 @@ export function createMidiModals(bridge: McxHostBridge, state: McxAppState) {
       state.setLcdLine2(`PAD ${String(padIdx + 1).padStart(2, '0')} -> NOTE ${note} (VEL ${velMidi} · ${Math.round(velNorm * 100)}%)`);
     },
     onPadRelease: (partIdx, _padIdx, note) => {
-      bridge.noteOff(partIdx, note);
+      if (state.refs.midiFx) state.refs.midiFx.noteOff(partIdx, note); else bridge.noteOff(partIdx, note);
       const pr = state.refs.pianoRollModal;
       if (pr?.isRecording?.()) pr.recordNoteOff?.(note);
     },

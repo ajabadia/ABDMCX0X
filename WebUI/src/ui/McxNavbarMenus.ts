@@ -76,6 +76,7 @@ export function buildMcxNavbarMenus() {
     { id: 309, label: 'Groove Arpeggiator (Part)...', labelEs: 'Arpegiador Groove (Pista)...', action: 'openArp', shortcut: 'Ctrl+Shift+A' },
     { id: 310, label: 'MPC Pads Matrix (4x4)...', labelEs: 'Matriz de Pads MPC (4x4)...', action: 'openPads', shortcut: 'Ctrl+Shift+D' },
     { id: 311, label: 'Chord Voicing & Strum...', labelEs: 'Teclado & Acordes (Pista)...', action: 'openChords', shortcut: 'Ctrl+Shift+C' },
+    { id: 319, label: 'MIDI Effects Rack (Part)...', labelEs: 'Efectos MIDI en Cadena (Pista)...', action: 'openMidiFx', shortcut: 'Ctrl+Shift+M' },
     { id: 312, label: 'Global Session Drawer...', labelEs: 'Parámetros Globales (Sesión)...', action: 'openGlobalSession', shortcut: 'Alt+G' },
     { id: 316, label: 'Live SysEx Inspector...', labelEs: 'Visor SysEx en Vivo (Inspector)...', action: 'openSysExInspector', shortcut: 'Alt+X' },
     { id: 318, label: 'Part Settings (Tone & Synthesis)...', labelEs: 'Ajustes de Parte (Tono y Síntesis)...', action: 'openToneDrawer', shortcut: 'Ctrl+T' },

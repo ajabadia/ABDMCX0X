@@ -1,0 +1,94 @@
+{
+  "schema": "abd.midiLearn.v1",
+  "synth": "ABDMCX0X",
+  "device": "behringer_pro800",
+  "displayName": "Behringer Pro-800",
+  "portMatchHints": ["PRO-800", "Pro-800", "PRO 800", "Behringer Pro-800"],
+  "exportedAt": "2026-12-15T00:00:00.000Z",
+  "mappings": [
+    {
+      "id": "pro800_cc015_filterCutoff",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 15,
+      "targetIndex": 0,
+      "targetKey": "filterCutoff",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 1
+    },
+    {
+      "id": "pro800_cc016_filterResonance",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 16,
+      "targetIndex": 1,
+      "targetKey": "filterResonance",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 0
+    },
+    {
+      "id": "pro800_cc025_ampAttack",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 25,
+      "targetIndex": 2,
+      "targetKey": "ampAttack",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 1
+    },
+    {
+      "id": "pro800_cc024_ampDecay",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 24,
+      "targetIndex": 3,
+      "targetKey": "ampDecay",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 1
+    },
+    {
+      "id": "pro800_cc023_ampSustain",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 23,
+      "targetIndex": 4,
+      "targetKey": "ampSustain",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 0
+    },
+    {
+      "id": "pro800_cc022_ampRelease",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 22,
+      "targetIndex": 5,
+      "targetKey": "ampRelease",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 1
+    },
+    {
+      "id": "pro800_cc007_masterVolume",
+      "sourceType": 0,
+      "channel": 0,
+      "number": 7,
+      "targetIndex": 900,
+      "targetKey": "masterVolume",
+      "minNorm": 0,
+      "maxNorm": 1,
+      "invert": false,
+      "curve": 2
+    }
+  ]
+}

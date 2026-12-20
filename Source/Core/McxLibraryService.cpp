@@ -251,6 +251,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "mcs48_synth") return "MCS48";
     if (engineKind == "minmg_synth") return "MinMg";
     if (engineKind == "mikrovius_synth") return "MikroVius";
+    if (engineKind == "pro800_synth") return "Pro008";
     return {};
 }
 
@@ -260,6 +261,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (hdr.size() >= 6 && hdr[0] == 0xF0)
     {
         if (hdr[1] == 0x00 && hdr[2] == 0x20 && hdr[3] == 0x32 && hdr[4] == 0x20) return "abyssmind_synth";
+        if (hdr.size() >= 8 && hdr[1] == 0x00 && hdr[2] == 0x20 && hdr[3] == 0x32 && hdr[4] == 0x00 && hdr[5] == 0x01 && hdr[6] == 0x24) return "pro800_synth";
         if (hdr[1] == 0x00 && hdr[2] == 0x20 && hdr[3] == 0x33 && hdr[4] == 0x01) return "mikrovius_synth";
         if (hdr[1] == 0x41)
         {
@@ -282,6 +284,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (parent == "mcs48") return "mcs48_synth";
     if (parent == "minmg") return "minmg_synth";
     if (parent == "mikrovius" || parent == "virus") return "mikrovius_synth";
+    if (parent == "pro008" || parent == "pro800" || parent == "pro-800") return "pro800_synth";
     return "sysex_generic";
 }
 

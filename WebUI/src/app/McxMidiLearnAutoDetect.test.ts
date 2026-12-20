@@ -38,10 +38,10 @@ function buildDiskCatalogFromRepo(): string {
 describe('McxMidiLearnAutoDetect', () => {
   beforeEach(() => { localStorage.clear(); });
 
-  it('carga e importa en midiLearnStore los 5 perfiles JSON reales de MidiLearn/', () => {
+  it('carga e importa en midiLearnStore los 6 perfiles JSON reales de MidiLearn/', () => {
     const catalogJson = buildDiskCatalogFromRepo();
     const profiles = parseMidiLearnCatalogJson(catalogJson);
-    expect(profiles).toHaveLength(5);
+    expect(profiles).toHaveLength(6);
 
     const store = createMidiLearnStore({ persist: false });
     for (const prof of profiles) {
@@ -54,6 +54,7 @@ describe('McxMidiLearnAutoDetect', () => {
   it('empareja puertos hardware específicos antes del fallback generic_cc', () => {
     const profiles = parseMidiLearnCatalogJson(buildDiskCatalogFromRepo());
     expect(matchProfileByPortName(profiles, 'Roland MC-303 Port 1')?.device).toBe('roland_mc303');
+    expect(matchProfileByPortName(profiles, 'Behringer PRO-800 USB')?.device).toBe('behringer_pro800');
     expect(matchProfileByPortName(profiles, 'BOSS DR-5 USB')?.device).toBe('boss_dr5');
     expect(matchProfileByPortName(profiles, 'EMAX II MIDI')?.device).toBe('emu_emax2');
     expect(matchProfileByPortName(profiles, 'Mackie Control MIDI')?.device).toBe('generic_cc');

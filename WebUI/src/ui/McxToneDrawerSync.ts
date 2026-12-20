@@ -97,7 +97,7 @@ export function syncToneDrawerDom(
   const isDrum = ps.kind === 'drum_map', routeMode = ps.routeMode ?? 0;
   const engIdx = ps.engineTypeIndex ?? (routeMode === 1 ? 1 : 0);
   const badge = getShortEngineBadge(ps, catalog);
-  const partName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (ps.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (ps.engineTypeId === 'mikrovius_synth' ? 'Init Virus' : (isDrum ? 'Drum Kit' : `Sound P${partIdx + 1}`))))))));
+  const partName = ps.name || (ps.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (ps.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (ps.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (ps.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (ps.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (ps.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (ps.engineTypeId === 'mikrovius_synth' ? 'Init Virus' : (ps.engineTypeId === 'pro800_synth' ? 'Init Saw' : (isDrum ? 'Drum Kit' : `Sound P${partIdx + 1}`)))))))));
 
   const setText = (sel: string, txt: string) => { const n = el.querySelector(sel); if (n) n.textContent = txt; };
   setText('#mcx-drawer-part-badge', `P${String(partIdx + 1).padStart(2, '0')}`);

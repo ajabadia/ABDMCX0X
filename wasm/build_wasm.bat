@@ -52,9 +52,13 @@ echo [2/3] Compilando modulo mcx0x_dsp...
 cmake --build build_wasm --target mcx0x_dsp
 if errorlevel 1 goto :ERROR
 
-echo [3/3] Copiando artefactos a WebUI/src/wasm/...
+echo [3/3] Copiando artefactos a WebUI/src/wasm/ y WebUI/dist/wasm/...
 if not exist ..\WebUI\src\wasm mkdir ..\WebUI\src\wasm
 copy /Y build_wasm\mcx0x_dsp.* ..\WebUI\src\wasm\ >nul
+if exist ..\WebUI\dist (
+    if not exist ..\WebUI\dist\wasm mkdir ..\WebUI\dist\wasm
+    copy /Y build_wasm\mcx0x_dsp.* ..\WebUI\dist\wasm\ >nul
+)
 
 echo =======================================================
 echo  Compilacion WebAssembly finalizada con exito!

@@ -9,6 +9,7 @@ import {
   registerImportedD50Bank,
   registerImportedJv880Bank,
   registerImportedMikroViusBank,
+  registerImportedPro008Bank,
 } from '@abdsynths/shared/components/synthEngines/index.js';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { base64ToArrayBuffer, nativeBankFileEvents } from '../bridge/McxHostBridgeHelpers';
@@ -20,6 +21,7 @@ const SUPPORTED_SYSEX_ENGINES = new Set([
   'cm32_synth',
   'jv880_synth',
   'mikrovius_synth',
+  'pro800_synth',
 ]);
 
 const requestedBankIds = new Set<string>();
@@ -50,6 +52,8 @@ export function bindNativeSysexBankHydrator(onUpdated: () => void): () => void {
         registerImportedJv880Bank(fileName, buf);
       } else if (ev.engineKind === 'mikrovius_synth') {
         registerImportedMikroViusBank(fileName, buf);
+      } else if (ev.engineKind === 'pro800_synth') {
+        registerImportedPro008Bank(fileName, buf);
       }
       onUpdated();
     } catch (err) {

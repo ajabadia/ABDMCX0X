@@ -3,10 +3,14 @@ import { classifyBankCategory, getBankCategoryLabel } from '@abdsynths/shared/co
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 
 export interface McxWavePoolItem { index: number; id: string; name: string; rootKey: number; oneShot: boolean; }
+export interface McxBankSequenceEntry {
+  id: string; name: string; bpm: number; ppq: number; bars: number;
+  partKind: 'chromatic' | 'drum'; notes: any[]; midiBytes?: Uint8Array;
+}
 export interface McxParsedBankResult {
   bankId: string; bankName: string; author?: string; description?: string; coverUrl?: string;
   bankProfile?: EngineBankProfile; compatibleEngines?: string[];
-  items: McxCatalogItem[]; waves: McxWavePoolItem[];
+  items: McxCatalogItem[]; waves: McxWavePoolItem[]; sequences?: McxBankSequenceEntry[];
 }
 
 const MAX_COVER_LEN = 600000;
@@ -40,11 +44,12 @@ const pickObjCover = (obj: any, images: Map<string, string>): string | undefined
   return undefined;
 };
 
-function extractEntriesFromAbdbank(arrayBuffer: ArrayBuffer): { manifest: any | null; images: Map<string, string> } {
+function extractEntriesFromAbdbank(arrayBuffer: ArrayBuffer): { manifest: any | null; images: Map<string, string>; midis: Map<string, Uint8Array> } {
   const u8 = new Uint8Array(arrayBuffer);
   const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
   const dec = new TextDecoder();
   const images = new Map<string, string>();
+  const midis = new Map<string, Uint8Array>();
   let manifest: any | null = null;
   let offset = 0;
   while (offset + 30 <= u8.length && view.getUint32(offset, true) === 0x04034b50) {
@@ -59,6 +64,8 @@ function extractEntriesFromAbdbank(arrayBuffer: ArrayBuffer): { manifest: any | 
     if (method === 0 && (low === 'manifest.json' || low.endsWith('/manifest.json'))) {
       try { manifest = JSON.parse(dec.decode(u8.subarray(dataOffset, dataOffset + compSize))); }
       catch (err) { console.warn('[McxAbdbankParser] Failed to parse manifest JSON:', err); }
+    } else if (method === 0 && low.endsWith('.mid') && compSize > 0 && compSize <= MAX_COVER_LEN) {
+      midis.set(low, u8.slice(dataOffset, dataOffset + compSize));
     } else if (method === 0 && compSize > 0 && compSize <= MAX_COVER_LEN) {
       const ext = imgExtOf(low);
       const url = ext ? bytesToImageDataUrl(u8.subarray(dataOffset, dataOffset + compSize), ext) : undefined;
@@ -70,7 +77,7 @@ function extractEntriesFromAbdbank(arrayBuffer: ArrayBuffer): { manifest: any | 
     }
     offset = dataOffset + compSize;
   }
-  return { manifest, images };
+  return { manifest, images, midis };
 }
 
 /**
@@ -84,7 +91,7 @@ export function parseAbdbankArchive(
   displayBankName?: string
 ): McxParsedBankResult {
   const stem = fileName.replace(/\.abdbank$/i, '');
-  const { manifest, images } = extractEntriesFromAbdbank(arrayBuffer);
+  const { manifest, images, midis } = extractEntriesFromAbdbank(arrayBuffer);
   if (!manifest) return { bankId: stem.toLowerCase(), bankName: cleanName(displayBankName || stem), items: [], waves: [] };
 
   const bankName = cleanName(String(displayBankName || manifest.bankName || stem));
@@ -153,9 +160,27 @@ export function parseAbdbankArchive(
       }))
     : [];
 
+  const sequences: McxBankSequenceEntry[] = Array.isArray(manifest.sequences)
+    ? manifest.sequences.map((s: any, idx: number) => {
+        const mp = String(s?.midiPath || '').replace(/\\/g, '/').replace(/^\.\//, '').toLowerCase();
+        return {
+          id: String(s?.id || `seq_${idx + 1}`), name: String(s?.name || `Seq ${idx + 1}`),
+          bpm: Number(s?.bpm || 120), ppq: Number(s?.ppq || 96), bars: Number(s?.bars || 1),
+          partKind: s?.partKind === 'drum' ? 'drum' : 'chromatic',
+          notes: Array.isArray(s?.notes) ? s.notes : [],
+          ...(mp && midis.has(mp) ? { midiBytes: midis.get(mp) } : {}),
+        };
+      })
+    : Array.from(midis.entries()).map(([p, midiBytes], idx) => ({
+        id: `mid_${idx + 1}`, name: p.split('/').pop()?.replace(/\.mid$/i, '') || `MIDI ${idx + 1}`,
+        bpm: 120, ppq: 96, bars: 1, partKind: 'chromatic' as const, notes: [], midiBytes,
+      }));
   const bankProfile = typeof manifest.bankProfile === 'string' ? manifest.bankProfile as EngineBankProfile : undefined;
   const compatibleEngines = Array.isArray(manifest.compatibleEngines) ? manifest.compatibleEngines.map(String) : undefined;
-  return { bankId, bankName, author, description, coverUrl: bankCover, bankProfile, compatibleEngines, items, waves };
+  return {
+    bankId, bankName, author, description, coverUrl: bankCover, bankProfile, compatibleEngines,
+    items, waves, ...(sequences.length > 0 ? { sequences } : {}),
+  };
 }
 
 export function parseAbdbankCatalog(arrayBuffer: ArrayBuffer, fileName = 'bank.abdbank', bankSlotIndex = 0): McxCatalogItem[] {

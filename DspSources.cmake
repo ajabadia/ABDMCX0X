@@ -11,6 +11,10 @@ set(MCX_CORE_DSP_SOURCES
     Source/DSP/FX/McxRackChassis.cpp
     Source/DSP/FX/McxRackChassisJson.cpp
     Source/DSP/FX/McxRackChassisParams.cpp
+    ../ABDShared/Code/DspEffects/PolymorphicFxChassis.cpp
+    ../ABDShared/Code/DspEffects/PolymorphicFxChassisProcess.cpp
+    ../ABDShared/Code/DspEffects/PolymorphicFxChassisParams.cpp
+    ../ABDShared/Code/DspEffects/PolymorphicFxChassisJson.cpp
     Source/Sequencer/McxPatternSequencer.cpp
     Source/Sequencer/McxPatternSequencerPlayback.cpp
     Source/Sequencer/McxPatternSequencerRecord.cpp

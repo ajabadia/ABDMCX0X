@@ -84,7 +84,7 @@ export function buildPartPadState(
   if (!p || mapping.partId === null) {
     return { disabled: true, active: false, muted: false, solo: false, bankColor, legend: slotTag, subval: '---', tooltip: '' };
   }
-  const trackName = p.name || (p.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (p.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (p.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (p.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (p.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (p.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (p.engineTypeId === 'mikrovius_synth' ? 'Init Virus' : (p.kind === 'drum_map' ? 'Drum Kit' : 'Init Tone'))))))));
+  const trackName = p.name || (p.engineTypeId === 'tr808_synth' ? '808 Classic Kit' : (p.engineTypeId === 'tr909_synth' ? '909 Classic Dance Kit' : (p.engineTypeId === 'tr_digital_synth' ? 'TR-707 Rhythm Kit' : (p.engineTypeId === 'minimoog_synth' ? 'Classic Lead' : (p.engineTypeId === 'akai_s56_synth' ? 'Init Program' : (p.engineTypeId === 'roland_s7xx_synth' ? 'Init S7xx Patch' : (p.engineTypeId === 'mikrovius_synth' ? 'Init Virus' : (p.engineTypeId === 'pro800_synth' ? 'Init Saw' : (p.kind === 'drum_map' ? 'Drum Kit' : 'Init Tone')))))))));
   const statusTxt = p.solo || bankSoloed ? 'SOLO' : p.mute || bankMuted ? t('mcx.bankMutedStatus') : t('mcx.bankActiveStatus');
   const tooltip = `${slotTag} · ${trackName} — ${statusTxt} (CH${p.midiChannel})`;
 

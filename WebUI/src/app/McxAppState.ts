@@ -61,10 +61,9 @@ export interface McxUiRefs {
   fxRackModal?: MultiBusFxRackModal | null; globalLfoModal?: GlobalLfoModal | null;
   pianoRollModal?: PianoRollModal | null; grooveModal?: GrooveShuffleModal | null;
   padModal?: MpcPadModal | null; arpModal?: GrooveArpeggiatorModal | null; chordModal?: McxChordModal | null;
-  performanceModal?: McxPerformanceModal | null;
-  sysexInspector?: McxSysExInspectorModal | null;
-  qlinksBar?: McxQLinksBar | null;
-  megamixModal?: McxMegamixModal | null;
+  midiFx?: ReturnType<typeof import('./McxMidiFxWiring').mountMidiFxWiring> | null;
+  performanceModal?: McxPerformanceModal | null; sysexInspector?: McxSysExInspectorModal | null;
+  qlinksBar?: McxQLinksBar | null; megamixModal?: McxMegamixModal | null;
   keyboard?: {
     setPlayableNotes(notes: number[] | null): void; setScaleFilter?(type: string | null, root?: number): void;
     disableScaleFilter?(): void; setScaleSnapMode?(mode: 'block' | 'snap' | 'highlight'): void;
@@ -209,6 +208,7 @@ export class McxAppState {
     if (this.refs.arpModal?.isOpen()) this.syncArpModalForPart(idx);
     if (this.refs.pianoRollModal?.isOpen() || this.isRecording) this.syncPianoRollForPart(idx);
     if (this.refs.synthModal?.isOpen()) this.refs.synthModal.open(idx);
+    if (this.refs.midiFx) this.refs.midiFx.syncPart(idx);
     if (this.refs.performanceModal?.isOpen()) this.refs.performanceModal.syncFromAppState();
     this.refs.qlinksBar?.syncAutoContextFromUi();
     this.refs.qlinksBar?.syncValues();
@@ -541,7 +541,7 @@ export class McxAppState {
     if (this.refs.padModal?.isOpen() && this.refs.padModal.getPart() === idx) this.refs.padModal.syncPart(idx, this.partsState[idx]);
     if (this.refs.arpModal?.isOpen() && this.refs.arpModal.getPart() === idx) this.syncArpModalForPart(idx);
     if (this.refs.pianoRollModal?.isOpen() && this.focusedPart === idx) this.syncPianoRollForPart(idx);
-    if (this.focusedPart === idx) this.syncFocusedKeyboardPlayableNotes();
+    if (this.focusedPart === idx) { this.syncFocusedKeyboardPlayableNotes(); this.refs.midiFx?.syncPart(idx); }
     if (this.refs.performanceModal?.isOpen()) this.refs.performanceModal.syncFromAppState();
   }
 

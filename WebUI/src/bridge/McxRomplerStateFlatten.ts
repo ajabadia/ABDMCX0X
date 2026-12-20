@@ -39,6 +39,7 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   roland_s7xx_synth: '/assets/models/roland-s7xx.webp',
   mikrovius_synth: '/assets/models/mikrovius.webp',
   mc303_synth: '/assets/models/roland-mc303.webp',
+  pro800_synth: '/assets/models/abd-pro008.webp',
 };
 
 export function resolveTrDigitalCover(name?: string, presetIndex?: number): string {

@@ -4,13 +4,14 @@
  * Canonical WebFrame createModalDialog implementation (< 160 lines).
  */
 
-import { EnginePanelHost } from '@abdsynths/shared/components/synth-engines';
+import { EnginePanelHost, resolveEngineThemeId } from '@abdsynths/shared/components/synth-engines';
 import { createModalDialog, type ModalDialogInstance } from '@abdsynths/shared/components';
 import type { McxEngineDescriptorDto, McxHostBridge, McxPartEngineStateDto, McxPartPresetsDto } from '../bridge/McxHostBridge';
 import { McxPartEngineBridge } from '../bridge/McxPartEngineBridge';
 import { DEFAULT_ENGINE_CATALOG, mergeEngineCatalog } from './McxEngineCatalogDefaults';
 import type { McxPartUiState } from './McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
+import { loadBankSequenceIntoPart } from '../app/McxBankSeqActions';
 import { getLocale, t } from '../i18n/mcxI18n';
 
 export interface McxSynthModalOptions {
@@ -19,6 +20,7 @@ export interface McxSynthModalOptions {
   onPartUpdated: (idx: number) => void; onOpenRouteModal: (idx: number) => void;
   onOpenBank?: (idx: number) => void; setLcdLine2: (text: string) => void; state?: McxAppState;
   onOpenPerformance?: () => void; onOpenSysExInspector?: (idx: number) => void;
+  getPolarity?: () => 'light' | 'dark';
 }
 
 export class McxSynthModal {
@@ -57,7 +59,7 @@ export class McxSynthModal {
     slot.id = 'mcx-synth-slot';
     this.shell.body.appendChild(slot);
     this.slotEl = slot;
-    this.enginePanelHost = new EnginePanelHost(this.slotEl, { locale: getLocale() === 'es' ? 'es' : 'en', skin: 'ms2000' });
+    this.enginePanelHost = new EnginePanelHost(this.slotEl, { locale: getLocale() === 'es' ? 'es' : 'en' });
 
     this.shell.dialog.addEventListener('close', () => {
       this.opts.onPartUpdated(this.currentPart);
@@ -79,6 +81,7 @@ export class McxSynthModal {
         getCatalog: () => this.catalog, getPartPresets: () => this.presetsByPart.get(partIdx),
         appState: this.opts.state, onRequestBank: this.opts.onOpenBank ? () => this.opts.onOpenBank?.(partIdx) : undefined,
         onHostStateChanged: () => { this.opts.onPartUpdated(partIdx); this.syncHeader(); },
+        onLoadBankSequence: (seq) => { if (this.opts.state) { this.close(); loadBankSequenceIntoPart(seq, partIdx, this.opts.state, this.opts.bridge); } },
       });
       this.partBridges.set(partIdx, pb);
     }
@@ -102,11 +105,15 @@ export class McxSynthModal {
   }
 
   public setLocale(locale: 'en' | 'es'): void {
+    this.enginePanelHost?.setLocale(locale);
+    const rBtn = this.shell.actionsWrap.querySelector<HTMLElement>('[data-act="open-route"]');
+    if (rBtn) { rBtn.title = t('mcx.synthChangeRouteTitle'); const sp = rBtn.querySelector('span'); if (sp) sp.textContent = t('mcx.synthChangeRoute'); }
+    this.shell.closeBtn.setAttribute('aria-label', t('mcx.closeDrawer')); this.shell.closeBtn.title = t('mcx.closeDrawer');
     if (this.isOpen()) { this.syncHeader(); this.syncEnginePanel(); }
-    else this.enginePanelHost?.setLocale(locale);
   }
 
   public getCurrentPart(): number { return this.currentPart; }
+  public getPartBridge(partIdx: number): McxPartEngineBridge { return this.getOrCreatePartBridge(partIdx); }
 
   public getPlayableNotesForPart(partIdx: number): number[] | null {
     const ps = this.opts.getPartState(partIdx), pb = this.partBridges.get(partIdx);
@@ -148,8 +155,14 @@ export class McxSynthModal {
   }
 
   public syncTheme(): void {
-    const theme = document.documentElement.getAttribute('data-theme');
-    if (theme) this.shell.dialog.setAttribute('data-theme', theme);
+    const ps = this.opts.getPartState(this.currentPart);
+    const desc = this.catalog.find((e) => e.index === ps?.engineTypeIndex);
+    const typeId = (!ps || ps.routeMode === 1 || ps.engineTypeIndex === 1)
+      ? 'external_midi'
+      : (desc?.typeId || ps.engineTypeId || 'structured_rompler');
+    const domTheme = document.documentElement.getAttribute('data-theme') || '';
+    const polarity = this.opts.getPolarity?.() ?? (domTheme.endsWith('-light') ? 'light' : 'dark');
+    this.shell.dialog.setAttribute('data-theme', resolveEngineThemeId(typeId, polarity));
   }
 
   private syncHeader(): void {
@@ -163,6 +176,8 @@ export class McxSynthModal {
   private syncEnginePanel(): void {
     const ps = this.opts.getPartState(this.currentPart);
     if (ps.routeMode === 1 || ps.engineTypeIndex === 1 || ps.engineTypeId === 'external_midi') {
+      delete this.shell.dialog.dataset.engine;
+      this.syncTheme();
       this.enginePanelHost?.clear(); this.mountedPart = -1; this.mountedEngineTypeId = '';
       if (this.slotEl) {
         this.slotEl.innerHTML = `<div class="mcx-motor-external"><div class="mcx-ext-head"><span class="mcx-ext-title">${t('mcx.synthExtUpper')} (${t('mcx.routePort').toUpperCase()} ${(ps.midiPortIndex ?? 0) + 1} &middot; ${t('mcx.routeCh').toUpperCase()} ${ps.midiChannel || 1})</span><button type="button" class="mcx-synth-route-btn" data-act="open-route">${t('mcx.synthChangePortCh')}</button></div><div class="mcx-ext-hw-actions"><button type="button" class="mcx-synth-route-btn" data-act="open-hw-performance">PerformanceDeck</button><button type="button" class="mcx-synth-route-btn" data-act="open-hw-sysex">SysEx Inspector</button></div><p class="mcx-ext-hint">${t('mcx.synthExtHint')}</p></div>`;
@@ -170,6 +185,8 @@ export class McxSynthModal {
       return;
     }
     const pb = this.getOrCreatePartBridge(this.currentPart), typeId = pb.getDescriptor().typeId;
+    this.shell.dialog.dataset.engine = typeId;
+    this.syncTheme();
     if (this.mountedPart !== this.currentPart || this.mountedEngineTypeId !== typeId) {
       this.enginePanelHost?.mount(pb); this.mountedPart = this.currentPart; this.mountedEngineTypeId = typeId;
       this.opts.bridge.requestPartEngineState(this.currentPart);

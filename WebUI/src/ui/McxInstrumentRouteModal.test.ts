@@ -132,7 +132,7 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
     expect(resolveTrackCoverAndEngine(rompler).coverUrl).toBe(bankCov);
     la50.soundBankId = 'd50_cover_test'; la50.soundBankName = 'Roland D-50';
     expect(resolveTrackCoverAndEngine(la50).coverUrl).toBe('/assets/models/roland-d50.webp');
-    expect(resolveTrackCoverAndEngine(la50).bankLabel).toBe('LA50');
+    expect(resolveTrackCoverAndEngine(la50).bankLabel).toBe('D50');
 
     const host = document.createElement('div'); document.body.appendChild(host);
     const parts = Array.from({ length: 16 }, (_, i) => i === 0 ? rompler : (i === 1 ? mcs : createDefaultPartState(i)));

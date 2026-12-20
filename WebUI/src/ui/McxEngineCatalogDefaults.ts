@@ -16,7 +16,7 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 0, typeId: 'structured_rompler', displayName: 'Structured Rompler', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
   { index: 1, typeId: 'external_midi', displayName: 'Hardware Externo (MIDI Out)', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
   { index: 2, typeId: 'mcs48_synth', displayName: 'MCS-48 Vintage Micro-Synth', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
-  { index: 3, typeId: 'la50_synth', displayName: 'Linear LA-50', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
+  { index: 3, typeId: 'la50_synth', displayName: 'ABDRD50 (Roland D-50)', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
   { index: 4, typeId: 'cm32_synth', displayName: 'Linear CM-32L', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
   { index: 5, typeId: 'jv880_synth', displayName: 'Super JV-880', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
   { index: 6, typeId: 'tb303_synth', displayName: 'TB-303 Acid Bassline', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
@@ -35,6 +35,7 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 19, typeId: 'mikrovius_synth', displayName: 'ABDMikroVius VA', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 20, typeId: 'mc303_synth', displayName: 'ABDRMC-303', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
   { index: 21, typeId: 'emulator1_synth', displayName: 'E-mu Emulator I (1981)', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
+  { index: 22, typeId: 'pro800_synth', displayName: 'Behringer Pro-800', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
 ];
 
 export function mergeEngineCatalog(incoming: McxEngineDescriptorDto[]): McxEngineDescriptorDto[] {

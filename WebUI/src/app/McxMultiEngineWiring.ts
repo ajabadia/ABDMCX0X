@@ -36,6 +36,7 @@ export function mountMultiEngineUi(
     onOpenRouteModal: (idx) => routeModal.open(idx),
     onOpenPerformance: () => performanceModal.open(),
     onOpenSysExInspector: (idx) => { state.focusPart(idx); sysexInspector.open(idx); },
+    getPolarity: () => themeMgr.getRenderedScheme(),
     setLcdLine2: state.setLcdLine2,
     state,
   });
@@ -81,6 +82,7 @@ export function mountMultiEngineUi(
     syncPartFromRomplerEngineState(dto.part, dto, state, bridge);
     synthModal.applyPartEngineState(dto);
     state.refs.toneDrawer?.applyPartEngineState(dto);
+    state.refs.midiFx?.onPartEngineState(dto.part);
     if (dto.part === state.focusedPart) state.syncFocusedKeyboardPlayableNotes?.();
     if (dto.part === performanceModal.getTargetPart() && performanceModal.isOpen()) performanceModal.syncFromAppState();
   });

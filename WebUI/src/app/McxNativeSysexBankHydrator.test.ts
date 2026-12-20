@@ -12,6 +12,9 @@ import {
   encodeMikroViusSingleSyx,
   createMikroViusBrowserBridge,
   clearImportedMikroViusBanks,
+  buildPro008Syx,
+  createPro008BrowserBridge,
+  clearImportedPro008Banks,
 } from '@abdsynths/shared/components/synthEngines/index.js';
 import { arrayBufferToBase64, routeNativeBridgeEvent } from '../bridge/McxHostBridgeHelpers';
 import {
@@ -31,6 +34,7 @@ describe('McxNativeSysexBankHydrator', () => {
     resetHydratedSysexBanksForTest();
     clearImportedAbyssMindBanks?.();
     clearImportedMikroViusBanks?.();
+    clearImportedPro008Banks?.();
   });
 
   it('requests readBankFile once per supported SysEx itemType=3 catalog entry in native mode', () => {
@@ -113,6 +117,35 @@ describe('McxNativeSysexBankHydrator', () => {
     expect(hydrated).toBeTruthy();
     const presets = await browser.listBrowserItems(hydrated!.id);
     expect(presets.some((p) => p.name.includes('VirusLead'))).toBe(true);
+    unsub();
+  });
+
+  it('hydrates bankFileData into Pro008 store for pro800_synth', async () => {
+    const onUpdated = vi.fn();
+    const unsub = bindNativeSysexBankHydrator(onUpdated);
+    const bytes = buildPro008Syx({ filterCutoff: 88 }, 'ProphetLead', 0);
+    const buf = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
+    const b64 = arrayBufferToBase64(buf);
+
+    routeNativeBridgeEvent({
+      type: 'bankFileData',
+      ok: true,
+      itemId: 'bank_pro800',
+      engineKind: 'pro800_synth',
+      name: 'Pro800_Bank',
+      filePath: 'D:/Audio/Banks/Pro008/Pro800_Bank.syx',
+      dataBase64: b64,
+    }, { dispatchTelemetry: () => {} });
+
+    expect(onUpdated).toHaveBeenCalledTimes(1);
+    const browser = createPro008BrowserBridge({
+      getDescriptor: () => ({ typeId: 'pro800_synth', displayName: 'Behringer Pro-800' }),
+    });
+    const sources = await browser.listBrowserSources();
+    const hydrated = sources.find((s) => s.label.includes('Pro800_Bank'));
+    expect(hydrated).toBeTruthy();
+    const presets = await browser.listBrowserItems(hydrated!.id);
+    expect(presets.some((p) => p.name.includes('ProphetLead'))).toBe(true);
     unsub();
   });
 });

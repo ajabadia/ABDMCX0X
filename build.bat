@@ -46,12 +46,19 @@ ctest --test-dir build_headless -C Release --output-on-failure
 if !ERRORLEVEL! neq 0 goto error_exit
 
 REM [4/5] Optional full JUCE 9 Standalone + VST3 build (pass 'full' or set BUILD_JUCE=1)
-if /I "%1"=="full" set BUILD_JUCE=1
+if /I "%1"=="full" (
+    set BUILD_JUCE=1
+    set BUILD_DRY=1
+)
 if /I "%1"=="dry" set BUILD_DRY=1
 if defined BUILD_JUCE (
     if exist "node_modules\.bin\vite.cmd" (
         echo [4a/5] Building offline WebUI bundle ^(WebUI\dist^)...
         call node_modules\.bin\vite.cmd build
+        if !ERRORLEVEL! neq 0 goto error_exit
+    ) else if exist "..\node_modules\.bin\vite.cmd" (
+        echo [4a/5] Building offline WebUI bundle ^(WebUI\dist^)...
+        call ..\node_modules\.bin\vite.cmd build
         if !ERRORLEVEL! neq 0 goto error_exit
     )
     echo [4b/5] Configuring ^& building JUCE 9 Standalone + VST3...
@@ -67,13 +74,24 @@ REM [4c/5] Optional JUCE-free dry/ PluginWrapper build (pass 'dry' / 'full' or s
 if defined BUILD_DRY (
     echo [4c/5] Configuring ^& building dry/ PluginWrapper ^(CLAP, VST3, VST2, Standalone^)...
     taskkill /F /IM ABDMCX0X.exe >nul 2>nul
-    if not defined BUILD_JUCE if exist "node_modules\.bin\vite.cmd" (
-        call node_modules\.bin\vite.cmd build
-        if !ERRORLEVEL! neq 0 goto error_exit
+    if not defined BUILD_JUCE (
+        if exist "node_modules\.bin\vite.cmd" (
+            echo [4c-pre] Building offline WebUI bundle ^(WebUI\dist^)...
+            call node_modules\.bin\vite.cmd build
+            if !ERRORLEVEL! neq 0 goto error_exit
+        ) else if exist "..\node_modules\.bin\vite.cmd" (
+            echo [4c-pre] Building offline WebUI bundle ^(WebUI\dist^)...
+            call ..\node_modules\.bin\vite.cmd build
+            if !ERRORLEVEL! neq 0 goto error_exit
+        )
     )
-    cmake -S dry -B build-dry -A x64
+    if not exist "build-dry\CMakeCache.txt" (
+        cmake -S dry -B build-dry -A x64
+    ) else (
+        cmake -S dry -B build-dry
+    )
     if !ERRORLEVEL! neq 0 goto error_exit
-    cmake --build build-dry --config Release --target ABDMCX0X_CLAP ABDMCX0X_VST3 ABDMCX0X_VST2 ABDMCX0X_Standalone --parallel 8
+    cmake --build build-dry --config Release --target ABDMCX0X_CLAP ABDMCX0X_VST3 ABDMCX0X_VST2 ABDMCX0X_Standalone --parallel 2
     if !ERRORLEVEL! neq 0 goto error_exit
 ) else (
     echo [4c/5] dry/ PluginWrapper build skipped ^(run 'build.bat dry' or set BUILD_DRY=1^).

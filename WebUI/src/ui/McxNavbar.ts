@@ -21,7 +21,7 @@ export interface McxNavbarCallbacks {
   onOpenFxRack?: () => void; onOpenGlobalLfo?: () => void; onOpenPianoRoll?: () => void;
   onOpenGroove?: () => void; onOpenSong?: () => void; onOpenExport?: () => void; onOpenMidiLearn?: () => void;
   onOpenPerformance?: () => void; onOpenMegamix?: () => void; onOpenArp?: () => void;
-  onOpenPads?: () => void; onOpenChords?: () => void; onOpenGlobalSession?: () => void;
+  onOpenPads?: () => void; onOpenChords?: () => void; onOpenMidiFx?: () => void; onOpenGlobalSession?: () => void;
   onOpenRoute?: () => void; onOpenSynth?: () => void; onOpenSysExInspector?: () => void;
   onOpenToneDrawer?: () => void;
   onSelectTab?: (tab: 'tone' | 'drums') => void;
@@ -88,7 +88,7 @@ export class McxNavbar {
         openSong: () => this.cb.onOpenSong?.(), openExport: () => this.cb.onOpenExport?.(),
         openMidiLearn: () => this.cb.onOpenMidiLearn?.(), openPerformance: () => this.cb.onOpenPerformance?.(),
         openMegamix: () => this.cb.onOpenMegamix?.(), openArp: () => this.cb.onOpenArp?.(),
-        openPads: () => this.cb.onOpenPads?.(), openChords: () => this.cb.onOpenChords?.(),
+        openPads: () => this.cb.onOpenPads?.(), openChords: () => this.cb.onOpenChords?.(), openMidiFx: () => this.cb.onOpenMidiFx?.(),
         openGlobalSession: () => this.cb.onOpenGlobalSession?.(), toggleProbe: () => this.cb.onToggleProbe(),
         openRoute: () => this.cb.onOpenRoute?.(), openSynth: () => this.cb.onOpenSynth?.(),
         openSysExInspector: () => this.cb.onOpenSysExInspector?.(),
@@ -111,7 +111,6 @@ export class McxNavbar {
       brand: { title: '', subtitle: '' },
       brandPosition: 'right',
       menus: buildMcxNavbarMenus(),
-      compactMenuBreakpoint: 1380,
       centerSlot: this.centerMountEl,
       rightSlot: this.createRightSlot(),
       enableGlobalShortcuts: false,

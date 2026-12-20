@@ -112,7 +112,7 @@ describe('apply and UI bar', () => {
 
     expect(el.querySelector('.abd-pianoroll-mode-bar .abd-seq-lib-bar')).toBe(handle.bar);
     expect(handle.sel.classList.contains('abd-pr-select')).toBe(true);
-    expect(handle.bar.querySelectorAll('button.abd-pr-btn')).toHaveLength(2);
+    expect(handle.bar.querySelectorAll('button.abd-pr-btn')).toHaveLength(3);
     expect(handle.bar.textContent).toContain('PATRONES:');
     expect(handle.bar.textContent).toContain('— Sin patrones —');
     expect((handle.bar.querySelectorAll('button.abd-pr-btn')[0] as HTMLButtonElement).disabled).toBe(true);

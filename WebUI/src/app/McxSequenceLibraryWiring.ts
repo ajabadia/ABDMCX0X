@@ -3,9 +3,10 @@ import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { nativeSequenceEvents } from '../bridge/McxHostBridgeHelpers';
 import type { McxAppState } from './McxAppState';
 import {
-  createStorageSequenceFs, McxSequenceLibrary, sanitizeMotion,
+  createStorageSequenceFs, McxSequenceLibrary, sanitizeMotion, validateSequencePayload,
   type AbdSeqPayload, type PartKind, type SequenceEntry, type SequenceFsAdapter,
 } from './McxSequenceLibrary';
+import { loadMidiBytesIntoPart } from './McxBankSeqActions';
 import {
   createSequenceBarDom, flashBarStatus, getSeqBarI18n, renderBarOptions, setBarLocale,
 } from './McxSequenceLibraryBar';
@@ -119,7 +120,17 @@ export function sequenceToPayload(seq: any, name = 'Sequence', bpm = 120): AbdSe
 export function mountPianoRollSequenceBar(modal: SequenceModal, bridge: McxHostBridge,
   state: McxAppState, storage?: StorageLike) {
   const lib = new McxSequenceLibrary(createSequenceFs(bridge, storage));
-  const ui = createSequenceBarDom(modal.locale, () => { void load(); }, () => { void save(); });
+  const onImportFile = async (file: File): Promise<void> => {
+    try {
+      if (file.name.toLowerCase().endsWith('.abdseq')) {
+        const res = validateSequencePayload(JSON.parse(await file.text()));
+        if (res.ok && res.payload) applySequencePayload(res.payload, state.focusedPart, state, bridge, modal);
+      } else {
+        loadMidiBytesIntoPart(new Uint8Array(await file.arrayBuffer()), file.name.replace(/\.(midi?|abdseq)$/i, ''), state.focusedPart, state, bridge);
+      }
+    } catch { flashBarStatus(ui, getSeqBarI18n(ui.locale).errLoad, true); }
+  };
+  const ui = createSequenceBarDom(modal.locale, () => { void load(); }, () => { void save(); }, (f) => { void onImportFile(f); });
   const { bar, sel, nameInput, statusEl } = ui;
   const attach = (): void => {
     const host = modal.el?.querySelector?.('.abd-pianoroll-mode-bar')

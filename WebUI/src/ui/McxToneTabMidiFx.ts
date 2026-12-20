@@ -35,7 +35,7 @@ export function buildMidiFxTabHtml(): string {
               <button type="button" class="abd-kit-btn mcx-midifx-toggle-btn" id="mcx-drawer-arp-btn" data-act="drawer-arp">${t('mcx.midiArpOff')}</button>
               <button type="button" class="abd-kit-btn mcx-midifx-action-btn" data-act="open-arp">${t('mcx.midiConfigArp')} ${LAUNCH_SVG}</button>
             </div>
-            <div class="mcx-midifx-footer-row"><button type="button" class="abd-kit-btn mcx-midifx-action-btn" id="mcx-btn-lock-part-perf" data-act="drawer-lock-perf" aria-pressed="false" title="${t('mcx.midiLockPerfTitle')}">${t('mcx.midiLockPerfBtn')}</button></div>
+            <div class="mcx-midifx-footer-row"><button type="button" class="abd-kit-btn mcx-midifx-action-btn" id="mcx-btn-lock-part-perf" data-act="drawer-lock-perf" aria-pressed="false" title="${t('mcx.midiLockPerfTitle')}">${t('mcx.midiLockPerfBtn')}</button><button type="button" class="abd-kit-btn mcx-midifx-action-btn" data-act="open-midifx">Efectos MIDI ${LAUNCH_SVG}</button></div>
           </div>
           <p class="mcx-midifx-hint">${t('mcx.midiCard2Hint')}</p>
         </div>

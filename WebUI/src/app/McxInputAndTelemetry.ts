@@ -51,6 +51,7 @@ export function bindGlobalShortcuts(state: McxAppState): void {
       if (key === 'a') { ev.preventDefault(); state.refs.arpModal?.toggle(state.focusedPart); return; }
       if (key === 'd') { ev.preventDefault(); state.refs.padModal?.toggle(state.focusedPart); return; }
       if (key === 'c') { ev.preventDefault(); state.refs.chordModal?.toggle(state.focusedPart); return; }
+      if (key === 'm') { ev.preventDefault(); state.refs.midiFx?.toggle(state.focusedPart); return; }
       if (key === 'l') { ev.preventDefault(); state.refs.onOpenMidiLearn?.(); return; }
     }
     const actions: Record<string, (() => void) | undefined> = {
@@ -79,12 +80,12 @@ export function mountKeyboardDock(bridge: McxHostBridge, state: McxAppState): vo
     onTransposeNotice: (msg: string) => state.setLcdLine2(msg),
     onNoteOn: (note: number, vel: number) => {
       const v = Math.max(0.05, Math.min(1, vel > 1 ? vel / 127 : vel));
-      (state.refs.chordModal?.expandNoteOn(state.focusedPart, note) ?? [note]).forEach((n) => bridge.noteOn(state.focusedPart, n, v));
+      (state.refs.chordModal?.expandNoteOn(state.focusedPart, note) ?? [note]).forEach((n) => (state.refs.midiFx ? state.refs.midiFx.noteOn(state.focusedPart, n, v) : bridge.noteOn(state.focusedPart, n, v)));
       if (state.refs.padModal?.isOpen()) state.refs.padModal.highlightNote(note, true);
       if (state.refs.pianoRollModal?.isRecording?.()) state.refs.pianoRollModal.recordNoteOn(note, Math.round(vel > 1 ? vel : vel * 127));
     },
     onNoteOff: (note: number) => {
-      (state.refs.chordModal?.expandNoteOff(state.focusedPart, note) ?? [note]).forEach((n) => bridge.noteOff(state.focusedPart, n));
+      (state.refs.chordModal?.expandNoteOff(state.focusedPart, note) ?? [note]).forEach((n) => (state.refs.midiFx ? state.refs.midiFx.noteOff(state.focusedPart, n) : bridge.noteOff(state.focusedPart, n)));
       if (state.refs.padModal?.isOpen()) state.refs.padModal.highlightNote(note, false);
       if (state.refs.pianoRollModal?.isRecording?.()) state.refs.pianoRollModal.recordNoteOff(note);
     },
@@ -145,7 +146,7 @@ export function bindTelemetry(bridge: McxHostBridge, state: McxAppState, scopeVi
       lastBpm = tel.bpm;
       state.refs.fxRackModal?.setBpm?.(tel.bpm);
       state.refs.globalLfoModal?.setBpm?.(tel.bpm);
-      state.refs.padModal?.setBpm?.(tel.bpm);
+      state.refs.padModal?.setBpm?.(tel.bpm); state.refs.midiFx?.setBpm(tel.bpm);
       if (Math.abs(state.globalSettings.standaloneBpm - tel.bpm) > 0.05) {
         state.globalSettings.standaloneBpm = tel.bpm;
         state.refs.masterPanel?.setBpm(tel.bpm);

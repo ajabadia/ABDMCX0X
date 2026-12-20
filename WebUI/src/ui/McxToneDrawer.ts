@@ -26,7 +26,7 @@ export interface McxToneDrawerOptions {
   onToggleMute?: (idx: number) => void; onToggleSolo?: (idx: number) => void; onRouteModeChange?: (idx: number, mode: number) => void;
   onOpenSynth?: (idx: number) => void; onOpenRouteModal?: (idx: number) => void; onOpenPianoRoll?: (idx: number) => void;
   onOpenGroove?: (idx: number) => void; onOpenArp?: (idx: number) => void; onOpenPads?: (idx: number) => void;
-  onOpenChords?: (idx: number) => void; onOpenPerformance?: (idx: number) => void; onOpenSysExInspector?: (idx: number) => void; onOpenMidiLearn?: () => void; onPartChanged?: (idx: number) => void;
+  onOpenChords?: (idx: number) => void; onOpenMidiFx?: (idx: number) => void; onOpenPerformance?: (idx: number) => void; onOpenSysExInspector?: (idx: number) => void; onOpenMidiLearn?: () => void; onPartChanged?: (idx: number) => void;
 }
 
 const TAB_ORDER: McxDrawerTabId[] = ['mix', 'midifx'];
@@ -132,7 +132,7 @@ export class McxToneDrawer {
     const openActs: Record<string, ((id: number) => void) | undefined> = {
       'open-synth': this.opts.onOpenSynth, 'open-route': this.opts.onOpenRouteModal, 'open-seq': this.opts.onOpenPianoRoll, 'open-groove': this.opts.onOpenGroove,
       'open-arp': this.opts.onOpenArp, 'open-pads': this.opts.onOpenPads, 'open-chords': this.opts.onOpenChords, 'open-performance': this.opts.onOpenPerformance,
-      'open-sysex': this.opts.onOpenSysExInspector, 'open-midi-learn': () => this.opts.onOpenMidiLearn?.(),
+      'open-sysex': this.opts.onOpenSysExInspector, 'open-midifx': this.opts.onOpenMidiFx, 'open-midi-learn': () => this.opts.onOpenMidiLearn?.(),
     };
     if (openActs[act]) { openActs[act]?.(p); return; }
     if (act === 'drawer-arp') {

@@ -115,6 +115,7 @@ target_link_libraries(abdmcx0x_engine PUBLIC
     ABDShared::RolandS7xxSynth
     ABDShared::MikroViusSynth
     ABDShared::Mc303Synth
+    ABDShared::Pro008Synth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects

@@ -20,6 +20,7 @@ import '@abdsynths/shared/styles/components/piano-roll.css';
 import '@abdsynths/shared/styles/components/groove-shuffle.css';
 import '@abdsynths/shared/styles/components/midi-learn.css';
 import '@abdsynths/shared/styles/components/modal-dialog.css';
+import '@abdsynths/shared/components/MidiFaceplates/styles/midi-faceplates.css';
 import '@abdsynths/shared/styles/components/chord-modal.css';
 import '@abdsynths/shared/styles/components/control-sequencer-modal.css';
 import './styles/mcx0x.css';
@@ -36,6 +37,7 @@ import { createMidiModals } from './app/McxMidiModalsFactory';
 import { bindNativeSysexBankHydrator, requestMissingNativeSysexBanks } from './app/McxNativeSysexBankHydrator';
 import { bootstrapSoundBanks } from './app/McxSoundBankBootstrap';
 import { mountMultiEngineUi } from './app/McxMultiEngineWiring';
+import { mountMidiFxWiring } from './app/McxMidiFxWiring';
 import { mountSongAndScenesUi } from './app/McxSongWiring';
 import { mountRackAndMasterUi } from './app/McxRackAndMasterWiring';
 import { McxExportModal } from './ui/McxExportModal';
@@ -94,6 +96,7 @@ function initApp(): void {
     onOpenArp: () => midiModals.arpModal.toggle(state.focusedPart),
     onOpenPads: () => midiModals.padModal.toggle(state.focusedPart),
     onOpenChords: () => midiModals.chordModal.toggle(state.focusedPart),
+    onOpenMidiFx: () => state.refs.midiFx?.toggle(state.focusedPart),
     onOpenGlobalSession: () => globalDrawer.toggle(),
     onOpenRoute: () => state.refs.routeModal?.open(state.focusedPart),
     onOpenSynth: () => state.refs.synthModal?.open(state.focusedPart),
@@ -109,6 +112,7 @@ function initApp(): void {
 
   mountRackAndMasterUi(bridge, state, modals, globalDrawer);
   mountMultiEngineUi(bridge, state, themeMgr);
+  mountMidiFxWiring(bridge, state);
   mountSongAndScenesUi(bridge, state);
   const qlinksHost = document.getElementById('mcx-qlinks-host'), qlinksBtn = document.getElementById('mcx-qlinks-btn');
   if (qlinksHost) state.refs.qlinksBar = new McxQLinksBar({ hostEl: qlinksHost, bridge, state, toggleBtn: qlinksBtn });
@@ -134,6 +138,7 @@ function initApp(): void {
       modals.fxRackModal.setBpm(s.standaloneBpm);
       modals.globalLfoModal.setBpm(s.standaloneBpm);
       midiModals.padModal.setBpm(s.standaloneBpm);
+      state.refs.midiFx?.setBpm(s.standaloneBpm);
     }
     state.updateLcdLine1(0);
   });
@@ -169,6 +174,7 @@ function initApp(): void {
     modals.fxRackModal.setLocale(getLocale()); modals.globalLfoModal.setLocale(getLocale());
     modals.pianoRollModal.setLocale(getLocale()); modals.grooveModal.setLocale(getLocale());
     midiModals.padModal.setLocale(loc); midiModals.arpModal.setLocale(loc);
+    state.refs.midiFx?.setLocale(loc);
   });
   themeMgr.apply();
   if (!bridge.isNative) bridge.updateSystemSettings(state.globalSettings);

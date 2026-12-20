@@ -129,6 +129,7 @@ export function setupUi(
       onOpenArp: (idx: number) => midiModals.arpModal.toggle(idx),
       onOpenPads: (idx: number) => midiModals.padModal.toggle(idx),
       onOpenChords: (idx: number) => midiModals.chordModal.toggle(idx),
+      onOpenMidiFx: (idx: number) => state.refs.midiFx?.toggle(idx),
       onOpenPerformance: (idx: number) => { if (state.focusedPart !== idx) state.focusPart(idx); state.refs.performanceModal?.open(); },
       onOpenSysExInspector: (idx: number) => state.refs.sysexInspector?.open(idx),
       onOpenMidiLearn: () => state.refs.onOpenMidiLearn?.(),

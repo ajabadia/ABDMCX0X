@@ -131,6 +131,7 @@ target_link_libraries(ABDMCX0X_Core PUBLIC
     ABDShared::RolandS7xxSynth
     ABDShared::MikroViusSynth
     ABDShared::Mc303Synth
+    ABDShared::Pro008Synth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects
@@ -247,6 +248,13 @@ if(MSVC)
     target_link_options(AbyssMindSoundEngineTests PRIVATE /STACK:4194304)
 endif()
 add_test(NAME AbyssMindSoundEngineTests COMMAND AbyssMindSoundEngineTests)
+
+add_executable(Pro008SoundEngineTests Tests/Pro008SoundEngineTests.cpp)
+target_link_libraries(Pro008SoundEngineTests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(Pro008SoundEngineTests PRIVATE /STACK:4194304)
+endif()
+add_test(NAME Pro008SoundEngineTests COMMAND Pro008SoundEngineTests)
 
 add_executable(McxAudioRenderDemo Tests/McxAudioRenderDemo.cpp)
 target_link_libraries(McxAudioRenderDemo PRIVATE ABDMCX0X_Core)

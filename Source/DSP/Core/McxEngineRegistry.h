@@ -23,6 +23,7 @@
 #include "SynthEngines/MikroVius/MikroViusSoundEngine.h"
 #include "SynthEngines/Mc303/Mc303SoundEngine.h"
 #include "SynthEngines/AbyssMind/AbyssMindSoundEngine.h"
+#include "SynthEngines/Pro008/Pro008SoundEngine.h"
 
 #include <array>
 #include <cstddef>
@@ -105,6 +106,7 @@ public:
     static constexpr int kMikroViusTypeIndex = 19;
     static constexpr int kMc303TypeIndex = 20;
     static constexpr int kEmulator1TypeIndex = 21;
+    static constexpr int kPro008TypeIndex = 22;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;
@@ -175,6 +177,8 @@ public:
     [[nodiscard]] const abd::synth::mc303::Mc303SoundEngine& mc303(int partIdx) const noexcept;
     [[nodiscard]] abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) noexcept;
     [[nodiscard]] const abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) const noexcept;
+    [[nodiscard]] abd::engines::Pro008SoundEngine& pro008(int partIdx) noexcept;
+    [[nodiscard]] const abd::engines::Pro008SoundEngine& pro008(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -210,6 +214,7 @@ private:
     std::vector<abd::engines::MikroViusSoundEngine> mikroViusEngines_;
     std::vector<abd::synth::mc303::Mc303SoundEngine> mc303Engines_;
     std::vector<abd::emulator1::Emulator1SoundEngine> emulator1Engines_;
+    std::vector<abd::engines::Pro008SoundEngine> pro008Engines_;
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
 };

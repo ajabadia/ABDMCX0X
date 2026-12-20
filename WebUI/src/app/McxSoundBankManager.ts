@@ -9,13 +9,13 @@ import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import type { McxAppState } from './McxAppState';
 import { fetchAbdbankManifestSlice } from './McxAbdbankManifestStream';
-import { parseAbdbankArchive, type McxWavePoolItem } from './McxAbdbankParser';
+import { parseAbdbankArchive, type McxBankSequenceEntry, type McxWavePoolItem } from './McxAbdbankParser';
 import { applyDefaultSequenceToPart, preparePartBankLoad } from './McxSlicedLoopSync';
 
 export interface McxSoundBankEntry {
   id: string; name: string; filename: string; slotIndex: number;
   description?: string; author?: string; sizeBytes?: number; coverUrl?: string; items: McxCatalogItem[];
-  waves?: McxWavePoolItem[]; bankProfile?: EngineBankProfile; compatibleEngines?: string[];
+  waves?: McxWavePoolItem[]; sequences?: McxBankSequenceEntry[]; bankProfile?: EngineBankProfile; compatibleEngines?: string[];
   isCatalogParsed?: boolean; isLoaded?: boolean; isLoading?: boolean;
 }
 
@@ -89,7 +89,7 @@ export async function ensureBankCatalogParsed(bankIdOrName: string): Promise<Mcx
       ...bank, author: parsed.author || bank.author, description: parsed.description || bank.description,
       coverUrl: parsed.coverUrl || bank.coverUrl, bankProfile: parsed.bankProfile || bank.bankProfile,
       compatibleEngines: parsed.compatibleEngines || bank.compatibleEngines, items: parsed.items, waves: parsed.waves,
-      isCatalogParsed: true, isLoaded: Boolean(bank.isLoaded),
+      ...(parsed.sequences ? { sequences: parsed.sequences } : {}), isCatalogParsed: true, isLoaded: Boolean(bank.isLoaded),
     };
     soundBankRegistry.registerBank(entry);
     return entry;
@@ -111,7 +111,7 @@ export async function indexAndStoreBankBuffer(
     author: bankMeta.author || parsed.author, description: bankMeta.description || parsed.description,
     sizeBytes: bankMeta.sizeBytes ?? buf.byteLength, coverUrl: parsed.coverUrl,
     bankProfile: parsed.bankProfile, compatibleEngines: parsed.compatibleEngines, slotIndex: slot,
-    items: parsed.items, waves: parsed.waves, isCatalogParsed: true, isLoaded: true, isLoading: false,
+    items: parsed.items, waves: parsed.waves, ...(parsed.sequences ? { sequences: parsed.sequences } : {}), isCatalogParsed: true, isLoaded: true, isLoading: false,
   };
   soundBankRegistry.registerBank(entry);
   return entry;

@@ -354,10 +354,14 @@ bool McxMultiBankManager::assignWaveToPart(int bankSlot,
     }
 
     const bool keepJv = (activeType == McxEngineRegistry::kJv880TypeIndex && !isDrumSlot);
-    if (!keepJv)
+    const bool keepU220 = (activeType == McxEngineRegistry::kU220TypeIndex);
+    const bool keepD70 = (activeType == McxEngineRegistry::kD70TypeIndex);
+    if (!keepJv && !keepU220 && !keepD70)
         (void)engine.selectPartEngineType(clampedPart, McxEngineRegistry::kRomplerTypeIndex);
 
-    auto& rompler = keepJv ? engine.engineRegistry().jv880(clampedPart) : part.romplerEngine();
+    auto& rompler = keepJv ? engine.engineRegistry().jv880(clampedPart)
+        : (keepU220 ? engine.engineRegistry().u220(clampedPart)
+        : (keepD70 ? engine.engineRegistry().d70(clampedPart) : part.romplerEngine()));
     const bool ok = isDrumSlot
         ? bank->assignWaveToDrumSlotOnDemand(waveIndex, targetIndex, rompler, &engine.wavePool())
         : bank->assignWaveToPartialOnDemand(waveIndex, targetIndex, rompler, &engine.wavePool());

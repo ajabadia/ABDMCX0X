@@ -124,7 +124,7 @@ export function loadBankDrawerItem(bridge: McxHostBridge, state: McxAppState, pa
   } else if (item.snapshot) {
     ps.factoryPresetIndex = undefined; Object.assign(ps, item.snapshot);
     if (typeof item.snapshot.engineTypeIndex === 'number') bridge.selectPartEngineType(partIdx, item.snapshot.engineTypeIndex);
-    ensureEngineWaveDependencies(item.snapshot.engineTypeId || (item.snapshot.engineTypeIndex === 3 ? 'la50_synth' : (item.snapshot.engineTypeIndex === 4 ? 'cm32_synth' : (item.snapshot.engineTypeIndex === 5 ? 'jv880_synth' : undefined))), bridge, state);
+    ensureEngineWaveDependencies(item.snapshot.engineTypeId || (item.snapshot.engineTypeIndex === 3 ? 'la50_synth' : (item.snapshot.engineTypeIndex === 4 ? 'cm32_synth' : (item.snapshot.engineTypeIndex === 5 ? 'jv880_synth' : (item.snapshot.engineTypeIndex === 24 ? 'u220_synth' : (item.snapshot.engineTypeIndex === 25 ? 'd70_synth' : undefined))))), bridge, state);
     SNAP_PARAMS.forEach((k) => { const v = (ps as any)[k]; if (typeof v === 'number') bridge.setParam(partIdx, k, v); });
     bridge.setPartPresetName(partIdx, item.name);
   } else bridge.setPartPresetName(partIdx, item.name);

@@ -79,6 +79,7 @@ export function buildMcxNavbarMenus() {
     { id: 319, label: 'MIDI Effects Rack (Part)...', labelEs: 'Efectos MIDI en Cadena (Pista)...', action: 'openMidiFx', shortcut: 'Ctrl+Shift+M' },
     { id: 312, label: 'Global Session Drawer...', labelEs: 'Parámetros Globales (Sesión)...', action: 'openGlobalSession', shortcut: 'Alt+G' },
     { id: 316, label: 'Live SysEx Inspector...', labelEs: 'Visor SysEx en Vivo (Inspector)...', action: 'openSysExInspector', shortcut: 'Alt+X' },
+    { id: 320, label: 'MIDI Monitor...', labelEs: 'Monitor MIDI...', action: 'openMidiMonitor', shortcut: 'Ctrl+Shift+L' },
     { id: 318, label: 'Part Settings (Tone & Synthesis)...', labelEs: 'Ajustes de Parte (Tono y Síntesis)...', action: 'openToneDrawer', shortcut: 'Ctrl+T' },
     { id: 301, label: '440 Hz Signal Probe...', labelEs: 'Sonda de Señal 440 Hz...', action: 'toggleProbe', shortcut: 'Ctrl+4' },
     { separator: true },

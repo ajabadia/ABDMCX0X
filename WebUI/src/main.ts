@@ -101,6 +101,7 @@ function initApp(): void {
     onOpenRoute: () => state.refs.routeModal?.open(state.focusedPart),
     onOpenSynth: () => state.refs.synthModal?.open(state.focusedPart),
     onOpenSysExInspector: () => state.refs.sysexInspector?.open(state.focusedPart),
+    onOpenMidiMonitor: () => state.refs.midiFx?.toggleMonitor?.(),
     onOpenToneDrawer: () => state.refs.toneDrawer?.toggle(state.focusedPart),
     onOpenBankManager: () => { void openMcxUnifiedBankModal({
       partIndex: state.focusedPart ?? 0, hostBridge: bridge, appState: state,

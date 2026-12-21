@@ -22,7 +22,7 @@ export interface McxNavbarCallbacks {
   onOpenGroove?: () => void; onOpenSong?: () => void; onOpenExport?: () => void; onOpenMidiLearn?: () => void;
   onOpenPerformance?: () => void; onOpenMegamix?: () => void; onOpenArp?: () => void;
   onOpenPads?: () => void; onOpenChords?: () => void; onOpenMidiFx?: () => void; onOpenGlobalSession?: () => void;
-  onOpenRoute?: () => void; onOpenSynth?: () => void; onOpenSysExInspector?: () => void;
+  onOpenRoute?: () => void; onOpenSynth?: () => void; onOpenSysExInspector?: () => void; onOpenMidiMonitor?: () => void;
   onOpenToneDrawer?: () => void;
   onSelectTab?: (tab: 'tone' | 'drums') => void;
 }
@@ -91,7 +91,7 @@ export class McxNavbar {
         openPads: () => this.cb.onOpenPads?.(), openChords: () => this.cb.onOpenChords?.(), openMidiFx: () => this.cb.onOpenMidiFx?.(),
         openGlobalSession: () => this.cb.onOpenGlobalSession?.(), toggleProbe: () => this.cb.onToggleProbe(),
         openRoute: () => this.cb.onOpenRoute?.(), openSynth: () => this.cb.onOpenSynth?.(),
-        openSysExInspector: () => this.cb.onOpenSysExInspector?.(),
+        openSysExInspector: () => this.cb.onOpenSysExInspector?.(), openMidiMonitor: () => this.cb.onOpenMidiMonitor?.(),
         openToneDrawer: () => this.cb.onOpenToneDrawer?.(),
       };
       if (action === 'locale' && (value === 'es' || value === 'en')) setLocale(value);

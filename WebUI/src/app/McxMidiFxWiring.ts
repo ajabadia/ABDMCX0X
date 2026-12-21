@@ -5,7 +5,7 @@
  * Strictly < 150 lines.
  */
 
-import { MidiFaceplateModal, createStandaloneMidiFxChain } from '@abdsynths/shared/components';
+import { MidiFaceplateModal, MidiMonitorModal, createStandaloneMidiFxChain } from '@abdsynths/shared/components';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import type { McxAppState } from './McxAppState';
 import { getLocale } from '../i18n/mcxI18n';
@@ -18,11 +18,18 @@ export function isLa50Part(state: McxAppState, partIdx: number): boolean {
 }
 
 export function mountMidiFxWiring(bridge: McxHostBridge, state: McxAppState) {
+  let monitor: MidiMonitorModal | null = null;
+  const ensureMonitor = () => {
+    if (!monitor) {
+      monitor = new MidiMonitorModal({ id: 'mcx-midi-monitor', title: 'ABDMCX0X — MIDI Monitor', locale: getLocale() === 'en' ? 'en' : 'es' });
+    }
+    return monitor;
+  };
   const chain = createStandaloneMidiFxChain({
     partCount: 64,
     bpm: state.globalSettings?.standaloneBpm || 120,
-    emitNoteOn: (partIdx, note, vel) => bridge.noteOn(partIdx, note, vel),
-    emitNoteOff: (partIdx, note) => bridge.noteOff(partIdx, note),
+    emitNoteOn: (partIdx, note, vel) => { monitor?.logNoteOn(note, vel, { ch: (partIdx % 16) + 1, dir: 'int', source: `P${partIdx + 1}` }); bridge.noteOn(partIdx, note, vel); },
+    emitNoteOff: (partIdx, note) => { monitor?.logNoteOff(note, { ch: (partIdx % 16) + 1, dir: 'int', source: `P${partIdx + 1}` }); bridge.noteOff(partIdx, note); },
     isNativeChasePart: (partIdx) => isLa50Part(state, partIdx),
     onForwardChaseParam: (partIdx, key, val) => {
       const num = Number(val);
@@ -62,6 +69,7 @@ export function mountMidiFxWiring(bridge: McxHostBridge, state: McxAppState) {
       modalBridge.setPartIndex?.(partIdx);
       modal.toggle(partIdx, undefined, modalBridge);
     },
+    toggleMonitor: () => ensureMonitor().toggle(),
     syncPart: (partIdx: number) => {
       if (!modal.isOpen()) return;
       modalBridge.setPartIndex?.(partIdx);
@@ -75,9 +83,11 @@ export function mountMidiFxWiring(bridge: McxHostBridge, state: McxAppState) {
     setBpm: (bpm: number) => chain.setBpm(bpm),
     setLocale: (loc: 'en' | 'es') => {
       (modal as any).options.locale = loc;
+      monitor?.setLocale(loc);
       if (modal.isOpen()) modal.open(modalBridge.getPartIndex?.() ?? state.focusedPart, undefined, modalBridge);
     },
     destroy: () => {
+      monitor?.destroy();
       modal.destroy();
       chain.destroy();
     },

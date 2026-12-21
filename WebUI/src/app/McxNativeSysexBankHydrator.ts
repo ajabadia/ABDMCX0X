@@ -19,6 +19,7 @@ const SUPPORTED_SYSEX_ENGINES = new Set([
   'abyssmind_synth',
   'la50_synth',
   'cm32_synth',
+  'd110_synth',
   'jv880_synth',
   'mikrovius_synth',
   'pro800_synth',
@@ -46,7 +47,7 @@ export function bindNativeSysexBankHydrator(onUpdated: () => void): () => void {
       const fileName = deriveFileName(ev.filePath, ev.name, ev.itemId);
       if (ev.engineKind === 'abyssmind_synth') {
         registerImportedAbyssMindBank(fileName, buf);
-      } else if (ev.engineKind === 'la50_synth' || ev.engineKind === 'cm32_synth') {
+      } else if (ev.engineKind === 'la50_synth' || ev.engineKind === 'cm32_synth' || ev.engineKind === 'd110_synth') {
         registerImportedD50Bank(fileName, buf, undefined, ev.engineKind);
       } else if (ev.engineKind === 'jv880_synth') {
         registerImportedJv880Bank(fileName, buf);

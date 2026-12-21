@@ -176,20 +176,20 @@ export async function loadBankIntoPart(bridge: McxHostBridge, state: McxAppState
   if (targetItem) loadInstrumentIntoPart(bridge, state, partIdx, targetItem);
 }
 
-let cm32WavePromise: Promise<void> | null = null;
-export function ensureCm32WavePoolLoaded(bridge: McxHostBridge): Promise<void> {
-  if (cm32WavePromise) return cm32WavePromise;
-  cm32WavePromise = (async () => { try {
+const laWavePromises = new Map<string, Promise<void>>();
+function ensureLaWavePoolLoaded(bridge: McxHostBridge, url: string): Promise<void> {
+  if (laWavePromises.has(url)) return laWavePromises.get(url)!;
+  const p = (async () => { try {
     if (!bridge.isNative && !(await bridge.enableAudio())) return;
-    const res = await fetch('/banks/PENDING/Roland_CM32L_V102.abdbank');
+    const res = await fetch(url);
     if (res.ok) await bridge.indexBankBuffer(await res.arrayBuffer());
-  } catch { cm32WavePromise = null; } })();
-  return cm32WavePromise;
+  } catch { laWavePromises.delete(url); } })();
+  laWavePromises.set(url, p); return p;
 }
-
 export function ensureEngineWaveDependencies(typeId: string | undefined, bridge: McxHostBridge, state?: McxAppState): void {
   if (typeId === 'la50_synth') void ensureBankLoaded('roland_d50', bridge, state);
-  else if (typeId === 'cm32_synth') void ensureCm32WavePoolLoaded(bridge);
+  else if (typeId === 'cm32_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_CM32L_V102.abdbank');
+  else if (typeId === 'd110_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_D110_V110.abdbank');
   else if (typeId === 'jv880_synth') void ensureBankLoaded('roland_jv880', bridge, state).then((b) => {
     if (b?.isLoaded) state?.partsState.forEach((ps, i) => {
       if (ps.engineTypeId === 'jv880_synth' && (ps.factoryPresetIndex !== undefined || !ps.name)) bridge.loadFactoryPreset(i, ps.factoryPresetIndex ?? 0);

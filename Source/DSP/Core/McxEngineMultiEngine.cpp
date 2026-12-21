@@ -41,6 +41,8 @@ void McxEngine::switchToResolvedEngine(int idx, int typeIdx, IMcxSoundEngine* ne
         engineRegistry_.la50(idx).ensureKernel();
     else if (nextEng == &engineRegistry_.cm32(idx))
         engineRegistry_.cm32(idx).ensureKernel();
+    else if (nextEng == &engineRegistry_.d110(idx))
+        engineRegistry_.d110(idx).ensureKernel();
 
     cacheSemanticDestIds(idx);
 }

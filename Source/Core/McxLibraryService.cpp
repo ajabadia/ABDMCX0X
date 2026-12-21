@@ -242,6 +242,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "abyssmind_synth") return "AbyssMind";
     if (engineKind == "la50_synth") return "LA50";
     if (engineKind == "cm32_synth") return "CM32";
+    if (engineKind == "d110_synth") return "D110";
     if (engineKind == "jv880_synth") return "JV880";
     if (engineKind == "ms2000_synth") return "MS2000";
     if (engineKind == "emax_synth") return "Emax";
@@ -277,6 +278,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     for (char& ch : parent) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
     if (ext == ".d50" || parent == "la50" || parent == "d50") return "la50_synth";
     if (ext == ".m32" || parent == "cm32" || parent == "mt32") return "cm32_synth";
+    if (parent == "d110" || parent == "d10" || parent == "d20") return "d110_synth";
     if (ext == ".jv8" || parent == "jv880") return "jv880_synth";
     if (parent == "abyssmind" || parent == "deepmind" || parent == "dm12") return "abyssmind_synth";
     if (parent == "ms2000") return "ms2000_synth";

@@ -136,11 +136,11 @@ export default defineConfig({
           'abyssmind.webp', 'abyssmind_chassis.webp', 'abyssmind_panel.webp',
           'akai_s3k_chassis.webp', 'akai_s56_chassis.webp', 'emu_eos_chassis.webp', 'roland_s7xx_chassis.webp',
           path.join('thumbs', 'abyssmind_thumb.webp'),
-          'roland-cm32.webp', 'roland-d50.webp', 'roland-d550.webp', 'roland-jv880.webp', 'roland-u110.webp', 'roland-u220.webp',
+          'roland-cm32.webp', 'roland-d50.webp', 'roland-d550.webp', 'roland-d110.webp', 'roland-d70.webp', 'roland-jv880.webp', 'roland-u110.webp', 'roland-u220.webp',
         ].map((f) => path.join('engines', f));
         const MODEL_COVERS = [
           'abyssmind.webp', 'emu-emax2.webp', 'emu-eos.webp', 'korg-ms2000.webp', 'roland-cm32.webp', 'roland-d50.webp',
-          'roland-d550.webp', 'roland-jv880.webp', 'roland-s7xx.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
+          'roland-d550.webp', 'roland-d110.webp', 'roland-d70.webp', 'roland-jv880.webp', 'roland-s7xx.webp', 'roland-tb303.webp', 'roland-u110.webp', 'roland-u220.webp',
           'roland-tr808.webp', 'roland-tr909.webp', 'roland-tr707.webp', 'roland-tr727.webp', 'roland-tr606.webp',
           'roland-tr626.webp', 'roland-tr505.webp', 'emu-sp12.webp', 'oberheim-dmx.webp', 'oberheim-dx.webp', 'casio-rz1.webp',
           'boss-dr550-mkii.webp', 'boss-dr660.webp', 'akai-s5000.webp', 'akai-s950.webp', 'akai-s3000.webp', 'akai-z48.webp', 'mikrovius.webp', 'roland-mc303.webp', 'abd-pro008.webp',

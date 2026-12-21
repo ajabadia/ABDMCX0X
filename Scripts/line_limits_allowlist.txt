@@ -12,7 +12,7 @@ WebUI/src/app/McxAppState.ts	552
 Source/Core/McxMultiBankManager.cpp	491
 Tests/MikroViusSoundEngineTests.cpp	538
 Tests/McxPhase8MultiEngineTests.cpp	433
-Source/DSP/Core/McxEngineRegistry.cpp	399
+Source/DSP/Core/McxEngineRegistry.cpp	404
 Source/DSP/FX/McxOutputAndFx.cpp	365
 Source/Plugin/PluginProcessor.cpp	335
 Tests/McxPhase10RackChassisTests.cpp	307

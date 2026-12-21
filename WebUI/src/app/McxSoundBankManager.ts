@@ -190,8 +190,8 @@ export function ensureEngineWaveDependencies(typeId: string | undefined, bridge:
   if (typeId === 'la50_synth') void ensureBankLoaded('roland_d50', bridge, state);
   else if (typeId === 'cm32_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_CM32L_V102.abdbank');
   else if (typeId === 'd110_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_D110_V110.abdbank');
-  else if (typeId === 'u220_synth' || typeId === 'jv880_synth') {
-    const bankId = typeId === 'u220_synth' ? 'roland_u110_u220' : 'roland_jv880';
+  else if (typeId === 'u220_synth' || typeId === 'jv880_synth' || typeId === 'd70_synth') {
+    const bankId = typeId === 'd70_synth' ? 'roland_d70_v110' : (typeId === 'u220_synth' ? 'roland_u110_u220' : 'roland_jv880');
     void ensureBankLoaded(bankId, bridge, state).then((b) => {
       if (b?.isLoaded) state?.partsState.forEach((ps, i) => { if (ps.engineTypeId === typeId && (ps.factoryPresetIndex !== undefined || !ps.name)) bridge.loadFactoryPreset(i, ps.factoryPresetIndex ?? 0); });
     });

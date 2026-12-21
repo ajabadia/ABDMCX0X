@@ -109,6 +109,7 @@ public:
     static constexpr int kPro008TypeIndex = 22;
     static constexpr int kD110TypeIndex = 23;
     static constexpr int kU220TypeIndex = 24;
+    static constexpr int kD70TypeIndex = 25;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;
@@ -149,6 +150,8 @@ public:
     [[nodiscard]] const abd::engines::La50SoundEngine& d110(int partIdx) const noexcept;
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& u220(int partIdx) noexcept;
     [[nodiscard]] const abd::rompler::StructuredRomplerEngine& u220(int partIdx) const noexcept;
+    [[nodiscard]] abd::rompler::StructuredRomplerEngine& d70(int partIdx) noexcept;
+    [[nodiscard]] const abd::rompler::StructuredRomplerEngine& d70(int partIdx) const noexcept;
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& jv880(int partIdx) noexcept;
     [[nodiscard]] const abd::rompler::StructuredRomplerEngine& jv880(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Tb303SoundEngine& tb303(int partIdx) noexcept;
@@ -206,6 +209,7 @@ private:
     std::array<abd::engines::La50SoundEngine, kNumParts> cm32Engines_ {};
     std::vector<abd::engines::La50SoundEngine> d110Engines_;
     std::vector<abd::rompler::StructuredRomplerEngine> u220Engines_;
+    std::vector<abd::rompler::StructuredRomplerEngine> d70Engines_;
     std::vector<abd::engines::Tb303SoundEngine> tb303Engines_;
     std::vector<abd::emax::EmaxSoundEngine> emaxEngines_;
     std::vector<abd::eos::EmuEosSoundEngine> eosEngines_;

@@ -244,6 +244,8 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "cm32_synth") return "CM32";
     if (engineKind == "d110_synth") return "D110";
     if (engineKind == "jv880_synth") return "JV880";
+    if (engineKind == "u220_synth") return "U220";
+    if (engineKind == "mc303_synth") return "MC303";
     if (engineKind == "ms2000_synth") return "MS2000";
     if (engineKind == "emax_synth") return "Emax";
     if (engineKind == "eos_synth") return "Eos";
@@ -268,6 +270,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
         {
             if (hdr[3] == 0x14) return "la50_synth";
             if (hdr[3] == 0x16) return "cm32_synth";
+            if (hdr[3] == 0x2B) return "u220_synth";
             if (hdr[3] == 0x46) return "jv880_synth";
         }
         if (hdr[1] == 0x42 && hdr[3] == 0x58) return "ms2000_synth";
@@ -280,6 +283,8 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (ext == ".m32" || parent == "cm32" || parent == "mt32") return "cm32_synth";
     if (parent == "d110" || parent == "d10" || parent == "d20") return "d110_synth";
     if (ext == ".jv8" || parent == "jv880") return "jv880_synth";
+    if (parent == "u220" || parent == "u110" || parent == "cm32p") return "u220_synth";
+    if (parent == "mc303") return "mc303_synth";
     if (parent == "abyssmind" || parent == "deepmind" || parent == "dm12") return "abyssmind_synth";
     if (parent == "ms2000") return "ms2000_synth";
     if (parent == "tb303") return "tb303_synth";

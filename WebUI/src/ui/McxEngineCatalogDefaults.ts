@@ -37,6 +37,7 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 21, typeId: 'emulator1_synth', displayName: 'E-mu Emulator I (1981)', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 22, typeId: 'pro800_synth', displayName: 'Behringer Pro-800', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 23, typeId: 'd110_synth', displayName: 'ABDRD110 (Roland D-110 / D-10 / D-20)', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 8 },
+  { index: 24, typeId: 'u220_synth', displayName: 'ABDRU220 (Roland U-220 / U-110 / CM-32P)', supportsDrumMode: true, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
 ];
 
 export function mergeEngineCatalog(incoming: McxEngineDescriptorDto[]): McxEngineDescriptorDto[] {

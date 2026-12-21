@@ -24,6 +24,7 @@ export const ENGINE_DEFAULT_COVERS: Record<string, string> = {
   la50_synth: '/assets/models/roland-d50.webp',
   cm32_synth: '/assets/models/roland-cm32.webp',
   d110_synth: '/assets/models/roland-d110.webp',
+  u220_synth: '/assets/models/roland-u220.webp',
   jv880_synth: '/assets/models/roland-jv880.webp',
   tb303_synth: '/assets/models/roland-tb303.webp',
   emax_synth: '/assets/models/emu-emax2.webp',

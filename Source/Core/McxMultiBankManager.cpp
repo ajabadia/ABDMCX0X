@@ -47,7 +47,7 @@ bool McxMultiBankManager::isLaSharedPcmBankId(std::string_view bankId) noexcept
 {
     return bankId == "roland_d50" || bankId == "roland_mt32_v107"
         || bankId == "roland_cm32l_v102" || bankId == "roland_d110_v110"
-        || bankId == "roland_jv880" || bankId.starts_with("roland_sr_jv80_");
+        || bankId == "roland_u110_u220" || bankId == "roland_jv880" || bankId.starts_with("roland_sr_jv80_");
 }
 
 bool McxMultiBankManager::preloadBankWaves(int bankSlot, abd::rompler::RomplerWavePool& pool) const

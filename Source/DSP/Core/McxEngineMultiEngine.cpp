@@ -37,6 +37,12 @@ void McxEngine::switchToResolvedEngine(int idx, int typeIdx, IMcxSoundEngine* ne
         if (jv.getPartialWaveHandle(0) == abd::rompler::kInvalidWaveHandle)
             (void)jv.loadFactoryPreset(0);
     }
+    else if (nextEng == &engineRegistry_.u220(idx))
+    {
+        auto& u2 = engineRegistry_.u220(idx);
+        if (u2.getPartialWaveHandle(0) == abd::rompler::kInvalidWaveHandle)
+            (void)u2.loadFactoryPreset(0);
+    }
     else if (nextEng == &engineRegistry_.la50(idx))
         engineRegistry_.la50(idx).ensureKernel();
     else if (nextEng == &engineRegistry_.cm32(idx))

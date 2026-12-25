@@ -83,33 +83,45 @@ class McxEngineRegistry
 {
 public:
     static constexpr int kNumParts = 64;
-    static constexpr int kMaxEngineTypes = 32;
-    static constexpr int kRomplerTypeIndex = 0;
+    static constexpr int kMaxEngineTypes = 64;
+
+    // 00-09: Core & System
+    static constexpr int kRomplerTypeIndex      = 0;
     static constexpr int kExternalMidiTypeIndex = 1;
-    static constexpr int kMcs48TypeIndex = 2;
-    static constexpr int kLa50TypeIndex = 3;
-    static constexpr int kCm32TypeIndex = 4;
-    static constexpr int kJv880TypeIndex = 5;
-    static constexpr int kTb303TypeIndex = 6;
-    static constexpr int kEmaxTypeIndex = 7;
-    static constexpr int kAbyssMindTypeIndex = 8;
-    static constexpr int kTr808TypeIndex = 9;
-    static constexpr int kTr909TypeIndex = 10;
-    static constexpr int kTrDigitalTypeIndex = 11;
-    static constexpr int kMinMgTypeIndex = 12;
-    static constexpr int kAkaiS56TypeIndex = 13;
-    static constexpr int kAkaiS950TypeIndex = 14;
-    static constexpr int kAkaiS3KTypeIndex = 15;
-    static constexpr int kAkaiZ48TypeIndex = 16;
-    static constexpr int kRolandS7xxTypeIndex = 18;
-    static constexpr int kEosTypeIndex = 17;
-    static constexpr int kMikroViusTypeIndex = 19;
-    static constexpr int kMc303TypeIndex = 20;
-    static constexpr int kEmulator1TypeIndex = 21;
-    static constexpr int kPro008TypeIndex = 22;
-    static constexpr int kD110TypeIndex = 23;
-    static constexpr int kU220TypeIndex = 24;
-    static constexpr int kD70TypeIndex = 25;
+
+    // 10-19: Analog & VA
+    static constexpr int kMinMgTypeIndex        = 10;
+    static constexpr int kPro008TypeIndex       = 11;
+    static constexpr int kTb303TypeIndex        = 12;
+    static constexpr int kAbyssMindTypeIndex    = 13;
+    static constexpr int kMikroViusTypeIndex    = 14;
+    static constexpr int kMcs48TypeIndex        = 15;
+
+    // 20-29: LA / Hybrid
+    static constexpr int kLa50TypeIndex         = 20;
+    static constexpr int kD110TypeIndex         = 21;
+    static constexpr int kCm32TypeIndex         = 22;
+    static constexpr int kD70TypeIndex          = 23;
+
+    // 30-39: Romplers PCM
+    static constexpr int kU220TypeIndex         = 30;
+    static constexpr int kJv880TypeIndex        = 31;
+
+    // 40-49: Samplers
+    static constexpr int kEmulator1TypeIndex    = 40;
+    static constexpr int kEmaxTypeIndex         = 41;
+    static constexpr int kEosTypeIndex          = 42;
+    static constexpr int kAkaiS950TypeIndex     = 43;
+    static constexpr int kAkaiS3KTypeIndex      = 44;
+    static constexpr int kAkaiS56TypeIndex      = 45;
+    static constexpr int kAkaiZ48TypeIndex      = 46;
+    static constexpr int kRolandS7xxTypeIndex   = 47;
+
+    // 50-59: Drums & Groove
+    static constexpr int kTr808TypeIndex        = 50;
+    static constexpr int kTr909TypeIndex        = 51;
+    static constexpr int kTrDigitalTypeIndex    = 52;
+    static constexpr int kMc303TypeIndex        = 53;
 
     McxEngineRegistry() noexcept;
     ~McxEngineRegistry() noexcept;

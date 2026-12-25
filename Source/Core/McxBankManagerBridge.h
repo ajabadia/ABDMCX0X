@@ -8,11 +8,6 @@
 #include <string>
 #include <vector>
 
-#if defined(JUCE_VERSION) || defined(JUCE_CORE_H_INCLUDED)
-#include <juce_core/juce_core.h>
-#include <juce_data_structures/juce_data_structures.h>
-#endif
-
 namespace abdmcx
 {
 
@@ -29,7 +24,7 @@ public:
     McxBankManagerBridge() = default;
     ~McxBankManagerBridge() = default;
 
-    // --- JSON Serialization (Headless & JUCE compatible) ---
+    // --- JSON Serialization ---
     static std::string serializeToJson(const McxEngine& engine,
                                        const McxHardwareBridge& bridge,
                                        const std::string& presetName = "Default Preset");
@@ -49,17 +44,6 @@ public:
                                                     uint8_t modelId,
                                                     const std::vector<uint8_t>& address,
                                                     const std::vector<uint8_t>& data);
-
-#if defined(JUCE_VERSION) || defined(JUCE_CORE_H_INCLUDED)
-    // --- JUCE ValueTree & DAW State Persistence ---
-    static juce::ValueTree toValueTree(const McxEngine& engine,
-                                       const McxHardwareBridge& bridge,
-                                       const juce::String& presetName = "Default Preset");
-
-    static bool fromValueTree(McxEngine& engine,
-                              McxHardwareBridge& bridge,
-                              const juce::ValueTree& vt);
-#endif
 };
 
 } // namespace abdmcx

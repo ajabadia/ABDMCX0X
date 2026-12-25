@@ -77,22 +77,22 @@ int main()
         using R = abdmcx::McxEngineRegistry;
         // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
         // array AND must really be registered, so lowering capacity cannot pass silently.
-        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        constexpr int kDeclaredEngineTypes = R::kMc303TypeIndex + 1;
         const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
             && r.getTypeCount() >= kDeclaredEngineTypes
-            && r.getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
-            && R::kTr808TypeIndex == 9
-            && R::kTr909TypeIndex == 10 && R::kTrDigitalTypeIndex == 11
-            && r.findEngineTypeIndex("tr808_synth") == 9
-            && r.findEngineTypeIndex("tr909_synth") == 10
-            && r.findEngineTypeIndex("tr_digital_synth") == 11
-            && std::strcmp(r.getTypeDescriptor(10).typeId, "tr909_synth") == 0
-            && std::strcmp(r.getTypeDescriptor(11).typeId, "tr_digital_synth") == 0
-            && r.getTypeDescriptor(10).supportsDrumMode
-            && r.getTypeDescriptor(11).supportsDrumMode
-            && &r.tr909(63) == r.getInstanceForPart(10, 63)
-            && &r.trDigital(63) == r.getInstanceForPart(11, 63);
-        check(ok, "T1: capacity holds every declared catalog slot; 808/909/Digital at 9/10/11 with 64 instances each");
+            && r.getTypeDescriptor(R::kMc303TypeIndex).typeId != nullptr
+            && R::kTr808TypeIndex == 50
+            && R::kTr909TypeIndex == 51 && R::kTrDigitalTypeIndex == 52
+            && r.findEngineTypeIndex("tr808_synth") == R::kTr808TypeIndex
+            && r.findEngineTypeIndex("tr909_synth") == R::kTr909TypeIndex
+            && r.findEngineTypeIndex("tr_digital_synth") == R::kTrDigitalTypeIndex
+            && std::strcmp(r.getTypeDescriptor(R::kTr909TypeIndex).typeId, "tr909_synth") == 0
+            && std::strcmp(r.getTypeDescriptor(R::kTrDigitalTypeIndex).typeId, "tr_digital_synth") == 0
+            && r.getTypeDescriptor(R::kTr909TypeIndex).supportsDrumMode
+            && r.getTypeDescriptor(R::kTrDigitalTypeIndex).supportsDrumMode
+            && &r.tr909(63) == r.getInstanceForPart(R::kTr909TypeIndex, 63)
+            && &r.trDigital(63) == r.getInstanceForPart(R::kTrDigitalTypeIndex, 63);
+        check(ok, "T1: capacity holds every declared catalog slot; 808/909/Digital at 50/51/52 with 64 instances each");
     }
 
     // T2: TR-808 and TR-909 bass drums are audible and finite.

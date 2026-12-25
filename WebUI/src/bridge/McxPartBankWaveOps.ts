@@ -9,6 +9,7 @@ import type { McxHostBridge } from './McxHostBridge';
 import type { McxPartUiState } from '../ui/McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
 import { assignWaveIntoPart, ensureBankLoaded, soundBankRegistry } from '../app/McxSoundBankManager';
+import { isBankCompatibleWithEngine } from '../app/McxBankGraduationPolicy';
 import { extractRomplerPatchMeta, flattenEngineStateJson, resolveTrDigitalCover } from './McxRomplerStateFlatten';
 
 export interface McxWaveOpsCtx {
@@ -30,11 +31,13 @@ export function readPatchMeta(lastStateJson: string, fallbackName: string, isDru
   };
 }
 
-export async function listAvailableWaveBanks(): Promise<EngineWaveBank[]> {
-  return soundBankRegistry.getBanks().map((b) => ({
-    id: b.id, name: b.name, slotIndex: b.slotIndex,
-    waveCount: b.waves?.length ?? 0, isLoaded: Boolean(b.isLoaded), coverUrl: b.coverUrl,
-  }));
+export async function listAvailableWaveBanks(engineTypeId = 'structured_rompler'): Promise<EngineWaveBank[]> {
+  return soundBankRegistry.getBanks()
+    .filter((b) => isBankCompatibleWithEngine(b, engineTypeId))
+    .map((b) => ({
+      id: b.id, name: b.name, slotIndex: b.slotIndex,
+      waveCount: b.waves?.length ?? 0, isLoaded: Boolean(b.isLoaded), coverUrl: b.coverUrl,
+    }));
 }
 
 export async function listWavesInWaveBank(ctx: McxWaveOpsCtx, bankIdOrName: string): Promise<EngineWaveItem[]> {

@@ -55,12 +55,12 @@ int main()
           std::fabs(initial.p6 - 0.16f) < 1.0e-5f && initial.mode == 0,
           "el preset inicial cubre LFO y enrutado estereo");
 
-    chassis.setSlotParamByKey(2, "time", 0.50f);
-    chassis.setSlotParamByKey(2, "scale", 0.667f);
-    chassis.setSlotParamByKey(2, "feedback", 0.70f);
-    chassis.setSlotParamByKey(2, "damping", 0.40f);
-    chassis.setSlotParamByKey(2, "rate", 0.50f);
-    chassis.setSlotParamByKey(2, "depth", 0.75f);
+    chassis.setSlotParamByKey(2, "p1", 0.50f);
+    chassis.setSlotParamByKey(2, "p2", 0.667f);
+    chassis.setSlotParamByKey(2, "p3", 0.70f);
+    chassis.setSlotParamByKey(2, "p4", 0.40f);
+    chassis.setSlotParamByKey(2, "p5", 0.50f);
+    chassis.setSlotParamByKey(2, "p6", 0.75f);
     chassis.setSlotParamByKey(2, "mode", 1.0f);
     chassis.setSlotParamByKey(2, "mix", 0.80f);
     const auto& mapped = chassis.getSlotState(2);
@@ -79,12 +79,12 @@ int main()
           "el preset Ping-Pong usa el enrutado derivado propio");
 
     // Cola a 100 ms con parametros interiores: la ley propia no usa tablas del chip.
-    chassis.setSlotParamByKey(2, "time", (0.10f - 0.01f) / 0.89f);
-    chassis.setSlotParamByKey(2, "scale", 1.0f / 3.0f);
-    chassis.setSlotParamByKey(2, "feedback", 0.0f);
-    chassis.setSlotParamByKey(2, "damping", 0.0f);
-    chassis.setSlotParamByKey(2, "rate", 0.0f);
-    chassis.setSlotParamByKey(2, "depth", 0.0f);
+    chassis.setSlotParamByKey(2, "p1", (0.10f - 0.01f) / 0.89f);
+    chassis.setSlotParamByKey(2, "p2", 1.0f / 3.0f);
+    chassis.setSlotParamByKey(2, "p3", 0.0f);
+    chassis.setSlotParamByKey(2, "p4", 0.0f);
+    chassis.setSlotParamByKey(2, "p5", 0.0f);
+    chassis.setSlotParamByKey(2, "p6", 0.0f);
     chassis.setSlotParamByKey(2, "mode", 0.0f);
     chassis.setSlotParamByKey(2, "mix", 1.0f);
     chassis.reset();
@@ -109,7 +109,7 @@ int main()
     check(first > 4350 && first < 4500, "la cola aparece cerca de 100 ms +/- 75 muestras");
     check(chassis.hasSlotActivity(2), "el slot permanece activo mientras queda cola");
 
-    char json[2048] {};
+    char json[4096] {};
     const int written = chassis.serializeJson(json, sizeof(json));
     check(written > 0 && std::strstr(json, "\"engine\":93") != nullptr,
           "la serializacion conserva el id 93");

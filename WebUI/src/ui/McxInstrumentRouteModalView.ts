@@ -6,6 +6,7 @@
 
 import { attachCoverPopup } from '@abdsynths/shared/components';
 import { getEngineMetadata } from '@abdsynths/shared/components/synth-engines';
+import { renderEngineBrowserHtml, type EngineBrowserState } from './McxEngineBrowserHelper';
 import type { McxEngineDescriptorDto, McxMidiDeviceInfoDto, McxMidiDevicesDto } from '../bridge/McxHostBridge';
 import { getKnownHardwareContracts } from '../midi/McxHardwareNativeBus';
 import { t } from '../i18n/mcxI18n';
@@ -69,13 +70,8 @@ function renderHardwareProfileRow(ps: McxPartUiState): string {
     <button type="button" class="mcx-route-refresh-btn" data-act="detect-hardware">Detectar Hardware</button>${badge}</div>`;
 }
 
-export function buildRouteModalHtml(
-  partIdx: number,
-  ps: McxPartUiState,
-  catalog: McxEngineDescriptorDto[],
-  _presets: Array<{ index: number; name: string }> = [],
-  midiDevices: McxMidiDevicesDto = { isStandalone: true, inputs: [], outputs: [] }
-): string {
+export function buildRouteModalHtml(partIdx: number, ps: McxPartUiState, catalog: McxEngineDescriptorDto[], _presets: Array<{ index: number; name: string }> = [], midiDevices: McxMidiDevicesDto = { isStandalone: true, inputs: [], outputs: [] }, browserState: EngineBrowserState | string = { category: 'all', query: '', viewMode: 'cards', sortMode: 'category' }): string {
+  const bState: EngineBrowserState = typeof browserState === 'string' ? { category: browserState, query: '', viewMode: 'cards', sortMode: 'category' } : browserState;
   const isDrum = ps.kind === 'drum_map', routeMode = ps.routeMode ?? 0;
   const isExt = routeMode === 1, isLayer = routeMode === 2, showMidiOut = isExt || isLayer;
   const engIdx = ps.engineTypeIndex ?? (isExt ? 1 : 0);
@@ -106,14 +102,8 @@ export function buildRouteModalHtml(
         ${!isExt ? `
           <div class="mcx-route-section">
             <label class="mcx-route-label" for="mcx-route-engine">${esc(t('mcx.routeIntHead'))}</label>
-            <div class="mcx-route-engine-grid" role="group" aria-label="${esc(t('mcx.routeIntHead'))}">
-              ${internalEngines.map((e) => {
-                const m = getEngineMetadata(e.typeId), thumb = m.defaultImage ? `<img class="mcx-route-engine-thumb" src="${esc(m.defaultImage)}" alt="${esc(e.displayName)}" />` : `<span class="mcx-route-engine-ico">${m.iconSvg}</span>`;
-                const capTag = `${e.supportsDrumMode !== false ? 'CHR+DRM' : 'CHR'}${e.supportsBankArchives ? ' · BNK' : ''}${e.maxRecommendedInstances ? ` · ${e.maxRecommendedInstances}V` : ''}`;
-                return `<button type="button" class="mcx-route-engine-card${e.index === engIdx ? ' is-active' : ''}" data-engine-idx="${e.index}" aria-pressed="${e.index === engIdx}" title="${esc(m.description || e.displayName)}"><span class="mcx-route-engine-thumb-wrap" data-cover-engine="${esc(e.typeId)}">${thumb}</span><span class="mcx-route-engine-meta"><span class="mcx-route-engine-head"><span class="mcx-route-engine-badge">${esc(m.shortBadge)}</span><span class="mcx-route-engine-mode">${capTag}</span></span><span class="mcx-route-engine-name">${esc(e.displayName)}</span><span class="mcx-route-engine-desc">${esc(m.description || '')}</span></span></button>`;
-              }).join('')}
-            </div>
-            <select class="mcx-route-select" id="mcx-route-engine" hidden>${internalEngines.map((e) => `<option value="${e.index}"${e.index === engIdx ? ' selected' : ''}>${esc(e.displayName)}</option>`).join('')}</select>
+            ${renderEngineBrowserHtml(internalEngines, engIdx, bState, t('mcx.routeIntHead'))}
+            <select class="mcx-route-select" id="mcx-route-engine" hidden>${internalEngines.map((e) => `<option value="${e.index}"${e.index === engIdx ? ' selected' : ''}>${esc(getEngineMetadata(e.typeId).displayName || e.displayName)}</option>`).join('')}</select>
           </div>
         ` : (() => {
           const m = getEngineMetadata('external_midi');
@@ -183,4 +173,27 @@ export function wireRouteCoverPopups(rootEl: HTMLElement, catalog: McxEngineDesc
       ],
     }), { click: false });
   });
+}
+
+export function bindRouteBrowserControls(rootEl: HTMLElement, state: EngineBrowserState, onChange: () => void): void {
+  rootEl.querySelector<HTMLInputElement>('#mcx-route-search')?.addEventListener('input', (ev) => {
+    state.query = (ev.target as HTMLInputElement).value; onChange();
+  });
+  rootEl.querySelector('[data-act="clear-search"]')?.addEventListener('click', () => {
+    state.query = ''; onChange(); rootEl.querySelector<HTMLInputElement>('#mcx-route-search')?.focus();
+  });
+  rootEl.querySelector('[data-act="reset-filters"]')?.addEventListener('click', () => {
+    state.query = ''; state.category = 'all'; onChange();
+  });
+  rootEl.querySelector<HTMLSelectElement>('#mcx-route-sort')?.addEventListener('change', (ev) => {
+    state.sortMode = (ev.target as HTMLSelectElement).value as EngineBrowserState['sortMode'];
+    try { localStorage.setItem('mcx.routeModal.sort', state.sortMode); } catch {} onChange();
+  });
+  rootEl.querySelectorAll<HTMLButtonElement>('[data-view-mode]').forEach((btn) => btn.addEventListener('click', () => {
+    state.viewMode = (btn.dataset.viewMode || 'cards') as EngineBrowserState['viewMode'];
+    try { localStorage.setItem('mcx.routeModal.view', state.viewMode); } catch {} onChange();
+  }));
+  rootEl.querySelectorAll<HTMLButtonElement>('[data-cat-filter]').forEach((btn) => btn.addEventListener('click', () => {
+    state.category = btn.dataset.catFilter || 'all'; onChange();
+  }));
 }

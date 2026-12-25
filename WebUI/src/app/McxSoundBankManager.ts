@@ -10,6 +10,7 @@ import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import type { McxAppState } from './McxAppState';
 import { fetchAbdbankManifestSlice } from './McxAbdbankManifestStream';
 import { parseAbdbankArchive, type McxBankSequenceEntry, type McxWavePoolItem } from './McxAbdbankParser';
+import { resolveCanonicalBankEngines } from './McxBankGraduationPolicy';
 import { applyDefaultSequenceToPart, preparePartBankLoad } from './McxSlicedLoopSync';
 
 export interface McxSoundBankEntry {
@@ -32,7 +33,8 @@ class SoundBankRegistry {
   public registerBanksFromIndex(entries: Array<{ id?: string; name: string; filename: string; author?: string; description?: string; sizeBytes?: number; coverUrl?: string; bankProfile?: EngineBankProfile; compatibleEngines?: string[] }>): void {
     entries.forEach((e, idx) => {
       const id = e.id || e.filename.replace(/\.abdbank$/i, '').toLowerCase();
-      if (!this.banks.has(id)) this.banks.set(id, { id, name: e.name, filename: e.filename, slotIndex: idx, author: e.author, description: e.description, sizeBytes: e.sizeBytes, coverUrl: e.coverUrl, bankProfile: e.bankProfile, compatibleEngines: e.compatibleEngines, items: [], waves: [], isCatalogParsed: false, isLoaded: false });
+      const compatibleEngines = resolveCanonicalBankEngines({ id, filename: e.filename, indexEngines: e.compatibleEngines });
+      if (!this.banks.has(id)) this.banks.set(id, { id, name: e.name, filename: e.filename, slotIndex: idx, author: e.author, description: e.description, sizeBytes: e.sizeBytes, coverUrl: e.coverUrl, bankProfile: e.bankProfile, compatibleEngines, items: [], waves: [], isCatalogParsed: false, isLoaded: false });
     });
   }
   public ingestLibraryItems(items: McxCatalogItem[]): void {
@@ -42,7 +44,11 @@ class SoundBankRegistry {
       if (it.itemType !== 1 || (!it.bankId && !it.sublibrary)) continue;
       const bankId = (it.bankId || it.sublibrary || 'bank').toLowerCase();
       let bank = this.banks.get(bankId) || this.getBankByName(it.sublibrary || '');
-      if (!bank) { bank = { id: bankId, name: it.sublibrary || bankId, filename: it.filePath || '', slotIndex: it.bankSlotIndex ?? 0, items: [], waves: [], isCatalogParsed: true, isLoaded: typeof it.bankSlotIndex === 'number' }; this.banks.set(bankId, bank); }
+      if (!bank) {
+        const eng = it.engineKind && it.engineKind !== 'structured_rompler' && it.engineKind !== 'structured_rompler_drum' ? [it.engineKind] : undefined;
+        bank = { id: bankId, name: it.sublibrary || bankId, filename: it.filePath || '', slotIndex: it.bankSlotIndex ?? 0, compatibleEngines: resolveCanonicalBankEngines({ id: bankId, filename: it.filePath || '', indexEngines: eng }), items: [], waves: [], isCatalogParsed: true, isLoaded: typeof it.bankSlotIndex === 'number' };
+        this.banks.set(bankId, bank);
+      }
       if (!bank.items.some((x) => x.id === it.id)) bank.items.push({ ...it, bankId: bank.id });
       bank.isCatalogParsed = true;
     }
@@ -62,11 +68,9 @@ class SoundBankRegistry {
     return this.allItems.filter((it) => it.itemType === 1 && it.sublibrary === bankIdOrName);
   }
   public getWavesForBank(bankIdOrName: string): McxWavePoolItem[] {
-    const bank = this.banks.get(bankIdOrName) || this.getBankByName(bankIdOrName);
-    return bank?.waves ? [...bank.waves] : [];
+    return [...((this.banks.get(bankIdOrName) || this.getBankByName(bankIdOrName))?.waves || [])];
   }
 }
-
 export const soundBankRegistry = new SoundBankRegistry();
 const catalogPromises = new Map<string, Promise<McxSoundBankEntry | undefined>>();
 
@@ -88,7 +92,8 @@ export async function ensureBankCatalogParsed(bankIdOrName: string): Promise<Mcx
     const entry: McxSoundBankEntry = {
       ...bank, author: parsed.author || bank.author, description: parsed.description || bank.description,
       coverUrl: parsed.coverUrl || bank.coverUrl, bankProfile: parsed.bankProfile || bank.bankProfile,
-      compatibleEngines: parsed.compatibleEngines || bank.compatibleEngines, items: parsed.items, waves: parsed.waves,
+      compatibleEngines: resolveCanonicalBankEngines({ id: bank.id, filename: bank.filename, indexEngines: bank.compatibleEngines, manifestEngines: parsed.compatibleEngines }),
+      items: parsed.items, waves: parsed.waves,
       ...(parsed.sequences ? { sequences: parsed.sequences } : {}), isCatalogParsed: true, isLoaded: Boolean(bank.isLoaded),
     };
     soundBankRegistry.registerBank(entry);
@@ -110,8 +115,9 @@ export async function indexAndStoreBankBuffer(
     id: entryId, name: bankMeta.name || parsed.bankName, filename: bankMeta.filename,
     author: bankMeta.author || parsed.author, description: bankMeta.description || parsed.description,
     sizeBytes: bankMeta.sizeBytes ?? buf.byteLength, coverUrl: parsed.coverUrl,
-    bankProfile: parsed.bankProfile, compatibleEngines: parsed.compatibleEngines, slotIndex: slot,
-    items: parsed.items, waves: parsed.waves, ...(parsed.sequences ? { sequences: parsed.sequences } : {}), isCatalogParsed: true, isLoaded: true, isLoading: false,
+    bankProfile: parsed.bankProfile,
+    compatibleEngines: resolveCanonicalBankEngines({ id: entryId, filename: bankMeta.filename, manifestEngines: parsed.compatibleEngines }),
+    slotIndex: slot, items: parsed.items, waves: parsed.waves, ...(parsed.sequences ? { sequences: parsed.sequences } : {}), isCatalogParsed: true, isLoaded: true, isLoading: false,
   };
   soundBankRegistry.registerBank(entry);
   return entry;
@@ -135,7 +141,6 @@ export async function ensureBankLoaded(bankIdOrName: string, bridge: McxHostBrid
   } finally { bank.isLoading = false; }
   return bank;
 }
-
 export function loadInstrumentIntoPart(bridge: McxHostBridge, state: McxAppState | undefined, partIdx: number, item: McxCatalogItem): void {
   const ps = state?.partsState[partIdx], isDrum = item.bankSlotKind === 'drum_kit' || Boolean(item.engineKind?.includes('drum'));
   if (ps) {
@@ -156,7 +161,6 @@ export function loadInstrumentIntoPart(bridge: McxHostBridge, state: McxAppState
   else state.setLcdLine2(`P${String(partIdx + 1).padStart(2, '0')}: [${item.sublibrary || 'Bank'}] > ${item.name}`);
   state.notifyPartMetadataChanged(partIdx);
 }
-
 export async function assignWaveIntoPart(bridge: McxHostBridge, state: McxAppState | undefined, partIdx: number, bankIdOrName: string, waveIndex: number, targetKind: 'partial_wave' | 'drum_wave', targetIndex: number): Promise<boolean> {
   const bank = await ensureBankLoaded(bankIdOrName, bridge, state);
   if (!bank?.isLoaded) return false;
@@ -179,21 +183,15 @@ export async function loadBankIntoPart(bridge: McxHostBridge, state: McxAppState
 const laWavePromises = new Map<string, Promise<void>>();
 function ensureLaWavePoolLoaded(bridge: McxHostBridge, url: string): Promise<void> {
   if (laWavePromises.has(url)) return laWavePromises.get(url)!;
-  const p = (async () => { try {
-    if (!bridge.isNative && !(await bridge.enableAudio())) return;
-    const res = await fetch(url);
-    if (res.ok) await bridge.indexBankBuffer(await res.arrayBuffer());
-  } catch { laWavePromises.delete(url); } })();
+  const p = (async () => { try { if (!bridge.isNative && !(await bridge.enableAudio())) return; const res = await fetch(url); if (res.ok) await bridge.indexBankBuffer(await res.arrayBuffer()); } catch { laWavePromises.delete(url); } })();
   laWavePromises.set(url, p); return p;
 }
 export function ensureEngineWaveDependencies(typeId: string | undefined, bridge: McxHostBridge, state?: McxAppState): void {
   if (typeId === 'la50_synth') void ensureBankLoaded('roland_d50', bridge, state);
-  else if (typeId === 'cm32_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_CM32L_V102.abdbank');
-  else if (typeId === 'd110_synth') void ensureLaWavePoolLoaded(bridge, '/banks/PENDING/Roland_D110_V110.abdbank');
+  else if (typeId === 'cm32_synth') void ensureLaWavePoolLoaded(bridge, '/banks/Roland_CM32L_V102.abdbank');
+  else if (typeId === 'd110_synth') void ensureLaWavePoolLoaded(bridge, '/banks/Roland_D110_V110.abdbank');
   else if (typeId === 'u220_synth' || typeId === 'jv880_synth' || typeId === 'd70_synth') {
     const bankId = typeId === 'd70_synth' ? 'roland_d70_v110' : (typeId === 'u220_synth' ? 'roland_u110_u220' : 'roland_jv880');
-    void ensureBankLoaded(bankId, bridge, state).then((b) => {
-      if (b?.isLoaded) state?.partsState.forEach((ps, i) => { if (ps.engineTypeId === typeId && (ps.factoryPresetIndex !== undefined || !ps.name)) bridge.loadFactoryPreset(i, ps.factoryPresetIndex ?? 0); });
-    });
+    void ensureBankLoaded(bankId, bridge, state).then((b) => { if (b?.isLoaded) state?.partsState.forEach((ps, i) => { if (ps.engineTypeId === typeId && (ps.factoryPresetIndex !== undefined || !ps.name)) bridge.loadFactoryPreset(i, ps.factoryPresetIndex ?? 0); }); });
   }
 }

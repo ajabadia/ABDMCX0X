@@ -1,4 +1,5 @@
 /* ABDMCX0X -- Instrument & Route Modal (<dialog> Top Layer, 100% ABDShared tokens) */
+@import './mcx-route-modal-cards.css';
 
 dialog.mcx-route-dialog { width: min(960px, 95vw); max-width: 1020px; max-height: 88vh; }
 dialog.mcx-route-dialog.is-dragging, dialog.mcx-route-dialog[style*="left"] { inset: auto; margin: 0; }
@@ -78,54 +79,69 @@ dialog.mcx-route-dialog.is-dragging, dialog.mcx-route-dialog[style*="left"] { in
 .mcx-route-btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .mcx-route-btn.is-primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-bg-base); font-weight: 800; }
 
-.mcx-route-engine-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: var(--space-2); }
-.mcx-route-engine-card {
-  appearance: none; display: flex; align-items: center; gap: 10px; padding: 7px 8px; text-align: left; cursor: pointer;
-  border-radius: var(--radius-sm); border: 1px solid var(--color-panel-border); background: var(--color-panel-surface);
-  color: var(--color-text-main); transition: border-color var(--transition-fast), background var(--transition-fast);
+.mcx-route-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+.mcx-route-search-wrap { position: relative; flex: 1 1 240px; display: flex; align-items: center; }
+.mcx-route-search-ico { position: absolute; left: 9px; color: var(--color-text-muted); display: inline-flex; pointer-events: none; }
+.mcx-route-search {
+  width: 100%; height: 28px; padding: 0 26px 0 28px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-bg);
+  color: var(--color-text-main); font-size: var(--text-xs); font-family: inherit;
 }
-.mcx-route-engine-card:hover { border-color: var(--color-accent); }
-.mcx-route-engine-card.is-active { background: var(--color-accent-dim); border-color: var(--color-accent); }
-.mcx-route-engine-thumb-wrap {
-  flex: 0 0 68px; width: 68px; height: 44px; padding: 2px; box-sizing: border-box;
-  border-radius: var(--radius-xs, 4px); overflow: hidden;
-  border: 1px solid var(--color-border-subtle); background: var(--color-bg-base);
-  display: inline-flex; align-items: center; justify-content: center;
+.mcx-route-search:focus { outline: none; border-color: var(--color-accent); }
+.mcx-route-search-clear {
+  position: absolute; right: 5px; appearance: none; width: 18px; height: 18px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--color-text-muted); font-size: 14px; line-height: 1; cursor: pointer;
 }
-.mcx-route-engine-card.is-active .mcx-route-engine-thumb-wrap { border-color: var(--color-accent); }
-.mcx-route-engine-thumb { width: 100%; height: 100%; object-fit: contain; display: block; }
-.mcx-route-engine-ico { width: 22px; height: 22px; color: var(--color-accent); display: inline-flex; }
-.mcx-route-engine-meta { display: flex; flex-direction: column; min-width: 0; gap: 2px; flex: 1; }
-.mcx-route-engine-head { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
-.mcx-route-engine-badge { font-family: var(--font-mono); font-size: 9px; font-weight: 900; color: var(--color-accent); }
-.mcx-route-engine-mode { font-family: var(--font-mono); font-size: 8.5px; color: var(--color-text-muted); white-space: nowrap; }
-.mcx-route-engine-name { font-size: 11px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mcx-route-engine-desc {
-  font-size: 9.5px; color: var(--color-text-muted); line-height: 1.25;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+.mcx-route-search-clear:hover { color: var(--color-text-main); background: var(--color-panel-surface); }
+.mcx-route-toolbar-controls { display: flex; align-items: center; gap: 8px; }
+.mcx-route-sort-wrap { display: inline-flex; align-items: center; gap: 5px; }
+.mcx-route-sort-lbl { font-family: var(--font-mono); font-size: 9.5px; font-weight: 800; text-transform: uppercase; color: var(--color-text-muted); }
+.mcx-route-sort-select {
+  height: 28px; padding: 0 8px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-surface);
+  color: var(--color-text-main); font-size: var(--text-xs); font-weight: 700; cursor: pointer;
 }
-.mcx-route-ext-card {
-  display: flex; align-items: center; gap: 10px; padding: 6px 8px; margin-bottom: 4px;
-  border-radius: var(--radius-sm); border: 1px solid color-mix(in srgb, var(--color-cable-midi-out) 45%, var(--color-panel-border));
-  background: color-mix(in srgb, var(--color-cable-midi-out) 8%, var(--color-panel-surface));
+.mcx-route-view-group { display: inline-flex; border: 1px solid var(--color-panel-border); border-radius: var(--radius-sm); overflow: hidden; }
+.mcx-route-view-btn {
+  appearance: none; width: 28px; height: 26px; border: 0; border-right: 1px solid var(--color-panel-border);
+  background: var(--color-panel-surface); color: var(--color-text-muted); display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
 }
-
-/* Real OS MIDI device lists: shared by the instrument route modal and the settings modal. */
-.mcx-midi-devices-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
-.mcx-midi-dev-col { display: flex; flex-direction: column; gap: 4px; }
-.mcx-midi-dev-list {
-  display: flex; flex-direction: column; gap: 4px; max-height: 112px; overflow-y: auto;
-  padding: 6px; border-radius: var(--radius-md); border: 1px solid var(--color-panel-border-dim); background: var(--color-panel-bg);
+.mcx-route-view-btn:last-child { border-right: 0; }
+.mcx-route-view-btn:hover { color: var(--color-text-main); }
+.mcx-route-view-btn.is-active { background: var(--color-accent-dim); color: var(--color-accent); }
+.mcx-route-cat-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+.mcx-route-cat-chip {
+  appearance: none; height: 24px; padding: 0 9px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--color-panel-border); background: var(--color-panel-surface);
+  color: var(--color-text-muted); font-family: var(--font-mono); font-size: 9.5px; font-weight: 800;
+  letter-spacing: 0.04em; display: inline-flex; align-items: center; gap: 5px;
+  transition: border-color var(--transition-fast), background var(--transition-fast), color var(--transition-fast);
 }
-.mcx-midi-dev-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: var(--text-xs); color: var(--color-text-main); }
-.mcx-midi-dev-row label { display: flex; align-items: center; gap: 6px; min-width: 0; cursor: pointer; }
-.mcx-midi-dev-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-mono); }
-.mcx-midi-dev-empty { font-size: var(--text-xs); color: var(--color-text-muted); margin: 0; }
-.mcx-route-midi-head-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
-.mcx-route-refresh-btn {
-  appearance: none; height: 22px; padding: 0 7px; border-radius: var(--radius-sm);
-  border: 1px solid var(--color-panel-border); background: var(--color-panel-surface); color: var(--color-text-muted);
-  font-size: var(--text-xs); font-weight: 700; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;
+.mcx-route-cat-chip:hover { border-color: var(--cat-accent, var(--color-accent)); color: var(--color-text-main); }
+.mcx-route-cat-chip.is-empty { opacity: 0.4; }
+.mcx-route-cat-chip.is-active {
+  border-color: var(--cat-accent, var(--color-accent)); color: var(--cat-accent, var(--color-accent));
+  background: color-mix(in srgb, var(--cat-accent, var(--color-accent)) 16%, transparent);
 }
-.mcx-route-refresh-btn:hover { border-color: var(--color-accent); color: var(--color-accent); }
-.mcx-route-midi-empty { margin: 2px 0 0; font-size: var(--text-2xs); color: var(--color-text-muted); }
+.mcx-route-cat-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cat-accent, var(--color-accent)); flex-shrink: 0; }
+.mcx-route-cat-count { opacity: 0.7; font-size: 8.5px; }
+.mcx-route-cat-groups { display: flex; flex-direction: column; gap: 10px; }
+.mcx-route-cat-group { display: flex; flex-direction: column; gap: 6px; }
+.mcx-route-cat-heading {
+  display: flex; align-items: center; gap: 6px; padding-bottom: 3px;
+  border-bottom: 1px solid var(--color-border-subtle);
+  font-family: var(--font-mono); font-size: 9.5px; font-weight: 800; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--color-text-muted);
+}
+.mcx-route-cat-heading-count { margin-left: auto; opacity: 0.65; }
+.mcx-route-engine-tag {
+  font-family: var(--font-mono); font-size: 8px; font-weight: 800; letter-spacing: 0.03em; flex-shrink: 0;
+  padding: 1px 5px; border-radius: 3px; color: var(--cat-accent, var(--color-accent));
+  background: color-mix(in srgb, var(--cat-accent, var(--color-accent)) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--cat-accent, var(--color-accent)) 35%, transparent);
+}
+.mcx-route-empty {
+  display: flex; align-items: center; justify-content: center; gap: 10px; padding: 20px 12px;
+  border: 1px dashed var(--color-panel-border); border-radius: var(--radius-sm);
+  color: var(--color-text-muted); font-size: var(--text-xs);
+}

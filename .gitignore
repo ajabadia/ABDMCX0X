@@ -50,3 +50,7 @@ WebUI/public/banks/
 # Local tool cache and Python bytecode
 .codebase-memory/
 __pycache__/
+
+# Build & local tool caches
+build*/
+*.pyc

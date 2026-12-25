@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { createSharedBanksPlugin } from '../ABDShared/Assets/banks/serveSharedBanksPlugin.js';
+import { resolveCanonicalBankEngines } from './WebUI/src/app/McxBankGraduationPolicy';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -59,9 +60,10 @@ function buildDynamicBanksIndex(banksDir: string) {
   const entries: Array<Record<string, unknown>> = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, 'utf8')) : [];
   const known = new Set(entries.map((e) => String(e.filename || '').toLowerCase()));
   if (!fs.existsSync(banksDir)) return entries;
+  const skipDirs = new Set(['PENDING', '_pending', '_covers', '_meta', '_originals']);
   const listBanks = (dir: string, rel: string): string[] => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
     const r = rel ? `${rel}/${d.name}` : d.name;
-    if (d.isDirectory()) return d.name === 'PENDING' ? [] : listBanks(path.join(dir, d.name), r);
+    if (d.isDirectory()) return skipDirs.has(d.name) ? [] : listBanks(path.join(dir, d.name), r);
     return d.name.toLowerCase().endsWith('.abdbank') ? [r] : [];
   }).sort();
   for (const fn of listBanks(banksDir, '')) {
@@ -69,7 +71,9 @@ function buildDynamicBanksIndex(banksDir: string) {
   }
   return entries.map((e) => {
     const fn = String(e.filename || ''), fp = fn ? path.join(banksDir, fn) : '';
-    return fp && fs.existsSync(fp) ? { ...e, sizeBytes: fs.statSync(fp).size } : e;
+    const idxEng = Array.isArray(e.compatibleEngines) ? (e.compatibleEngines as string[]) : undefined;
+    const compatibleEngines = resolveCanonicalBankEngines({ id: String(e.id || ''), filename: fn, indexEngines: idxEng });
+    return { ...e, compatibleEngines, ...(fp && fs.existsSync(fp) ? { sizeBytes: fs.statSync(fp).size } : {}) };
   });
 }
 

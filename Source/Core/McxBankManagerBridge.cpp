@@ -191,26 +191,4 @@ std::vector<uint8_t> McxBankManagerBridge::buildBossDr5TrackDump(uint8_t partIdx
     return buildRolandDt1SysEx(deviceId, 0x42, addr, data);
 }
 
-#if defined(JUCE_VERSION) || defined(JUCE_CORE_H_INCLUDED)
-juce::ValueTree McxBankManagerBridge::toValueTree(const McxEngine& engine,
-                                                  const McxHardwareBridge& bridge,
-                                                  const juce::String& presetName)
-{
-    juce::ValueTree vt("MCX_PRESET");
-    vt.setProperty("schema", kCurrentSchema, nullptr);
-    vt.setProperty("name", presetName, nullptr);
-    vt.setProperty("jsonState", juce::String(serializeToJson(engine, bridge, presetName.toStdString())), nullptr);
-    return vt;
-}
-
-bool McxBankManagerBridge::fromValueTree(McxEngine& engine,
-                                         McxHardwareBridge& bridge,
-                                         const juce::ValueTree& vt)
-{
-    if (!vt.isValid() || !vt.hasProperty("jsonState"))
-        return false;
-    return deserializeFromJson(engine, bridge, vt.getProperty("jsonState").toString().toStdString());
-}
-#endif
-
 } // namespace abdmcx

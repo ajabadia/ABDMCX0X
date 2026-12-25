@@ -202,12 +202,12 @@ int main()
           && syxEngine.getParamByKey("filterCutoff", syxCut) && std::fabs(syxCut - 82.0f) < 0.2f,
           "Pro-800 SysEx single patch round-trip preserves name & params");
 
-    // 7. McxEngineRegistry integration at kPro008TypeIndex == 22
+    // 7. McxEngineRegistry integration at kPro008TypeIndex == 11
     abdmcx::McxEngineRegistry registry;
     registry.prepare(44100.0, kBlock);
     const int idx = registry.findEngineTypeIndex("pro800_synth");
-    check(idx == abdmcx::McxEngineRegistry::kPro008TypeIndex && idx == 22,
-          "McxEngineRegistry registers pro800_synth at index 22");
+    check(idx == abdmcx::McxEngineRegistry::kPro008TypeIndex && idx == 11,
+          "McxEngineRegistry registers pro800_synth at index 11");
     bool all64Valid = true;
     for (int part = 0; part < abdmcx::McxEngineRegistry::kNumParts; ++part)
     {

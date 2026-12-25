@@ -57,14 +57,14 @@ describe('McxInstrumentRouteModal layout and Edit Instrument CTA', () => {
 
     modal.open(0);
     expect(document.querySelector('#mcx-route-engine')?.hasAttribute('hidden')).toBe(true);
-    const abyssCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="8"]');
+    const abyssCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="13"]');
     expect(abyssCard?.querySelector('[data-cover-engine]')?.getAttribute('data-cover-engine')).toBe('abyssmind_synth');
     expect(abyssCard?.querySelector('img')?.getAttribute('src')).toBe('/assets/models/abyssmind.webp');
-    const jvCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="5"]');
+    const jvCard = document.querySelector<HTMLButtonElement>('.mcx-route-dialog .mcx-route-engine-card[data-engine-idx="31"]');
     expect(jvCard?.querySelector('[data-cover-engine]')?.getAttribute('data-cover-engine')).toBe('jv880_synth');
     expect(jvCard?.querySelector('img')?.getAttribute('src')).toBe('/assets/models/roland-jv880.webp');
     jvCard?.click();
-    expect(b.selectPartEngineType).toHaveBeenCalledWith(0, 5, 'jv880_synth');
+    expect(b.selectPartEngineType).toHaveBeenCalledWith(0, 31, 'jv880_synth');
     const editBtns = document.querySelectorAll<HTMLElement>('.mcx-route-dialog [data-act="open-tone"]');
     expect(editBtns.length).toBe(1);
     const sectionLabels = [...document.querySelectorAll('.mcx-route-section > .mcx-route-label, .mcx-route-midi-head-row .mcx-route-label')]

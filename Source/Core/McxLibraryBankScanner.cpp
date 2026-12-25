@@ -17,6 +17,55 @@ std::string cleanBankDisplayName(std::string s)
     return s;
 }
 
+std::string toLowerCopy(std::string s)
+{
+    for (char& ch : s) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
+    return s;
+}
+
+bool startsWithNoCase(const std::string& s, std::initializer_list<const char*> prefixes)
+{
+    for (const char* p : prefixes)
+    {
+        const std::string pref(p);
+        if (s.size() >= pref.size() && s.compare(0, pref.size(), pref) == 0) return true;
+    }
+    return false;
+}
+
+std::string inferGraduatedAbdbankEngine(const std::string& bankStem,
+                                        const std::string& lowerParent,
+                                        const abd::rompler::RomplerBankIndex& index,
+                                        bool indexed)
+{
+    const std::string low = toLowerCopy(bankStem);
+    if (lowerParent == "emax" || startsWithNoCase(low, { "emu_proteus", "emu_hiphop", "emu_emax" })) return "emax_synth";
+    if (lowerParent == "eos" || startsWithNoCase(low, { "emu_eos" })) return "eos_synth";
+    if (lowerParent == "emulator1" || lowerParent == "emulator_i" || startsWithNoCase(low, { "e1_", "e1a_", "e1b_" })
+        || (indexed && abd::emulator1::Emulator1BankLoader::hasBlock(index)))
+        return "emulator1_synth";
+    if (low == "roland_d50") return "la50_synth";
+    if (low == "roland_d110" || startsWithNoCase(low, { "roland_d110_" })) return "d110_synth";
+    if (startsWithNoCase(low, { "roland_cm32", "roland_mt32" })) return "cm32_synth";
+    if (startsWithNoCase(low, { "roland_d70", "roland_d_70" })) return "d70_synth";
+    if (startsWithNoCase(low, { "roland_jv880", "roland_sr_jv80_" })) return "jv880_synth";
+    if (startsWithNoCase(low, { "roland_u110", "roland_u220", "roland_sn_u110" })) return "u220_synth";
+    if (low == "roland_tr_drums" || startsWithNoCase(low, { "roland_mc303", "mc303_" })) return "mc303_synth";
+    if (startsWithNoCase(low, { "roland_tr808" })) return "tr808_synth";
+    if (startsWithNoCase(low, { "roland_tr909" })) return "tr909_synth";
+    if (startsWithNoCase(low, { "roland_tr505", "roland_tr626", "roland_tr707", "roland_tr727",
+                                "boss_dr550", "boss_dr_660", "casio_rz1", "oberheim_dmx", "oberheim_dx", "emu_sp12" }))
+        return "tr_digital_synth";
+    if (startsWithNoCase(low, { "roland_s550", "roland_s7", "bestservice_gigapack", "northstar_drumscapes" }))
+        return "roland_s7xx_synth";
+    if (startsWithNoCase(low, { "access_virus_" })) return "mikrovius_synth";
+    if (startsWithNoCase(low, { "akai_s900", "akai_s950" })) return "akai_s950_synth";
+    if (startsWithNoCase(low, { "akai_s3000", "akai_s3k" })) return "akai_s3k_synth";
+    if (startsWithNoCase(low, { "akai_s5000", "akai_s6000" })) return "akai_s56_synth";
+    if (startsWithNoCase(low, { "akai_z4", "akai_z8", "akai_mpc4000" })) return "akai_z48_synth";
+    return "structured_rompler";
+}
+
 bool containsAny(const std::string& lower, std::initializer_list<const char*> needles)
 {
     for (const char* w : needles) if (lower.find(w) != std::string::npos) return true;
@@ -48,8 +97,17 @@ void McxLibraryService::scanBanksFolder(const std::filesystem::path& root)
         return;
 
     const auto opts = std::filesystem::directory_options::skip_permission_denied;
-    for (const auto& entry : std::filesystem::recursive_directory_iterator(root, opts, ec))
+    for (std::filesystem::recursive_directory_iterator it(root, opts, ec), end; it != end; it.increment(ec))
     {
+        if (ec) break;
+        const auto& entry = *it;
+        if (entry.is_directory(ec))
+        {
+            const std::string dlow = toLowerCopy(entry.path().filename().string());
+            if (dlow == "pending" || dlow == "_pending" || dlow == "_meta" || dlow == "_covers" || dlow == "_originals")
+                it.disable_recursion_pending();
+            continue;
+        }
         if (!entry.is_regular_file(ec))
             continue;
 
@@ -95,12 +153,8 @@ void McxLibraryService::scanBanksFolder(const std::filesystem::path& root)
         const std::string rawBankLabel = (indexed && !index.getBankName().empty()) ? index.getBankName() : bankStem;
         const std::string bankLabel = cleanBankDisplayName(rawBankLabel);
         const std::string resolvedBankId = (indexed && !index.getBankId().empty()) ? index.getBankId() : sanitizeId("bank_" + bankStem);
-        std::string lowerParent = parentName;
-        for (char& ch : lowerParent) ch = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
-        const std::string bankEngineKind = (lowerParent == "emax") ? "emax_synth"
-            : (lowerParent == "eos" ? "eos_synth"
-            : ((lowerParent == "emulator1" || lowerParent == "emulator_i" || (indexed && abd::emulator1::Emulator1BankLoader::hasBlock(index)))
-                ? "emulator1_synth" : "structured_rompler"));
+        const std::string lowerParent = toLowerCopy(parentName);
+        const std::string bankEngineKind = inferGraduatedAbdbankEngine(bankStem, lowerParent, index, indexed);
 
         McxCatalogItem bankItem {};
         bankItem.filePath = filePath;
@@ -113,7 +167,7 @@ void McxLibraryService::scanBanksFolder(const std::filesystem::path& root)
         bankItem.bankId = resolvedBankId;
         items_.push_back(std::move(bankItem));
 
-        if (!indexed)
+        if (!indexed || bankEngineKind != "structured_rompler")
             continue;
 
         for (int t = 0; t < index.getToneCount(); ++t)

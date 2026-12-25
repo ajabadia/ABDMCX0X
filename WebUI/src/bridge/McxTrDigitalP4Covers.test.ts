@@ -3,8 +3,8 @@ import { getFallbackPresetsForEngine } from '../ui/McxEngineCatalogDefaults';
 import { resolveTrDigitalCover } from './McxRomplerStateFlatten';
 
 describe('TR Digital P4 en el host MCX0X', () => {
-  it('expone los kits P4, DX y Boss en el indice de motor 11', () => {
-    const names = getFallbackPresetsForEngine(11).map((p) => p.name);
+  it('expone los kits P4, DX y Boss en el indice de motor 52', () => {
+    const names = getFallbackPresetsForEngine(52).map((p) => p.name);
     expect(names).toHaveLength(10);
     expect(names.slice(4)).toEqual(['SP-12 Sampled Kit', 'DMX Punch Kit', 'RZ-1 Digital Kit', 'Oberheim DX Kit', 'Boss DR-550MKII Kit', 'Boss DR-660 Kit']);
   });

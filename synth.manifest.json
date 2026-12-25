@@ -1,0 +1,46 @@
+{
+  "$schema": "../ABDShared/Contracts/synth_manifest.schema.json",
+  "schemaVersion": "1.0.0",
+  "productId": "abdmcx0x",
+  "archetype": "workstation_host",
+  "brand": {
+    "title": "ABDMCX0X",
+    "subtitle": "ABD MCX0X (Structured Groove-Rompler)"
+  },
+  "theme": {
+    "defaultFamily": "mcx0x",
+    "defaultPolarity": "dark",
+    "chassisMaterial": "anodized-dark",
+    "cheekStyle": "none"
+  },
+  "engine": {
+    "typeId": null,
+    "contractId": "abd_mcx0x",
+    "parameterSpecId": "abdmcx0x_parameter_spec",
+    "modulationMatrixId": null,
+    "surfaceMode": "console_multipage"
+  },
+  "banks": {
+    "mode": "abdbank",
+    "abdModelFolder": "ABDMCX0X",
+    "scopeModels": [
+      "abdmcx0x"
+    ],
+    "graduatesFromBaseRompler": false
+  },
+  "fxRack": [],
+  "tools": {
+    "arpeggiator": true,
+    "chordModal": false,
+    "mpcPads": true,
+    "pianoRoll": true,
+    "controlSequencer": false,
+    "midiLearn": true,
+    "performanceDeck": false,
+    "liveSysExInspector": false
+  },
+  "custom": {
+    "cppHooks": null,
+    "webEntry": null
+  }
+}

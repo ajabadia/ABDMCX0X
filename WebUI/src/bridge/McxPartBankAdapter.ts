@@ -12,6 +12,7 @@ import type { McxPartUiState } from '../ui/McxMixerConsole';
 import type { McxAppState } from '../app/McxAppState';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import { getFallbackPresetsForEngine } from '../ui/McxEngineCatalogDefaults';
+import { isBankCompatibleWithEngine } from '../app/McxBankGraduationPolicy';
 import {
   ensureBankCatalogParsed,
   ensureBankLoaded,
@@ -85,7 +86,7 @@ export class McxPartBankAdapter {
     }];
     if (desc.supportsBankArchives) {
       soundBankRegistry.getBanks().forEach((b) => {
-        if (Array.isArray(b.compatibleEngines) && !b.compatibleEngines.includes(desc.typeId)) return;
+        if (!isBankCompatibleWithEngine(b, desc.typeId)) return;
         const insts = b.items.filter((it) => it.itemType === 1);
         const drumKitCount = insts.filter((it) => it.bankSlotKind === 'drum_kit' || Boolean(it.engineKind?.includes('drum'))).length;
         sources.push({
@@ -120,11 +121,12 @@ export class McxPartBankAdapter {
       const bankId = sourceId.slice(8);
       let bank = await ensureBankCatalogParsed(bankId);
       if (!bank || bank.items.length === 0) bank = await ensureBankLoaded(bankId, this.ctx.hostBridge, this.ctx.appState);
-      return bank ? bank.items.filter((it) => it.itemType === 1).map((it) => this.mapCatalogItem(it, sourceId, bank.coverUrl)) : [];
+      if (!bank || !isBankCompatibleWithEngine(bank, desc.typeId)) return [];
+      return bank.items.filter((it) => it.itemType === 1).map((it) => this.mapCatalogItem(it, sourceId, bank.coverUrl));
     }
     const all = [...this.getFactoryItems()];
     if (desc.supportsBankArchives && (desc.typeId === 'structured_rompler' || desc.typeId === 'emax_synth' || desc.typeId === 'eos_synth' || desc.typeId === 'emulator1_synth')) {
-      const compatBanks = soundBankRegistry.getBanks().filter((b) => !Array.isArray(b.compatibleEngines) || b.compatibleEngines.includes(desc.typeId));
+      const compatBanks = soundBankRegistry.getBanks().filter((b) => isBankCompatibleWithEngine(b, desc.typeId));
       await Promise.all(compatBanks.map((b) => ensureBankCatalogParsed(b.id)));
       compatBanks.forEach((b) => {
         if (b.items.length === 0) return;
@@ -177,7 +179,7 @@ export class McxPartBankAdapter {
     const b = await ensureBankLoaded(bankIdOrName, this.ctx.hostBridge, this.ctx.appState);
     return Boolean(b?.isLoaded);
   }
-  public listWaveBanks() { return listAvailableWaveBanks(); }
+  public listWaveBanks() { return listAvailableWaveBanks(this.ctx.getDescriptor().typeId); }
   public listWavesInBank(bankIdOrName: string) { return listWavesInWaveBank(this.ctx, bankIdOrName); }
   public assignWaveToTarget(bankIdOrName: string, waveIdx: number, kind: 'partial_wave' | 'drum_wave', targetIdx: number) {
     return assignWaveToPartTarget(this.ctx, bankIdOrName, waveIdx, kind, targetIdx);

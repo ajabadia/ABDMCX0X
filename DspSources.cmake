@@ -5,9 +5,12 @@ set(MCX_CORE_DSP_SOURCES
     Source/DSP/Core/McxEngine.cpp
     Source/DSP/Core/McxEngineAllocation.cpp
     Source/DSP/Core/McxEngineControl.cpp
+    Source/DSP/Core/McxEngineNotes.cpp
     Source/DSP/Core/McxEngineMultiEngine.cpp
     Source/DSP/Core/McxEngineRegistry.cpp
+    Source/DSP/Core/McxEngineRegistryAccess.cpp
     Source/DSP/FX/McxOutputAndFx.cpp
+    Source/DSP/FX/McxOutputAndFxMacros.cpp
     Source/DSP/FX/McxRackChassis.cpp
     Source/DSP/FX/McxRackChassisJson.cpp
     Source/DSP/FX/McxRackChassisParams.cpp
@@ -19,6 +22,7 @@ set(MCX_CORE_DSP_SOURCES
     Source/Sequencer/McxPatternSequencerPlayback.cpp
     Source/Sequencer/McxPatternSequencerRecord.cpp
     Source/Sequencer/McxEngineSequencer.cpp
+    Source/Sequencer/McxEngineTransport.cpp
     Source/Sequencer/McxSongAndScenes.cpp
     Source/Sequencer/McxChordEngine.cpp
     Source/MIDI/HardwareMirrorRouter.cpp
@@ -27,7 +31,9 @@ set(MCX_CORE_DSP_SOURCES
     Source/Hardware/McxHardwareProfiles.cpp
     Source/Core/McxBankManagerBridge.cpp
     Source/Core/McxMultiBankManager.cpp
+    Source/Core/McxMultiBankLoader.cpp
     Source/Core/McxLibraryService.cpp
+    Source/Core/McxLibrarySave.cpp
     Source/Core/McxLibraryBankScanner.cpp
     ../ABDShared/Code/SynthEngines/TrDrums/TrDrumsCore.cpp
     ../ABDShared/Code/SynthEngines/TrDrums/Tr808DspCore.cpp

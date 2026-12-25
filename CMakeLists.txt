@@ -16,67 +16,6 @@ if(MSVC)
     add_compile_options(/MP4)
 endif()
 
-option(MCX_HEADLESS_ONLY "Build only headless C++20 core and unit tests (no JUCE dependency)" ON)
-
-# ==============================================================================
-# 1. JUCE 9 + Windows WebView2 Static Linking (MUST precede ABDShared/Code)
-# ==============================================================================
-if(NOT MCX_HEADLESS_ONLY)
-    # H1/H3: hardware MIDI detection and codecs are JUCE-only; headless core and wasm stay JUCE-free.
-    set(ABDSHARED_BUILD_HARDWAREMIDIDETECT ON CACHE BOOL "" FORCE)
-    set(ABDSHARED_BUILD_HARDWAREDRIVERS ON CACHE BOOL "" FORCE)
-    find_package(nlohmann_json QUIET)
-    if(NOT TARGET nlohmann_json::nlohmann_json AND NOT TARGET nlohmann_json)
-        foreach(_mcx_json_inc
-                "${CMAKE_CURRENT_SOURCE_DIR}/../ABDEep/build/_deps/nlohmann_json-src/single_include"
-                "${CMAKE_CURRENT_SOURCE_DIR}/../ABDAudioLab/build/_deps/nlohmann_json-src/single_include")
-            if(EXISTS "${_mcx_json_inc}/nlohmann/json.hpp")
-                add_library(nlohmann_json::nlohmann_json INTERFACE IMPORTED)
-                set_target_properties(nlohmann_json::nlohmann_json PROPERTIES
-                    INTERFACE_INCLUDE_DIRECTORIES "${_mcx_json_inc}")
-                message(STATUS "ABDMCX0X: using nlohmann_json headers at ${_mcx_json_inc}")
-                break()
-            endif()
-        endforeach()
-    endif()
-    if(WIN32)
-        set(JUCE_USE_WIN_WEBVIEW2 ON CACHE BOOL "Use WebView2 on Windows" FORCE)
-        if(NOT DEFINED JUCE_WEBVIEW2_PACKAGE_LOCATION)
-            if(DEFINED WEBVIEW2_PACKAGE_DIR AND EXISTS "${WEBVIEW2_PACKAGE_DIR}")
-                set(JUCE_WEBVIEW2_PACKAGE_LOCATION "${WEBVIEW2_PACKAGE_DIR}" CACHE PATH "WebView2 package location")
-            elseif(DEFINED ENV{WEBVIEW2_PACKAGE_DIR} AND EXISTS "$ENV{WEBVIEW2_PACKAGE_DIR}")
-                set(JUCE_WEBVIEW2_PACKAGE_LOCATION "$ENV{WEBVIEW2_PACKAGE_DIR}" CACHE PATH "WebView2 package location")
-            elseif(DEFINED ENV{WEBVIEW2_PACKAGE_LOCATION} AND EXISTS "$ENV{WEBVIEW2_PACKAGE_LOCATION}")
-                set(JUCE_WEBVIEW2_PACKAGE_LOCATION "$ENV{WEBVIEW2_PACKAGE_LOCATION}" CACHE PATH "WebView2 package location")
-            elseif(DEFINED ENV{USERPROFILE} AND EXISTS "$ENV{USERPROFILE}/AppData/Local/PackageManagement/NuGet/Packages")
-                set(JUCE_WEBVIEW2_PACKAGE_LOCATION "$ENV{USERPROFILE}/AppData/Local/PackageManagement/NuGet/Packages" CACHE PATH "WebView2 package location")
-            endif()
-        endif()
-        add_compile_definitions(
-            JUCE_USE_WIN_WEBVIEW2=1
-            JUCE_USE_WIN_WEBVIEW2_WITH_STATIC_LINKING=1
-        )
-    endif()
-
-    if(NOT DEFINED JUCE_PATH)
-        if(DEFINED ENV{JUCE_PATH} AND EXISTS "$ENV{JUCE_PATH}/CMakeLists.txt")
-            set(JUCE_PATH "$ENV{JUCE_PATH}")
-        elseif(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/../ABDEep/JUCE/CMakeLists.txt")
-            set(JUCE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../ABDEep/JUCE")
-        elseif(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/../ABDMS2000/GITS/JUCE/CMakeLists.txt")
-            set(JUCE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../ABDMS2000/GITS/JUCE")
-        elseif(EXISTS "C:/JUCE/CMakeLists.txt")
-            set(JUCE_PATH "C:/JUCE")
-        endif()
-    endif()
-
-    if(EXISTS "${JUCE_PATH}/CMakeLists.txt")
-        add_subdirectory("${JUCE_PATH}" juce)
-    else()
-        find_package(JUCE 9 CONFIG REQUIRED)
-    endif()
-endif()
-
 # ==============================================================================
 # 2. Shared Infrastructure Discovery: ABDShared & ABDBankManager
 # ==============================================================================
@@ -89,11 +28,7 @@ set(ABDSHARED_BUILD_SYNTHCORE_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_SYNTHENGINES_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_DSPEFFECTS_TESTS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_AUTOUPDATER OFF CACHE BOOL "" FORCE)
-if(MCX_HEADLESS_ONLY)
-    set(ABDSHARED_BUILD_HARDWAREDRIVERS OFF CACHE BOOL "" FORCE)
-else()
-    set(ABDSHARED_BUILD_HARDWAREDRIVERS ON CACHE BOOL "" FORCE)
-endif()
+set(ABDSHARED_BUILD_HARDWAREDRIVERS OFF CACHE BOOL "" FORCE)
 set(ABDSHARED_BUILD_AUDIOCOMPARATOR OFF CACHE BOOL "" FORCE)
 
 if(DEFINED ABDSHARED_CODE_DIR)
@@ -144,6 +79,9 @@ add_test(NAME McxPhase0Tests COMMAND McxPhase0Tests)
 
 add_executable(McxPhase1Tests Tests/McxPhase1Tests.cpp)
 target_link_libraries(McxPhase1Tests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(McxPhase1Tests PRIVATE /STACK:4194304)
+endif()
 add_test(NAME McxPhase1Tests COMMAND McxPhase1Tests)
 
 add_executable(McxPhase2Tests Tests/McxPhase2Tests.cpp)
@@ -263,99 +201,4 @@ add_executable(McxSc55BankRenderDemo Tests/McxSc55BankRenderDemo.cpp)
 target_link_libraries(McxSc55BankRenderDemo PRIVATE ABDMCX0X_Core)
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/sc55_quick_test.abdbank")
     add_test(NAME McxSc55BankRenderDemo COMMAND McxSc55BankRenderDemo "${CMAKE_CURRENT_SOURCE_DIR}/sc55_quick_test.abdbank")
-endif()
-
-# ==============================================================================
-# 3b. WebUI embebida en BinaryData (T7.2b / S11.6)
-# ------------------------------------------------------------------------------
-# Release no lee el arbol del repositorio: index.html, assets/, wasm/,
-# midilearn/ y abdbank/ (~16 MB) viajan en el binario y el provider los sirve
-# desde originalFilenames[]. `banks/` queda FUERA a proposito: son los bancos
-# de usuario (8,1 GB en el arbol de desarrollo) y se sirven del payload que
-# acompana al ejecutable, igual que en Debug.
-# ==============================================================================
-set(MCX_EMBEDDED_WEBUI 0)
-if(NOT MCX_HEADLESS_ONLY)
-    if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/WebUI/dist/index.html")
-        file(GLOB_RECURSE MCX_WEBUI_ASSETS LIST_DIRECTORIES FALSE "WebUI/dist/*")
-        list(FILTER MCX_WEBUI_ASSETS EXCLUDE REGEX "/WebUI/dist/banks/")
-        list(LENGTH MCX_WEBUI_ASSETS MCX_WEBUI_ASSET_COUNT)
-        if(MCX_WEBUI_ASSET_COUNT GREATER 0)
-            juce_add_binary_data(ABDMCX0X_WebUI
-                HEADER_NAME "McxWebUIAssets.h"
-                NAMESPACE "McxWebUIAssets"
-                SOURCES ${MCX_WEBUI_ASSETS}
-            )
-
-            # juceaide escribe solo el basename en originalFilenames[], asi que
-            # `index.html` (raiz) y `abdbank/index.html` son indistinguibles y ganaba
-            # el primero del catalogo (la app de bancos). Se genera la tabla de rutas
-            # relativas a WebUI/dist en el MISMO orden que MCX_WEBUI_ASSETS.
-            set(MCX_WEBUI_PATHS_DIR "${CMAKE_CURRENT_BINARY_DIR}/mcx_webui_paths")
-            file(MAKE_DIRECTORY "${MCX_WEBUI_PATHS_DIR}")
-            set(MCX_WEBUI_PATHS_H "// Generado por CMake: rutas relativas a WebUI/dist en el mismo orden\n// que McxWebUIAssets::namedResourceList y originalFilenames.\n#pragma once\n\nnamespace McxWebUIAssetPaths\n{\n    inline const char* const paths[] =\n    {\n")
-            foreach(MCX_WEBUI_ASSET IN LISTS MCX_WEBUI_ASSETS)
-                file(RELATIVE_PATH MCX_WEBUI_ASSET_REL
-                     "${CMAKE_CURRENT_SOURCE_DIR}/WebUI/dist" "${MCX_WEBUI_ASSET}")
-                file(TO_CMAKE_PATH "${MCX_WEBUI_ASSET_REL}" MCX_WEBUI_ASSET_REL)
-                string(APPEND MCX_WEBUI_PATHS_H "        \"${MCX_WEBUI_ASSET_REL}\",\n")
-            endforeach()
-            string(APPEND MCX_WEBUI_PATHS_H "    };\n}\n")
-            file(WRITE "${MCX_WEBUI_PATHS_DIR}/McxWebUIAssetPaths.h" "${MCX_WEBUI_PATHS_H}")
-            target_include_directories(ABDMCX0X_WebUI INTERFACE "${MCX_WEBUI_PATHS_DIR}")
-            set(MCX_EMBEDDED_WEBUI 1)
-            message(STATUS "MCX WebUI: ${MCX_WEBUI_ASSET_COUNT} ficheros de WebUI/dist embebidos (banks/ excluido)")
-        endif()
-    else()
-        message(WARNING
-            "WebUI/dist/index.html no existe: la UI no se embebe y Release solo "
-            "podria servirla del payload. Genera el bundle antes de configurar.")
-    endif()
-endif()
-
-# ==============================================================================
-# 4. Full JUCE 9 Standalone + VST3 Plugin Targets (Phase 3C)
-# ==============================================================================
-if(NOT MCX_HEADLESS_ONLY AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Source/Plugin/PluginProcessor.cpp")
-    juce_add_plugin(ABDMCX0X
-        COMPANY_NAME "ABDSynths"
-        PLUGIN_MANUFACTURER_CODE ABDS
-        PLUGIN_CODE MCXX
-        FORMATS Standalone VST3
-        IS_SYNTH TRUE
-        NEEDS_MIDI_INPUT TRUE
-        NEEDS_MIDI_OUTPUT TRUE
-        PRODUCT_NAME "ABDMCX0X"
-        NEEDS_WEBVIEW2 TRUE
-    )
-    target_sources(ABDMCX0X PRIVATE
-        Source/Plugin/PluginProcessor.cpp
-        Source/Plugin/PluginEditor.cpp
-        Source/Plugin/McxProcessorHostHelpers.cpp
-    )
-    target_include_directories(ABDMCX0X PUBLIC
-        "${CMAKE_CURRENT_SOURCE_DIR}/Source"
-        "${ABDSHARED_CODE_DIR}"
-    )
-    target_compile_definitions(ABDMCX0X PRIVATE
-        ABDSHARED_CONTRACTS_DIR="${CMAKE_CURRENT_SOURCE_DIR}/../ABDShared/Contracts"
-        MCX_MIDILEARN_DIR="${CMAKE_CURRENT_SOURCE_DIR}/MidiLearn"
-        ABDMCX0X_PROJECT_DIR="${CMAKE_CURRENT_SOURCE_DIR}"
-        MCX_EMBEDDED_WEBUI=${MCX_EMBEDDED_WEBUI}
-        JUCE_WEB_BROWSER=1
-        JUCE_USE_CURL=0
-        JUCE_VST3_CAN_REPLACE_VST2=0
-    )
-    target_link_libraries(ABDMCX0X PRIVATE
-        ABDMCX0X_Core
-        ABDShared::WebView2Bridge
-        ABDShared::HardwareMidiDetect
-        ABDShared::HardwareDrivers
-        juce::juce_audio_utils
-        juce::juce_audio_processors
-        juce::juce_gui_extra
-    )
-    if(TARGET ABDMCX0X_WebUI)
-        target_link_libraries(ABDMCX0X PRIVATE ABDMCX0X_WebUI)
-    endif()
 endif()

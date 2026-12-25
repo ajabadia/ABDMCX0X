@@ -45,45 +45,20 @@ echo [3/5] Running CTest suite...
 ctest --test-dir build_headless -C Release --output-on-failure
 if !ERRORLEVEL! neq 0 goto error_exit
 
-REM [4/5] Optional full JUCE 9 Standalone + VST3 build (pass 'full' or set BUILD_JUCE=1)
-if /I "%1"=="full" (
-    set BUILD_JUCE=1
-    set BUILD_DRY=1
-)
+REM [4/5] Optional JUCE-free dry/ PluginWrapper build (pass 'dry' or 'full' or set BUILD_DRY=1)
+if /I "%1"=="full" set BUILD_DRY=1
 if /I "%1"=="dry" set BUILD_DRY=1
-if defined BUILD_JUCE (
+if defined BUILD_DRY (
+    echo [4/5] Configuring ^& building dry/ PluginWrapper ^(CLAP, VST3, VST2, Standalone^)...
+    taskkill /F /IM ABDMCX0X.exe >nul 2>nul
     if exist "node_modules\.bin\vite.cmd" (
-        echo [4a/5] Building offline WebUI bundle ^(WebUI\dist^)...
+        echo [4-pre] Building offline WebUI bundle ^(WebUI\dist^)...
         call node_modules\.bin\vite.cmd build
         if !ERRORLEVEL! neq 0 goto error_exit
     ) else if exist "..\node_modules\.bin\vite.cmd" (
-        echo [4a/5] Building offline WebUI bundle ^(WebUI\dist^)...
+        echo [4-pre] Building offline WebUI bundle ^(WebUI\dist^)...
         call ..\node_modules\.bin\vite.cmd build
         if !ERRORLEVEL! neq 0 goto error_exit
-    )
-    echo [4b/5] Configuring ^& building JUCE 9 Standalone + VST3...
-    cmake -B build -S . -DMCX_HEADLESS_ONLY=OFF -DCMAKE_BUILD_TYPE=Release
-    if !ERRORLEVEL! neq 0 goto error_exit
-    cmake --build build --config Release --target ABDMCX0X_All
-    if !ERRORLEVEL! neq 0 goto error_exit
-) else (
-    echo [4/5] JUCE VST3/Standalone skipped ^(run 'build.bat full' to compile plugin targets^).
-)
-
-REM [4c/5] Optional JUCE-free dry/ PluginWrapper build (pass 'dry' / 'full' or set BUILD_DRY=1)
-if defined BUILD_DRY (
-    echo [4c/5] Configuring ^& building dry/ PluginWrapper ^(CLAP, VST3, VST2, Standalone^)...
-    taskkill /F /IM ABDMCX0X.exe >nul 2>nul
-    if not defined BUILD_JUCE (
-        if exist "node_modules\.bin\vite.cmd" (
-            echo [4c-pre] Building offline WebUI bundle ^(WebUI\dist^)...
-            call node_modules\.bin\vite.cmd build
-            if !ERRORLEVEL! neq 0 goto error_exit
-        ) else if exist "..\node_modules\.bin\vite.cmd" (
-            echo [4c-pre] Building offline WebUI bundle ^(WebUI\dist^)...
-            call ..\node_modules\.bin\vite.cmd build
-            if !ERRORLEVEL! neq 0 goto error_exit
-        )
     )
     if not exist "build-dry\CMakeCache.txt" (
         cmake -S dry -B build-dry -A x64
@@ -94,7 +69,7 @@ if defined BUILD_DRY (
     cmake --build build-dry --config Release --target ABDMCX0X_CLAP ABDMCX0X_VST3 ABDMCX0X_VST2 ABDMCX0X_Standalone --parallel 2
     if !ERRORLEVEL! neq 0 goto error_exit
 ) else (
-    echo [4c/5] dry/ PluginWrapper build skipped ^(run 'build.bat dry' or set BUILD_DRY=1^).
+    echo [4/5] dry/ PluginWrapper build skipped ^(run 'build.bat dry' or 'build.bat full' or set BUILD_DRY=1^).
 )
 
 REM [5/5] Compile WebAssembly DSP module and deploy to WebUI

@@ -246,12 +246,12 @@ int main()
     check(parsedCount == 2 && bankPatches.size() == 2, "SysEx bank parser extracts 2 patches");
     check(restored.loadSysExPatch(syx2.data(), syx2.size(), true), "loadSysExPatch updates engine patch");
 
-    // 8. McxEngineRegistry integration at kMikroViusTypeIndex == 19
+    // 8. McxEngineRegistry integration at kMikroViusTypeIndex == 14
     abdmcx::McxEngineRegistry registry;
     registry.prepare(44100.0, kBlock);
     const int idx = registry.findEngineTypeIndex("mikrovius_synth");
-    check(idx == abdmcx::McxEngineRegistry::kMikroViusTypeIndex && idx == 19,
-          "McxEngineRegistry registers mikrovius_synth at index 19");
+    check(idx == abdmcx::McxEngineRegistry::kMikroViusTypeIndex && idx == 14,
+          "McxEngineRegistry registers mikrovius_synth at index 14");
     bool all64Valid = true;
     for (int part = 0; part < abdmcx::McxEngineRegistry::kNumParts; ++part)
     {

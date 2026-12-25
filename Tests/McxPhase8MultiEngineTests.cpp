@@ -214,24 +214,24 @@ int main()
 
         const int mockType = e.registerCustomEngineType((*mocks)[0].getDescriptor(), ptrs.data(), McxEngine::kNumParts);
         e.prepare(44100.0);
-        const auto d0 = e.getRegisteredEngineDescriptor(0), d1 = e.getRegisteredEngineDescriptor(1), d2 = e.getRegisteredEngineDescriptor(2);
-        const auto d3 = e.getRegisteredEngineDescriptor(3), d4 = e.getRegisteredEngineDescriptor(4), d5 = e.getRegisteredEngineDescriptor(5), d6 = e.getRegisteredEngineDescriptor(6);
-        check(e.getRegisteredEngineTypeCount() == 27 && mockType == 26 && std::string(e.getRegisteredEngineDescriptor(12).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
+        const auto d0 = e.getRegisteredEngineDescriptor(0), d1 = e.getRegisteredEngineDescriptor(1), d2 = e.getRegisteredEngineDescriptor(15);
+        const auto d3 = e.getRegisteredEngineDescriptor(20), d4 = e.getRegisteredEngineDescriptor(22), d5 = e.getRegisteredEngineDescriptor(31), d6 = e.getRegisteredEngineDescriptor(12);
+        check(e.getRegisteredEngineTypeCount() == 54 && mockType == 2 && std::string(e.getRegisteredEngineDescriptor(10).typeId) == "minimoog_synth" && std::string(d0.typeId) == "structured_rompler" &&
                   d0.supportsBankArchives && std::string(d1.typeId) == "external_midi" && std::string(d2.typeId) == "mcs48_synth" &&
                   std::string(d3.typeId) == "la50_synth" && std::string(d4.typeId) == "cm32_synth" && std::string(d5.typeId) == "jv880_synth" &&
-                  std::string(d6.typeId) == "tb303_synth" && std::string(e.getRegisteredEngineDescriptor(7).typeId) == "emax_synth" &&
-                  e.getRegisteredEngineDescriptor(7).supportsBankArchives && std::string(e.getRegisteredEngineDescriptor(9).typeId) == "tr808_synth" && std::string(e.getRegisteredEngineDescriptor(10).typeId) == "tr909_synth" &&
-                  std::string(e.getRegisteredEngineDescriptor(11).typeId) == "tr_digital_synth" &&
-                   std::string(e.getRegisteredEngineDescriptor(13).typeId) == "akai_s56_synth" &&
-                   std::string(e.getRegisteredEngineDescriptor(14).typeId) == "akai_s950_synth" &&
-                   std::string(e.getRegisteredEngineDescriptor(15).typeId) == "akai_s3k_synth" &&
-                   std::string(e.getRegisteredEngineDescriptor(16).typeId) == "akai_z48_synth" &&
-                    std::string(e.getRegisteredEngineDescriptor(17).typeId) == "eos_synth" &&
-                    std::string(e.getRegisteredEngineDescriptor(18).typeId) == "roland_s7xx_synth" &&
-                    std::string(e.getRegisteredEngineDescriptor(19).typeId) == "mikrovius_synth" &&
-                    std::string(e.getRegisteredEngineDescriptor(20).typeId) == "mc303_synth" &&
-                    std::string(e.getRegisteredEngineDescriptor(21).typeId) == "emulator1_synth" && e.getRegisteredEngineDescriptor(21).supportsBankArchives &&
-                    std::string(e.getRegisteredEngineDescriptor(22).typeId) == "pro800_synth" && e.getRegisteredEngineDescriptor(22).supportsBankArchives && std::string(e.getRegisteredEngineDescriptor(23).typeId) == "d110_synth" &&
+                  std::string(d6.typeId) == "tb303_synth" && std::string(e.getRegisteredEngineDescriptor(41).typeId) == "emax_synth" &&
+                  e.getRegisteredEngineDescriptor(41).supportsBankArchives && std::string(e.getRegisteredEngineDescriptor(50).typeId) == "tr808_synth" && std::string(e.getRegisteredEngineDescriptor(51).typeId) == "tr909_synth" &&
+                  std::string(e.getRegisteredEngineDescriptor(52).typeId) == "tr_digital_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(45).typeId) == "akai_s56_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(43).typeId) == "akai_s950_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(44).typeId) == "akai_s3k_synth" &&
+                   std::string(e.getRegisteredEngineDescriptor(46).typeId) == "akai_z48_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(42).typeId) == "eos_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(47).typeId) == "roland_s7xx_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(14).typeId) == "mikrovius_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(53).typeId) == "mc303_synth" &&
+                    std::string(e.getRegisteredEngineDescriptor(40).typeId) == "emulator1_synth" && e.getRegisteredEngineDescriptor(40).supportsBankArchives &&
+                    std::string(e.getRegisteredEngineDescriptor(11).typeId) == "pro800_synth" && e.getRegisteredEngineDescriptor(11).supportsBankArchives && std::string(e.getRegisteredEngineDescriptor(21).typeId) == "d110_synth" &&
                    !(*mocks)[0].renderBlock(nullptr, nullptr, 0),
               "T1: McxEngineRegistry registers all engines, including EOS, Akai Z4/Z8 and Roland S-7xx, plus MockAnalogVa");
 
@@ -361,16 +361,16 @@ int main()
         e.triggerPartNoteOn(4, 45, 0.95f); const float rms303 = rmsRender(e, 256); const std::string j303 = e.serializePartEngineStateJson(4);
         check(sel303 && e.getPartFactoryPresetCount(4) == 16 && std::string(e.getPartCurrentPresetName(4)) == "Devilfish RAT Lead" && rms303 > 0.005f && j303.find("tb303_synth") != std::string::npos && e.deserializePartEngineStateJson(4, j303), "T12: McxEngine switches to tb303_synth, loads preset, renders RAT bass and roundtrips JSON");
 
-        // T13: TR-808 (9), TR-909 (10), TR-Digital (11), MinMg (12) selection by index and by ID
-        const bool sel808Idx = e.selectPartEngineType(0, 9);
-        const bool is808 = sel808Idx && e.getPartEngineTypeIndex(0) == 9 && std::string(e.getPartEngineTypeId(0)) == "tr808_synth";
-        const bool sel909Idx = e.selectPartEngineType(0, 10);
-        const bool is909 = sel909Idx && e.getPartEngineTypeIndex(0) == 10 && std::string(e.getPartEngineTypeId(0)) == "tr909_synth";
-        const bool selTrdIdx = e.selectPartEngineType(0, 11);
-        const bool isTrd = selTrdIdx && e.getPartEngineTypeIndex(0) == 11 && std::string(e.getPartEngineTypeId(0)) == "tr_digital_synth";
-        const bool selMinMgIdx = e.selectPartEngineType(0, 12);
-        const bool isMinMg = selMinMgIdx && e.getPartEngineTypeIndex(0) == 12 && std::string(e.getPartEngineTypeId(0)) == "minimoog_synth";
-        check(is808 && is909 && isTrd && isMinMg, "T13: McxEngine switches to TR-808 (9), TR-909 (10), TR-Digital (11), MinMg (12)");
+        // T13: TR-808 (50), TR-909 (51), TR-Digital (52), MinMg (10) selection by index and by ID
+        const bool sel808Idx = e.selectPartEngineType(0, 50);
+        const bool is808 = sel808Idx && e.getPartEngineTypeIndex(0) == 50 && std::string(e.getPartEngineTypeId(0)) == "tr808_synth";
+        const bool sel909Idx = e.selectPartEngineType(0, 51);
+        const bool is909 = sel909Idx && e.getPartEngineTypeIndex(0) == 51 && std::string(e.getPartEngineTypeId(0)) == "tr909_synth";
+        const bool selTrdIdx = e.selectPartEngineType(0, 52);
+        const bool isTrd = selTrdIdx && e.getPartEngineTypeIndex(0) == 52 && std::string(e.getPartEngineTypeId(0)) == "tr_digital_synth";
+        const bool selMinMgIdx = e.selectPartEngineType(0, 10);
+        const bool isMinMg = selMinMgIdx && e.getPartEngineTypeIndex(0) == 10 && std::string(e.getPartEngineTypeId(0)) == "minimoog_synth";
+        check(is808 && is909 && isTrd && isMinMg, "T13: McxEngine switches to TR-808 (50), TR-909 (51), TR-Digital (52), MinMg (10)");
     }
     // T14: extremo a extremo del bloque E5P1: .abdbank en memoria -> parte EOS -> audio.
     {

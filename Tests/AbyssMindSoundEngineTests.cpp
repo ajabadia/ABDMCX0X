@@ -50,18 +50,18 @@ int main()
         const auto desc = registry->getTypeDescriptor(R::kAbyssMindTypeIndex);
         // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
         // array AND must really be registered, so lowering capacity cannot pass silently.
-        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        constexpr int kDeclaredEngineTypes = R::kMc303TypeIndex + 1;
         const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
             && registry->getTypeCount() >= kDeclaredEngineTypes
-            && registry->getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
-            && R::kAbyssMindTypeIndex == 8
-            && R::kTr808TypeIndex == 9
-            && R::kMinMgTypeIndex == 12
-            && registry->findEngineTypeIndex("abyssmind_synth") == 8
+            && registry->getTypeDescriptor(R::kMc303TypeIndex).typeId != nullptr
+            && R::kAbyssMindTypeIndex == 13
+            && R::kTr808TypeIndex == 50
+            && R::kMinMgTypeIndex == 10
+            && registry->findEngineTypeIndex("abyssmind_synth") == R::kAbyssMindTypeIndex
             && desc.typeId != nullptr && std::strcmp(desc.typeId, "abyssmind_synth") == 0
-            && !desc.supportsDrumMode && !desc.supportsBankArchives
-            && &registry->abyssMind(63) == registry->getInstanceForPart(8, 63);
-        check(ok, "T1: abyssmind_synth registered at explicit slot 8 with 64 instances");
+            && !desc.supportsDrumMode && desc.supportsBankArchives
+            && &registry->abyssMind(63) == registry->getInstanceForPart(R::kAbyssMindTypeIndex, 63);
+        check(ok, "T1: abyssmind_synth registered at explicit slot 13 with 64 instances");
     }
 
     // T2: NoteOn renders audible finite stereo audio using ABDEep's pure SynthVoice.

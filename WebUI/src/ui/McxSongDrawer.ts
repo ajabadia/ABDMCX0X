@@ -1,22 +1,19 @@
 /**
  * ABDMCX0X -- McxSongDrawer.ts
  * Bottom-up sliding Song Mode & Live Scenes Manager (mutually exclusive with Tone/Pads drawers).
- * Strict line limit: < 200 lines.
  */
 
 import type { McxSceneSlotDto, McxSongBridge, McxSongScenesStateDto } from '../bridge/McxSongBridge';
 import { t } from '../i18n/mcxI18n';
 import { createDefaultBankLayout, type McxBankLayoutData } from './McxBankLayout';
 import type { McxPartUiState } from './McxPartState';
+import { bindSongDrawerEvents } from './McxSongDrawerEvents';
 import {
-  applySongBlockListAction,
   buildSceneCardsHtml,
   buildSceneInspectorHtml,
   buildSongBlocksHtml,
   buildSongDrawerShellHtml,
   ensureMuteMask64,
-  toggleBankMutedInMask64,
-  togglePartMutedInMask64,
 } from './McxSongDrawerViews';
 
 export interface McxSongDrawerOptions {
@@ -139,100 +136,25 @@ export class McxSongDrawer {
   }
 
   private bindEvents(): void {
-    const b = this.opts.songBridge;
-    this.el.querySelector('#mcx-song-close-btn')?.addEventListener('click', () => this.close());
-    window.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Escape' && this.opened) { this.close(); ev.stopPropagation(); }
-    });
-    this.el.querySelector('#mcx-song-mode-live')?.addEventListener('click', () => { b.setSongMode(false); this.opts.getState().songMode = false; this.syncLiveStatus(); this.opts.onStateMutated(); });
-    this.el.querySelector('#mcx-song-mode-song')?.addEventListener('click', () => { b.setSongMode(true); this.opts.getState().songMode = true; this.syncLiveStatus(); this.opts.onStateMutated(); });
-    this.el.querySelector('#mcx-song-loop-btn')?.addEventListener('click', () => { const st = this.opts.getState(); st.songLoop = !st.songLoop; b.setSongLoop(st.songLoop); this.syncLiveStatus(); this.opts.onStateMutated(); });
-    this.el.querySelector('#mcx-song-export-btn')?.addEventListener('click', () => this.opts.onOpenExport?.());
-
-    this.el.querySelector('#mcx-song-add-blk')?.addEventListener('click', () => {
-      const st = this.opts.getState();
-      if (st.blocks.length >= 64) return;
-      st.blocks.push({ sceneIndex: this.selectedScene, bars: 4, transposeOffset: 0 });
-      this.selectedBlock = st.blocks.length - 1;
-      this.commitArrangement();
-    });
-    this.el.querySelector('#mcx-song-dup-blk')?.addEventListener('click', () => {
-      const st = this.opts.getState();
-      if (st.blocks.length >= 64 || st.blocks.length === 0) return;
-      st.blocks.splice(this.selectedBlock + 1, 0, { ...(st.blocks[this.selectedBlock] ?? st.blocks[st.blocks.length - 1]) });
-      this.selectedBlock = Math.min(st.blocks.length - 1, this.selectedBlock + 1);
-      this.commitArrangement();
-    });
-    this.el.querySelector('#mcx-song-clear-blks')?.addEventListener('click', () => {
-      this.opts.getState().blocks = [{ sceneIndex: 0, bars: 4, transposeOffset: 0 }];
-      this.selectedBlock = 0;
-      this.commitArrangement();
-    });
-
-    this.el.querySelector('#mcx-scenes-grid')?.addEventListener('click', (ev) => {
-      const launch = (ev.target as HTMLElement).closest<HTMLElement>('[data-scene-launch]');
-      if (launch) { b.triggerScene(Number(launch.dataset.sceneLaunch), false); return; }
-      const card = (ev.target as HTMLElement).closest<HTMLElement>('[data-scene-card]');
-      if (!card) return;
-      this.selectedScene = Number(card.dataset.sceneCard);
-      if ((ev as MouseEvent).shiftKey) b.captureScene(this.selectedScene);
-      this.renderAll();
-    });
-    this.el.querySelector('#mcx-scenes-grid')?.addEventListener('dblclick', (ev) => {
-      const card = (ev.target as HTMLElement).closest<HTMLElement>('[data-scene-card]');
-      if (card) b.triggerScene(Number(card.dataset.sceneCard), false);
-    });
-
-    this.el.querySelector('#mcx-scene-inspector')?.addEventListener('click', (ev) => {
-      const tgt = ev.target as HTMLElement, sc = this.opts.getState().scenes[this.selectedScene];
-      if (!sc) return;
-      const bankMuteBtn = tgt.closest<HTMLElement>('[data-sc-bank-mute]');
-      if (bankMuteBtn) {
-        const layout = this.opts.getBankLayout?.() ?? createDefaultBankLayout();
-        toggleBankMutedInMask64(sc, layout, Number(bankMuteBtn.dataset.scBankMute));
-        this.commitSceneEdit(sc);
-        return;
-      }
-      const muteBtn = tgt.closest<HTMLElement>('[data-sc-part-mute]');
-      if (muteBtn) { togglePartMutedInMask64(sc, Number(muteBtn.dataset.scPartMute)); this.commitSceneEdit(sc); return; }
-      if (tgt.closest('#mcx-sc-tr-dec')) { sc.transpose = Math.max(-24, sc.transpose - 1); this.commitSceneEdit(sc); }
-      else if (tgt.closest('#mcx-sc-tr-inc')) { sc.transpose = Math.min(24, sc.transpose + 1); this.commitSceneEdit(sc); }
-      else if (tgt.closest('#mcx-sc-capture')) {
-        b.captureScene(this.selectedScene);
-        const parts = this.opts.getPartsState?.() ?? [];
-        const m64: [number, number, number, number] = [0, 0, 0, 0];
-        parts.forEach((p, idx) => { if (idx < 64 && p.mute) m64[Math.floor(idx / 16)] |= (1 << (idx % 16)); });
-        sc.muteMask64 = m64; sc.muteMask = m64[0];
-        this.commitSceneEdit(sc);
-        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): MEZCLA CAPTURADA`);
-      }
-      else if (tgt.closest('#mcx-sc-queue')) {
-        b.triggerScene(this.selectedScene, false);
-        this.syncLiveStatus();
-        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): ENCOLADA AL COMPÁS`);
-      }
-      else if (tgt.closest('#mcx-sc-now')) {
-        b.triggerScene(this.selectedScene, true);
-        this.syncLiveStatus();
-        this.opts.setLcdLine2?.(`SCENE S${this.selectedScene + 1} (${sc.name}): APLICADA AHORA`);
-      }
-    });
-    this.el.querySelector('#mcx-scene-inspector')?.addEventListener('change', (ev) => {
-      if ((ev.target as HTMLElement).id !== 'mcx-sc-name-input') return;
-      const sc = this.opts.getState().scenes[this.selectedScene];
-      if (sc) { sc.name = (ev.target as HTMLInputElement).value.trim().slice(0, 18) || `Scene ${this.selectedScene + 1}`; this.commitSceneEdit(sc); }
-    });
-
-    this.el.querySelector('#mcx-song-blocks-list')?.addEventListener('click', (ev) => {
-      const res = applySongBlockListAction(ev.target as HTMLElement, this.opts.getState().blocks, this.selectedBlock);
-      this.selectedBlock = res.selectedBlock;
-      if (res.jumpIdx >= 0) b.jumpSongBlock(res.jumpIdx, false);
-      else if (res.changed) this.commitArrangement();
-    });
-    this.el.querySelector('#mcx-song-blocks-list')?.addEventListener('change', (ev) => {
-      const sel = (ev.target as HTMLElement).closest<HTMLSelectElement>('[data-blk-scene]');
-      const blk = sel ? this.opts.getState().blocks[Number(sel.dataset.blkScene)] : undefined;
-      if (blk && sel) { blk.sceneIndex = Number(sel.value); this.commitArrangement(false); }
+    bindSongDrawerEvents({
+      el: this.el,
+      songBridge: this.opts.songBridge,
+      getState: this.opts.getState,
+      getBankLayout: this.opts.getBankLayout,
+      getPartsState: this.opts.getPartsState,
+      setLcdLine2: this.opts.setLcdLine2,
+      onOpenExport: this.opts.onOpenExport,
+      isOpened: () => this.opened,
+      getSelectedScene: () => this.selectedScene,
+      setSelectedScene: (idx) => { this.selectedScene = idx; },
+      getSelectedBlock: () => this.selectedBlock,
+      setSelectedBlock: (idx) => { this.selectedBlock = idx; },
+      close: () => this.close(),
+      renderAll: () => this.renderAll(),
+      syncLiveStatus: () => this.syncLiveStatus(),
+      commitSceneEdit: (sc) => this.commitSceneEdit(sc),
+      commitArrangement: (r) => this.commitArrangement(r),
+      onStateMutated: this.opts.onStateMutated,
     });
   }
 }

@@ -86,51 +86,28 @@ public:
         abdmcx::applyWebPartParam(engine_, partIdx, paramId, value);
     }
 
+    int loadTypedBank(int slot, const char* engineId,
+                      bool (abdmcx::McxMultiBankManager::*loader)(int, abdmcx::McxEngine&, int) const)
+    {
+        const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
+        (void)engine_.selectPartEngineById(part, engineId);
+        return (bankManager_.*loader)(slot, engine_, part) ? 1 : 0;
+    }
+
     int loadBankFromMemory(const uint8_t* data, int sizeBytes)
     {
-        if (!data || sizeBytes <= 0)
-            return 0;
+        if (!data || sizeBytes <= 0) return 0;
 
         const int slot = bankManager_.mountBankFromMemory(data, static_cast<std::size_t>(sizeBytes), {}, true, &engine_.wavePool());
         const auto* bank = bankManager_.getBank(slot);
-        if (bank == nullptr)
-            return 0;
+        if (bank == nullptr) return 0;
 
-        if (abd::emulator1::Emulator1BankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "emulator1_synth");
-            return bankManager_.loadEmulator1ProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
-
-        if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "eos_synth");
-            return bankManager_.loadEosProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
-
-        if (abd::synth::akai_s56::AkaiS56BankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "akai_s56_synth");
-            return bankManager_.loadAkaiProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
-
-        if (abd::synth::akai_s950::AkaiS950BankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "akai_s950_synth");
-            return bankManager_.loadAkaiS950ProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
-
-        if (abd::synth::akai_s3k::AkaiS3KBankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "akai_s3k_synth");
-            return bankManager_.loadAkaiS3KProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
-
-        if (abd::synth::akai_z48::AkaiZ48BankLoader::hasBlock(*bank)) {
-            const int part = std::clamp(engine_.getFocusedPart(), 0, abdmcx::McxEngine::kNumParts - 1);
-            (void)engine_.selectPartEngineById(part, "akai_z48_synth");
-            return bankManager_.loadAkaiZ48ProgramToPart(slot, engine_, part) ? 1 : 0;
-        }
+        if (abd::emulator1::Emulator1BankLoader::hasBlock(*bank)) return loadTypedBank(slot, "emulator1_synth", &abdmcx::McxMultiBankManager::loadEmulator1ProgramToPart);
+        if (abd::eos::EmuEosBankLoader::hasBlock(*bank)) return loadTypedBank(slot, "eos_synth", &abdmcx::McxMultiBankManager::loadEosProgramToPart);
+        if (abd::synth::akai_s56::AkaiS56BankLoader::hasBlock(*bank)) return loadTypedBank(slot, "akai_s56_synth", &abdmcx::McxMultiBankManager::loadAkaiProgramToPart);
+        if (abd::synth::akai_s950::AkaiS950BankLoader::hasBlock(*bank)) return loadTypedBank(slot, "akai_s950_synth", &abdmcx::McxMultiBankManager::loadAkaiS950ProgramToPart);
+        if (abd::synth::akai_s3k::AkaiS3KBankLoader::hasBlock(*bank)) return loadTypedBank(slot, "akai_s3k_synth", &abdmcx::McxMultiBankManager::loadAkaiS3KProgramToPart);
+        if (abd::synth::akai_z48::AkaiZ48BankLoader::hasBlock(*bank)) return loadTypedBank(slot, "akai_z48_synth", &abdmcx::McxMultiBankManager::loadAkaiZ48ProgramToPart);
 
         if (bank->getDrumKitCount() > 0)
             (void)bankManager_.loadDrumKitToPart(slot, 0, engine_, 9);

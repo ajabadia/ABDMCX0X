@@ -87,16 +87,16 @@ int main()
         using R = abdmcx::McxEngineRegistry;
         // Capacity is pinned to the catalog, never to a literal: the last declared slot must fit the
         // array AND must really be registered, so lowering capacity cannot pass silently.
-        constexpr int kDeclaredEngineTypes = R::kRolandS7xxTypeIndex + 1;
+        constexpr int kDeclaredEngineTypes = R::kMc303TypeIndex + 1;
         const bool ok = R::kMaxEngineTypes >= kDeclaredEngineTypes
             && r.getTypeCount() >= kDeclaredEngineTypes
-            && r.getTypeDescriptor(R::kRolandS7xxTypeIndex).typeId != nullptr
-            && R::kMinMgTypeIndex == 12
-            && r.findEngineTypeIndex("minimoog_synth") == 12
-            && std::string(r.getTypeDescriptor(12).typeId) == "minimoog_synth"
-            && !r.getTypeDescriptor(12).supportsDrumMode
-            && &r.minmg(63) == r.getInstanceForPart(12, 63);
-        check(ok, "T1: minimoog_synth at slot 12 with 64 preallocated instances");
+            && r.getTypeDescriptor(R::kMc303TypeIndex).typeId != nullptr
+            && R::kMinMgTypeIndex == 10
+            && r.findEngineTypeIndex("minimoog_synth") == R::kMinMgTypeIndex
+            && std::string(r.getTypeDescriptor(R::kMinMgTypeIndex).typeId) == "minimoog_synth"
+            && !r.getTypeDescriptor(R::kMinMgTypeIndex).supportsDrumMode
+            && &r.minmg(63) == r.getInstanceForPart(R::kMinMgTypeIndex, 63);
+        check(ok, "T1: minimoog_synth at slot 10 with 64 preallocated instances");
     }
 
     // T2: a note renders audible, finite stereo audio.

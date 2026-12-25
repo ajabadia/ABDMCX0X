@@ -60,4 +60,4 @@ Located in `D:\desarrollos\ABDSynths\_RESOURCES\roms\`:
    - `03_ROLAND_DISK_FORMAT_SPEC.md`
    - `04_ROLAND_ABDBANK_CANONICAL_MAPPING.md`
    - `05_CPP_SOUND_ENGINE_BLUEPRINT.md`
-   - `roland_s7xx_parameter_spec.json`
+   - Spec canónico de parámetros: `ABDShared/Contracts/roland_s760_parameter_spec.json` (engineId `roland_s7xx_synth`)

@@ -3,10 +3,6 @@
 #include "../DSP/Core/McxEngine.h"
 #include "SynthEngines/StructuredRompler/RomplerBankLoader.h"
 
-#if defined(JUCE_VERSION) || defined(JUCE_CORE_H_INCLUDED)
-#include <juce_core/juce_core.h>
-#endif
-
 #include <cstddef>
 #include <string>
 
@@ -27,18 +23,6 @@ using McxLoadedDrumKit  = abd::rompler::LoadedDrumKit;
 class McxBankLoader : public abd::rompler::RomplerBankLoader
 {
 public:
-#if defined(JUCE_VERSION) || defined(JUCE_CORE_H_INCLUDED)
-    bool loadFromFile(const juce::File& file)
-    {
-        if (!file.existsAsFile())
-            return false;
-        juce::MemoryBlock mb;
-        if (!file.loadFileAsData(mb))
-            return false;
-        return loadFromMemory(mb.getData(), mb.getSize());
-    }
-#endif
-
     bool applyToneToPart(int toneIndex, McxPartState& part) const noexcept
     {
         auto& rompler = part.romplerEngine();

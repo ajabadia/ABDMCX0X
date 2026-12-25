@@ -88,8 +88,6 @@ target_include_directories(mcx0x_dsp PRIVATE
 )
 
 target_compile_definitions(mcx0x_dsp PRIVATE
-    JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1
-    JUCE_STANDALONE_APPLICATION=0
     __EMSCRIPTEN__=1
 )
 

@@ -108,7 +108,7 @@ export class McxBankDrawer {
           ${BANK_ICONS.starFilled} ${t('mcx.favs')}
         </button>
         <button type="button" class="btn btn-xs ${this.state.autoAudition ? 'btn-primary' : 'btn-outline'}" id="mcx-bank-auto-btn" title="${t('mcx.autoAudition') || 'Auto Audition'}">
-          ${this.state.autoAudition ? 'AUTO ▶' : 'AUTO ⏸'}
+          ${this.state.autoAudition ? 'AUTO ON' : 'AUTO OFF'}
         </button>
         <button type="button" class="btn btn-xs btn-outline" id="mcx-bank-fav-export" title="Export favorites.json">↓FAV</button>
         <button type="button" class="btn btn-xs btn-outline" id="mcx-bank-fav-import" title="Import favorites.json">↑FAV</button>

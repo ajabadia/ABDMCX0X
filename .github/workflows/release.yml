@@ -1,0 +1,38 @@
+name: ABDMCX0X Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versión SemVer (ej. 0.2.0 o 0.2.0-beta.1)"
+        required: true
+        type: string
+      channel:
+        description: "Canal de publicación"
+        required: true
+        type: choice
+        default: beta
+        options: [prod, beta, alpha]
+      notes:
+        description: "Notas de versión (opcional)"
+        required: false
+        type: string
+        default: ""
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  synth-release:
+    uses: ajabadia/ABDShared/.github/workflows/reusable-synth-release.yml@main
+    with:
+      synth_repo: ABDMCX0X
+      product_id: abdmcx0x
+      app_name: ABDMCX0X
+      version: ${{ inputs.version || '' }}
+      channel: ${{ inputs.channel || '' }}
+      notes: ${{ inputs.notes || '' }}
+    secrets: inherit

@@ -1,0 +1,20 @@
+name: ABDMCX0X CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: abdmcx0x-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  synth-ci:
+    uses: ajabadia/ABDShared/.github/workflows/reusable-synth-ci.yml@main
+    with:
+      synth_repo: ABDMCX0X

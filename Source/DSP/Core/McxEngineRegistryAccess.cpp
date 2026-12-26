@@ -217,5 +217,7 @@ abd::emulator1::Emulator1SoundEngine& McxEngineRegistry::emulator1(int partIdx) 
 const abd::emulator1::Emulator1SoundEngine& McxEngineRegistry::emulator1(int partIdx) const noexcept { return emulator1Engines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
 abd::engines::Pro008SoundEngine& McxEngineRegistry::pro008(int partIdx) noexcept { return pro008Engines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
 const abd::engines::Pro008SoundEngine& McxEngineRegistry::pro008(int partIdx) const noexcept { return pro008Engines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
+abd::engines::Sys1mSoundEngine& McxEngineRegistry::sys1m(int partIdx) noexcept { return sys1mEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
+const abd::engines::Sys1mSoundEngine& McxEngineRegistry::sys1m(int partIdx) const noexcept { return sys1mEngines_[static_cast<std::size_t>(std::clamp(partIdx, 0, kNumParts - 1))]; }
 
 } // namespace abdmcx

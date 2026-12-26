@@ -20,7 +20,7 @@ describe('McxEngineBrowserHelper', () => {
     expect(matchesEngineQuery(mc303, 'tb3')).toBe(false);
   });
 
-  it('renders all 25 internal engines in category mode without dropping any', () => {
+  it('renders all 26 internal engines in category mode without dropping any', () => {
     const html = renderEngineBrowserHtml(INTERNAL, 0, { category: 'all', query: '', viewMode: 'cards', sortMode: 'category' }, 'Motores');
     const cardCount = (html.match(/data-engine-idx="/g) || []).length;
     expect(cardCount).toBe(INTERNAL.length);

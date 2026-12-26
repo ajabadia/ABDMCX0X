@@ -21,6 +21,7 @@ export const DEFAULT_ENGINE_CATALOG: McxEngineDescriptorDto[] = [
   { index: 13, typeId: 'abyssmind_synth', displayName: 'AbyssMind Poly', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },
   { index: 14, typeId: 'mikrovius_synth', displayName: 'MikroVius VA', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 64 },
   { index: 15, typeId: 'mcs48_synth', displayName: 'MCS-48 Micro-Synth', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: false, maxRecommendedInstances: 16 },
+  { index: 16, typeId: 'sys1m_synth', displayName: 'Roland SYSTEM-1m', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 16 },
   { index: 20, typeId: 'la50_synth', displayName: 'Roland D-50', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },
   { index: 21, typeId: 'd110_synth', displayName: 'Roland D-110', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },
   { index: 22, typeId: 'cm32_synth', displayName: 'Roland CM-32L', supportsDrumMode: false, supportsChromaticMode: true, supportsBankArchives: true, maxRecommendedInstances: 8 },

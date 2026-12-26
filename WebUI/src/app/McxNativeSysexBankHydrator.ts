@@ -10,7 +10,7 @@ import {
   registerImportedJv880Bank,
   registerImportedMikroViusBank,
   registerImportedPro008Bank,
-} from '@abdsynths/shared/components/synthEngines/index.js';
+} from '@abdsynths/shared/components/synth-engines';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 import { base64ToArrayBuffer, nativeBankFileEvents } from '../bridge/McxHostBridgeHelpers';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';

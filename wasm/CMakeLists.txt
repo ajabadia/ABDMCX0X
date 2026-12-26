@@ -69,6 +69,7 @@ target_link_libraries(mcx0x_dsp PRIVATE
     ABDShared::MikroViusSynth
     ABDShared::Mc303Synth
     ABDShared::Pro008Synth
+    ABDShared::Sys1mSynth
     ABDShared::SynthCore 
     ABDShared::DspCore 
     ABDShared::DspEffects

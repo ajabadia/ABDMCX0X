@@ -22,7 +22,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
       mikroViusEngines_(static_cast<std::size_t>(kNumParts)),
       mc303Engines_(static_cast<std::size_t>(kNumParts)),
       emulator1Engines_(static_cast<std::size_t>(kNumParts)),
-      pro008Engines_(static_cast<std::size_t>(kNumParts)), d110Engines_(static_cast<std::size_t>(kNumParts)), u220Engines_(static_cast<std::size_t>(kNumParts)), d70Engines_(static_cast<std::size_t>(kNumParts))
+      pro008Engines_(static_cast<std::size_t>(kNumParts)), sys1mEngines_(static_cast<std::size_t>(kNumParts)), d110Engines_(static_cast<std::size_t>(kNumParts)), u220Engines_(static_cast<std::size_t>(kNumParts)), d70Engines_(static_cast<std::size_t>(kNumParts))
 {
     std::array<abd::engines::ISoundEngine*, kNumParts> romplerPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> extPtrs {};
@@ -34,7 +34,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     std::array<abd::engines::ISoundEngine*, kNumParts> emaxPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> eosPtrs {};
     std::array<abd::engines::ISoundEngine*, kNumParts> tr808Ptrs {}, tr909Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> trDigitalPtrs {}, minmgPtrs {}, akaiS56Ptrs {}, akaiS950Ptrs {}, akaiS3kPtrs {}, akaiZ48Ptrs {}, rolandS7xxPtrs {}, abyssMindPtrs {}, mikroViusPtrs {}, mc303Ptrs {}, emulator1Ptrs {}, pro008Ptrs {}, d110Ptrs {}, u220Ptrs {}, d70Ptrs {};
+    std::array<abd::engines::ISoundEngine*, kNumParts> trDigitalPtrs {}, minmgPtrs {}, akaiS56Ptrs {}, akaiS950Ptrs {}, akaiS3kPtrs {}, akaiZ48Ptrs {}, rolandS7xxPtrs {}, abyssMindPtrs {}, mikroViusPtrs {}, mc303Ptrs {}, emulator1Ptrs {}, pro008Ptrs {}, sys1mPtrs {}, d110Ptrs {}, u220Ptrs {}, d70Ptrs {};
     for (int i = 0; i < kNumParts; ++i)
     {
         const auto idx = static_cast<std::size_t>(i);
@@ -85,6 +85,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
         emu1.attachWavePool(&wavePool_);
         emulator1Ptrs[idx] = &emu1;
         pro008Ptrs[idx] = &pro008Engines_[idx];
+        sys1mPtrs[idx] = &sys1mEngines_[idx];
     }
     // 00-09: Core & System
     registerEngineType(romplerEngines_[0].getDescriptor(), romplerPtrs.data(), kNumParts, kRomplerTypeIndex);
@@ -96,6 +97,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     registerEngineType(abyssMindEngines_[0].getDescriptor(), abyssMindPtrs.data(), kNumParts, kAbyssMindTypeIndex);
     registerEngineType(mikroViusEngines_[0].getDescriptor(), mikroViusPtrs.data(), kNumParts, kMikroViusTypeIndex);
     registerEngineType(mcs48Engines_[0].getDescriptor(), mcs48Ptrs.data(), kNumParts, kMcs48TypeIndex);
+    registerEngineType(sys1mEngines_[0].getDescriptor(), sys1mPtrs.data(), kNumParts, kSys1mTypeIndex);
     // 20-29: LA / Hybrid
     registerEngineType(la50Engines_[0].getDescriptor(), la50Ptrs.data(), kNumParts, kLa50TypeIndex);
     registerEngineType(d110Engines_[0].getDescriptor(), d110Ptrs.data(), kNumParts, kD110TypeIndex);

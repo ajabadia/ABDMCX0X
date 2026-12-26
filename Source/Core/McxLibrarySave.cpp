@@ -73,6 +73,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "minmg_synth") return "MinMg";
     if (engineKind == "mikrovius_synth") return "MikroVius";
     if (engineKind == "pro800_synth") return "Pro008";
+    if (engineKind == "sys1m_synth") return "ABDRSYS1M";
     return {};
 }
 
@@ -112,6 +113,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (parent == "minmg") return "minmg_synth";
     if (parent == "mikrovius" || parent == "virus") return "mikrovius_synth";
     if (parent == "pro008" || parent == "pro800" || parent == "pro-800") return "pro800_synth";
+    if (parent == "abdrsys1m" || parent == "system1m" || parent == "sys1m") return "sys1m_synth";
     return "sysex_generic";
 }
 

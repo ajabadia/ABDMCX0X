@@ -24,6 +24,7 @@ const GRADUATED_PATTERNS: ReadonlyArray<{ re: RegExp; engines: string[] }> = [
   { re: /^akai_s3(?:000|k)/i, engines: ['akai_s3k_synth'] },
   { re: /^akai_s[56]000/i, engines: ['akai_s56_synth'] },
   { re: /^akai_(?:z[48]|mpc4000)/i, engines: ['akai_z48_synth'] },
+  { re: /^roland_system_?1m/i, engines: ['sys1m_synth'] },
 ];
 
 export function stripBaseRomplerWhenGraduated(engines?: string[]): string[] {

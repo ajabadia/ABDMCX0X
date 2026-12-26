@@ -27,7 +27,7 @@ const ICO_SEARCH = '<svg viewBox="0 0 16 16" width="13" height="13" fill="none" 
 
 const FALLBACK_CAT = { id: 'other', label: 'Otros', shortLabel: 'OTROS', accentToken: 'var(--color-accent)' };
 const SYX_BANK_IDS = new Set(['abyssmind_synth', 'mikrovius_synth', 'pro800_synth', 'la50_synth', 'd110_synth', 'cm32_synth', 'jv880_synth']);
-const ABDBANK_IDS = new Set(['structured_rompler', 'u220_synth', 'd70_synth', 'emulator1_synth', 'emax_synth', 'eos_synth', 'akai_s950_synth', 'akai_s3k_synth', 'akai_s56_synth', 'akai_z48_synth', 'roland_s7xx_synth', 'mc303_synth']);
+const ABDBANK_IDS = new Set(['structured_rompler', 'u220_synth', 'd70_synth', 'emulator1_synth', 'emax_synth', 'eos_synth', 'akai_s950_synth', 'akai_s3k_synth', 'akai_s56_synth', 'akai_z48_synth', 'roland_s7xx_synth', 'mc303_synth', 'sys1m_synth']);
 
 function getBankFormatTag(e: McxEngineDescriptorDto): 'BNK' | 'SYX' | 'FAC' {
   if (SYX_BANK_IDS.has(e.typeId)) return 'SYX';

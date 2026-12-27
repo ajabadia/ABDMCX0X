@@ -1,6 +1,6 @@
 # HANDOFF — ABDMCX0X
 
-> **Última actualización:** 2026-11-27 · **Estado actual:** **Migración total al 100% de modales en ABDMCX0X a `createModalDialog` (`WebFrame`) incluyendo `McxGlobalDrawer` y `GrooveShuffleModal`, Unificación canónica de cabeceras (`[Badge 9px Mono] [Título 12px Sans Bold Uppercase] [Subtítulo 9.5px Mono] [X 26×26px]`), Panel Hardware Fiel de Minimoog Model D (5 columnas + tira extendida + 6 rangos `LO..2'` + switches Mixer/Glide/Decay), Multi-Out DAW `16×2` verificado con `pluginval` (Nivel 5, exit `0`) y Familia Akai (S950/S3000/S5000/Z4/Z8/MPC4000) completada.** Vitest: **141/141 en ABDMCX0X (28 suites)** y **ABDShared** en verde (`minMgEnginePanel.test.js` 2/2, `akaiZ48EnginePanel.test.js` 6/6, `grooveShuffleModal.test.js` 4/4).
+> **Última actualización:** 2026-12-27 · **Estado actual:** **Host workstation `0 % JUCE` (`ABDShared::PluginWrapper`, 64 partes, 27 motores indexados en `ABDShared/Contracts/mcx_engine_indices.json`, `CLAP`/`VST3`/`AUv2`/`VST2`/`Standalone` + `CHOC WebView`)**. Migración de modales a `createModalDialog` (`WebFrame`) y familia Akai completadas. *(Nota: las referencias antiguas a JUCE 9 / `PluginProcessor.cpp` en secciones históricas son previas a la migración `ADR-010`.)*
 
 ---
 

@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Embebe caratulas cuadradas en los .abdbank ya generados.
@@ -21,7 +22,7 @@ from bank_covers import cover_ok, embed_cover, make_cover_data_url
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 BANK_DIR = PROJECT_ROOT / "WebUI" / "public" / "banks"
-PENDING_DIR = BANK_DIR / "PENDING"
+PENDING_DIR = Path(os.environ.get("ABDSYNTHS_BANKS_DIR") or (Path(__file__).resolve().parents[2] / "WORKING FOLDER")) / "_pending"
 
 
 def banks_for(scope: str) -> list[Path]:

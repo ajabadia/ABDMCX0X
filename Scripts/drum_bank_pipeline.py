@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
@@ -36,7 +37,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 SOURCE_ROOT = Path(r"C:\Users\ajaba\Downloads\drum machines")
 MAP_DIR = PROJECT_ROOT / "Scripts" / "drum_maps"
 BANK_DIR = PROJECT_ROOT / "WebUI" / "public" / "banks"
-PENDING_DIR = BANK_DIR / "PENDING"
+PENDING_DIR = Path(os.environ.get("ABDSYNTHS_BANKS_DIR") or (Path(__file__).resolve().parents[2] / "WORKING FOLDER")) / "_pending"
 INDEX_JSON = BANK_DIR / "index.json"
 
 # ---------------------------------------------------------------------------

@@ -28,7 +28,7 @@ BANK_DIR = PROJECT_ROOT / "WebUI" / "public" / "banks"
 
 def bank_files(scope: str) -> list[Path]:
     active = sorted(BANK_DIR.glob("*.abdbank"))
-    pending = sorted((BANK_DIR / "PENDING").glob("*.abdbank"))
+    pending = sorted((Path(os.environ.get("ABDSYNTHS_BANKS_DIR") or (Path(__file__).resolve().parents[2] / "WORKING FOLDER")) / "_pending").glob("*.abdbank"))
     if scope == "active":
         return active
     if scope == "pending":

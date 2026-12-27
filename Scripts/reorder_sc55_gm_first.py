@@ -1,10 +1,11 @@
+import os
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 Reordena los tonos de los bancos SC-55 activos para que los 128 GM queden
 primeros (requisito "128 GM first"), sin tocar ningun WAV ni ningun tono.
 
-Escribe candidatos en WebUI/public/banks/PENDING/*.gmfirst.abdbank para QA;
+Escribe candidatos en WORKING FOLDER/_pending/*.gmfirst.abdbank para QA;
 no promociona ni modifica los bancos activos. Uso:
   python Scripts/reorder_sc55_gm_first.py
 """
@@ -16,7 +17,7 @@ import sys
 import zipfile
 
 BANK_DIR = pathlib.Path(__file__).resolve().parent.parent / "WebUI" / "public" / "banks"
-PENDING = BANK_DIR / "PENDING"
+PENDING = Path(os.environ.get("ABDSYNTHS_BANKS_DIR") or (Path(__file__).resolve().parents[2] / "WORKING FOLDER")) / "_pending"
 BANKS = ("Roland_SC55_GM.abdbank", "Roland_SC55_MKII_GM.abdbank")
 GM_SUBBANK = "GM Capital"
 

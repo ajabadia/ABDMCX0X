@@ -1,4 +1,4 @@
-"""Migra los metadatos de los bancos en WebUI/public/banks/PENDING al nuevo estandar.
+"""Migra los metadatos de los bancos en WORKING FOLDER/_pending al nuevo estandar.
 Asigna bankProfile ('drum_kit' | 'pcm_multisample' | 'rompler_patch') y compatibleEngines.
 Conserva el formato ZIP_STORED (sin compresion) para compatibilidad con streaming y memory mapping de PCM.
 """

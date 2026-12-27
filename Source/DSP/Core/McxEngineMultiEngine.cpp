@@ -67,6 +67,7 @@ void McxEngine::setPartSoundEngine(int partIndex, IMcxSoundEngine* customEngine)
     switchToResolvedEngine(idx, typeIdx, target, customEngine != nullptr);
 }
 
+bool McxEngine::prewarmPartEngine(int partIndex, int engineTypeIndex) noexcept { return engineRegistry_.getInstanceForPart(engineTypeIndex, std::clamp(partIndex, 0, kNumParts - 1)) != nullptr; }
 bool McxEngine::selectPartEngineType(int partIndex, int engineTypeIndex) noexcept
 {
     const int idx = std::clamp(partIndex, 0, kNumParts - 1);

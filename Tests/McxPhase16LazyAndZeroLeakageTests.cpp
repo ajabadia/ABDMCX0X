@@ -195,6 +195,29 @@ void testT3_RtZeroAllocMultiEngine()
     }
     check(allFinite && nonSilent, "multi-engine processAudio produces finite non-silent audio");
 }
+
+void testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines()
+{
+    auto e = std::make_unique<abdmcx::McxEngine>();
+    e->prepare(48000.0);
+    e->setPartEnabled(0, true);
+    check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kPro008TypeIndex), "T4 prewarm pro800_synth");
+    check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kTb303TypeIndex), "T4 prewarm tb303_synth");
+
+    std::array<float, 128> outL {}, outR {};
+    {
+        abd::testing::RtAllocationGuard rtGuard;
+        (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kPro008TypeIndex);
+        e->triggerPartNoteOn(0, 60, 0.85f, 0);
+        e->processAudio(outL.data(), outR.data(), 128);
+        (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kTb303TypeIndex);
+        e->triggerPartNoteOn(0, 48, 0.90f, 0);
+        e->processAudio(outL.data(), outR.data(), 128);
+        (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kRomplerTypeIndex);
+        e->processAudio(outL.data(), outR.data(), 128);
+        check(rtGuard.isZeroAlloc(), "switching between already-materialized engines performs 0 heap allocations on RT thread");
+    }
+}
 } // namespace
 
 int main()
@@ -203,6 +226,7 @@ int main()
     testT1_LazyStartupAndOnDemandMaterialization();
     testT2_ZeroLeakageAcrossPartsAndSwitches();
     testT3_RtZeroAllocMultiEngine();
+    testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines();
     std::printf("Passed: %d, Failed: %d\n", gPassed, gFailed);
     return (gFailed == 0) ? 0 : 1;
 }

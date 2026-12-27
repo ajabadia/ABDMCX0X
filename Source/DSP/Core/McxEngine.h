@@ -68,6 +68,7 @@ public:
     int registerCustomEngineType(const abd::engines::EngineDescriptor& desc,
                                  IMcxSoundEngine* const* partInstances,
                                  int instanceCount) noexcept;
+    bool prewarmPartEngine(int partIndex, int engineTypeIndex) noexcept;
     bool selectPartEngineType(int partIndex, int engineTypeIndex) noexcept;
     bool selectPartEngineById(int partIndex, const char* engineTypeId) noexcept;
     [[nodiscard]] int getPartEngineTypeIndex(int partIndex) const noexcept;

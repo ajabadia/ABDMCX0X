@@ -79,8 +79,9 @@ private:
  *
  * Pre-allocates the shared RomplerVoicePool, shared RomplerWavePool, and the 64 default
  * StructuredRomplerEngine instances upfront; the remaining 26 engine types are materialized
- * lazily per (typeIndex, partIdx) on demand so startup stays fast and memory-light while
- * audio rendering remains zero-allocation.
+ * lazily per (typeIndex, partIdx) on demand (UI/loader/prewarmPartEngine) so startup stays fast.
+ * Thread contract: processAudio(), incoming MIDI and switching between already-materialized
+ * engines perform 0 heap allocations; first-time materialization is non-RT (prewarm if needed).
  */
 class McxEngineRegistry
 {

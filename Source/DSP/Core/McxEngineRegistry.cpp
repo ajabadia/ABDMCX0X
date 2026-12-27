@@ -5,150 +5,160 @@
 namespace abdmcx
 {
 
+namespace
+{
+template <typename EngineT, typename ConfigFn>
+abd::engines::EngineDescriptor makeStaticDescriptor(ConfigFn&& cfg) noexcept
+{
+    auto probe = std::make_unique<EngineT>();
+    cfg(*probe);
+    return probe->getDescriptor();
+}
+
+template <typename EngineT>
+abd::engines::EngineDescriptor makeDefaultDescriptor() noexcept
+{
+    return makeStaticDescriptor<EngineT>([](EngineT&) noexcept {});
+}
+
+template <typename ArrayT>
+void releaseWaveEngines(ArrayT& arr) noexcept
+{
+    for (auto& ptr : arr)
+    {
+        if (ptr != nullptr)
+        {
+            ptr->releaseActiveWaves();
+            ptr->attachWavePool(nullptr);
+        }
+    }
+}
+
+template <typename ArrayT>
+void releaseRomplerFamily(ArrayT& arr) noexcept
+{
+    for (auto& ptr : arr)
+    {
+        if (ptr != nullptr)
+        {
+            ptr->releaseActiveWaves();
+            ptr->attachWavePool(nullptr);
+            ptr->attachVoicePool(nullptr, 0);
+        }
+    }
+}
+} // namespace
+
 McxEngineRegistry::McxEngineRegistry() noexcept
-    : romplerEngines_(static_cast<std::size_t>(kNumParts)),
-      jv880Engines_(static_cast<std::size_t>(kNumParts)),
-      tb303Engines_(static_cast<std::size_t>(kNumParts)),
-      emaxEngines_(static_cast<std::size_t>(kNumParts)),
-      eosEngines_(static_cast<std::size_t>(kNumParts)),
-      tr808Engines_(static_cast<std::size_t>(kNumParts)), tr909Engines_(static_cast<std::size_t>(kNumParts)),
-      trDigitalEngines_(static_cast<std::size_t>(kNumParts)), minmgEngines_(static_cast<std::size_t>(kNumParts)),
-      akaiS56Engines_(static_cast<std::size_t>(kNumParts)),
-      akaiS950Engines_(static_cast<std::size_t>(kNumParts)),
-      akaiS3kEngines_(static_cast<std::size_t>(kNumParts)),
-      akaiZ48Engines_(static_cast<std::size_t>(kNumParts)),
-      rolandS7xxEngines_(static_cast<std::size_t>(kNumParts)),
-      abyssMindEngines_(static_cast<std::size_t>(kNumParts)),
-      mikroViusEngines_(static_cast<std::size_t>(kNumParts)),
-      mc303Engines_(static_cast<std::size_t>(kNumParts)),
-      emulator1Engines_(static_cast<std::size_t>(kNumParts)),
-      pro008Engines_(static_cast<std::size_t>(kNumParts)), sys1mEngines_(static_cast<std::size_t>(kNumParts)), d110Engines_(static_cast<std::size_t>(kNumParts)), u220Engines_(static_cast<std::size_t>(kNumParts)), d70Engines_(static_cast<std::size_t>(kNumParts))
+    : romplerEngines_(static_cast<std::size_t>(kNumParts))
 {
     std::array<abd::engines::ISoundEngine*, kNumParts> romplerPtrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> extPtrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> mcs48Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> la50Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> cm32Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> jv880Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> tb303Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> emaxPtrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> eosPtrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> tr808Ptrs {}, tr909Ptrs {};
-    std::array<abd::engines::ISoundEngine*, kNumParts> trDigitalPtrs {}, minmgPtrs {}, akaiS56Ptrs {}, akaiS950Ptrs {}, akaiS3kPtrs {}, akaiZ48Ptrs {}, rolandS7xxPtrs {}, abyssMindPtrs {}, mikroViusPtrs {}, mc303Ptrs {}, emulator1Ptrs {}, pro008Ptrs {}, sys1mPtrs {}, d110Ptrs {}, u220Ptrs {}, d70Ptrs {};
     for (int i = 0; i < kNumParts; ++i)
     {
-        const auto idx = static_cast<std::size_t>(i);
-        auto& rompler = romplerEngines_[idx];
+        auto& rompler = romplerEngines_[static_cast<std::size_t>(i)];
         rompler.attachVoicePool(&romplerPool_, i);
         rompler.attachWavePool(&wavePool_);
         rompler.patch().level = 1.0f;
         rompler.patch().pan = 0.0f;
-        romplerPtrs[idx] = &rompler;
-        extPtrs[idx] = &externalMidiEngines_[idx];
-        mcs48Ptrs[idx] = &mcs48Engines_[idx];
-        la50Engines_[idx].setDeferKernelUntilActive(true);
-        la50Engines_[idx].attachWavePool(&wavePool_);
-        la50Ptrs[idx] = &la50Engines_[idx];
-        cm32Engines_[idx].configureAsCm32(); cm32Engines_[idx].setDeferKernelUntilActive(true); cm32Engines_[idx].attachWavePool(&wavePool_); cm32Ptrs[idx] = &cm32Engines_[idx];
-        d110Engines_[idx].configureAsD110(); d110Engines_[idx].setDeferKernelUntilActive(true); d110Engines_[idx].attachWavePool(&wavePool_); d110Ptrs[idx] = &d110Engines_[idx];
-        auto& jv880 = jv880Engines_[idx]; jv880.attachVoicePool(&romplerPool_, i); jv880.attachWavePool(&wavePool_); jv880.configureAsJv880(); jv880Ptrs[idx] = &jv880;
-        auto& u220 = u220Engines_[idx]; u220.attachVoicePool(&romplerPool_, i); u220.attachWavePool(&wavePool_); u220.configureAsU220(); u220Ptrs[idx] = &u220;
-        auto& d70 = d70Engines_[idx]; d70.attachVoicePool(&romplerPool_, i); d70.attachWavePool(&wavePool_); d70.configureAsD70(); d70Ptrs[idx] = &d70;
-        tb303Ptrs[idx] = &tb303Engines_[idx];
-        auto& emax = emaxEngines_[idx];
-        emax.attachWavePool(&wavePool_);
-        emaxPtrs[idx] = &emax;
-        auto& eos = eosEngines_[idx];
-        eos.attachWavePool(&wavePool_);
-        eosPtrs[idx] = &eos;
-        tr808Ptrs[idx] = &tr808Engines_[idx]; tr909Ptrs[idx] = &tr909Engines_[idx];
-        trDigitalPtrs[idx] = &trDigitalEngines_[idx]; minmgPtrs[idx] = &minmgEngines_[idx];
-        auto& akai = akaiS56Engines_[idx];
-        akai.attachWavePool(&wavePool_);
-        akaiS56Ptrs[idx] = &akai;
-        auto& s950 = akaiS950Engines_[idx];
-        s950.attachWavePool(&wavePool_);
-        akaiS950Ptrs[idx] = &s950;
-        auto& s3k = akaiS3kEngines_[idx];
-        s3k.attachWavePool(&wavePool_);
-        akaiS3kPtrs[idx] = &s3k;
-        auto& z48 = akaiZ48Engines_[idx];
-        z48.attachWavePool(&wavePool_);
-        akaiZ48Ptrs[idx] = &z48;
-        auto& rs7 = rolandS7xxEngines_[idx];
-        rs7.attachWavePool(&wavePool_);
-        rolandS7xxPtrs[idx] = &rs7;
-        abyssMindPtrs[idx] = &abyssMindEngines_[idx];
-        mikroViusPtrs[idx] = &mikroViusEngines_[idx];
-        mc303Ptrs[idx] = &mc303Engines_[idx];
-        auto& emu1 = emulator1Engines_[idx];
-        emu1.attachWavePool(&wavePool_);
-        emulator1Ptrs[idx] = &emu1;
-        pro008Ptrs[idx] = &pro008Engines_[idx];
-        sys1mPtrs[idx] = &sys1mEngines_[idx];
+        romplerPtrs[static_cast<std::size_t>(i)] = &rompler;
     }
-    // 00-09: Core & System
+
+    // 00-09: Core & System (only default rompler materialized upfront)
     registerEngineType(romplerEngines_[0].getDescriptor(), romplerPtrs.data(), kNumParts, kRomplerTypeIndex);
-    registerEngineType(externalMidiEngines_[0].getDescriptor(), extPtrs.data(), kNumParts, kExternalMidiTypeIndex);
-    // 10-19: Analog & VA
-    registerEngineType(minmgEngines_[0].getDescriptor(), minmgPtrs.data(), kNumParts, kMinMgTypeIndex);
-    registerEngineType(pro008Engines_[0].getDescriptor(), pro008Ptrs.data(), kNumParts, kPro008TypeIndex);
-    registerEngineType(tb303Engines_[0].getDescriptor(), tb303Ptrs.data(), kNumParts, kTb303TypeIndex);
-    registerEngineType(abyssMindEngines_[0].getDescriptor(), abyssMindPtrs.data(), kNumParts, kAbyssMindTypeIndex);
-    registerEngineType(mikroViusEngines_[0].getDescriptor(), mikroViusPtrs.data(), kNumParts, kMikroViusTypeIndex);
-    registerEngineType(mcs48Engines_[0].getDescriptor(), mcs48Ptrs.data(), kNumParts, kMcs48TypeIndex);
-    registerEngineType(sys1mEngines_[0].getDescriptor(), sys1mPtrs.data(), kNumParts, kSys1mTypeIndex);
-    // 20-29: LA / Hybrid
-    registerEngineType(la50Engines_[0].getDescriptor(), la50Ptrs.data(), kNumParts, kLa50TypeIndex);
-    registerEngineType(d110Engines_[0].getDescriptor(), d110Ptrs.data(), kNumParts, kD110TypeIndex);
-    registerEngineType(cm32Engines_[0].getDescriptor(), cm32Ptrs.data(), kNumParts, kCm32TypeIndex);
-    registerEngineType(d70Engines_[0].getDescriptor(), d70Ptrs.data(), kNumParts, kD70TypeIndex);
-    // 30-39: Romplers PCM
-    registerEngineType(u220Engines_[0].getDescriptor(), u220Ptrs.data(), kNumParts, kU220TypeIndex);
-    registerEngineType(jv880Engines_[0].getDescriptor(), jv880Ptrs.data(), kNumParts, kJv880TypeIndex);
-    // 40-49: Samplers
-    registerEngineType(emulator1Engines_[0].getDescriptor(), emulator1Ptrs.data(), kNumParts, kEmulator1TypeIndex);
-    registerEngineType(emaxEngines_[0].getDescriptor(), emaxPtrs.data(), kNumParts, kEmaxTypeIndex);
-    registerEngineType(eosEngines_[0].getDescriptor(), eosPtrs.data(), kNumParts, kEosTypeIndex);
-    registerEngineType(akaiS950Engines_[0].getDescriptor(), akaiS950Ptrs.data(), kNumParts, kAkaiS950TypeIndex);
-    registerEngineType(akaiS3kEngines_[0].getDescriptor(), akaiS3kPtrs.data(), kNumParts, kAkaiS3KTypeIndex);
-    registerEngineType(akaiS56Engines_[0].getDescriptor(), akaiS56Ptrs.data(), kNumParts, kAkaiS56TypeIndex);
-    registerEngineType(akaiZ48Engines_[0].getDescriptor(), akaiZ48Ptrs.data(), kNumParts, kAkaiZ48TypeIndex);
-    registerEngineType(rolandS7xxEngines_[0].getDescriptor(), rolandS7xxPtrs.data(), kNumParts, kRolandS7xxTypeIndex);
-    // 50-59: Drums & Groove
-    registerEngineType(tr808Engines_[0].getDescriptor(), tr808Ptrs.data(), kNumParts, kTr808TypeIndex);
-    registerEngineType(tr909Engines_[0].getDescriptor(), tr909Ptrs.data(), kNumParts, kTr909TypeIndex);
-    registerEngineType(trDigitalEngines_[0].getDescriptor(), trDigitalPtrs.data(), kNumParts, kTrDigitalTypeIndex);
-    registerEngineType(mc303Engines_[0].getDescriptor(), mc303Ptrs.data(), kNumParts, kMc303TypeIndex);
+    static const auto dExt = makeDefaultDescriptor<McxNullSoundEngine>();
+    registerEngineType(dExt, nullptr, 0, kExternalMidiTypeIndex);
+
+    // 10-19: Analog & VA (lazy)
+    static const auto dMinMg     = makeDefaultDescriptor<abd::engines::MinMgSoundEngine>();
+    static const auto dPro008    = makeDefaultDescriptor<abd::engines::Pro008SoundEngine>();
+    static const auto dTb303     = makeDefaultDescriptor<abd::engines::Tb303SoundEngine>();
+    static const auto dAbyss     = makeDefaultDescriptor<abd::engines::AbyssMindSoundEngine>();
+    static const auto dMikroVius = makeDefaultDescriptor<abd::engines::MikroViusSoundEngine>();
+    static const auto dMcs48     = makeDefaultDescriptor<abd::engines::Mcs48SoundEngine>();
+    static const auto dSys1m     = makeDefaultDescriptor<abd::engines::Sys1mSoundEngine>();
+    registerEngineType(dMinMg, nullptr, 0, kMinMgTypeIndex);
+    registerEngineType(dPro008, nullptr, 0, kPro008TypeIndex);
+    registerEngineType(dTb303, nullptr, 0, kTb303TypeIndex);
+    registerEngineType(dAbyss, nullptr, 0, kAbyssMindTypeIndex);
+    registerEngineType(dMikroVius, nullptr, 0, kMikroViusTypeIndex);
+    registerEngineType(dMcs48, nullptr, 0, kMcs48TypeIndex);
+    registerEngineType(dSys1m, nullptr, 0, kSys1mTypeIndex);
+
+    // 20-29: LA / Hybrid (lazy)
+    static const auto dLa50 = makeDefaultDescriptor<abd::engines::La50SoundEngine>();
+    static const auto dD110 = makeStaticDescriptor<abd::engines::La50SoundEngine>([](auto& e) noexcept { e.configureAsD110(); });
+    static const auto dCm32 = makeStaticDescriptor<abd::engines::La50SoundEngine>([](auto& e) noexcept { e.configureAsCm32(); });
+    static const auto dD70  = makeStaticDescriptor<abd::rompler::StructuredRomplerEngine>([](auto& e) noexcept { e.configureAsD70(); });
+    registerEngineType(dLa50, nullptr, 0, kLa50TypeIndex);
+    registerEngineType(dD110, nullptr, 0, kD110TypeIndex);
+    registerEngineType(dCm32, nullptr, 0, kCm32TypeIndex);
+    registerEngineType(dD70, nullptr, 0, kD70TypeIndex);
+
+    // 30-39: Romplers PCM (lazy)
+    static const auto dU220  = makeStaticDescriptor<abd::rompler::StructuredRomplerEngine>([](auto& e) noexcept { e.configureAsU220(); });
+    static const auto dJv880 = makeStaticDescriptor<abd::rompler::StructuredRomplerEngine>([](auto& e) noexcept { e.configureAsJv880(); });
+    registerEngineType(dU220, nullptr, 0, kU220TypeIndex);
+    registerEngineType(dJv880, nullptr, 0, kJv880TypeIndex);
+
+    // 40-49: Samplers (lazy)
+    static const auto dEmu1 = makeDefaultDescriptor<abd::emulator1::Emulator1SoundEngine>();
+    static const auto dEmax = makeDefaultDescriptor<abd::emax::EmaxSoundEngine>();
+    static const auto dEos  = makeDefaultDescriptor<abd::eos::EmuEosSoundEngine>();
+    static const auto dS950 = makeDefaultDescriptor<abd::synth::akai_s950::AkaiS950SoundEngine>();
+    static const auto dS3k  = makeDefaultDescriptor<abd::synth::akai_s3k::AkaiS3KSoundEngine>();
+    static const auto dS56  = makeDefaultDescriptor<abd::synth::akai_s56::AkaiS56SoundEngine>();
+    static const auto dZ48  = makeDefaultDescriptor<abd::synth::akai_z48::AkaiZ48SoundEngine>();
+    static const auto dS7xx = makeDefaultDescriptor<abd::synth::roland_s7xx::RolandS7xxSoundEngine>();
+    registerEngineType(dEmu1, nullptr, 0, kEmulator1TypeIndex);
+    registerEngineType(dEmax, nullptr, 0, kEmaxTypeIndex);
+    registerEngineType(dEos, nullptr, 0, kEosTypeIndex);
+    registerEngineType(dS950, nullptr, 0, kAkaiS950TypeIndex);
+    registerEngineType(dS3k, nullptr, 0, kAkaiS3KTypeIndex);
+    registerEngineType(dS56, nullptr, 0, kAkaiS56TypeIndex);
+    registerEngineType(dZ48, nullptr, 0, kAkaiZ48TypeIndex);
+    registerEngineType(dS7xx, nullptr, 0, kRolandS7xxTypeIndex);
+
+    // 50-59: Drums & Groove (lazy)
+    static const auto d808   = makeDefaultDescriptor<abd::engines::Tr808SoundEngine>();
+    static const auto d909   = makeDefaultDescriptor<abd::engines::Tr909SoundEngine>();
+    static const auto dTrd   = makeDefaultDescriptor<abd::engines::TrDigitalSoundEngine>();
+    static const auto dMc303 = makeDefaultDescriptor<abd::synth::mc303::Mc303SoundEngine>();
+    registerEngineType(d808, nullptr, 0, kTr808TypeIndex);
+    registerEngineType(d909, nullptr, 0, kTr909TypeIndex);
+    registerEngineType(dTrd, nullptr, 0, kTrDigitalTypeIndex);
+    registerEngineType(dMc303, nullptr, 0, kMc303TypeIndex);
 }
 
 McxEngineRegistry::~McxEngineRegistry() noexcept
 {
-    for (auto& la : la50Engines_) la.attachWavePool(nullptr);
-    for (auto& cm : cm32Engines_) cm.attachWavePool(nullptr);
-    for (auto& d1 : d110Engines_) d1.attachWavePool(nullptr);
-    for (auto& jv : jv880Engines_) { jv.releaseActiveWaves(); jv.attachWavePool(nullptr); jv.attachVoicePool(nullptr, 0); }
-    for (auto& u2 : u220Engines_) { u2.releaseActiveWaves(); u2.attachWavePool(nullptr); u2.attachVoicePool(nullptr, 0); }
-    for (auto& d7 : d70Engines_) { d7.releaseActiveWaves(); d7.attachWavePool(nullptr); d7.attachVoicePool(nullptr, 0); }
+    for (auto& la : la50Engines_) if (la != nullptr) la->attachWavePool(nullptr);
+    for (auto& cm : cm32Engines_) if (cm != nullptr) cm->attachWavePool(nullptr);
+    for (auto& d1 : d110Engines_) if (d1 != nullptr) d1->attachWavePool(nullptr);
+    releaseRomplerFamily(jv880Engines_);
+    releaseRomplerFamily(u220Engines_);
+    releaseRomplerFamily(d70Engines_);
     for (auto& r : romplerEngines_)
     {
         r.releaseActiveWaves();
         r.attachWavePool(nullptr);
         r.attachVoicePool(nullptr, 0);
     }
-    for (auto& e : emaxEngines_) { e.releaseActiveWaves(); e.attachWavePool(nullptr); }
-    for (auto& e : eosEngines_) { e.releaseActiveWaves(); e.attachWavePool(nullptr); }
-    for (auto& e : emulator1Engines_) { e.releaseActiveWaves(); e.attachWavePool(nullptr); }
-    for (auto& a : akaiS56Engines_) { a.releaseActiveWaves(); a.attachWavePool(nullptr); }
-    for (auto& a : akaiS950Engines_) { a.releaseActiveWaves(); a.attachWavePool(nullptr); }
-    for (auto& a : akaiS3kEngines_) { a.releaseActiveWaves(); a.attachWavePool(nullptr); }
-    for (auto& z : akaiZ48Engines_) { z.releaseActiveWaves(); z.attachWavePool(nullptr); }
-    for (auto& r : rolandS7xxEngines_) { r.releaseActiveWaves(); r.attachWavePool(nullptr); }
+    releaseWaveEngines(emaxEngines_);
+    releaseWaveEngines(eosEngines_);
+    releaseWaveEngines(emulator1Engines_);
+    releaseWaveEngines(akaiS56Engines_);
+    releaseWaveEngines(akaiS950Engines_);
+    releaseWaveEngines(akaiS3kEngines_);
+    releaseWaveEngines(akaiZ48Engines_);
+    releaseWaveEngines(rolandS7xxEngines_);
     wavePool_.clear();
 }
 
 void McxEngineRegistry::prepare(double sampleRate, int maxBlockSize) noexcept
 {
+    prepared_ = true;
+    preparedSampleRate_ = sampleRate;
+    preparedMaxBlockSize_ = maxBlockSize;
     romplerPool_.prepare(sampleRate);
     for (int t = 0; t < typeCount_; ++t)
     {

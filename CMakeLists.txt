@@ -158,6 +158,10 @@ target_compile_definitions(McxPhase15LivePerfTests PRIVATE
 )
 add_test(NAME McxPhase15LivePerfTests COMMAND McxPhase15LivePerfTests)
 
+add_executable(McxPhase16LazyAndZeroLeakageTests Tests/McxPhase16LazyAndZeroLeakageTests.cpp)
+target_link_libraries(McxPhase16LazyAndZeroLeakageTests PRIVATE ABDMCX0X_Core)
+add_test(NAME McxPhase16LazyAndZeroLeakageTests COMMAND McxPhase16LazyAndZeroLeakageTests)
+
 add_executable(Tr808SoundEngineTests Tests/Tr808SoundEngineTests.cpp)
 target_link_libraries(Tr808SoundEngineTests PRIVATE ABDMCX0X_Core)
 add_test(NAME Tr808SoundEngineTests COMMAND Tr808SoundEngineTests)

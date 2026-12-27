@@ -29,31 +29,31 @@ void McxEngine::switchToResolvedEngine(int idx, int typeIdx, IMcxSoundEngine* ne
     const bool isPureDrum = (tid == "tr808_synth" || tid == "tr909_synth" || tid == "tr_digital_synth");
     if (isPureDrum) { parts_[uIdx].isDrumKit = true; parts_[uIdx].kind = McxPartKind::DrumMap; parts_[uIdx].followGlobalTranspose = false; }
     else if (!nextEng->supportsDrumMode() && parts_[uIdx].isDrumKit) { parts_[uIdx].isDrumKit = false; parts_[uIdx].kind = McxPartKind::Chromatic; parts_[uIdx].followGlobalTranspose = true; }
-    if (nextEng == &engineRegistry_.rompler(idx))
+    if (typeIdx == McxEngineRegistry::kRomplerTypeIndex)
         engineRegistry_.rompler(idx).setDrumMode(parts_[uIdx].isDrumKit);
-    else if (nextEng == &engineRegistry_.jv880(idx))
+    else if (typeIdx == McxEngineRegistry::kJv880TypeIndex)
     {
         auto& jv = engineRegistry_.jv880(idx);
         if (jv.getPartialWaveHandle(0) == abd::rompler::kInvalidWaveHandle)
             (void)jv.loadFactoryPreset(0);
     }
-    else if (nextEng == &engineRegistry_.u220(idx))
+    else if (typeIdx == McxEngineRegistry::kU220TypeIndex)
     {
         auto& u2 = engineRegistry_.u220(idx);
         if (u2.getPartialWaveHandle(0) == abd::rompler::kInvalidWaveHandle)
             (void)u2.loadFactoryPreset(0);
     }
-    else if (nextEng == &engineRegistry_.d70(idx))
+    else if (typeIdx == McxEngineRegistry::kD70TypeIndex)
     {
         auto& d7 = engineRegistry_.d70(idx);
         if (d7.getPartialWaveHandle(0) == abd::rompler::kInvalidWaveHandle)
             (void)d7.loadFactoryPreset(0);
     }
-    else if (nextEng == &engineRegistry_.la50(idx))
+    else if (typeIdx == McxEngineRegistry::kLa50TypeIndex)
         engineRegistry_.la50(idx).ensureKernel();
-    else if (nextEng == &engineRegistry_.cm32(idx))
+    else if (typeIdx == McxEngineRegistry::kCm32TypeIndex)
         engineRegistry_.cm32(idx).ensureKernel();
-    else if (nextEng == &engineRegistry_.d110(idx))
+    else if (typeIdx == McxEngineRegistry::kD110TypeIndex)
         engineRegistry_.d110(idx).ensureKernel();
 
     cacheSemanticDestIds(idx);
@@ -151,7 +151,8 @@ bool McxEngine::loadPartFactoryPreset(int partIndex, int presetIndex) noexcept
     if (!eng->loadFactoryPreset(presetIndex))
         return false;
 
-    if (eng == &engineRegistry_.rompler(idx))
+    const int tIdx = partEngineTypeIdx_[uIdx];
+    if (tIdx == McxEngineRegistry::kRomplerTypeIndex && eng == &engineRegistry_.rompler(idx))
     {
         auto& rompler = engineRegistry_.rompler(idx);
         const bool isDrum = rompler.isDrumMode() && eng->supportsDrumMode();
@@ -161,7 +162,7 @@ bool McxEngine::loadPartFactoryPreset(int partIndex, int presetIndex) noexcept
         rompler.patch().level = 1.0f;
         rompler.patch().pan = 0.0f;
     }
-    else if (eng == &engineRegistry_.jv880(idx)) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
+    else if (tIdx == McxEngineRegistry::kJv880TypeIndex) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
     else
     {
         const std::string_view tid = eng->getEngineTypeId();
@@ -211,7 +212,8 @@ bool McxEngine::deserializePartEngineStateJson(int partIndex, std::string_view j
     if (eng == nullptr || !eng->deserializeStateJson(jsonText))
         return false;
 
-    if (eng == &engineRegistry_.rompler(idx))
+    const int tIdx = partEngineTypeIdx_[uIdx];
+    if (tIdx == McxEngineRegistry::kRomplerTypeIndex && eng == &engineRegistry_.rompler(idx))
     {
         auto& rompler = engineRegistry_.rompler(idx);
         const bool isDrum = rompler.isDrumMode() && eng->supportsDrumMode();
@@ -221,7 +223,7 @@ bool McxEngine::deserializePartEngineStateJson(int partIndex, std::string_view j
         rompler.patch().level = 1.0f;
         rompler.patch().pan = 0.0f;
     }
-    else if (eng == &engineRegistry_.jv880(idx)) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
+    else if (tIdx == McxEngineRegistry::kJv880TypeIndex) { engineRegistry_.jv880(idx).patch().level = 1.0f; engineRegistry_.jv880(idx).patch().pan = 0.0f; }
     else
     {
         const std::string_view tid = eng->getEngineTypeId();
@@ -267,14 +269,9 @@ void McxEngine::syncPartEngineControl(int partIdx) noexcept
     if (eng == nullptr)
         return;
 
-    if (eng == &engineRegistry_.rompler(partIdx))
-    {
-        auto& rompler = engineRegistry_.rompler(partIdx);
-        rompler.setDrumMode(p.isDrumKit);
-        rompler.patch().level = 1.0f;
-        rompler.patch().pan = 0.0f;
-    }
-    else if (eng == &engineRegistry_.jv880(partIdx)) { auto& jv = engineRegistry_.jv880(partIdx); jv.patch().level = 1.0f; jv.patch().pan = 0.0f; }
+    const int tIdx = partEngineTypeIdx_[uIdx];
+    if (tIdx == McxEngineRegistry::kRomplerTypeIndex && eng == &engineRegistry_.rompler(partIdx)) { auto& r = engineRegistry_.rompler(partIdx); r.setDrumMode(p.isDrumKit); r.patch().level = 1.0f; r.patch().pan = 0.0f; }
+    else if (tIdx == McxEngineRegistry::kJv880TypeIndex) { auto& jv = engineRegistry_.jv880(partIdx); jv.patch().level = 1.0f; jv.patch().pan = 0.0f; }
 
     const float modWheel = std::clamp(p.semanticOffsets.vibratoDepth, 0.0f, 1.0f);
     eng->setTransportContext({ static_cast<double>(masterTempoBpm_), masterTuneSemitones_, p.pitchBendSemitones, modWheel, 0.0f });

@@ -28,6 +28,7 @@
 
 #include <array>
 #include <cstddef>
+#include <memory>
 #include <vector>
 
 namespace abdmcx
@@ -74,11 +75,12 @@ private:
 };
 
 /**
- * @brief Static RT-safe multi-engine registry and pool host for the 64-part Groovebox.
+ * @brief Multi-engine registry and pool host for the 64-part Groovebox.
  *
- * Pre-allocates the shared RomplerVoicePool, shared RomplerWavePool, 64 StructuredRomplerEngine
- * instances, and 64 External MIDI silent slots upfront so engine switching and audio rendering
- * perform zero heap allocations or locks on the audio thread.
+ * Pre-allocates the shared RomplerVoicePool, shared RomplerWavePool, and the 64 default
+ * StructuredRomplerEngine instances upfront; the remaining 26 engine types are materialized
+ * lazily per (typeIndex, partIdx) on demand so startup stays fast and memory-light while
+ * audio rendering remains zero-allocation.
  */
 class McxEngineRegistry
 {
@@ -143,8 +145,10 @@ public:
     bool registerPartInstance(int typeIndex, int partIdx, abd::engines::ISoundEngine* instance) noexcept;
 
     [[nodiscard]] int getTypeCount() const noexcept { return typeCount_; }
+    [[nodiscard]] std::size_t getMaterializedInstanceCount() const noexcept;
     [[nodiscard]] int findEngineTypeIndex(const char* typeId) const noexcept;
     [[nodiscard]] abd::engines::EngineDescriptor getTypeDescriptor(int typeIndex) const noexcept;
+    [[nodiscard]] abd::engines::ISoundEngine* peekInstanceForPart(int typeIndex, int partIdx) const noexcept;
     [[nodiscard]] abd::engines::ISoundEngine* getInstanceForPart(int typeIndex, int partIdx) noexcept;
     [[nodiscard]] const abd::engines::ISoundEngine* getInstanceForPart(int typeIndex, int partIdx) const noexcept;
     [[nodiscard]] int findTypeIndexForInstance(const abd::engines::ISoundEngine* ptr) const noexcept;
@@ -157,53 +161,29 @@ public:
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& rompler(int partIdx) noexcept;
     [[nodiscard]] const abd::rompler::StructuredRomplerEngine& rompler(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::La50SoundEngine& la50(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::La50SoundEngine& la50(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::La50SoundEngine& cm32(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::La50SoundEngine& cm32(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::La50SoundEngine& d110(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::La50SoundEngine& d110(int partIdx) const noexcept;
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& u220(int partIdx) noexcept;
-    [[nodiscard]] const abd::rompler::StructuredRomplerEngine& u220(int partIdx) const noexcept;
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& d70(int partIdx) noexcept;
-    [[nodiscard]] const abd::rompler::StructuredRomplerEngine& d70(int partIdx) const noexcept;
     [[nodiscard]] abd::rompler::StructuredRomplerEngine& jv880(int partIdx) noexcept;
-    [[nodiscard]] const abd::rompler::StructuredRomplerEngine& jv880(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Tb303SoundEngine& tb303(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::Tb303SoundEngine& tb303(int partIdx) const noexcept;
     [[nodiscard]] abd::emax::EmaxSoundEngine& emax(int partIdx) noexcept;
-    [[nodiscard]] const abd::emax::EmaxSoundEngine& emax(int partIdx) const noexcept;
     [[nodiscard]] abd::eos::EmuEosSoundEngine& eos(int partIdx) noexcept;
-    [[nodiscard]] const abd::eos::EmuEosSoundEngine& eos(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Tr808SoundEngine& tr808(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::Tr808SoundEngine& tr808(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Tr909SoundEngine& tr909(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::Tr909SoundEngine& tr909(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::TrDigitalSoundEngine& trDigital(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::TrDigitalSoundEngine& trDigital(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::MinMgSoundEngine& minmg(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::MinMgSoundEngine& minmg(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::akai_s56::AkaiS56SoundEngine& akaiS56(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::akai_s56::AkaiS56SoundEngine& akaiS56(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::akai_s950::AkaiS950SoundEngine& akaiS950(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::akai_s950::AkaiS950SoundEngine& akaiS950(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::akai_s3k::AkaiS3KSoundEngine& akaiS3k(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::akai_s3k::AkaiS3KSoundEngine& akaiS3k(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::akai_z48::AkaiZ48SoundEngine& akaiZ48(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::akai_z48::AkaiZ48SoundEngine& akaiZ48(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::roland_s7xx::RolandS7xxSoundEngine& rolandS7xx(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::AbyssMindSoundEngine& abyssMind(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::MikroViusSoundEngine& mikroVius(int partIdx) const noexcept;
     [[nodiscard]] abd::synth::mc303::Mc303SoundEngine& mc303(int partIdx) noexcept;
-    [[nodiscard]] const abd::synth::mc303::Mc303SoundEngine& mc303(int partIdx) const noexcept;
     [[nodiscard]] abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) noexcept;
-    [[nodiscard]] const abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Pro008SoundEngine& pro008(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::Pro008SoundEngine& pro008(int partIdx) const noexcept;
     [[nodiscard]] abd::engines::Sys1mSoundEngine& sys1m(int partIdx) noexcept;
-    [[nodiscard]] const abd::engines::Sys1mSoundEngine& sys1m(int partIdx) const noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -214,38 +194,43 @@ private:
         bool occupied { false };
     };
 
-    // Destruction order dependency: pools MUST outlive romplerEngines_.
+    abd::engines::ISoundEngine* materializeBuiltinPart(int typeIndex, int partIdx) noexcept;
+
+    // Destruction order dependency: pools MUST outlive all engines.
     abd::rompler::RomplerVoicePool romplerPool_ {};
     abd::rompler::RomplerWavePool wavePool_ {};
     std::vector<abd::rompler::StructuredRomplerEngine> romplerEngines_;
-    std::vector<abd::rompler::StructuredRomplerEngine> jv880Engines_;
-    std::array<McxNullSoundEngine, kNumParts> externalMidiEngines_ {};
-    std::array<abd::engines::Mcs48SoundEngine, kNumParts> mcs48Engines_ {};
-    std::array<abd::engines::La50SoundEngine, kNumParts> la50Engines_ {};
-    std::array<abd::engines::La50SoundEngine, kNumParts> cm32Engines_ {};
-    std::vector<abd::engines::La50SoundEngine> d110Engines_;
-    std::vector<abd::rompler::StructuredRomplerEngine> u220Engines_;
-    std::vector<abd::rompler::StructuredRomplerEngine> d70Engines_;
-    std::vector<abd::engines::Tb303SoundEngine> tb303Engines_;
-    std::vector<abd::emax::EmaxSoundEngine> emaxEngines_;
-    std::vector<abd::eos::EmuEosSoundEngine> eosEngines_;
-    std::vector<abd::engines::Tr808SoundEngine> tr808Engines_;
-    std::vector<abd::engines::Tr909SoundEngine> tr909Engines_;
-    std::vector<abd::engines::TrDigitalSoundEngine> trDigitalEngines_;
-    std::vector<abd::engines::MinMgSoundEngine> minmgEngines_;
-    std::vector<abd::synth::akai_s56::AkaiS56SoundEngine> akaiS56Engines_;
-    std::vector<abd::synth::akai_s950::AkaiS950SoundEngine> akaiS950Engines_;
-    std::vector<abd::synth::akai_s3k::AkaiS3KSoundEngine> akaiS3kEngines_;
-    std::vector<abd::synth::akai_z48::AkaiZ48SoundEngine> akaiZ48Engines_;
-    std::vector<abd::synth::roland_s7xx::RolandS7xxSoundEngine> rolandS7xxEngines_;
-    std::vector<abd::engines::AbyssMindSoundEngine> abyssMindEngines_;
-    std::vector<abd::engines::MikroViusSoundEngine> mikroViusEngines_;
-    std::vector<abd::synth::mc303::Mc303SoundEngine> mc303Engines_;
-    std::vector<abd::emulator1::Emulator1SoundEngine> emulator1Engines_;
-    std::vector<abd::engines::Pro008SoundEngine> pro008Engines_;
-    std::vector<abd::engines::Sys1mSoundEngine> sys1mEngines_;
+    std::array<std::unique_ptr<abd::rompler::StructuredRomplerEngine>, kNumParts> jv880Engines_ {};
+    std::array<std::unique_ptr<McxNullSoundEngine>, kNumParts> externalMidiEngines_ {};
+    std::array<std::unique_ptr<abd::engines::Mcs48SoundEngine>, kNumParts> mcs48Engines_ {};
+    std::array<std::unique_ptr<abd::engines::La50SoundEngine>, kNumParts> la50Engines_ {};
+    std::array<std::unique_ptr<abd::engines::La50SoundEngine>, kNumParts> cm32Engines_ {};
+    std::array<std::unique_ptr<abd::engines::La50SoundEngine>, kNumParts> d110Engines_ {};
+    std::array<std::unique_ptr<abd::rompler::StructuredRomplerEngine>, kNumParts> u220Engines_ {};
+    std::array<std::unique_ptr<abd::rompler::StructuredRomplerEngine>, kNumParts> d70Engines_ {};
+    std::array<std::unique_ptr<abd::engines::Tb303SoundEngine>, kNumParts> tb303Engines_ {};
+    std::array<std::unique_ptr<abd::emax::EmaxSoundEngine>, kNumParts> emaxEngines_ {};
+    std::array<std::unique_ptr<abd::eos::EmuEosSoundEngine>, kNumParts> eosEngines_ {};
+    std::array<std::unique_ptr<abd::engines::Tr808SoundEngine>, kNumParts> tr808Engines_ {};
+    std::array<std::unique_ptr<abd::engines::Tr909SoundEngine>, kNumParts> tr909Engines_ {};
+    std::array<std::unique_ptr<abd::engines::TrDigitalSoundEngine>, kNumParts> trDigitalEngines_ {};
+    std::array<std::unique_ptr<abd::engines::MinMgSoundEngine>, kNumParts> minmgEngines_ {};
+    std::array<std::unique_ptr<abd::synth::akai_s56::AkaiS56SoundEngine>, kNumParts> akaiS56Engines_ {};
+    std::array<std::unique_ptr<abd::synth::akai_s950::AkaiS950SoundEngine>, kNumParts> akaiS950Engines_ {};
+    std::array<std::unique_ptr<abd::synth::akai_s3k::AkaiS3KSoundEngine>, kNumParts> akaiS3kEngines_ {};
+    std::array<std::unique_ptr<abd::synth::akai_z48::AkaiZ48SoundEngine>, kNumParts> akaiZ48Engines_ {};
+    std::array<std::unique_ptr<abd::synth::roland_s7xx::RolandS7xxSoundEngine>, kNumParts> rolandS7xxEngines_ {};
+    std::array<std::unique_ptr<abd::engines::AbyssMindSoundEngine>, kNumParts> abyssMindEngines_ {};
+    std::array<std::unique_ptr<abd::engines::MikroViusSoundEngine>, kNumParts> mikroViusEngines_ {};
+    std::array<std::unique_ptr<abd::synth::mc303::Mc303SoundEngine>, kNumParts> mc303Engines_ {};
+    std::array<std::unique_ptr<abd::emulator1::Emulator1SoundEngine>, kNumParts> emulator1Engines_ {};
+    std::array<std::unique_ptr<abd::engines::Pro008SoundEngine>, kNumParts> pro008Engines_ {};
+    std::array<std::unique_ptr<abd::engines::Sys1mSoundEngine>, kNumParts> sys1mEngines_ {};
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
+    bool prepared_ { false };
+    double preparedSampleRate_ { 44100.0 };
+    int preparedMaxBlockSize_ { 64 };
 };
 
 } // namespace abdmcx

@@ -10,7 +10,7 @@
 #include "../../MIDI/HardwareMirrorRouter.h"
 #include "../../MIDI/McxMidiClockEmitter.h"
 #include "../../MIDI/McxMidiOutQueue.h"
-#include "SynthCore/DiagnosticSignalProbe.h"
+#include "DiagnosticProbe/DiagnosticSignalProbe.h"
 #include "SynthCore/MusicalScaleTransposer.h"
 #include <array>
 #include <cstddef>

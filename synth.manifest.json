@@ -1,6 +1,7 @@
 {
   "$schema": "../ABDShared/Contracts/synth_manifest.schema.json",
   "schemaVersion": "1.0.0",
+  "version": "1.0.0",
   "productId": "abdmcx0x",
   "archetype": "workstation_host",
   "brand": {
@@ -42,5 +43,12 @@
   "custom": {
     "cppHooks": null,
     "webEntry": null
+  },
+  "workspace": {
+    "abdSharedVersion": "1.0.0",
+    "requiredRepos": [
+      "ABDShared",
+      "ABDFactoryBanks"
+    ]
   }
 }

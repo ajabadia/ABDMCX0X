@@ -4,7 +4,7 @@ if(APPLE AND NOT CMAKE_OSX_ARCHITECTURES)
     set(CMAKE_OSX_ARCHITECTURES "x86_64;arm64" CACHE STRING "Build Universal Binary for macOS" FORCE)
 endif()
 
-project(ABDMCX0X VERSION 0.1.0 LANGUAGES C CXX)
+project(ABDMCX0X VERSION 1.0.0 LANGUAGES C CXX)
 
 enable_testing()
 

@@ -3,7 +3,7 @@
  * Session state hydration (DAW <-> WebUI) and disk/local preset persistence.
  */
 
-import { userPresetsStore } from '@abdsynths/shared/components/synthEngines/index.js';
+import { userPresetsStore } from '@abdsynths/shared/components/SynthEngines/index.js';
 import type { McxHostBridge, McxParamKey, McxSessionStateDto } from '../bridge/McxHostBridge';
 import type { McxCatalogItem } from '../ui/McxBankDrawer';
 import { findPartLocation } from '../ui/McxBankLayout';

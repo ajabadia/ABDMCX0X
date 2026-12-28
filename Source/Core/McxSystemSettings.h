@@ -36,12 +36,13 @@ struct McxSystemSettings
 
     static std::string discoverDefaultWorkingDir()
     {
-        const std::vector<std::filesystem::path> candidates = {
-            R"(D:\desarrollos\ABDSynths\ABDAxionikVS\AxionikDB)",
-            R"(D:\desarrollos\ABDSynths\AxionikDB)",
-            R"(D:\desarrollos\ABDSynths\ABDNeuModMakr\AxionikDB)",
-            std::filesystem::current_path() / "AxionikDB",
-        };
+        std::vector<std::filesystem::path> candidates;
+        if (const char* banksDir = std::getenv("ABDSYNTHS_BANKS_DIR"); banksDir && *banksDir)
+            candidates.emplace_back(std::filesystem::path(banksDir) / "AxionikDB");
+        candidates.emplace_back(std::filesystem::path("..") / "ABDAxionikVS" / "AxionikDB");
+        candidates.emplace_back(std::filesystem::path("..") / "AxionikDB");
+        candidates.emplace_back(std::filesystem::path("..") / "ABDNeuModMakr" / "AxionikDB");
+        candidates.emplace_back(std::filesystem::current_path() / "AxionikDB");
         for (const auto& p : candidates)
         {
             std::error_code ec;

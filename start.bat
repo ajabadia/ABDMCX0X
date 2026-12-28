@@ -64,7 +64,7 @@ echo ============================================================
 if not exist "node_modules\.bin\vite.cmd" (
     echo [AVISO] Dependencias workspace no enlazadas todavia en ABDMCX0X.
     echo         Ejecuta una sola vez desde la raiz del monorepo:
-    echo           cd D:\desarrollos\ABDSynths ^&^& pnpm install
+    echo           cd .. ^&^& pnpm install
     pause
     exit /b 1
 )

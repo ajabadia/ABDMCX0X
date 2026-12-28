@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { bytesToHex, decodeDeepMindFxRaw242 } from '@abdsynths/shared/components/synthEngines/index.js';
+import { bytesToHex, decodeDeepMindFxRaw242 } from '@abdsynths/shared/components/SynthEngines/index.js';
 import { ABYSSMIND_FX_BASE_BAY, syncAbyssMindPresetFxToRack } from './McxAbyssMindFxSync';
 import { createDefaultPartState } from '../ui/McxPartState';
 

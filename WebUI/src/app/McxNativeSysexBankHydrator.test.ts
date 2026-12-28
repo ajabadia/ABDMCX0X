@@ -15,7 +15,7 @@ import {
   buildPro008Syx,
   createPro008BrowserBridge,
   clearImportedPro008Banks,
-} from '@abdsynths/shared/components/synthEngines/index.js';
+} from '@abdsynths/shared/components/SynthEngines/index.js';
 import { arrayBufferToBase64, routeNativeBridgeEvent } from '../bridge/McxHostBridgeHelpers';
 import {
   bindNativeSysexBankHydrator,

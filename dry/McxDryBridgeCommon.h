@@ -162,10 +162,12 @@ inline std::string resolveWorkingDir()
     std::vector<std::filesystem::path> candidates;
     const std::filesystem::path cwd = std::filesystem::current_path();
     candidates.push_back(cwd / "WebUI" / "public");
+    candidates.push_back(cwd / "WebUI" / "dist");
     candidates.push_back(cwd);
     candidates.push_back(cwd / ".." / ".." / "WebUI" / "public");
-    candidates.push_back("D:/desarrollos/ABDSynths/ABDMCX0X/WebUI/public");
-    candidates.push_back("D:/desarrollos/ABDSynths/ABDMCX0X/WebUI/dist");
+    candidates.push_back(cwd / ".." / ".." / "WebUI" / "dist");
+    if (const char* banksEnv = std::getenv("ABDSYNTHS_BANKS_DIR"); banksEnv && *banksEnv)
+        candidates.emplace_back(std::filesystem::path(banksEnv));
     for (const auto& c : candidates)
     {
         std::error_code ec;

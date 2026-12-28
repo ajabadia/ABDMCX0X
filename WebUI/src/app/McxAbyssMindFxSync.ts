@@ -4,7 +4,7 @@
  * Strictly < 115 lines. 0 #hex/rgb literals. Zero emojis.
  */
 
-import { decodeDeepMindFxFromState } from '@abdsynths/shared/components/synthEngines/index.js';
+import { decodeDeepMindFxFromState } from '@abdsynths/shared/components/SynthEngines/index.js';
 import type { McxAppState } from './McxAppState';
 import type { McxHostBridge } from '../bridge/McxHostBridge';
 

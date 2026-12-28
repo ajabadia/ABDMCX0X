@@ -70,6 +70,9 @@ public:
                                  int instanceCount) noexcept;
     bool prewarmPartEngine(int partIndex, int engineTypeIndex) noexcept;
     bool selectPartEngineType(int partIndex, int engineTypeIndex) noexcept;
+    bool selectPartEngineTypeRt(int partIndex, int engineTypeIndex) noexcept;
+    int flushPendingEngineSwitches() noexcept;
+    int prewarmReferencedPatternEngines() noexcept;
     bool selectPartEngineById(int partIndex, const char* engineTypeId) noexcept;
     [[nodiscard]] int getPartEngineTypeIndex(int partIndex) const noexcept;
     [[nodiscard]] const char* getPartEngineTypeId(int partIndex) const noexcept;
@@ -94,13 +97,10 @@ public:
 
     void setMaxPolyphony(int maxVoices) noexcept;
     [[nodiscard]] int getMaxPolyphony() const noexcept { return maxPolyphony_; }
-
     void setPartialBudget(int maxPartials) noexcept;
     [[nodiscard]] int getPartialBudget() const noexcept { return partialBudget_; }
-
     void setAccentAmount(float accent01) noexcept;
     [[nodiscard]] float getAccentAmount() const noexcept { return accentAmount_; }
-
     void setPartPresetName(int partIndex, const char* name) noexcept;
     [[nodiscard]] const char* getPartDisplayPresetName(int partIndex) const noexcept;
     void setFxGate(int gateIdx, bool active) noexcept;
@@ -112,10 +112,8 @@ public:
     void setMasterVolume(float gain) noexcept;
     [[nodiscard]] float getMasterVolume() const noexcept { return masterGain_; }
     void setFxMix(float chorusMix, float delayMix, float reverbMix) noexcept;
-
     void setOutputCharacter(McxOutputCharacter character) noexcept;
     [[nodiscard]] McxOutputCharacter getOutputCharacter() const noexcept { return outputCharacter_; }
-
     void setDiagnosticTestToneEnabled(bool enabled) noexcept { diagProbe_.setInjectionPoint(enabled ? 2 : 0); }
     [[nodiscard]] bool isDiagnosticTestToneEnabled() const noexcept { return diagProbe_.isEnabled(); }
     [[nodiscard]] abd::synth::DiagnosticSignalProbe& getDiagnosticProbe() noexcept { return diagProbe_; }
@@ -136,7 +134,6 @@ public:
         transposer_.setRootNote(rootNote);
         transposer_.setQuantizeEnabled(scale != abd::synth::MusicalScale::Off);
     }
-
     void setPartKind(int partIndex, McxPartKind kind) noexcept;
     void setPartPadLayerConfig(int partIdx, int padIdx, const McxPadLayerConfig& cfg) noexcept;
     [[nodiscard]] const McxPadLayerConfig& getPartPadLayerConfig(int partIdx, int padIdx) const noexcept;
@@ -268,6 +265,7 @@ private:
 
     McxEngineRegistry engineRegistry_ {};
     std::array<int, kNumParts> partEngineTypeIdx_ {};
+    std::array<std::atomic<int>, kNumParts> pendingEngineTypeIdx_ {};
     std::array<IMcxSoundEngine*, kNumParts> engineSlots_ {};
     std::array<McxTrackModRouter, kNumParts> modRouters_ {};
     std::array<CachedSemanticIds, kNumParts> semanticDestIds_ {};

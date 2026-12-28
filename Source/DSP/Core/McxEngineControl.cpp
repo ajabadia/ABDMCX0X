@@ -1,7 +1,9 @@
 #include "McxEngine.h"
+#include "../../Sequencer/McxPatternSequencer.h"
 
 #include <algorithm>
 #include <cmath>
+#include <memory>
 
 namespace abdmcx
 {
@@ -163,6 +165,61 @@ void McxEngine::advanceFocusedLfoTelemetry(int numSamples) noexcept
     };
     stepLfo(0, fp.lfo1Sync, fp.lfo1Shape, fp.lfo1Rate);
     stepLfo(1, fp.lfo2Sync, fp.lfo2Shape, fp.lfo2Rate);
+}
+
+bool McxEngine::selectPartEngineTypeRt(int partIndex, int engineTypeIndex) noexcept
+{
+    const int idx = std::clamp(partIndex, 0, kNumParts - 1);
+    const auto uIdx = static_cast<std::size_t>(idx);
+    if (partEngineTypeIdx_[uIdx] == engineTypeIndex && engineSlots_[uIdx] != nullptr)
+    {
+        pendingEngineTypeIdx_[uIdx].store(-1, std::memory_order_relaxed);
+        return true;
+    }
+    IMcxSoundEngine* nextEng = engineRegistry_.peekInstanceForPart(engineTypeIndex, idx);
+    if (nextEng == nullptr)
+    {
+        pendingEngineTypeIdx_[uIdx].store(engineTypeIndex, std::memory_order_release);
+        return false;
+    }
+    pendingEngineTypeIdx_[uIdx].store(-1, std::memory_order_relaxed);
+    switchToResolvedEngine(idx, engineTypeIndex, nextEng, false);
+    (void)loadPartFactoryPreset(idx, 0);
+    return true;
+}
+
+int McxEngine::flushPendingEngineSwitches() noexcept
+{
+    int flushed = 0;
+    for (int i = 0; i < kNumParts; ++i)
+    {
+        const int req = pendingEngineTypeIdx_[static_cast<std::size_t>(i)].exchange(-1, std::memory_order_acq_rel);
+        if (req >= 0 && selectPartEngineType(i, req))
+            ++flushed;
+    }
+    return flushed;
+}
+
+int McxEngine::prewarmReferencedPatternEngines() noexcept
+{
+    if (!sequencer_) return 0;
+    auto pat = std::make_unique<McxPatternSequencer::PartPattern>();
+    int warmed = 0;
+    for (int p = 0; p < kNumParts; ++p)
+    {
+        if (!sequencer_->copyPartPattern(p, *pat)) continue;
+        for (const auto& lane : pat->motionLanes)
+        {
+            if (lane.paramId != 95 || lane.count <= 0) continue;
+            const int cnt = std::min(lane.count, McxPatternSequencer::kMaxMotionPoints);
+            for (int k = 0; k < cnt; ++k)
+            {
+                if (prewarmPartEngine(p, static_cast<int>(lane.points[static_cast<std::size_t>(k)].value)))
+                    ++warmed;
+            }
+        }
+    }
+    return warmed;
 }
 
 } // namespace abdmcx

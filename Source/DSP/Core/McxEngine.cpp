@@ -19,6 +19,7 @@ McxEngine::McxEngine() noexcept
 {
     engineRegistry_.romplerPool().setVoiceStolenCallback(&McxEngine::onRomplerVoiceStolen, this);
     partEngineTypeIdx_.fill(McxEngineRegistry::kRomplerTypeIndex);
+    for (auto& a : pendingEngineTypeIdx_) a.store(-1, std::memory_order_relaxed);
     initSequencer();
 
     for (int i = 0; i < kNumParts; ++i)
@@ -76,6 +77,7 @@ void McxEngine::prepare(double sampleRate) noexcept
 void McxEngine::reset() noexcept
 {
     fxTailSamplesLeft_ = 0;
+    for (auto& a : pendingEngineTypeIdx_) a.store(-1, std::memory_order_relaxed);
     fxGates_.fill(false); fxTempoSync_ = true; manualDuckGate_ = false; prevDuckTriggered_ = false;
     scHpfState_.reset();
     lfoPhase01_.fill(0.0f); lfoValueBipolar_.fill(0.0f);

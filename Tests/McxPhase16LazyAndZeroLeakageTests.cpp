@@ -1,4 +1,5 @@
 #include "../Source/DSP/Core/McxEngine.h"
+#include "../Source/Sequencer/McxPatternSequencer.h"
 #include "Testing/RtAllocationGuard.h"
 
 ABD_INSTALL_GLOBAL_RT_NEW_HOOKS()
@@ -218,6 +219,46 @@ void testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines()
         check(rtGuard.isZeroAlloc(), "switching between already-materialized engines performs 0 heap allocations on RT thread");
     }
 }
+
+void testT5_RtZeroAllocOnSequencerParam95Automation()
+{
+    auto e = std::make_unique<abdmcx::McxEngine>();
+    e->prepare(48000.0);
+    e->setPartEnabled(0, true);
+    check(e->engineRegistry().peekInstanceForPart(abdmcx::McxEngineRegistry::kMinMgTypeIndex, 0) == nullptr,
+          "T5 minmg not materialized initially");
+
+    e->sequencer().clearStagingPart(0);
+    e->sequencer().addStagingMotion(0, 0, 95, 0, static_cast<float>(abdmcx::McxEngineRegistry::kMinMgTypeIndex));
+    e->sequencer().commitStagingPart(0);
+    e->setSequencerPlaying(true, true);
+
+    std::array<float, 128> outL {}, outR {};
+    {
+        abd::testing::RtAllocationGuard rtGuard;
+        e->processAudio(outL.data(), outR.data(), 128);
+        check(rtGuard.isZeroAlloc(), "T5 sequencer param-95 to unmaterialized engine performs 0 RT allocations");
+    }
+    check(e->getPartEngineTypeIndex(0) == abdmcx::McxEngineRegistry::kRomplerTypeIndex,
+          "T5 RT thread defers unmaterialized param-95 switch");
+    check(e->flushPendingEngineSwitches() == 1, "T5 flushPendingEngineSwitches applies deferred switch");
+    check(e->getPartEngineTypeIndex(0) == abdmcx::McxEngineRegistry::kMinMgTypeIndex,
+          "T5 part 0 switches to minmg after flush");
+
+    e->setSequencerPlaying(false, true);
+    e->sequencer().clearStagingPart(0);
+    e->sequencer().addStagingMotion(0, 0, 95, 0, static_cast<float>(abdmcx::McxEngineRegistry::kSys1mTypeIndex));
+    e->sequencer().commitStagingPart(0);
+    check(e->prewarmReferencedPatternEngines() >= 1, "T5 prewarmReferencedPatternEngines materializes param-95 target");
+    e->setSequencerPlaying(true, true);
+    {
+        abd::testing::RtAllocationGuard rtGuard2;
+        e->processAudio(outL.data(), outR.data(), 128);
+        check(rtGuard2.isZeroAlloc(), "T5 prewarmed param-95 target switches with 0 RT allocations");
+    }
+    check(e->getPartEngineTypeIndex(0) == abdmcx::McxEngineRegistry::kSys1mTypeIndex,
+          "T5 part 0 switched to prewarmed sys1m_synth on RT thread");
+}
 } // namespace
 
 int main()
@@ -227,6 +268,7 @@ int main()
     testT2_ZeroLeakageAcrossPartsAndSwitches();
     testT3_RtZeroAllocMultiEngine();
     testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines();
+    testT5_RtZeroAllocOnSequencerParam95Automation();
     std::printf("Passed: %d, Failed: %d\n", gPassed, gFailed);
     return (gFailed == 0) ? 0 : 1;
 }

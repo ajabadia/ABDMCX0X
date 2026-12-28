@@ -43,7 +43,7 @@ inline void applyWebPartParamExt(McxEngine& engine, int partIdx, int paramId, fl
     case 92: engine.sequencer().setBars(static_cast<int>(value)); break;
     case 93: engine.midiClock().setEnabled(value >= 0.5f); break;
     case 94: engine.sequencer().setRecording(value >= 0.5f); break;
-    case 95: (void)engine.selectPartEngineType(partIdx, static_cast<int>(value)); break;
+    case 95: (void)engine.selectPartEngineTypeRt(partIdx, static_cast<int>(value)); break;
     case 96: (void)engine.loadPartFactoryPreset(partIdx, static_cast<int>(value)); break;
     case 97: p.driveType = static_cast<std::uint8_t>(std::clamp(static_cast<int>(value), 0, 3)); break;
     case 98: p.arp.setMotif(static_cast<abd::synth::GrooveArpMotif>(std::clamp(static_cast<int>(value), 0, 11))); break;

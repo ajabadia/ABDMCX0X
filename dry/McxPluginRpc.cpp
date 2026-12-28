@@ -19,6 +19,7 @@ namespace abdmcx {
 
 std::string McxPluginEngine::handleCustomBridgeCall(std::string_view method, std::string_view argsJson)
 {
+    (void)engine_.flushPendingEngineSwitches();
     choc::value::Value args;
     bool parsed = false;
     try { if (!argsJson.empty()) { args = choc::json::parse(argsJson); parsed = true; } } catch (...) {}
@@ -65,7 +66,10 @@ std::string McxPluginEngine::handleCustomBridgeCall(std::string_view method, std
                                        settings_, hardwareBridge_, focusedPartIndex_, evs))
             return wrapNativeEvents(evs);
         if (handleSeqSongCommand(type, args, engine_, bankManager_, focusedPartIndex_, evs))
+        {
+            (void)engine_.prewarmReferencedPatternEngines();
             return wrapNativeEvents(evs);
+        }
         if (handleRackCommand(type, args, engine_, evs))
             return wrapNativeEvents(evs);
         if (handleAuxCommand(type, args, evs))

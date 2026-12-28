@@ -151,6 +151,7 @@ bool McxBankManagerBridge::deserializeFromJson(McxEngine& engine,
         const std::string partChunk = jsonString.substr(pPos, (nextPPos != std::string::npos) ? (nextPPos - pPos) : (jsonString.size() - pPos));
         bank_json::parsePartJson(engine, pIdx, partChunk);
     }
+    (void)engine.prewarmReferencedPatternEngines();
     return true;
 }
 

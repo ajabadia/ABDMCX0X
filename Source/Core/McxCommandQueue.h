@@ -244,7 +244,7 @@ inline void drainCommandQueue(McxCommandQueue<Capacity>& queue,
             }
             case McxUiCommand::Type::SetMidiClockEnabled: engine.midiClock().setEnabled(cmd.argU8 != 0); break;
             case McxUiCommand::Type::SetPartEngineType:
-                (void)engine.selectPartEngineType(partIdx, static_cast<int>(cmd.paramId));
+                (void)engine.selectPartEngineTypeRt(partIdx, static_cast<int>(cmd.paramId));
                 if (dirtyPartStateMask != nullptr) dirtyPartStateMask->fetch_or(1ull << partIdx, std::memory_order_release);
                 break;
             case McxUiCommand::Type::LoadPartFactoryPreset:

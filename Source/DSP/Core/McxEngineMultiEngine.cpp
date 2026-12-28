@@ -71,6 +71,7 @@ bool McxEngine::prewarmPartEngine(int partIndex, int engineTypeIndex) noexcept {
 bool McxEngine::selectPartEngineType(int partIndex, int engineTypeIndex) noexcept
 {
     const int idx = std::clamp(partIndex, 0, kNumParts - 1);
+    pendingEngineTypeIdx_[static_cast<std::size_t>(idx)].store(-1, std::memory_order_relaxed);
     IMcxSoundEngine* nextEng = engineRegistry_.getInstanceForPart(engineTypeIndex, idx);
     if (nextEng == nullptr)
         return false;
@@ -78,7 +79,6 @@ bool McxEngine::selectPartEngineType(int partIndex, int engineTypeIndex) noexcep
     (void)loadPartFactoryPreset(idx, 0);
     return true;
 }
-
 bool McxEngine::selectPartEngineById(int partIndex, const char* engineTypeId) noexcept
 {
     const int typeIdx = engineRegistry_.findEngineTypeIndex(engineTypeId);

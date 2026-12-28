@@ -302,11 +302,8 @@ int main()
             raw.resize(sz);
             ifs.read(reinterpret_cast<char*>(raw.data()), static_cast<std::streamsize>(sz));
         }
-
         std::vector<abd::mikrovius::MikroViusPatch> patches;
-        const std::size_t parsed = opened
-            ? abd::mikrovius::parseSysExBank(raw.data(), raw.size(), patches, true)
-            : 0;
+        const std::size_t parsed = opened ? abd::mikrovius::parseSysExBank(raw.data(), raw.size(), patches, true) : 0;
         const std::string p0Name = (!patches.empty()) ? patches[0].getName() : std::string{};
 
         float romPeak = 0.0f;
@@ -331,14 +328,10 @@ int main()
         }
 
         if (!opened)
-        {
             std::printf("  [SKIP] VirusC_Bank_C.syx not present on this machine (local-only bank)\n");
-        }
         else
-        {
             check(opened && parsed == 128 && p0Name == "AutoBendBC" && romFinite && romPeak > 1e-4f && gAllocations == 0,
                   "Extracted VirusC_Bank_C.syx loads 128 strict-checksum patches and renders 0-alloc audio");
-        }
     }
 
     // 11. ROM-extracted ABDShared VirusSpectralWavetables & DspVirusSaturation canonical contracts

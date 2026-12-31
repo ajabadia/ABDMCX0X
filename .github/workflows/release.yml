@@ -25,9 +25,13 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: abdmcx0x-release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   synth-release:
-    uses: ABDSynths/ABDShared/.github/workflows/reusable-synth-release.yml@v1.2.0
+    uses: ABDSynths/ABDShared/.github/workflows/reusable-synth-release.yml@v1.3.0
     with:
       synth_repo: ABDMCX0X
       product_id: abdmcx0x

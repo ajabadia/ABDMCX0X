@@ -117,7 +117,7 @@ export class McxNavbar {
       activeValues: { themeFamily: this.cb.themeMgr.getFamily(), locale: getLocale() },
       aboutDialog: {
         appName: 'ABDMCX0X', subtitle: t('mcx.subtitle'), version: '1.0.0',
-        repo: 'ajabadia/ABDMCX0X', buildInfo: t('mcx.aboutBuildInfo'), author: 'ABDSynths', copyright: '© 2026 ABDSynths',
+        repo: 'ABDSynths/ABDMCX0X', buildInfo: t('mcx.aboutBuildInfo'), author: 'ABDSynths', copyright: '© 2026 ABDSynths',
       },
       onAction: (action: string, value?: unknown) => this.dispatch(action, value),
     });

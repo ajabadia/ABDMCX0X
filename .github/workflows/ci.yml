@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   synth-ci:
-    uses: ajabadia/ABDShared/.github/workflows/reusable-synth-ci.yml@v1.1.0
+    uses: ABDSynths/ABDShared/.github/workflows/reusable-synth-ci.yml@v1.2.0
     with:
       synth_repo: ABDMCX0X

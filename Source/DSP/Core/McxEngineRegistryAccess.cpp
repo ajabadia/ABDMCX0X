@@ -195,6 +195,7 @@ abd::engines::ISoundEngine* McxEngineRegistry::materializeBuiltinPart(int typeIn
         case kMikroViusTypeIndex:    return &mikroVius(partIdx);
         case kMcs48TypeIndex:        return &ensureSlot(mcs48Engines_, slot, partIdx, prepared_, preparedSampleRate_, preparedMaxBlockSize_, [](auto&, int) noexcept {});
         case kSys1mTypeIndex:        return &sys1m(partIdx);
+        case kSys8TypeIndex:         return &sys8(partIdx);
         case kLa50TypeIndex:         return &la50(partIdx);
         case kD110TypeIndex:         return &d110(partIdx);
         case kCm32TypeIndex:         return &cm32(partIdx);
@@ -251,6 +252,7 @@ MCX_DEF_LAZY(mc303, abd::synth::mc303::Mc303SoundEngine, mc303Engines_, kMc303Ty
 MCX_DEF_LAZY(emulator1, abd::emulator1::Emulator1SoundEngine, emulator1Engines_, kEmulator1TypeIndex, (void)i; e.attachWavePool(&wavePool_);)
 MCX_DEF_LAZY(pro008, abd::engines::Pro008SoundEngine, pro008Engines_, kPro008TypeIndex, (void)e; (void)i;)
 MCX_DEF_LAZY(sys1m, abd::engines::Sys1mSoundEngine, sys1mEngines_, kSys1mTypeIndex, (void)e; (void)i;)
+MCX_DEF_LAZY(sys8, abd::engines::Sys8SoundEngine, sys8Engines_, kSys8TypeIndex, (void)e; (void)i;)
 
 #undef MCX_DEF_LAZY
 #undef MCX_SLOT

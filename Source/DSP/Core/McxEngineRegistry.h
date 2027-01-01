@@ -25,6 +25,7 @@
 #include "SynthEngines/AbyssMind/AbyssMindSoundEngine.h"
 #include "SynthEngines/Pro008/Pro008SoundEngine.h"
 #include "SynthEngines/Sys1m/Sys1mSoundEngine.h"
+#include "SynthEngines/Sys8/Sys8SoundEngine.h"
 
 #include <array>
 #include <cstddef>
@@ -101,6 +102,7 @@ public:
     static constexpr int kMikroViusTypeIndex    = 14;
     static constexpr int kMcs48TypeIndex        = 15;
     static constexpr int kSys1mTypeIndex        = 16;
+    static constexpr int kSys8TypeIndex         = 17;
 
     // 20-29: LA / Hybrid
     static constexpr int kLa50TypeIndex         = 20;
@@ -185,6 +187,7 @@ public:
     [[nodiscard]] abd::emulator1::Emulator1SoundEngine& emulator1(int partIdx) noexcept;
     [[nodiscard]] abd::engines::Pro008SoundEngine& pro008(int partIdx) noexcept;
     [[nodiscard]] abd::engines::Sys1mSoundEngine& sys1m(int partIdx) noexcept;
+    [[nodiscard]] abd::engines::Sys8SoundEngine& sys8(int partIdx) noexcept;
     [[nodiscard]] std::size_t collectUnusedWaves() noexcept;
 
 private:
@@ -227,6 +230,7 @@ private:
     std::array<std::unique_ptr<abd::emulator1::Emulator1SoundEngine>, kNumParts> emulator1Engines_ {};
     std::array<std::unique_ptr<abd::engines::Pro008SoundEngine>, kNumParts> pro008Engines_ {};
     std::array<std::unique_ptr<abd::engines::Sys1mSoundEngine>, kNumParts> sys1mEngines_ {};
+    std::array<std::unique_ptr<abd::engines::Sys8SoundEngine>, kNumParts> sys8Engines_ {};
     std::array<RegisteredType, kMaxEngineTypes> types_ {};
     int typeCount_ { 0 };
     bool prepared_ { false };

@@ -31,7 +31,7 @@ concurrency:
 
 jobs:
   synth-release:
-    uses: ABDSynths/ABDShared/.github/workflows/reusable-synth-release.yml@v1.3.0
+    uses: ABDSynths/ABDShared/.github/workflows/reusable-synth-release.yml@v1.3.1
     with:
       synth_repo: ABDMCX0X
       product_id: abdmcx0x

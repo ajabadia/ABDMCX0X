@@ -77,6 +77,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     static const auto dMcs48     = makeDefaultDescriptor<abd::engines::Mcs48SoundEngine>();
     static const auto dSys1m     = makeDefaultDescriptor<abd::engines::Sys1mSoundEngine>();
     static const auto dSys8      = makeDefaultDescriptor<abd::engines::Sys8SoundEngine>();
+    static const auto dMatrix6k  = makeDefaultDescriptor<abd::engines::Matrix6kSoundEngine>();
     registerEngineType(dMinMg, nullptr, 0, kMinMgTypeIndex);
     registerEngineType(dPro008, nullptr, 0, kPro008TypeIndex);
     registerEngineType(dTb303, nullptr, 0, kTb303TypeIndex);
@@ -85,6 +86,7 @@ McxEngineRegistry::McxEngineRegistry() noexcept
     registerEngineType(dMcs48, nullptr, 0, kMcs48TypeIndex);
     registerEngineType(dSys1m, nullptr, 0, kSys1mTypeIndex);
     registerEngineType(dSys8, nullptr, 0, kSys8TypeIndex);
+    registerEngineType(dMatrix6k, nullptr, 0, kMatrix6kTypeIndex);
 
     // 20-29: LA / Hybrid (lazy)
     static const auto dLa50 = makeDefaultDescriptor<abd::engines::La50SoundEngine>();

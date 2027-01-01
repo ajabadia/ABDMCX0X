@@ -69,6 +69,7 @@ target_link_libraries(ABDMCX0X_Core PUBLIC
     ABDShared::Pro008Synth
     ABDShared::Sys1mSynth
     ABDShared::Sys8Synth
+    ABDShared::Matrix6kSynth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects
@@ -213,6 +214,13 @@ if(MSVC)
     target_link_options(Sys8SoundEngineTests PRIVATE /STACK:4194304)
 endif()
 add_test(NAME Sys8SoundEngineTests COMMAND Sys8SoundEngineTests)
+
+add_executable(Matrix6kSoundEngineTests Tests/Matrix6kSoundEngineTests.cpp)
+target_link_libraries(Matrix6kSoundEngineTests PRIVATE ABDMCX0X_Core)
+if(MSVC)
+    target_link_options(Matrix6kSoundEngineTests PRIVATE /STACK:4194304)
+endif()
+add_test(NAME Matrix6kSoundEngineTests COMMAND Matrix6kSoundEngineTests)
 
 add_executable(McxAudioRenderDemo Tests/McxAudioRenderDemo.cpp)
 target_link_libraries(McxAudioRenderDemo PRIVATE ABDMCX0X_Core)

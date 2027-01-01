@@ -205,6 +205,7 @@ void testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines()
     check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kPro008TypeIndex), "T4 prewarm pro800_synth");
     check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kTb303TypeIndex), "T4 prewarm tb303_synth");
     check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kSys8TypeIndex), "T4 prewarm sys8_synth");
+    check(e->prewarmPartEngine(0, abdmcx::McxEngineRegistry::kMatrix6kTypeIndex), "T4 prewarm matrix6k_synth");
 
     std::array<float, 128> outL {}, outR {};
     {
@@ -216,6 +217,9 @@ void testT4_RtZeroAllocOnSwitchBetweenMaterializedEngines()
         e->triggerPartNoteOn(0, 48, 0.90f, 0);
         e->processAudio(outL.data(), outR.data(), 128);
         (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kSys8TypeIndex);
+        e->triggerPartNoteOn(0, 60, 0.85f, 0);
+        e->processAudio(outL.data(), outR.data(), 128);
+        (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kMatrix6kTypeIndex);
         e->triggerPartNoteOn(0, 60, 0.85f, 0);
         e->processAudio(outL.data(), outR.data(), 128);
         (void)e->selectPartEngineType(0, abdmcx::McxEngineRegistry::kRomplerTypeIndex);

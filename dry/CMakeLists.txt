@@ -98,6 +98,7 @@ target_link_libraries(abdmcx0x_engine PUBLIC
     ABDShared::Mc303Synth
     ABDShared::Pro008Synth
     ABDShared::Sys1mSynth
+    ABDShared::Matrix6kSynth
     ABDShared::SynthCore
     ABDShared::DspCore
     ABDShared::DspEffects

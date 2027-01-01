@@ -70,6 +70,7 @@ target_link_libraries(mcx0x_dsp PRIVATE
     ABDShared::Mc303Synth
     ABDShared::Pro008Synth
     ABDShared::Sys1mSynth
+    ABDShared::Matrix6kSynth
     ABDShared::SynthCore 
     ABDShared::DspCore 
     ABDShared::DspEffects

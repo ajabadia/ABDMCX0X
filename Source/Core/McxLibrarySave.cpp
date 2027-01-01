@@ -74,6 +74,7 @@ std::string McxLibraryService::engineBankSubfolder(const std::string& engineKind
     if (engineKind == "mikrovius_synth") return "MikroVius";
     if (engineKind == "pro800_synth") return "Pro008";
     if (engineKind == "sys1m_synth") return "ABDRSYS1M";
+    if (engineKind == "matrix6k_synth") return "ABDOMtrx6k";
     return {};
 }
 
@@ -94,6 +95,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
             if (hdr[3] == 0x46) return "jv880_synth";
         }
         if (hdr[1] == 0x42 && hdr[3] == 0x58) return "ms2000_synth";
+        if (hdr[1] == 0x10 && hdr[2] == 0x06) return "matrix6k_synth";
     }
     std::string ext = filePath.extension().string();
     std::string parent = filePath.parent_path().filename().string();
@@ -114,6 +116,7 @@ std::string McxLibraryService::inferSysexEngineKind(const std::filesystem::path&
     if (parent == "mikrovius" || parent == "virus") return "mikrovius_synth";
     if (parent == "pro008" || parent == "pro800" || parent == "pro-800") return "pro800_synth";
     if (parent == "abdrsys1m" || parent == "system1m" || parent == "sys1m") return "sys1m_synth";
+    if (parent == "abdomtrx6k" || parent == "matrix6k" || parent == "matrix1000" || parent == "matrix-1000") return "matrix6k_synth";
     return "sysex_generic";
 }
 
